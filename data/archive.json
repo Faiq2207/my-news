@@ -1,5 +1,539 @@
 [
  {
+  "id": "c2e834ba703d8bcd",
+  "region": "local",
+  "category": "news",
+  "title": "Internet Services Restored Across Pakistan After Submarine Cable Repairs",
+  "summary": "Countrywide internet services have returned to normal following the repair of a fault on the SMW5 submarine cable.",
+  "paragraphs": [
+   "Nationwide internet connectivity across Pakistan has been fully restored following repair work on the SMW5 submarine cable, according to 92 News. The outlet cited the Pakistan Telecommunication Authority regarding the restoration of data services across the country.",
+   "Samaa also confirmed the development, reporting that the technical cable fault had been fixed, which allowed internet connections nationwide to return to their standard operating capacity."
+  ],
+  "sources": [
+   {
+    "source": "92 News",
+    "title": "Internet services restored nationwide after SMW5 submarine cable repair: PTA",
+    "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPQVZFOF9CQWV5Rll4SjNSYTUta1FFYnhCZEdVS0hHRVhJNWVRMGVGTWxRU1BsRkJNakhDNlNGUEZfRTBjUzZhOFEtUEMwcmJLanBrWVZaeVBoVEhBZFRjTThzR0dMdDAtMVZweGY0bTgyZFNLaDFBMWVRZkotZWJUVEhBLWNDb1VzWHc5NW1kanZ6TE5KTXI0MGZIYWlseXJfaUYw?oc=5",
+    "published": "2026-11-28T19:56:30Z",
+    "used_text": ""
+   },
+   {
+    "source": "Samaa",
+    "title": "Cable fault fixed, internet services restored across Pakistan",
+    "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNYUxycE9wRGlxZlZIOVN0dEFZMDU5TndCaFMxMVZxWGFSVEh6SUotaTJRRjRMVG1lRHdRWGFNS1oxR3VmRkxsRWtvd3VXMFliWHZpbVVfakhPTWFnenYwOVB0N3hxTldrdnNJQ0lYMEJ1SG1DSUFIaGtPM0dNWFF6WmJBdWlDYnZjVEdvQ1diQ2VvRmw4eVFR?oc=5",
+    "published": "2026-11-28T12:04:35Z",
+    "used_text": ""
+   }
+  ],
+  "created": "2026-11-28T22:08:04Z",
+  "url": "a/2026-11-28-internet-services-restored-across-pakistan-after-submarine-cable-repairs-c2e8.html"
+ },
+ {
+  "id": "fd715ca4c18eed44",
+  "region": "local",
+  "category": "news",
+  "title": "Government and PPP Leaders Discuss Parliament Session and Legislative Agenda",
+  "summary": "Deputy Prime Minister Ishaq Dar and PPP Chairman Bilawal Bhutto-Zardari held talks regarding the upcoming parliamentary agenda.",
+  "paragraphs": [
+   "Deputy Prime Minister Ishaq Dar met with Pakistan Peoples Party Chairman Bilawal Bhutto-Zardari on Saturday to discuss the upcoming session of Parliament, according to Dawn and Aaj News. Dawn reported that the dialogue included potential legislative agendas during a meeting held at Zardari House in Islamabad.",
+   "In addition to legislative matters, Geo News reported that Bilawal addressed a recent raid on the residence of Maulana Fazlur Rehman with the Deputy Prime Minister. Separately, Express Tribune reported a minister's statement confirming that the PPP will remain part of the governing coalition and that no discussions regarding a referendum occurred."
+  ],
+  "sources": [
+   {
+    "source": "Aaj News",
+    "title": "Govt, PPP discuss upcoming Parliament session",
+    "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxQRjBncTJiV0EzQjhQTlpld2pRbEMtbUVtcXczcXpEZFRXNVNCYXZobWN4MUROaFNUMW9RYW9ZcklzYWZJUmNTMmNkZExOX2gxRFYyMUxGRy1CUWFZZUhPZDdvcFVCUmJsQUhXQmVkNTdBTnIyOXV2cU5mVG12U2c5NzlsVkU4Y2E1aFE?oc=5",
+    "published": "2026-11-28T18:53:09Z",
+    "used_text": ""
+   },
+   {
+    "source": "Dawn",
+    "title": "Govt, PPP discuss upcoming Parliament session and 'potential legislatives agendas'",
+    "link": "https://www.dawn.com/news/2047689/govt-ppp-discuss-upcoming-parliament-session-and-potential-legislatives-agendas",
+    "published": "2026-11-28T17:27:35Z",
+    "used_text": "Deputy Prime Minister Ishaq Dar met with PPP Chairman Bilawal Bhutto-Zardari on Saturday, with the upcoming session of Parliament and “potential legislatives agendas” coming under discussion. According to a handout from the PPP, Dar called on Bilawal at Zardari House in Islamabad. He was…"
+   },
+   {
+    "source": "Geo News",
+    "title": "Bilawal takes up 'raid' on Maulana Fazl's home with DPM Dar",
+    "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNR3Bxa1RVbzFCeXpQUE1RekExLWx1bl8xbjk1WHFiX1ZTMDhsMTZIc2lpZUJsNFYtSGR1a3ZOb0ZiaGdET2JPeW1Fd0YyTHFLa3RVRDZLTURQZTRtMnd3aXV5N2lFdjgwZlpJSlhLOW5reElVLWdwSkVyd0pNLXBPa3EtY3pkTm9NTlpWZkd3OXdWWUhB?oc=5",
+    "published": "2026-11-28T16:02:00Z",
+    "used_text": ""
+   },
+   {
+    "source": "Express Tribune",
+    "title": "No referendum talks in Bilawal meeting, PPP to remain part of coalition: minister",
+    "link": "https://tribune.com.pk/story/2642843/no-referendum-talks-in-bilawal-meeting-ppp-to-remain-part-of-coalition-minister",
+    "published": "2026-11-28T12:38:05Z",
+    "used_text": "Says no date has been finalised or announced by the government for the referendum"
+   }
+  ],
+  "created": "2026-11-28T22:08:04Z",
+  "url": "a/2026-11-28-government-and-ppp-leaders-discuss-parliament-session-and-legislative-fd71.html"
+ },
+ {
+  "id": "df15dc82d6c56049",
+  "region": "local",
+  "category": "news",
+  "title": "Pakistan Leadership Speaks Live With Astronaut Zeeshan Ali in Orbit",
+  "summary": "Prime Minister Shehbaz Sharif and military leadership spoke directly via live link with Pakistan's first astronaut on the Shenzhou-24 mission.",
+  "paragraphs": [
+   "Prime Minister Shehbaz Sharif and Chief of Army Staff General Asim Munir conducted a live conversation with Zeeshan Ali, identified as Pakistan's first astronaut, according to ARY News. The communication took place during his deployment on the Shenzhou-24 mission.",
+   "GNN also reported on the event, confirming that the prime minister and the army chief held the direct live exchange with the Pakistani astronaut while he was on the space mission."
+  ],
+  "sources": [
+   {
+    "source": "ARY News",
+    "title": "Pakistani first astronaut Zeeshan Ali live talk to PM and CDF Asim Munir from Shenzhou-24 mission",
+    "link": "https://arynews.tv/pakistani-first-astronaut-zeeshan-ali-live-talk-to-pm-and-cdf-asim-munir-from-shenzhou-24-mission",
+    "published": "2026-11-28T12:36:59Z",
+    "used_text": "Pakistani first astronaut Zeeshan Ali live talk to PM and CDF Asim Munir from Shenzhou-24 mission"
+   },
+   {
+    "source": "GNN",
+    "title": "PM, CDF hold live conversation with Pakistan’s first astronaut",
+    "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxOcjRjWGhoQlVDT2FneTZ5S01TU2VOSVpDenNSTDRsd3dkak9BZW96dlZERnJ5V1I1UlN1OHozamdHMzdMbmVfRVBYcThTOTBydHZCekM1RGN0eWNOcGlXeDNtdURNa0ljMnh5Q2hHeTE5MmJQVEdBX3NfaHJRYmMxaG9ZM2Z2bGtQZWJhYVA0bmJYTms?oc=5",
+    "published": "2026-11-28T12:32:18Z",
+    "used_text": ""
+   }
+  ],
+  "created": "2026-11-28T22:08:04Z",
+  "url": "a/2026-11-28-pakistan-leadership-speaks-live-with-astronaut-zeeshan-ali-in-df15.html"
+ },
+ {
+  "id": "306574e8b01e8938",
+  "region": "local",
+  "category": "news",
+  "title": "President Zardari and Mohsin Naqvi Hold Political Talks in Lahore",
+  "summary": "President Asif Ali Zardari met with Mohsin Naqvi in Lahore to evaluate the prevailing political landscape and administrative proposals.",
+  "paragraphs": [
+   "President Asif Ali Zardari held a meeting with Interior Minister Mohsin Naqvi in Lahore on Saturday, according to reports by Aaj News, ARY News, and Samaa. The leaders reviewed the general political situation facing the country.",
+   "ARY News and Samaa reported that the discussions included the creation of new administrative provinces as well as political developments concerning Maulana Fazlur Rehman. Samaa added that the Speaker of the Provincial Assembly was also part of the political consultation in Lahore."
+  ],
+  "sources": [
+   {
+    "source": "Aaj News",
+    "title": "Zardari, Naqvi discuss political situation in Lahore meeting",
+    "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxOLVB6dldEdlVZZThNSlZfcUhlNy02eU9kYXBkck55R0RBSGc5NXg2SXJoN1pHR1MzaXhnclVjZHhMc1Y4Y2tybHdVWVBHRmYteVE0NVRRMUpEeUgxaXJ1TFlWWUtPV3cwZmxWdjVWWFdLZDJ2c2J5SHQtSzNNYm1uNC05a2FYaDNiRmZJaXNCT2dSRDB3Y25tMmtnSWlnUQ?oc=5",
+    "published": "2026-11-28T16:04:43Z",
+    "used_text": ""
+   },
+   {
+    "source": "ARY News",
+    "title": "President Zardari, Mohsin Naqvi discuss Fazlur Rehman and creation of new provinces",
+    "link": "https://arynews.tv/president-zardari-mohsin-naqvi-discuss-fazlur-rehman-and-creation-of-new-provinces",
+    "published": "2026-11-28T13:24:10Z",
+    "used_text": "President Zardari, Mohsin Naqvi discuss Fazlur Rehman and creation of new provinces"
+   },
+   {
+    "source": "Samaa",
+    "title": "Zardari discusses new provinces with Naqvi, PA speaker in Lahore",
+    "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPYzZma003QjljalJUb01qUmhNaW4xeEVyek1pS1Mwa2NCdjFDV0JFS1FzVjNJYWhKRnRGQkE3c243S1BwcVVpQ2ppX1BtbHZtU1hrLWc2TDViM3E0TDZsVzJwdkU5MGZ2UUVLVEM2WEZtWjY4NWZtUmhaRVZCQTZwclVnclRIeXRyZGZ0dWtENFRWMFR5Q2dtNWJHQQ?oc=5",
+    "published": "2026-11-28T13:08:17Z",
+    "used_text": ""
+   }
+  ],
+  "created": "2026-11-28T22:08:04Z",
+  "url": "a/2026-11-28-president-zardari-and-mohsin-naqvi-hold-political-talks-in-3065.html"
+ },
+ {
+  "id": "b6acbf119113929a",
+  "region": "local",
+  "category": "news",
+  "title": "Pakistan Lowers Domestic Prices of Jet Fuel and Light Diesel Oil",
+  "summary": "The Pakistani government has announced a further reduction in the prices of jet fuel, kerosene, and light diesel oil.",
+  "paragraphs": [
+   "The prices of jet fuel, kerosene oil, and light diesel oil have witnessed a downward revision across Pakistan, according to 92 News. The broadcaster noted that the drop provides a decrease in key petroleum product tariffs.",
+   "Samaa similarly reported that the government instituted cuts targeting the official prices of jet fuel and light diesel in the domestic market."
+  ],
+  "sources": [
+   {
+    "source": "92 News",
+    "title": "Prices of jet fuel, kerosene oil, and light diesel oil drop further",
+    "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNY21YTWNiSmMxQm92SEE0d2lkYTc3VTdaX0RLRHU1UkdsVHAzZ3U5M3FFd2ZNbE1qbjVGSnVDLVotSnFHSTA0Vy0xU3NHQXhRUlN6X1pPWDRFRnRVd2VBd3lVY1B4VFhSdG53OWJfWWdfcC1SSG5FQzhmYmlVUEZsdVJ1eWlZY1htNVNaanpVb1FIZlRGZkE?oc=5",
+    "published": "2026-11-28T19:57:06Z",
+    "used_text": ""
+   },
+   {
+    "source": "Samaa",
+    "title": "Govt cuts prices of jet fuel, light diesel",
+    "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTFBHMndwRkhOdjdGTGRBT2ZyWi05b3F6bDkyM1oyLXVzaEtUUzhwRmVXRnZYMEc2M09hSW9SMXdBWTVyRjRjbzZwWE1jMDJMU0duR1JzRVFZMTRINnYxOF9RbjdjTkxuTHpJOWRZbG5vamtLV3JVUVlwZFJQdDF4Zw?oc=5",
+    "published": "2026-11-28T13:25:56Z",
+    "used_text": ""
+   }
+  ],
+  "created": "2026-11-28T22:08:04Z",
+  "url": "a/2026-11-28-pakistan-lowers-domestic-prices-of-jet-fuel-and-light-b6ac.html"
+ },
+ {
+  "id": "9f11e3748a0aaf12",
+  "region": "local",
+  "category": "news",
+  "title": "Gas Cylinder Blast Destroys Building in Karachi, Injuring Residents",
+  "summary": "A suspected gas cylinder blast caused a residential building to collapse in Karachi, leaving people injured.",
+  "paragraphs": [
+   "A gas cylinder explosion led to the destruction of a building in Karachi on Saturday, according to ARY News and Dawn. ARY News reported that a 2-storey structure was destroyed and 4 individuals were injured in the event.",
+   "Dawn reported that 2 people sustained burn injuries when the building collapsed following an alleged gas cylinder detonation near Mehmoodabad. According to Dawn, Rescue 1122 urban search and rescue personnel were dispatched to the site to carry out emergency operations."
+  ],
+  "sources": [
+   {
+    "source": "ARY News",
+    "title": "Gas cylinder explosion destroys two-storey building, 4 injures in Karachi",
+    "link": "https://arynews.tv/gas-cylinder-explosion-destroys-two-storey-building-4-injures-in-karachi",
+    "published": "2026-11-28T18:03:09Z",
+    "used_text": "Gas cylinder explosion destroys two-storey building, 4 injures in Karachi"
+   },
+   {
+    "source": "Dawn",
+    "title": "2 injured as building collapses in Karachi due to ‘gas explosion’",
+    "link": "https://www.dawn.com/news/2047686/2-injured-as-building-collapses-in-karachi-due-to-gas-explosion",
+    "published": "2026-11-28T16:07:35Z",
+    "used_text": "KARACHI: Two persons were injured with burns when a building collapsed due to an alleged gas cylinder explosion near Mehmoodabad on Saturday evening, Rescue 1122 officials said. A statement issued by the rescue service said that its urban search and rescue team was dispatched to the scene of the…"
+   }
+  ],
+  "created": "2026-11-28T22:08:04Z",
+  "url": "a/2026-11-28-gas-cylinder-blast-destroys-building-in-karachi-injuring-residents-9f11.html"
+ },
+ {
+  "id": "ce0e2cf054ddba27",
+  "region": "local",
+  "category": "sports",
+  "title": "Zain, Imran, and Sameer Hit Centuries in Quaid-e-Azam Trophy",
+  "summary": "Three batsmen registered hundreds during day-3 action of the domestic Quaid-e-Azam Trophy.",
+  "paragraphs": [
+   "Centuries were scored by Zain, Imran, and Sameer during the ongoing Quaid-e-Azam Trophy, according to the Express Tribune. The batting performances helped shape the latest round of the domestic cricket competition.",
+   "The Express Tribune added that on day-3 of the match, the Sialkot Blues strengthened their commanding position in their fixture against Islamabad."
+  ],
+  "sources": [
+   {
+    "source": "Express Tribune",
+    "title": "Zain, Imran, Sameer smash tons in Quaid-e-Azam Trophy",
+    "link": "https://tribune.com.pk/story/2642839/zain-imran-sameer-smash-tons-in-quaid-e-azam-trophy",
+    "published": "2026-11-28T10:16:39Z",
+    "used_text": "Sialkot Blues tighten their grip against Islamabad on day-3"
+   }
+  ],
+  "created": "2026-11-28T22:08:04Z",
+  "url": "a/2026-11-28-zain-imran-and-sameer-hit-centuries-in-quaid-e-ce0e.html"
+ },
+ {
+  "id": "a02ba22509899ebc",
+  "region": "local",
+  "category": "sports",
+  "title": "Naseem Shah Sidelined From ILT20 Campaign Due to Injury",
+  "summary": "Fast bowler Naseem Shah has been ruled out of the Desert Vipers' upcoming ILT20 matches because of an injury.",
+  "paragraphs": [
+   "Pakistani fast bowler Naseem Shah will not participate in the Desert Vipers' campaign in the ILT20 tournament, according to Samaa. Medical concerns forced the cricketer out of the squad.",
+   "Samaa reported that an injury problem ruled the pacer out from playing any part in the team's tournament schedule."
+  ],
+  "sources": [
+   {
+    "source": "Samaa",
+    "title": "Naseem Shah ruled out of Desert Vipers’ ILT20 campaign through injury",
+    "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOd0xEamVmbV8zcUlhWDdFWHkwbl9XRm93cVg1VXdvMGQ4MnRYSmtzMXN0MC1DYUR6enpZbl9vMHVLRlV6bU1TcGpJUy1tU21ZNFlUNjB5ZTB5VzBjUmFwTnBFS2ppQjJqUUFMbW41WmI5OWlsNDNPbFlHUzlLZWtKU2lQWGswMG1GRjdJMEVMRkxvLVlyU2E0MWxqZ3dJRWREZ2c?oc=5",
+    "published": "2026-11-28T17:45:01Z",
+    "used_text": ""
+   }
+  ],
+  "created": "2026-11-28T22:08:04Z",
+  "url": "a/2026-11-28-naseem-shah-sidelined-from-ilt20-campaign-due-to-injury-a02b.html"
+ },
+ {
+  "id": "c07a4a63368338e3",
+  "region": "international",
+  "category": "news",
+  "title": "Migrant Deaths Recorded as Hundreds Reach Greek Islands",
+  "summary": "According to Greek coastguard figures reported by Al Jazeera and Euronews, two people died as hundreds of migrants arrived on Greek islands within a short timeframe.",
+  "paragraphs": [
+   "Al Jazeera and Euronews reported that two individuals lost their lives while hundreds of migrants reached the Greek islands. Coastguard figures highlighted that the arrivals occurred within a span of 48 hours, with many individuals rescued at sea off the islands of Crete and Gavdos.",
+   "Euronews added that more than 1,100 people reached the Greek islands in two days. The growing number of arrivals has placed mounting pressure on the country's reception facilities and coastguard along the migration route from Libya."
+  ],
+  "sources": [
+   {
+    "source": "Al Jazeera",
+    "title": "Two people die as hundreds of migrants reach Greek islands in 48 hours",
+    "link": "https://www.aljazeera.com/news/2026/11/28/two-people-die-as-hundreds-of-migrants-reach-greek-islands-in-48-hours?traffic_source=rss",
+    "published": "2026-11-28T21:34:07Z",
+    "used_text": "Hundreds rescued at sea off islands of Crete and Gavdos in less than 24 hours, according to Greek coastguard figures."
+   },
+   {
+    "source": "Euronews",
+    "title": "Two migrants die as more than 1,100 reach Greek islands in two days",
+    "link": "https://www.euronews.com/2026/11/28/two-migrants-die-as-more-than-1100-reach-greek-islands-in-two-days",
+    "published": "2026-11-28T16:30:40Z",
+    "used_text": "The latest deaths highlight the dangers of an increasingly busy migration route from Libya to southern Greece, as rising arrivals put mounting pressure on the country’s coastguard and migrant reception facilities."
+   }
+  ],
+  "created": "2026-11-28T22:08:04Z",
+  "url": "a/2026-11-28-migrant-deaths-recorded-as-hundreds-reach-greek-islands-c07a.html"
+ },
+ {
+  "id": "8dc919cbcc814880",
+  "region": "international",
+  "category": "news",
+  "title": "Deadly Blast Near Afghan School",
+  "summary": "Al Jazeera and Fox News reported that an explosion near a school in Afghanistan's Kunar province resulted in multiple deaths and injuries.",
+  "paragraphs": [
+   "According to Al Jazeera and Fox News, at least 10 students were killed and 110 others were injured in a blast beside a school in Afghanistan's Kunar province.",
+   "Fox News noted that the Taliban Interior Ministry confirmed the casualties, with video footage showing injured children being rushed to the hospital."
+  ],
+  "sources": [
+   {
+    "source": "Al Jazeera",
+    "title": "Afghan school rocked by deadly blast",
+    "link": "https://www.aljazeera.com/video/newsfeed/2026/11/28/aje-onl-nf_afghan-school-rocked-by-deadly-blast-281126?traffic_source=rss",
+    "published": "2026-11-28T20:41:24Z",
+    "used_text": "At least 10 students killed and 110 injured in blast beside school in Afghanistan’s Kunar."
+   },
+   {
+    "source": "Fox News",
+    "title": "Explosion near Afghan school kills at least 10, injures 110 as children rushed to hospital",
+    "link": "https://www.foxnews.com/world/explosion-near-afghan-school-kills-least-10-injures-110-children-rushed-hospital",
+    "published": "2026-11-28T15:25:06Z",
+    "used_text": "The Taliban Interior Ministry says a school explosion in Kunar province killed 10 and injured 110, with video showing children rushed to hospital."
+   }
+  ],
+  "created": "2026-11-28T22:08:04Z",
+  "url": "a/2026-11-28-deadly-blast-near-afghan-school-8dc9.html"
+ },
+ {
+  "id": "b53eace85dcde3cb",
+  "region": "international",
+  "category": "news",
+  "title": "Israel Government Formation and Coalition Talks",
+  "summary": "DW, Al Jazeera, and Sky News reported that Benjamin Netanyahu offered a rotating premiership to Gadi Eisenkot, leading to planned coalition talks.",
+  "paragraphs": [
+   "According to reports from DW, Al Jazeera, and Sky News, Israeli caretaker Prime Minister Benjamin Netanyahu offered to temporarily step down and share power in a unity government led first by premiership hopeful Gadi Eisenkot.",
+   "The proposed deal emerged as Israel struggled to form a new government following an inconclusive election in October. DW and Al Jazeera noted that Netanyahu and Eisenkot agreed to meet for coalition talks on Sunday."
+  ],
+  "sources": [
+   {
+    "source": "DW",
+    "title": "Israel: Netanyahu, Eisenkot to meet for coalition talks after rotating premiership offer",
+    "link": "https://www.dw.com/en/israel-netanyahu-eisenkot-to-meet-for-coalition-talks-after-rotating-premiership-offer/a-80088422?maca=en-rss-en-all-1573-rdf",
+    "published": "2026-11-28T20:39:00Z",
+    "used_text": "Gadi Eisenkot, an Israeli premiership hopeful, invited Benjamin Netanyahu to coalition talks after Netanyahu offered him a deal for a rotating premiership."
+   },
+   {
+    "source": "Al Jazeera",
+    "title": "Netanyahu offers to rotate Israeli premiership with Gadi Eisenkot",
+    "link": "https://www.aljazeera.com/news/2026/11/28/israels-eisenkot-offers-immediate-talks-with-netanyahu-to-test-seriousness?traffic_source=rss",
+    "published": "2026-11-28T18:48:52Z",
+    "used_text": "Prime Ministerial hopeful Eisenkot and caretaker leader Netanyahu agree to meet for coalition talks on Sunday."
+   },
+   {
+    "source": "Sky News",
+    "title": "Benjamin Netanyahu offers to step down",
+    "link": "https://news.sky.com/story/netanyahu-offers-to-step-down-and-let-eisenkot-rule-first-13617758",
+    "published": "2026-11-28T18:11:00Z",
+    "used_text": "Israeli Prime Minister Benjamin Netanyahu has offered to temporarily relinquish power in a unity government led first by Gadi Eisenkot."
+   },
+   {
+    "source": "Euronews",
+    "title": "Netanyahu and Eisenkot agree to meet for coalition talks on Sunday",
+    "link": "https://www.euronews.com/2026/11/28/netanyahu-willing-to-let-eisenkot-serve-first-as-pm-in-unity-government",
+    "published": "2026-11-28T18:02:22Z",
+    "used_text": "The proposed power-sharing deal comes as Israel struggles to form a new government following October’s inconclusive election, with coalition negotiations approaching a crucial deadline."
+   },
+   {
+    "source": "CNBC",
+    "title": "At risk of losing power, Netanyahu makes long-shot unity appeal to rival Eisenkot",
+    "link": "https://www.cnbc.com/2026/11/28/netanyahu-eisenkot-israel.html",
+    "published": "2026-11-28T17:57:26Z",
+    "used_text": "Israeli Prime Minister Benjamin Netanyahu said he would be willing to relinquish his role in a unity government led first by Gadi Eisenkot."
+   },
+   {
+    "source": "France 24",
+    "title": "Israel's Netanyahu proposes rival Eisenkot serve as first PM in rotating premiership",
+    "link": "https://www.france24.com/en/middle-east/20261128-netanyahu-says-he-is-willing-to-let-eisenkot-be-israel-s-first-pm-under-rotation-proposal",
+    "published": "2026-11-28T16:52:58Z",
+    "used_text": "Israeli caretaker Prime Minister Benjamin Netanyahu on Saturday offered to make way for opposition leader Gadi Eisenkot, saying his rival could take office first if the two agree to alternate as prime minister. Netanyahu said threats to the country's very existence justified dropping the custom…"
+   }
+  ],
+  "created": "2026-11-28T22:08:04Z",
+  "url": "a/2026-11-28-israel-government-formation-and-coalition-talks-b53e.html"
+ },
+ {
+  "id": "949bb7b12efae06a",
+  "region": "international",
+  "category": "news",
+  "title": "International Tribunal Rejects Argentina's Falklands Oil Bid",
+  "summary": "DW, Euronews, and BBC News reported that an international tribunal rejected Argentina's request to stop a UK-backed offshore oil project near the Falkland Islands.",
+  "paragraphs": [
+   "According to DW, Euronews, and BBC News, an international tribunal rejected Argentina's bid to temporarily suspend or halt a major offshore oil and gas project off the coast of the Falkland Islands.",
+   "The project involves a joint venture between UK and Israeli companies. BBC News and Euronews reported that Argentina vowed to continue its efforts despite the tribunal's decision, reigniting a decades-long sovereignty dispute with the United Kingdom."
+  ],
+  "sources": [
+   {
+    "source": "DW",
+    "title": "Argentina loses bid to stop Falklands oil project, vows to continue",
+    "link": "https://www.dw.com/en/argentina-loses-bid-to-stop-falklands-oil-project-vows-to-continue/a-80086936?maca=en-rss-en-all-1573-rdf",
+    "published": "2026-11-28T17:28:00Z",
+    "used_text": "Argentina vowed to continue its efforts to stop the British-Israeli oil project off the coast of the Falkland Islands after an international court rejected its request for a temporary block."
+   },
+   {
+    "source": "Euronews",
+    "title": "Argentina loses bid to halt oil drilling off Falkland Islands",
+    "link": "https://www.euronews.com/2026/11/28/argentina-loses-bid-to-halt-oil-drilling-off-falkland-islands",
+    "published": "2026-11-28T14:23:34Z",
+    "used_text": "An international maritime tribunal has rejected Argentina’s request to suspend a major offshore oil project, reigniting a decades-long dispute with the United Kingdom over the Falkland Islands."
+   },
+   {
+    "source": "Al Jazeera",
+    "title": "Court rejects Argentina’s request to stop UK oil activity near Falklands",
+    "link": "https://www.aljazeera.com/news/2026/11/28/court-rejects-argentinas-request-to-stop-uk-oil-activity-near-falklands?traffic_source=rss",
+    "published": "2026-11-28T13:24:24Z",
+    "used_text": "An international tribunal refuses Buenos Aires's application, giving the green light to the project off the disputed region."
+   },
+   {
+    "source": "BBC News",
+    "title": "Argentina's bid to stop Falklands oil drilling rejected",
+    "link": "https://www.bbc.co.uk/news/articles/c84gnq3qq9rno?at_medium=RSS&at_campaign=rss",
+    "published": "2026-11-28T13:02:39Z",
+    "used_text": "A joint venture between UK-Israeli companies is set to start exploring for oil and gas, but Argentina sought to block it as part of its claim to sovereignty."
+   }
+  ],
+  "created": "2026-11-28T22:08:04Z",
+  "url": "a/2026-11-28-international-tribunal-rejects-argentina-s-falklands-oil-bid-949b.html"
+ },
+ {
+  "id": "6fa4e35d8b8f63e2",
+  "region": "international",
+  "category": "news",
+  "title": "Medical Staff Killed in Gaza Strike",
+  "summary": "France 24 and BBC News reported that an Israeli strike on a Gaza medical clinic killed two staff members from Doctors Without Borders.",
+  "paragraphs": [
+   "According to France 24 and BBC News, an Israeli strike on a clinic in Gaza City killed two medical staff members who were working with Doctors Without Borders (MSF).",
+   "The strike drew widespread condemnation, including from the head of the UN's World Health Organization. Meanwhile, BBC News and France 24 reported that the Israeli military claimed the two victims were Hamas terrorists."
+  ],
+  "sources": [
+   {
+    "source": "France 24",
+    "title": "Gaza strike kills two Doctors Without Borders staff Israel links to Hamas",
+    "link": "https://www.france24.com/en/gaza-strike-kills-two-doctors-without-borders-staff-israel-links-to-hamas",
+    "published": "2026-11-28T14:31:26Z",
+    "used_text": "Doctors Without Borders (MSF) voiced outrage on Saturday after an Israeli strike killed two staff members at a clinic in Gaza, while the Israeli military said the pair were Hamas \"terrorists\". The Friday night strike in Gaza City drew swift condemnation from the head of the UN's World Health…"
+   },
+   {
+    "source": "France 24",
+    "title": "Israeli strike on Gaza kills two medics from Doctors Without Borders",
+    "link": "https://www.france24.com/en/middle-east/20261128-israeli-strike-on-gaza-kills-two-medics-from-doctors-without-borders",
+    "published": "2026-11-28T13:32:17Z",
+    "used_text": "An Israeli strike killed two doctors who were working members of Doctors Without Borders in Gaza City on Friday night, drawing widespread condemnation, including from the UN's World Health Organization. Israeli military claims the pair were Hamas \"terrorists\"."
+   },
+   {
+    "source": "BBC News",
+    "title": "Two staff killed in Israeli strike on Gaza medical clinic, MSF says",
+    "link": "https://www.bbc.co.uk/news/articles/cm5y10yydln3o?at_medium=RSS&at_campaign=rss",
+    "published": "2026-11-28T10:34:58Z",
+    "used_text": "The Israeli military says it targeted \"Hamas terrorists\" in the strike which has been condemned by the World Health Organization."
+   }
+  ],
+  "created": "2026-11-28T22:08:04Z",
+  "url": "a/2026-11-28-medical-staff-killed-in-gaza-strike-6fa4.html"
+ },
+ {
+  "id": "46260aee22fe220e",
+  "region": "international",
+  "category": "news",
+  "title": "Taipei Mayoral Election Results",
+  "summary": "France 24 and NHK World reported that the incumbent KMT mayor Chiang Wan-an won re-election in Taipei's local elections.",
+  "paragraphs": [
+   "According to France 24 and NHK World, Taipei Mayor Chiang Wan-an declared victory and was re-elected following a tight local election race against his opponent.",
+   "France 24 noted that the election took place across the island democracy as voters cast ballots for mayors, council members, and other local leaders while international observers watched closely."
+  ],
+  "sources": [
+   {
+    "source": "NHK World",
+    "title": "Incumbent KMT Taipei Mayor declares election victory | NHK WORLD-JAPAN News",
+    "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTFBZVzR4QU5aZno2WlFCZXl4OTdycDFEemxCSFRPNGdYQk0yZzRWNko3TVZUa1JSRmFiRENxVVpURGhFNUZlQVljNzNQNjYyTzZqRllUZGF0RFFCRHRYeW1zZUUtQQ?oc=5",
+    "published": "2026-11-28T16:53:38Z",
+    "used_text": ""
+   },
+   {
+    "source": "France 24",
+    "title": "Taipei's Kuomintang mayor Chiang Wan-an re-elected in tight election race",
+    "link": "https://www.france24.com/en/taipei-s-kuomintang-mayor-re-elected-in-tight-election-race",
+    "published": "2026-11-28T14:35:57Z",
+    "used_text": "Taipei Mayor Chiang Wan-an was re-elected on Saturday after a nail-biting race against China critic Puma Shen in local elections held across the island democracy."
+   },
+   {
+    "source": "Al Jazeera",
+    "title": "Taiwan opposition party wins re-election in Taipei mayoral race",
+    "link": "https://www.aljazeera.com/news/2026/11/28/taiwan-opposition-party-wins-re-election-in-taipei-mayoral-race?traffic_source=rss",
+    "published": "2026-11-28T12:36:19Z",
+    "used_text": "Voters across Taiwan have cast ballots for mayors, council members and other local leaders."
+   },
+   {
+    "source": "France 24",
+    "title": "Taiwan awaits local election results as China watches",
+    "link": "https://www.france24.com/en/taiwan-awaits-local-election-results-as-china-watches",
+    "published": "2026-11-28T10:49:21Z",
+    "used_text": "Taipei Mayor ​Chiang Wan-an ​is leading in the vote count in ​an ‌election ⁠against his opponent Puma ‌Shen, Taiwan media outlets ⁠reported on Saturday."
+   }
+  ],
+  "created": "2026-11-28T22:08:04Z",
+  "url": "a/2026-11-28-taipei-mayoral-election-results-4626.html"
+ },
+ {
+  "id": "ed2aaa24d66777fc",
+  "region": "international",
+  "category": "news",
+  "title": "S&P Lowers France Credit Outlook",
+  "summary": "Euronews and France 24 reported that S&P Global lowered France's credit rating outlook from stable to negative.",
+  "paragraphs": [
+   "According to Euronews and France 24, credit rating agency S&P Global maintained France's sovereign credit rating at A+ but downgraded its outlook from stable to negative.",
+   "France 24 and Euronews reported that the country's economy minister described the rating action as a clear warning signal that the nation must address its budget deficit and secure a budget."
+  ],
+  "sources": [
+   {
+    "source": "Euronews",
+    "title": "France's credit outlook cut to negative by S&P, economy minister calls it 'warning'",
+    "link": "https://www.euronews.com/2026/11/28/frances-credit-outlook-cut-to-negative-by-sp-economy-minister-calls-it-warning",
+    "published": "2026-11-28T13:22:35Z",
+    "used_text": "Rating agency S&P Global is keeping France's sovereign rating at A+ but downgrading its outlook from stable to negative. The economy minister calls this 'a very clear signal that we must have a budget'."
+   },
+   {
+    "source": "France 24",
+    "title": "Credit rating agency S&P may downgrade France's credit rating",
+    "link": "https://www.france24.com/en/credit-rating-agency-s-p-may-downgrade-france-s-credit-rating",
+    "published": "2026-11-28T12:35:48Z",
+    "used_text": "Credit rating agency S&P on Friday maintained France's A+ credit rating but lowered its outlook for the country to negative from stable, warning of a possible downgrade as the country struggles to bring down its budget deficit."
+   }
+  ],
+  "created": "2026-11-28T22:08:04Z",
+  "url": "a/2026-11-28-s-p-lowers-france-credit-outlook-ed2a.html"
+ },
+ {
+  "id": "cfdccd540a2d51f1",
+  "region": "international",
+  "category": "news",
+  "title": "OpenAI and Apple File Counter-Lawsuits Over Trade Secrets",
+  "summary": "Euronews and BBC News reported that OpenAI and Apple filed counter-lawsuits against each other regarding the alleged theft of trade secrets.",
+  "paragraphs": [
+   "According to Euronews and BBC News, OpenAI filed a counter-lawsuit against tech giant Apple, accusing the company of stealing trade secrets through a former employee.",
+   "BBC News noted that the legal action follows an earlier lawsuit launched by Apple against the ChatGPT provider."
+  ],
+  "sources": [
+   {
+    "source": "Euronews",
+    "title": "OpenAI and Apple accuse each other of committing trade secret theft, OpenAI countersues",
+    "link": "https://www.euronews.com/2026/11/28/openai-and-apple-accuse-each-other-of-committing-trade-secret-theft-openai-countersues",
+    "published": "2026-11-28T13:05:25Z",
+    "used_text": "OpenAI accuses Apple of stealing trade secrets through a former employee, months after Apple has launched a similar lawsuit against the ChatGPT provider."
+   },
+   {
+    "source": "BBC News",
+    "title": "OpenAI counter-sues Apple over alleged theft of trade secrets",
+    "link": "https://www.bbc.co.uk/news/articles/cm15ekqvlezeo?at_medium=RSS&at_campaign=rss",
+    "published": "2026-11-28T11:35:34Z",
+    "used_text": "The ChatGPT-maker alleges that tech giant Apple stole trade secrets through a former employee."
+   }
+  ],
+  "created": "2026-11-28T22:08:04Z",
+  "url": "a/2026-11-28-openai-and-apple-file-counter-lawsuits-over-trade-secrets-cfdc.html"
+ },
+ {
   "id": "428df6e72d45644e",
   "region": "local",
   "category": "news",
