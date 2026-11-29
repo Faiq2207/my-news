@@ -1,5 +1,737 @@
 [
  {
+  "id": "b14159690e0242b0",
+  "region": "local",
+  "category": "news",
+  "title": "Karachi Building Collapse Toll Rises to 16",
+  "summary": "Rescue workers in Karachi recovered three more bodies from a collapsed under-construction building, bringing the death toll to 16.",
+  "paragraphs": [
+   "According to Dawn, rescue workers on Sunday recovered three more bodies from the rubble of a six-storey building that collapsed near Karachi’s Baloch Colony area, taking the death toll to 16. ARY News reported that earlier the death toll had reached 15 before the latest recoveries.",
+   "The under-construction building had previously suffered casualties when it collapsed, as noted by Dawn. Rescue and recovery operations have continued at the site following the incident."
+  ],
+  "sources": [
+   {
+    "source": "Dawn",
+    "title": "Death toll in Baloch Colony building collapse reaches 16 as rescuers recover three more bodies",
+    "link": "https://www.dawn.com/news/2047868/death-toll-in-baloch-colony-building-collapse-reaches-16-as-rescuers-recover-three-more-bodies",
+    "published": "2026-11-29T10:20:15Z",
+    "used_text": "KARACHI: Rescue workers on Sunday recovered three more bodies from the rubble of a six-storey building that collapsed near Karachi’s Baloch Colony area, taking the death toll to 16. On Wednesday, three people were killed and 14 others injured when the under-construction building — reportedly being…"
+   },
+   {
+    "source": "ARY News",
+    "title": "Karachi building collapse death toll rises to 15",
+    "link": "https://arynews.tv/karachi-building-collapse-death-toll-rises-to-15",
+    "published": "2026-11-29T04:54:41Z",
+    "used_text": "Karachi building collapse death toll rises to 15"
+   },
+   {
+    "source": "Samaa",
+    "title": "Karachi building collapse death toll rises to 15",
+    "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNTnFqWGIyTUtBdFBZbU95cUdTQnM2ZUM2clhERkFnc0VGNU9hd2JWUnNsMk43dEpXYzVZNFRTaEQtcXFXb2lzbVVZRldsLU5IX29WUzRZdDhUdXNhSk9qX2NDVzFXdnlhakRDSEY1OVZBUVJNa2dSaWtOSUpVdmtGM0Utd1hvYk0?oc=5",
+    "published": "2026-11-29T04:39:28Z",
+    "used_text": ""
+   }
+  ],
+  "created": "2026-11-29T11:51:23Z",
+  "url": "a/2026-11-29-karachi-building-collapse-toll-rises-to-16-b141.html"
+ },
+ {
+  "id": "2bd13139f759d039",
+  "region": "local",
+  "category": "news",
+  "title": "Pakistan Sends Army Troops to Saudi Arabia",
+  "summary": "Pakistan Army troops were given a send-off to bolster Saudi Arabia's defense capabilities following regional developments.",
+  "paragraphs": [
+   "According to Dawn and Geo News, a send-off ceremony was held for Pakistan Army troops heading to Saudi Arabia to bolster the kingdom’s defence capabilities. The Inter-Services Public Relations (ISPR) stated that the ceremony took place on Saturday, following a meeting of the Makkah Defence Alliance’s top decision-making body.",
+   "Samaa reported that the deployment comes amid emerging security concerns and regional tensions."
+  ],
+  "sources": [
+   {
+    "source": "Dawn",
+    "title": "Pakistani troops given send-off as they head to Saudi Arabia to bolster its defence: ISPR",
+    "link": "https://www.dawn.com/news/2047878/pakistani-troops-given-send-off-as-they-head-to-saudi-arabia-to-bolster-its-defence-ispr",
+    "published": "2026-11-29T09:06:19Z",
+    "used_text": "A send-off ceremony was held for Pakistan Army troops heading to Saudi Arabia to bolster the kingdom’s defence capabilities, Inter-Services Public Relations (ISPR) said on Sunday. ISPR said the ceremony took place on Saturday, a day after the Makkah Defence Alliance’s top decision-making body met…"
+   },
+   {
+    "source": "Samaa",
+    "title": "Pakistan sends troops to Saudi Arabia amid regional tensions",
+    "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPa016eGxjN3ZyckhlUVhoV3RIaTFwM01TbXlTR0Vaem9sZmNKUG94OG5GTTk0SVRQaG5LM1FmUkhMY1FQemlDNVlFQTB4ZEhqQ3VKcDZoRTRReVo5WmpWRTRUeWF6bWZXeFdBcVJ2VUxDZU9CUC02dGFPRjYxREpOc1ljT1VNazI3bDlZcjU4S3QzLW9STUdN?oc=5",
+    "published": "2026-11-29T08:17:45Z",
+    "used_text": ""
+   },
+   {
+    "source": "Geo News",
+    "title": "Pakistani troops depart for Saudi Arabia amid emerging security concerns",
+    "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQRWFhRjBKbll6ZUs1Wk9LYVpEeFM2aHoweXNUV1FfUjNybGdzcExoazFOb0lzbENybk82QzVLTDNfdm4zWXhpUXgwdlBiM3RISV9CdmVBdkdSWVljUjR6ZXFROGZjSkJTTWV0Ym8xRDNiSFMwQTJHWnRfTTdoMDNkM3BMWFhaVGU4V0tHRXRLN0NYeHVBcVN3eDM4UzVNVjZIT1BOMkVGOTU?oc=5",
+    "published": "2026-11-29T07:16:00Z",
+    "used_text": ""
+   },
+   {
+    "source": "ARY News",
+    "title": "Send-off ceremony held for Pakistan Army troops deploying to Saudi Arabia",
+    "link": "https://arynews.tv/send-off-ceremony-held-for-pakistan-army-troops-deploying-to-saudi-arabia",
+    "published": "2026-11-29T07:12:21Z",
+    "used_text": "Send-off ceremony held for Pakistan Army troops deploying to Saudi Arabia"
+   }
+  ],
+  "created": "2026-11-29T11:51:23Z",
+  "url": "a/2026-11-29-pakistan-sends-army-troops-to-saudi-arabia-2bd1.html"
+ },
+ {
+  "id": "7a2fc497eb18b740",
+  "region": "local",
+  "category": "news",
+  "title": "Government Proposes Electricity Tariff Increase and Fuel Adjustments",
+  "summary": "The Pakistani government has sought an electricity tariff hike, potentially placing an extra burden on consumers.",
+  "paragraphs": [
+   "According to ARY News and Aaj News, the Pakistan government sought a Rs3.04 per unit electricity tariff hike for three months. Furthermore, reports from Dunya News and Aaj News indicated that electricity consumers may face Rs95 billion in additional charges under a proposed fuel price adjustment (FPA), creating an extra burden on consumers as noted by Samaa."
+  ],
+  "sources": [
+   {
+    "source": "Dunya News",
+    "title": "Electricity consumers may face Rs95bn additional charges under proposed FPA",
+    "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxOdDdQdUhNXzhmSkxUcUkwOUFFSC1tUnQyN2R2SFlvYWQ5Q1B4WHZrWm9TNUV1TU1MbFhtSFE2bWFwQ3phTnh5Vmd2YkczM09qVEFQTDlhNGFQbGQ2cmZ6S2o0elIwa1lIWUFaN3JtUGlvYUdiVzRVel9UUGd5N05kVVFBNWE0c0ZZVlVhNXJXWVNsenZkVktWaXgwc3FDN0U2WmFlbUc1NHctRW9IRFBvMEZsc3VHNU3SAVZBVV95cUxOaUFGcGxIdDFiNTV3N3V6OVRETENaN0JsbEx1NUZ0aHhGNm9fVDkzS05aa0swaVBlaURWSDQwX1ZSdVh0bUtCdVNVb2xmWmhVeGgtczFJQQ?oc=5",
+    "published": "2026-11-29T07:29:26Z",
+    "used_text": ""
+   },
+   {
+    "source": "Aaj News",
+    "title": "Electricity Price Hike Proposed, Rs 95 Billion Extra Burden on Consumers",
+    "link": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE80OUIxS3hJZVcxNndrdkxZY3RORVlPWlhWV3phelhUT3hjYXZEUUVzMUpOZGFZUnBoVFpaM2ZSa2xfQ1NKNXdNaHY2bVc?oc=5",
+    "published": "2026-11-29T07:02:03Z",
+    "used_text": ""
+   },
+   {
+    "source": "ARY News",
+    "title": "Pakistan govt seeks Rs3.04/unit electricity tariff hike for three months",
+    "link": "https://arynews.tv/pakistan-govt-seeks-rs3-04-unit-electricity-tariff-hike-for-three-months",
+    "published": "2026-11-29T06:59:33Z",
+    "used_text": "Pakistan govt seeks Rs3.04/unit electricity tariff hike for three months"
+   },
+   {
+    "source": "Aaj News",
+    "title": "Govt seeks Rs3.04 per unit hike in electricity tariff",
+    "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQTXdJZWpiZGZKVnIxVHlJWFNBNlRFdkItWG41N3BFM1pMQUZOOW9rY2lTTURrNUc4S3VBS2ZQN2lOcUR4WUc1QzB1c0hmU001akhfeDVWNWkwT3JRSW5RZERWLXpEOWhFbE5mcU9DUklhWU9pSUx6WmZGY0pvUzhDZEVCdUtObDhpay1LdE0tcmx2Z0Ri?oc=5",
+    "published": "2026-11-29T06:55:09Z",
+    "used_text": ""
+   },
+   {
+    "source": "Aaj News",
+    "title": "Electricity Price Hike Proposed, Rs 95 Billion Extra Burden on Consumers",
+    "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNWUYtdEVvaUtJMXF2ZlRwTkxHUEp2bThPSmFGby13WVdiMFZPd3NaOGRocVFXdWptUlR0VWRzQ3RlRlhlbXYxalRkTmtCcUNQRU1PT3M1dzF4XzZaZGE1Vmg1Uk1UNTFIM1lPTkZjOXVDN3ZpdE80MGxvdUlmMjdVVkRkLWdHbVlXclZfR0RMZ0Q3VENXLUZ0Uk1jWWJvQ3pyLVZDN3RNUlQ5elBkLVJ3RU1odXRoTVAwRnc?oc=5",
+    "published": "2026-11-29T06:52:06Z",
+    "used_text": ""
+   },
+   {
+    "source": "Samaa",
+    "title": "Power bills may rise as govt seeks Rs95bn adjustment",
+    "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQcTZtam51ZE1lWnlzY1NnX08zd3h2TTc3d0VzX05SeXRIV3dDRXhDdC1TRXMyMi04MkV6QTdMT0JwZDFEZmYtUEEzd2tHcDRCZ01pM0R3MmFHUWNfN0dDRHhCT3QyNUtpNVhJc2QwS091cjVKVkNrM2tZTTVRcDFtaGgwOGltM0s0TEloLQ?oc=5",
+    "published": "2026-11-29T06:37:04Z",
+    "used_text": ""
+   },
+   {
+    "source": "Dunya News",
+    "title": "Electricity consumers may face Rs95bn additional charges under proposed FPA",
+    "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQWFE0U2EtcXZLMzZTVkdTSVNFeFFUMjZtem5XSmV3dUh5bXRrV0Ewbm9fYU1NMXZRSUx2VUM3Ym81STdqbW80UDRTc0RTVXlETDJvT1Q5U0FfZTMtTFJiekphQTg4dlp6Y0RDejRKdDB0SmFGS3JKdUxTbGVlWHp4b1NpTlRxNFdtcF9oYTdUdUNFS040MlFwYnlYTDhxOWxUaU5waE1lcDJOU0N1cy1n0gFWQVVfeXFMTmlBRnBsSHQxYjU1dzd1ejlURExDWjdCbGxMdTVGdGh4RjZvX1Q5M0tOWmtLMGlQZWlEVkg0MF9WUnVYdG1LQnVTVW9sZlpoVXhoLXMxSUE?oc=5",
+    "published": "2026-11-29T05:33:18Z",
+    "used_text": ""
+   }
+  ],
+  "created": "2026-11-29T11:51:23Z",
+  "url": "a/2026-11-29-government-proposes-electricity-tariff-increase-and-fuel-adjustments-7a2f.html"
+ },
+ {
+  "id": "53ff673314a5a46f",
+  "region": "local",
+  "category": "news",
+  "title": "Prime Minister Calls for Unity and Economic Stabilization",
+  "summary": "Prime Minister Shehbaz Sharif emphasized the need for national harmony and tough decisions to address Pakistan's economic challenges.",
+  "paragraphs": [
+   "According to Dawn, Prime Minister Shehbaz Sharif called for political unity and bitter decisions to rid Pakistan of external loans while addressing the National Security Workshop in Islamabad. ARY News reported that the Prime Minister stated the country's economy is stabilizing with a target of 6% GDP growth.",
+   "The Express Tribune added that the Prime Minister noted social and economic objectives cannot be achieved through individual efforts, emphasizing that national harmony is essential to tackle economic and security challenges."
+  ],
+  "sources": [
+   {
+    "source": "Dawn",
+    "title": "PM Shehbaz calls for political unity, ‘bitter decisions’ to rid Pakistan of loans",
+    "link": "https://www.dawn.com/news/2047890/pm-shehbaz-calls-for-political-unity-bitter-decisions-to-rid-pakistan-of-loans",
+    "published": "2026-11-29T10:02:09Z",
+    "used_text": "Prime Minister Shehbaz Sharif on Sunday called for political unity and “bitter decisions” to rid Pakistan of external loans. Addressing the National Security Workshop in Islamabad, the prime minister, noting the rising loans, said, “There are solutions to this, but we will have to take bitter…"
+   },
+   {
+    "source": "ARY News",
+    "title": "PM Shehbaz Sharif says Pakistan’s economy is stabilising, targets 6% GDP growth",
+    "link": "https://arynews.tv/pm-shehbaz-sharif-says-pakistans-economy-is-stabilising-targets-6-gdp-growth",
+    "published": "2026-11-29T09:52:36Z",
+    "used_text": "PM Shehbaz Sharif says Pakistan’s economy is stabilising, targets 6% GDP growth"
+   },
+   {
+    "source": "Express Tribune",
+    "title": "PM says national harmony essential to tackle economic and security challenges",
+    "link": "https://tribune.com.pk/story/2642986/pm-says-national-harmony-essential-to-tackle-economic-and-security-challenges",
+    "published": "2026-11-29T05:13:00Z",
+    "used_text": "Says the country's social and economic objectives could not be achieved through individual efforts"
+   }
+  ],
+  "created": "2026-11-29T11:51:23Z",
+  "url": "a/2026-11-29-prime-minister-calls-for-unity-and-economic-stabilization-53ff.html"
+ },
+ {
+  "id": "9d34d4083341f531",
+  "region": "local",
+  "category": "news",
+  "title": "Traffic Closures and Protests in Karachi",
+  "summary": "Multiple roads in Karachi's Saddar area were closed due to a political rally organized by a nationalist party.",
+  "paragraphs": [
+   "According to Dawn, multiple roads in Karachi's Saddar area, particularly around Fawara Chowk, were closed due to a planned rally by the Sindh Taraqqi-pasand Party (STP). Karachi Traffic Police issued alternative routes for commuters.",
+   "ARY News reported that local markets and shopping malls in Saddar were set to remain closed for the day due to the political rally, with Aaj News and Geo News noting heightened security in the Red Zone ahead of the event."
+  ],
+  "sources": [
+   {
+    "source": "Dawn",
+    "title": "Multiple roads in Karachi's Saddar closed due to nationalist party's planned rally",
+    "link": "https://www.dawn.com/news/2047872/multiple-roads-in-karachis-saddar-closed-due-to-nationalist-partys-planned-rally",
+    "published": "2026-11-29T10:24:24Z",
+    "used_text": "KARACHI: Multiple roads in the city’s Saddar area, particularly around the Fawara Chowk, were closed on Sunday due to a nationalist party’s planned rally, with Karachi Traffic Police (KTP) issuing alternative routes for commuters. Sindh Taraqqi-pasand Party (STP) had announced it would hold a…"
+   },
+   {
+    "source": "Aaj News",
+    "title": "Security tightened in Karachi’s Red Zone ahead of rally",
+    "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQQWV4elNiV3BwSmZBREpIWlp0NVBveDMyYWFYY0ttRTltb3JWa0VtZUozNXUwMlY4WGR1Z1YtaVRvLWRJZmwzbDM3ZGM3Nzk1UzQzOVZ5Q1RBWUVRN3BQazNCQmgwUk0wVDVFcmlUakdkMmgzRzk1UzFMdFBadHgzY2loQTJYRW9uTVdNbWhyamNGN0d4NTRZ?oc=5",
+    "published": "2026-11-29T09:21:31Z",
+    "used_text": ""
+   },
+   {
+    "source": "ARY News",
+    "title": "Saddar markets, shopping malls to remain closed today due to political rally",
+    "link": "https://arynews.tv/karachi-saddar-markets-shopping-malls-to-remain-closed-today",
+    "published": "2026-11-29T06:10:22Z",
+    "used_text": "Saddar markets, shopping malls to remain closed today due to political rally"
+   },
+   {
+    "source": "Aaj News",
+    "title": "Karachi Rally Alert | Political Parties Rally | Security Update | 10 AM HEADLINES 29 NOV 2026",
+    "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxNNlo4Y0c4X18wT1VkdzBpcEFaZWU5WDRmTDc5S1Y4Um1YVHpMeVYwX2dMZ0VjaTZtRHhrUG1kdWs3cmxGRXo5ck9TbFBxMUYwQmxZendZUXQ4OHM5ak9zSGo5eG1UVWpkNzN1ejJIei1GM0dHX3NCaVZaSlZDdU1QVlROUkx6ZzBjX0htOGxEelhQaXZMOXlCQ09yY3VYQnUxNktHTVVIYU5Bbk1sWkdXeWluR09NZ0Y3QWZqRFNtTk8yNUU?oc=5",
+    "published": "2026-11-29T05:37:06Z",
+    "used_text": ""
+   },
+   {
+    "source": "Geo News",
+    "title": "Karachi police issue traffic advisory ahead of political party's rally",
+    "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPMzVPekhrZmk1RlBtekUxVG90emZIenZBTzA0MDBFMEZ2SjViZEp1TzgwMDhFaEVWWG54Uk8xQ1VqUDBOckN5TDZmc1dMRjRMeHRManRWUGo4Sm92NDhRc3ZHZjE2MktwRkFFOGR1WXVJQllkWEVoNmN0NnVzMng4dFhFWk9jWlBpSzV4Y21GVQ?oc=5",
+    "published": "2026-11-29T05:21:00Z",
+    "used_text": ""
+   }
+  ],
+  "created": "2026-11-29T11:51:23Z",
+  "url": "a/2026-11-29-traffic-closures-and-protests-in-karachi-9d34.html"
+ },
+ {
+  "id": "b4370a90f4ba2073",
+  "region": "local",
+  "category": "news",
+  "title": "Punjab Minister Denies JUI-F Claims of Fazlur Rehman's Arrest",
+  "summary": "Punjab Education Minister Rana Sikandar Hayat rejected claims made by the JUI-F regarding the detention of Maulana Fazlur Rehman.",
+  "paragraphs": [
+   "According to Dawn, Punjab’s Education Minister Rana Sikandar Hayat denied claims made by the Jamiat Ulema-i-Islam (JUI-F) concerning the detention of party chief Maulana Fazlur Rehman.",
+   "During a press briefing, the provincial minister stated that, based on his information, Maulana Fazlur Rehman had not been arrested."
+  ],
+  "sources": [
+   {
+    "source": "Dawn",
+    "title": "Punjab minister denies JUI-F’s claim of Fazl’s arrest",
+    "link": "https://www.dawn.com/news/2047885/punjab-minister-denies-jui-fs-claim-of-fazls-arrest",
+    "published": "2026-11-29T11:42:15Z",
+    "used_text": "Punjab’s Education Minister Rana Sikandar Hayat on Sunday denied claims of Jamiat Ulema-i-Islam (JUI-F) chief Maulana Fazlur Rehman’s detention. Addressing a press briefing, the provincial minister said, “As per my information, it is 2:45pm right now, and Maulana Fazlur Rehman has not been arrested…"
+   }
+  ],
+  "created": "2026-11-29T11:51:23Z",
+  "url": "a/2026-11-29-punjab-minister-denies-jui-f-claims-of-fazlur-rehman-b437.html"
+ },
+ {
+  "id": "b6ac64c1dfd942de",
+  "region": "local",
+  "category": "news",
+  "title": "NCCIA Raids Petrol Stations in Lahore and Arrests 14",
+  "summary": "The National Cyber Crime Investigation Agency arrested 14 suspects in Lahore for allegedly manipulating fuel dispensing machines.",
+  "paragraphs": [
+   "According to Dawn, the National Cyber Crime Investigation Agency (NCCIA) raided filling stations in Lahore and arrested 14 suspects.",
+   "The suspects were accused of manipulating fuel dispensing machines through digital devices to supply less petrol than the quantity displayed on the meters."
+  ],
+  "sources": [
+   {
+    "source": "Dawn",
+    "title": "14 arrested for ‘manipulating fuel dispensers’ in Lahore",
+    "link": "https://www.dawn.com/news/2047729/14-arrested-for-manipulating-fuel-dispensers-in-lahore",
+    "published": "2026-11-29T03:41:01Z",
+    "used_text": "LAHORE: The National Cyber Crime Investigation Agency (NCCIA) has also started raiding filling station arresting 14 suspects for allegedly manipulating fuel dispensing machines through digital devices to supply less petrol than the quantity displayed on the meters. According to an NCCIA…"
+   }
+  ],
+  "created": "2026-11-29T11:51:23Z",
+  "url": "a/2026-11-29-nccia-raids-petrol-stations-in-lahore-and-arrests-14-b6ac.html"
+ },
+ {
+  "id": "4ab61d8911c8158c",
+  "region": "local",
+  "category": "news",
+  "title": "Bajaur Families Express Concern Over Boat Tragedy Investigation",
+  "summary": "Family members of young men missing from a suspected boat capsizing incident called for a high-level investigation team to be sent to Libya.",
+  "paragraphs": [
+   "According to Dawn, family members of 25 young men feared dead or missing in a suspected boat capsizing incident in the Mediterranean Sea voiced concern over a delay in the investigation.",
+   "The families called for a high-level investigation team to be sent to Libya to ascertain the whereabouts of the missing individuals."
+  ],
+  "sources": [
+   {
+    "source": "Dawn",
+    "title": "Families in Bajaur complain of ‘delay’ in boat tragedy probe",
+    "link": "https://www.dawn.com/news/2047717/families-in-bajaur-complain-of-delay-in-boat-tragedy-probe",
+    "published": "2026-11-29T04:04:40Z",
+    "used_text": "BAJAUR: Family members of 25 young men feared dead or missing in a suspected boat capsizing incident in the Mediterranean Sea on Saturday voiced concern over a “delay in the investigation” and called for a high-level investigation team to be sent to Libya to ascertain the whereabouts of the…"
+   }
+  ],
+  "created": "2026-11-29T11:51:23Z",
+  "url": "a/2026-11-29-bajaur-families-express-concern-over-boat-tragedy-investigation-4ab6.html"
+ },
+ {
+  "id": "2c8360f526b341e7",
+  "region": "local",
+  "category": "sports",
+  "title": "Pakistan Shaheens Face Sri Lanka A in Asia Cup Rising Stars Final",
+  "summary": "Defending champions Pakistan Shaheens won the toss and elected to bat first against Sri Lanka A in the Asia Cup Rising Stars final.",
+  "paragraphs": [
+   "According to Dawn and Express Tribune, defending champions Pakistan Shaheens won the toss and elected to bat first against Sri Lanka A in the final of the Asia Cup Rising Stars at the West End Park International Cricket Stadium in Doha.",
+   "Dawn reported that Captain Abdul Samad’s decision came on a surface expected to offer a balanced contest."
+  ],
+  "sources": [
+   {
+    "source": "Aaj News",
+    "title": "Pakistan Shaheens opt to bat first against Sri Lanka A in final",
+    "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPZ2lnMjRucEMwNE1wMnFRcTZONTVVdW5xLWl6Y2lwcElQdnhHS2NpUElFQUJqM2lzOUhmVFVSTWg2bXNWcDlnS1BjU21fS3JhLVM0YXdWRGdPUTNTaFlONTFudVlMY0ZERTBrTjJNRDF4Q3BLSzVSaXlGcVNuLVkteFdaU3pwcXR5VEw4eWhWOHFDdkQ3cGxfRjRXMlBxZXN6bm9z?oc=5",
+    "published": "2026-11-29T10:55:13Z",
+    "used_text": ""
+   },
+   {
+    "source": "Dawn",
+    "title": "Pakistan Shaheens win toss, elect to bat in Asia Cup Rising Stars final against Sri Lanka A",
+    "link": "https://www.dawn.com/news/2047897/pakistan-shaheens-win-toss-elect-to-bat-in-asia-cup-rising-stars-final-against-sri-lanka-a",
+    "published": "2026-11-29T10:08:19Z",
+    "used_text": "Defending champions Pakistan Shaheens won the toss and elected to bat first against Sri Lanka A in the final of the Asia Cup Rising Stars at the West End Park International Cricket Stadium in Doha on Sunday. Captain Abdul Samad’s decision came on a surface expected to offer a balanced contest, with…"
+   },
+   {
+    "source": "Express Tribune",
+    "title": "Pakistan A elect to bat in Asia Cup Rising Stars final",
+    "link": "https://tribune.com.pk/story/2642982/Pakistan-A-elect-to-bat-in-Asia-Cup-Rising-Stars-final",
+    "published": "2026-11-29T04:45:00Z",
+    "used_text": "Defending champions face Sri Lanka A in Doha title clash"
+   },
+   {
+    "source": "Dunya News",
+    "title": "Asia Cup Rising Stars final between Pakistan Shaheens , Sri Lanka A today",
+    "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNUWhzclk4MTRtMXRqOURHQkI2azVZUmFSYV9lVV9oaktmWWRzSVl4RWhHdDVieEZ0b3B5Mnd5eTFUekRzajRoWE5Yd1F3ZXN5S2FKcHVSMEZUd2thQWQwTDBsMnVZc09FNkNIM083dS1tUzFkZUtzU3FhNWlCUVBpSEhnTi12eHozUVk2cE5vUFctUHVvQTJVanQ1WmVkbGJjb2JzU2hXdzFUVzZlNl85dlE5UdIBVkFVX3lxTE10Z3dJMGtHbDgtcUg0cGhqaGJqNkE4MTlNcEZwNHU1VUp1YWRvTmtIMzZSMlNqeGxsblBVYkFFUWFMM3c4WUtfNGNCS0JpaTVFbWZVckx3?oc=5",
+    "published": "2026-11-29T00:22:30Z",
+    "used_text": ""
+   }
+  ],
+  "created": "2026-11-29T11:51:23Z",
+  "url": "a/2026-11-29-pakistan-shaheens-face-sri-lanka-a-in-asia-cup-2c83.html"
+ },
+ {
+  "id": "9d5e6e3bbac9655a",
+  "region": "local",
+  "category": "sports",
+  "title": "Pakistan Secures Bronze at Azlan Shah Hockey Cup Amid Accountability Calls",
+  "summary": "South Korea defeated Pakistan to claim the bronze medal at the Azlan Shah Hockey Cup, sparking calls for a report.",
+  "paragraphs": [
+   "According to Dunya News, South Korea defeated Pakistan to secure the bronze medal in the Azlan Shah Hockey Cup, leaving Pakistan with a fourth-place finish.",
+   "The Express Tribune reported that Pakistan hockey's performance sparked calls for accountability, with Olympian Rahim Khan questioning the foreign coach and demanding a report."
+  ],
+  "sources": [
+   {
+    "source": "Dunya News",
+    "title": "South Korea defeat Pakistan to get bronze medal in Azlan Shah Hockey Cup",
+    "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOZXpJWExpXzhBdE41SjFyVEMzLVpDOFNZZGh2NGRXbjdBb1RKNEJObm5pU3lZR1NzcHF4MXBEMFZtaXZ3dkpTVkkwczBLSjFseTI5MXdaSTFHWllnTzRtQTRHVy1JV3hPYUVKSXAzemI1M0U2bTBsOXJUVkF1bmVrUDNLeGhUVTJBeE1HRENlWkFXdVJ5OVdzX1JvOEprczZvd01UMGZydGR6cjQ2akNwNnhQa3fSAVZBVV95cUxNTnUwTk84eDI2UFVFTllDczZOa0tRUkZHY0RJVHg0cjRqanZzT0FEenNGZkF0MTd4UzNRTld4SVBUcWtiajE1OERCbVZwdGlzSWdxcGx1UQ?oc=5",
+    "published": "2026-11-29T08:52:44Z",
+    "used_text": ""
+   },
+   {
+    "source": "Express Tribune",
+    "title": "Pakistan hockey's Azlan Shah flop sparks calls for accountability",
+    "link": "https://tribune.com.pk/story/2642974/pakistan-hockeys-azlan-shah-flop-sparks-calls-for-accountability",
+    "published": "2026-11-29T03:39:00Z",
+    "used_text": "Olympian Rahim Khan questions foreign coach, demands report after fourth-place finish"
+   },
+   {
+    "source": "Dunya News",
+    "title": "South Korea defeat Pakistan to get bronze medal in Azlan Shah Hockey Cup",
+    "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPT1NhWG1FdVV5QXY2Z04tejdIWTQwTWJxbjh3aGh2NWoybGhHT2xQaDMxcFNtWkNtQjR0eTcwa1Z1VlJZZWtIUFBvcWNXRmNGZndlVk56RVd6eG11VGV3a3hTY0lJcW1JNGlNSlVPY08yUTVfc0RmWWFScWhibUw5djV1Xzc5elZVSmQ2c0pwbElGU09oa1hVVWZ2SFZNbncwRmlwRVdmdXY0Rks2?oc=5",
+    "published": "2026-11-29T03:02:59Z",
+    "used_text": ""
+   }
+  ],
+  "created": "2026-11-29T11:51:23Z",
+  "url": "a/2026-11-29-pakistan-secures-bronze-at-azlan-shah-hockey-cup-amid-9d5e.html"
+ },
+ {
+  "id": "1f216b35cc1483de",
+  "region": "international",
+  "category": "news",
+  "title": "Spain Heads to Polls in Snap General Election",
+  "summary": "Spaniards vote in a high-stakes snap general election that could end Prime Minister Pedro Sanchez's time in power and bring the far right into the national government.",
+  "paragraphs": [
+   "According to Euronews, Fox News, France 24, BBC News, DW, and Al Jazeera, voters across Spain are heading to the polls in a high-stakes snap general election. The vote could end incumbent socialist Prime Minister Pedro Sánchez's eight years of rule and potentially bring the far right into the government for the first time in the country's post-dictatorship democracy.",
+   "Fox News and Al Jazeera reported that polls show the People's Party and Vox nearing the 176-seat majority mark, while BBC News and Euronews noted that Sánchez called the snap election after parliament rejected planned changes to housing laws. Leaders including Sánchez and Alberto Núñez-Feijóo have urged massive turnout."
+  ],
+  "sources": [
+   {
+    "source": "Euronews",
+    "title": "Spanish election: A sharp shift to the right? It depends, writes our Europe Editor.",
+    "link": "https://www.euronews.com/2026/11/29/spanish-election-a-sharp-shift-to-the-right-it-depends-writes-our-europe-editor",
+    "published": "2026-11-29T11:34:22Z",
+    "used_text": "A return to Franco it is not, writes Euronews’ editor Maria Tadeo from Madrid. Spain’s election is largely a referendum on Pedro Sánchez: will he stay or go? Polls point to a PP-led government, but the devil is in the details with Vox."
+   },
+   {
+    "source": "Euronews",
+    "title": "Spain's Sánchez and Feijóo vote in Madrid, urge massive election turnout",
+    "link": "https://www.euronews.com/2026/11/29/spains-sanchez-and-feijoo-vote-in-madrid-urge-massive-election-turnout",
+    "published": "2026-11-29T11:14:23Z",
+    "used_text": "Pedro Sánchez and Alberto Núñez-Feijóo have already voted in the \"29N\" elections. Both urge massive turnout and stress the importance of accepting the result. Sánchez predicts record participation, while Feijóo calls for voting \"without fear\" and \"with memory\"."
+   },
+   {
+    "source": "Fox News",
+    "title": "Spain's right eyes election victory to end Socialist PM Sánchez's eight-year rule",
+    "link": "https://www.foxnews.com/world/spains-right-eyes-election-victory-end-socialist-pm-sanchezs-eight-year-rule",
+    "published": "2026-11-29T11:11:54Z",
+    "used_text": "Spain's election could end Pedro Sánchez's eight years of Socialist rule as polls show the People's Party and Vox nearing the 176-seat majority mark."
+   },
+   {
+    "source": "Euronews",
+    "title": "Spain starts to vote in an election focused on housing issues and potential far-right gains",
+    "link": "https://www.euronews.com/2026/11/29/spain-starts-to-vote-in-an-election-focused-on-housing-issues-and-potential-far-right-gain",
+    "published": "2026-11-29T09:47:00Z",
+    "used_text": "The far-right could enter the government for the first time in Spain's post-dictatorship democracy in an election that is seen as a referendum on incumbent socialist Prime Minister Pedro Sanchez."
+   },
+   {
+    "source": "Al Jazeera",
+    "title": "Spain elections live: Polls open in country’s snap general election",
+    "link": "https://www.aljazeera.com/news/liveblog/2026/11/29/spain-elections-live-polls-open-in-countrys-snap-general-election?traffic_source=rss",
+    "published": "2026-11-29T09:40:55Z",
+    "used_text": "Voters across Spain are heading to the polls to decide future of PM Sanchez's government."
+   },
+   {
+    "source": "BBC News",
+    "title": "Why Spain's election is so important",
+    "link": "https://www.bbc.co.uk/news/videos/cke8905v712no?at_medium=RSS&at_campaign=rss",
+    "published": "2026-11-29T08:41:47Z",
+    "used_text": "Millions of Spaniards are heading to the polls in an election that could see the far-right return to power."
+   },
+   {
+    "source": "France 24",
+    "title": "🔴 Polls open in election that could see Spain's far right enter government",
+    "link": "https://www.france24.com/en/europe/20261129-spain-votes-in-election-that-could-see-far-right-vox-act-as-kingmakers",
+    "published": "2026-11-29T08:16:20Z",
+    "used_text": ""
+   },
+   {
+    "source": "BBC News",
+    "title": "Spaniards vote in general election with PM Sanchez in tight race",
+    "link": "https://www.bbc.co.uk/news/articles/cxvg29m9393do?at_medium=RSS&at_campaign=rss",
+    "published": "2026-11-29T08:04:28Z",
+    "used_text": "The prime minister called a snap election after MPs rejected planned changes to the country's housing laws."
+   },
+   {
+    "source": "Al Jazeera",
+    "title": "Spain votes in snap election dominated by housing and immigration issues",
+    "link": "https://www.aljazeera.com/news/2026/11/29/spain-votes-in-snap-election-dominated-by-housing-and-immigration-issues?traffic_source=rss",
+    "published": "2026-11-29T08:01:46Z",
+    "used_text": "Polls open in high-stakes general election that could bring the far right into the national government."
+   },
+   {
+    "source": "DW",
+    "title": "Spain goes to the polls as right-wing bloc eyes victory",
+    "link": "https://www.dw.com/en/spain-goes-to-the-polls-as-right-wing-bloc-eyes-victory/live-80088854?maca=en-rss-en-all-1573-rdf",
+    "published": "2026-11-29T07:59:00Z",
+    "used_text": "Spaniards are heading to the polls after housing protests and rail disasters have put the EU's fourth-largest economy in focus. The results could bring an end to Pedro Sanchez's center-left leadership."
+   },
+   {
+    "source": "Al Jazeera",
+    "title": "Spain votes as far right eyes first government role in half a century",
+    "link": "https://www.aljazeera.com/news/2026/11/29/spain-votes-as-far-right-eyes-first-government-role-in-half-a-century?traffic_source=rss",
+    "published": "2026-11-29T04:50:30Z",
+    "used_text": "Socialist PM seeks new term, but polls suggest victory for conservative party, which needs far-right party to govern."
+   }
+  ],
+  "created": "2026-11-29T11:51:23Z",
+  "url": "a/2026-11-29-spain-heads-to-polls-in-snap-general-election-1f21.html"
+ },
+ {
+  "id": "98813fafac89e6d6",
+  "region": "international",
+  "category": "news",
+  "title": "Israeli Political Rivals Discuss Unity Government",
+  "summary": "Caretaker Prime Minister Benjamin Netanyahu and Gadi Eisenkot meet for coalition talks after a proposal for a rotating unity government.",
+  "paragraphs": [
+   "BBC News and France 24 reported that Israeli political rivals Benjamin Netanyahu and Gadi Eisenkot met for coalition talks following an election deadlock where neither bloc won a clear majority in October's parliamentary elections.",
+   "According to Fox News and Al Jazeera, caretaker Prime Minister Netanyahu offered a rotating unity government deal in which rival Eisenkot would lead first while the Likud leader fights to stay in power."
+  ],
+  "sources": [
+   {
+    "source": "BBC News",
+    "title": "Israeli leadership rivals begin talks to break election deadlock",
+    "link": "https://www.bbc.co.uk/news/articles/c862pnqlx73wo?at_medium=RSS&at_campaign=rss",
+    "published": "2026-11-29T09:15:55Z",
+    "used_text": "Caretaker Prime Minister Benjamin Netanyahu and Gadi Eisenkot are meeting after the former proposed a unity government."
+   },
+   {
+    "source": "France 24",
+    "title": "Israel leadership rivals Netanyahu and Eisenkot meet for coalition talks",
+    "link": "https://www.france24.com/en/middle-east/20261129-israel-leadership-rivals-netanyahu-and-eisenkot-meet-for-coalition-talks",
+    "published": "2026-11-29T07:41:15Z",
+    "used_text": "Israeli political rivals Benjamin Netanyahu and Gadi Eisenkot met Sunday morning for talks on forming a potential coalition that could see the two men alternate stints as prime minister. Neither man's political bloc won a clear majority in the October parliamentary elections."
+   },
+   {
+    "source": "Fox News",
+    "title": "Netanyahu offers to temporarily relinquish power in proposed unity government deal",
+    "link": "https://www.foxnews.com/world/netanyahu-offers-power-sharing-unity-government-eisenkot",
+    "published": "2026-11-29T07:19:21Z",
+    "used_text": "Benjamin Netanyahu offers to let rival Gadi Eisenkot lead first in a rotating unity government as the Likud leader fights for power amid coalition talks."
+   },
+   {
+    "source": "Al Jazeera",
+    "title": "Netanyahu proposes rotational govt as he fights for survival",
+    "link": "https://www.aljazeera.com/video/newsfeed/2026/11/29/netanyahu-proposes-rotational-govt-as-he-fights-for-survival?traffic_source=rss",
+    "published": "2026-11-29T03:07:13Z",
+    "used_text": "A proposal from Israel’s caretaker prime minister Netanyahu to share Israel’s premiership with Gadi Eisenkot."
+   }
+  ],
+  "created": "2026-11-29T11:51:23Z",
+  "url": "a/2026-11-29-israeli-political-rivals-discuss-unity-government-9881.html"
+ },
+ {
+  "id": "497797655bf89929",
+  "region": "international",
+  "category": "news",
+  "title": "Magnitude 5.0 Earthquake Strikes Off California Coast",
+  "summary": "A magnitude 5.0 earthquake off the California coast caused a flight to abort its landing and shattered windows at Los Angeles International Airport.",
+  "paragraphs": [
+   "Euronews and BBC News reported that a magnitude-5.0 earthquake off the California coast caused shattered windows and scattered glass inside Terminal 7 at Los Angeles International Airport.",
+   "Al Jazeera and BBC News added that air traffic controllers ordered a Delta Air Lines flight to abort its landing at the airport as the earthquake shook the facility."
+  ],
+  "sources": [
+   {
+    "source": "Euronews",
+    "title": "Shattered windows and scattered glass at Los Angeles airport after 5.0 earthquake",
+    "link": "https://www.euronews.com/video/2026/11/29/shattered-windows-and-scattered-glass-at-los-angeles-airport-after-50-earthquake",
+    "published": "2026-11-29T06:54:36Z",
+    "used_text": "A magnitude-5.0 earthquake off the California coast leaves shattered windows and scattered glass inside Los Angeles International Airport's Terminal 7."
+   },
+   {
+    "source": "Al Jazeera",
+    "title": "Pilot ordered to abort landing as earthquake shakes LAX",
+    "link": "https://www.aljazeera.com/video/newsfeed/2026/11/29/pilot-ordered-to-abort-landing-as-earthquake-shakes-lax?traffic_source=rss",
+    "published": "2026-11-29T00:25:48Z",
+    "used_text": "Air traffic controllers ordered a Delta Airlines plane to abort its landing at Los Angeles International Airport."
+   },
+   {
+    "source": "BBC News",
+    "title": "Watch: Flight aborts landing at LAX due to earthquake",
+    "link": "https://www.bbc.co.uk/news/videos/cm3eg7ddxqyvo?at_medium=RSS&at_campaign=rss",
+    "published": "2026-11-29T00:15:37Z",
+    "used_text": "Video captures the moment a magnitude 5.0 earthquake forced a Delta Air Lines flight to abort its landing."
+   }
+  ],
+  "created": "2026-11-29T11:51:23Z",
+  "url": "a/2026-11-29-magnitude-5-0-earthquake-strikes-off-california-coast-4977.html"
+ },
+ {
+  "id": "0f35b071fd67e05e",
+  "region": "international",
+  "category": "news",
+  "title": "Beach Boys Co-Founder Mike Love Dies at 85",
+  "summary": "Mike Love, the frontman and co-founder of the Beach Boys known for hits like 'Surfin' USA,' has died at age 85.",
+  "paragraphs": [
+   "Euronews, CNBC, and France 24 reported that Mike Love, the frontman and co-founder of the Beach Boys, has died at the age of 85. France 24 noted that his publicist confirmed the death in a statement, though no cause of death was given.",
+   "CNBC and DW stated that Love co-wrote lyrics for numerous classic American popular culture hits such as 'Fun, Fun, Fun,' 'I Get Around,' 'Good Vibrations,' and 'Surfin' USA.'"
+  ],
+  "sources": [
+   {
+    "source": "Euronews",
+    "title": "Beach Boys co-founder and lead singer on 'Surfin USA' and other hits, Mike Love dies at 85",
+    "link": "https://www.euronews.com/2026/11/29/beach-boys-co-founder-and-lead-singer-on-surfin-usa-mike-love-dies-at-85",
+    "published": "2026-11-29T08:10:55Z",
+    "used_text": "The forever voice and face of the Beach Boys, Mike Love, died at 85."
+   },
+   {
+    "source": "CNBC",
+    "title": "Mike Love, Beach Boys' founder and vocalist on classic hits of endless summer, dies at 85",
+    "link": "https://www.cnbc.com/2026/11/29/mike-love-beach-boys-founder-and-vocalist-dies-at-85.html",
+    "published": "2026-11-29T07:41:20Z",
+    "used_text": "He co-wrote the lyrics for \"Fun, Fun, Fun,\" \"I Get Around,\" \"Good Vibrations\" and many other classic songs that remain embedded in American popular culture."
+   },
+   {
+    "source": "France 24",
+    "title": "Beach Boys frontman and co-founder Mike Love dies at 85",
+    "link": "https://www.france24.com/en/americas/20261129-beach-boy-frontman-and-co-founder-mike-love-dies-at-85",
+    "published": "2026-11-29T06:55:54Z",
+    "used_text": "Longtime Beach Boys frontman Mike Love died on Saturday at the age of 85, his publicist said in a statement. No cause of death has yet been given."
+   },
+   {
+    "source": "DW",
+    "title": "Mike Love, Beach Boys co-founder, has died aged 85",
+    "link": "https://www.dw.com/en/mike-love-beach-boys-co-founder-has-died-aged-85/a-80089029?maca=en-rss-en-all-1573-rdf",
+    "published": "2026-11-29T06:06:00Z",
+    "used_text": "The Beach Boys were known for hits such as \"Surfin' USA\" and \"California Girls,\" among many others. Love had called off several shows this year."
+   }
+  ],
+  "created": "2026-11-29T11:51:23Z",
+  "url": "a/2026-11-29-beach-boys-co-founder-mike-love-dies-at-85-0f35.html"
+ },
+ {
+  "id": "21491984956d3614",
+  "region": "international",
+  "category": "news",
+  "title": "Swiss Citizens Vote on Arms Export Rules",
+  "summary": "Switzerland holds a referendum on easing weapons export rules amid debates over national neutrality.",
+  "paragraphs": [
+   "DW and Al Jazeera reported that Switzerland is holding a referendum on easing weapons export rules. The vote is seen as a test of the country's traditional neutrality.",
+   "According to DW and Al Jazeera, critics and opponents fear that amendments to the existing law could increase the risk of Swiss-made weapons being sent directly into active conflict zones."
+  ],
+  "sources": [
+   {
+    "source": "DW",
+    "title": "Switzerland votes on easing weapons export rules",
+    "link": "https://www.dw.com/en/switzerland-votes-on-easing-weapons-export-rules/a-80089598?maca=en-rss-en-all-1573-rdf",
+    "published": "2026-11-29T09:32:00Z",
+    "used_text": "The referendum is seen as a test of the country's neutrality, with critics fearing the possibility of Swiss-made weapons being sent to conflict zones."
+   },
+   {
+    "source": "Al Jazeera",
+    "title": "Swiss vote on easing arms export rules amid debate over neutrality",
+    "link": "https://www.aljazeera.com/news/2026/11/29/swiss-vote-on-easing-arms-export-rules-amid-debate-over-neutrality?traffic_source=rss",
+    "published": "2026-11-29T05:44:12Z",
+    "used_text": "Opponents say amendments to existing law could increase risk of Swiss-made weapons being used in conflicts."
+   }
+  ],
+  "created": "2026-11-29T11:51:23Z",
+  "url": "a/2026-11-29-swiss-citizens-vote-on-arms-export-rules-2149.html"
+ },
+ {
+  "id": "eaa538e00325a8e0",
+  "region": "international",
+  "category": "news",
+  "title": "Earthquake Aftermath and Missing Persons in Nepal",
+  "summary": "Thousands of people missing following severe floods in Nepal are set to be declared dead.",
+  "paragraphs": [
+   "NHK World reported that thousands of individuals who went missing following severe floods in Nepal are expected to be officially declared dead."
+  ],
+  "sources": [
+   {
+    "source": "NHK World",
+    "title": "Thousands missing after Nepal floods to be declared dead",
+    "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTFBkazRnNlRCQmZ0WkRWR1ozMUtYLU9mQlZ6WlhHY0F2YlEwMlYzdXVNck51UWVSbmxuT0FBRGJlc0dEQjlxckVYdWFocklrZmFNbFIzNGttWVF0czA0S0dRU0U4Yw?oc=5",
+    "published": "2026-11-29T01:29:56Z",
+    "used_text": ""
+   }
+  ],
+  "created": "2026-11-29T11:51:23Z",
+  "url": "a/2026-11-29-earthquake-aftermath-and-missing-persons-in-nepal-eaa5.html"
+ },
+ {
+  "id": "e690644f0db4cded",
+  "region": "international",
+  "category": "news",
+  "title": "Cyberattack Forces British Welfare Systems Offline",
+  "summary": "The British government confirmed a cyberattack on the welfare department and temporarily pulled systems offline.",
+  "paragraphs": [
+   "Fox News reported that the British Department for Work and Pensions pulled its systems offline as a precautionary measure following a cyberattack.",
+   "The department stated that there is currently no evidence to suggest that personal information was compromised during the incident."
+  ],
+  "sources": [
+   {
+    "source": "Fox News",
+    "title": "British government confirms cyberattack on welfare department, systems pulled offline as precaution",
+    "link": "https://www.foxnews.com/world/british-government-confirms-cyberattack-welfare-department-systems-pulled-offline-precaution",
+    "published": "2026-11-29T02:56:12Z",
+    "used_text": "The Department for Work and Pensions pulled systems offline after a cyberattack, saying there's no evidence personal information was compromised."
+   }
+  ],
+  "created": "2026-11-29T11:51:23Z",
+  "url": "a/2026-11-29-cyberattack-forces-british-welfare-systems-offline-e690.html"
+ },
+ {
+  "id": "e060b54eeb7a0b72",
+  "region": "international",
+  "category": "news",
+  "title": "Australian Civilian Award Given for Bondi Beach Attack Bravery",
+  "summary": "Ahmed Al-Amed receives Australia's highest civilian bravery award for saving lives during the Bondi Beach attack.",
+  "paragraphs": [
+   "Al Jazeera and DW reported that Ahmed Al-Amed received Australia's civilian bravery honor, the Cross of Valour, for displaying conspicuous courage while saving lives during the Bondi Beach attack in December 2025.",
+   "DW noted that Al-Amed is only the sixth recipient of this prestigious honor."
+  ],
+  "sources": [
+   {
+    "source": "Al Jazeera",
+    "title": "Bondi Beach attack hero receives Australia’s highest bravery award",
+    "link": "https://www.aljazeera.com/news/2026/11/29/bondi-beach-attack-hero-receives-australias-highest-bravery-award?traffic_source=rss",
+    "published": "2026-11-29T10:38:29Z",
+    "used_text": "Governor-General Sam Mostyn says Ahmed al-Ahmed awarded Cross of Valour for displaying 'the most conspicuous courage'."
+   },
+   {
+    "source": "DW",
+    "title": "Bondi beach attack hero receives Australia's civilian bravery award",
+    "link": "https://www.dw.com/en/bondi-beach-attack-hero-receives-australia-s-civilian-bravery-award/a-80088957?maca=en-rss-en-all-1573-rdf",
+    "published": "2026-11-29T04:00:00Z",
+    "used_text": "Ahmed Al-Amed has received the Cross of Valor for saving lives during the Bondi Beach attack in December 2025. He is just the sixth recipient of the honor."
+   }
+  ],
+  "created": "2026-11-29T11:51:23Z",
+  "url": "a/2026-11-29-australian-civilian-award-given-for-bondi-beach-attack-bravery-e060.html"
+ },
+ {
+  "id": "1e27281ef51ca674",
+  "region": "international",
+  "category": "sports",
+  "title": "Nicolai von Dellingshausen Wins Australian PGA Championship",
+  "summary": "Nicolai von Dellingshausen won the Australian PGA Championship in Sydney after holding off a late rally from Nicolai Hojgaard.",
+  "paragraphs": [
+   "BBC News reported that Nicolai von Dellingshausen secured victory at the DP World Tour season opener, the Australian PGA Championship held in Sydney.",
+   "According to BBC News, von Dellingshausen managed to hold off a strong tournament rally by runner-up Nicolai Hojgaard to claim the title."
+  ],
+  "sources": [
+   {
+    "source": "BBC News",
+    "title": "Von Dellingshausen wins DP World Tour opener",
+    "link": "https://www.bbc.co.uk/sport/golf/articles/cwlyl97y6yvyo?at_medium=RSS&at_campaign=rss",
+    "published": "2026-11-29T08:49:36Z",
+    "used_text": "Nicolai von Dellingshausen holds off a rally by Nicolai Hojgaard to win the Australian PGA Championship in Sydney."
+   }
+  ],
+  "created": "2026-11-29T11:51:23Z",
+  "url": "a/2026-11-29-nicolai-von-dellingshausen-wins-australian-pga-championship-1e27.html"
+ },
+ {
+  "id": "a44383aceed1ecf8",
+  "region": "international",
+  "category": "sports",
+  "title": "Mexico and Canada Secure Women's Football World Cup Spots",
+  "summary": "Mexico and Canada secured qualification for the Women's World Cup and the LA Olympics following CONCACAF W quarterfinal wins.",
+  "paragraphs": [
+   "Al Jazeera reported that the women's football teams of Mexico and Canada successfully qualified for both the World Cup and the Los Angeles Olympics.",
+   "Al Jazeera detailed that Mexico advanced by defeating Haiti 4-2, while Canada secured their spot with a 4-0 thrashing of Panama in the CONCACAF W quarterfinals."
+  ],
+  "sources": [
+   {
+    "source": "Al Jazeera",
+    "title": "Mexico and Canada women’s football teams qualify for World Cup, LA Olympics",
+    "link": "https://www.aljazeera.com/sports/2026/11/29/mexico-and-canada-womens-football-teams-qualify-for-world-cup-la-olympics?traffic_source=rss",
+    "published": "2026-11-29T08:45:43Z",
+    "used_text": "Mexico defeat Haiti 4-2, and Canada thrash Panama 4-0 in their CONCACAF W quarterfinals."
+   }
+  ],
+  "created": "2026-11-29T11:51:23Z",
+  "url": "a/2026-11-29-mexico-and-canada-secure-women-s-football-world-cup-a443.html"
+ },
+ {
   "id": "c2e834ba703d8bcd",
   "region": "local",
   "category": "news",
@@ -3807,437 +4539,5 @@
   ],
   "created": "2026-11-26T12:23:11Z",
   "url": "a/2026-11-26-cameron-norrie-wins-opening-davis-cup-match-fea4.html"
- },
- {
-  "id": "1a2c868731768f1c",
-  "region": "local",
-  "category": "news",
-  "title": "Pakistani Astronaut Zeeshan Ali Reaches China's Tiangong Space Station",
-  "summary": "Pakistan's Zeeshan Ali has made history by boarding China's Tiangong space station as its first foreign astronaut.",
-  "paragraphs": [
-   "Dawn reported that Pakistan's Zeeshan Ali became the first foreign astronaut to board China's Tiangong space station on Wednesday. The three-man crew of the Shenzhou-24 space flight entered the space station at 2:35pm.",
-   "The event marks a notable milestone for Pakistani scientific ambitions and Chinese space diplomacy. In connection with the mission, GNN reported that the Ministry of Information and Broadcasting (MOIB) released a special song to celebrate Zeeshan Ali's space flight."
-  ],
-  "sources": [
-   {
-    "source": "GNN",
-    "title": "MOIB releases special song to mark Zeeshan Ali's space mission",
-    "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQcE9PYXUtMUpVaENaeG51dUc0R3o1UlMwNWszbF9NMFNoVFA5dVF6MkFLTnEzcXlab1BSUFFqbGNfSThvY05wbm91RGZKWnBxVDVzSWFZc2YyY2FrcU9uaHV4cEF3SFZndTFxZ0xIdkx5Zm0wTEJQVHFIWm1zdVRYRE41TlBRdHZLd3VQRkM3T1RTR0N0?oc=5",
-    "published": "2026-11-25T15:39:09Z",
-    "used_text": ""
-   },
-   {
-    "source": "Dawn",
-    "title": "‘A new era begins’: Pakistan’s Zeeshan Ali becomes first foreigner to board China's Tiangong space station",
-    "link": "https://www.dawn.com/news/2046753/a-new-era-begins-pakistans-zeeshan-ali-becomes-first-foreigner-to-board-chinas-tiangong-space-station",
-    "published": "2026-11-25T13:17:57Z",
-    "used_text": "Pakistan’s Zeeshan Ali on Wednesday became the first foreign astronaut to board China’s Tiangong space station, marking a historic moment for his country’s science ambitions and Beijing’s efforts to extend its space diplomacy. The Shenzhou-24 space flight’s three-man crew entered Tiangong at 2:35pm…"
-   }
-  ],
-  "created": "2026-11-25T23:36:38Z",
-  "url": "a/2026-11-25-pakistani-astronaut-zeeshan-ali-reaches-china-s-tiangong-space-1a2c.html"
- },
- {
-  "id": "08887a9a024b7d33",
-  "region": "local",
-  "category": "news",
-  "title": "Controversy Surrounds Reported Arrest of JUI Leaders in Punjab",
-  "summary": "JUI leaders claimed party figures including Abdul Ghafoor Haideri were arrested in Punjab, a claim denied by provincial police.",
-  "paragraphs": [
-   "Geo News reported that JUI-F claimed senior leaders Abdul Ghafoor Haideri and Amjad Khan were arrested in Khushab. ARY News also reported that a JUI leader stated Haideri was unreachable amid reports of his arrest.",
-   "However, The Express Tribune reported that while JUI alleged the arrest of Maulana Ghafoor Haideri and other party leaders by Punjab Police, the Punjab Police denied that any party leader had been arrested."
-  ],
-  "sources": [
-   {
-    "source": "ARY News",
-    "title": "JUI leader says Abdul Ghafoor Haideri unreachable amid reports of arrest",
-    "link": "https://arynews.tv/jui-leader-says-abdul-ghafoor-haideri-unreachable-amid-reports-of-arrest",
-    "published": "2026-11-25T19:21:54Z",
-    "used_text": "JUI leader says Abdul Ghafoor Haideri unreachable amid reports of arrest"
-   },
-   {
-    "source": "Geo News",
-    "title": "JUI-F claims senior leaders, Ghafoor Haideri, Amjad Khan arrested in Khushab",
-    "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOMmpmZkM5UEgybTg1bjBZa0E2dzQ0ZEtRTjZ0NmI5ZGxORnhSc0l1X1p6WTUyWDA1OUdyUWZseFpzaWRRMmFrcjJWT3c2akd4Nk9CRUpINUdPY3loc3dLbGk3Y0ZiX0k1TkF1cmE3ZkFvaWpYSDVCQnBLenZiZ1lLUk5aNkg5WjdmTHZMa1gzaDVBNXZQakVTVEtac081eFN6UklMOWUyNTBwN2Nm?oc=5",
-    "published": "2026-11-25T19:09:36Z",
-    "used_text": ""
-   },
-   {
-    "source": "Express Tribune",
-    "title": "JUI alleges arrest of Maulana Ghafoor Haideri, other party leaders by Punjab Police",
-    "link": "https://tribune.com.pk/story/2642323/jui-alleges-arrest-of-maulana-ghafoor-haideri-other-party-leaders-by-punjab-police",
-    "published": "2026-11-25T13:14:58Z",
-    "used_text": "Punjab Police denies any party leader has been arrested so far"
-   }
-  ],
-  "created": "2026-11-25T23:36:38Z",
-  "url": "a/2026-11-25-controversy-surrounds-reported-arrest-of-jui-leaders-in-punjab-0888.html"
- },
- {
-  "id": "1dcbfde2b9bc6d08",
-  "region": "local",
-  "category": "news",
-  "title": "Pakistan Reports Tenth Polio Case of 2026 in Khyber Pakhtunkhwa",
-  "summary": "A new paralytic polio case in the Karak district of Khyber Pakhtunkhwa has brought Pakistan's national tally for 2026 to 10.",
-  "paragraphs": [
-   "According to Dawn, the National Emergency Operations Centre for Polio Eradication (NEOC) confirmed the country's 10th paralytic polio case of 2026. The infection was identified in the Karak district of Khyber Pakhtunkhwa, representing the district's first case in 6 years.",
-   "Geo News reported that the affected patient is a 14-month-old girl, bringing the countrywide tally to 10 cases for the year."
-  ],
-  "sources": [
-   {
-    "source": "Dawn",
-    "title": "KP’s Karak reports 'first polio case in 6 years', taking countrywide 2026 tally to 10",
-    "link": "https://www.dawn.com/news/2047027/kps-karak-reports-first-polio-case-in-6-years-taking-countrywide-2026-tally-to-10",
-    "published": "2026-11-25T18:27:07Z",
-    "used_text": "ISLAMABAD: The National Emergency Operations Centre for Polio Eradication (NEOC) has confirmed the country’s 10th paralytic polio case of the year, with the latest infection from Karak district in Khyber Pakhtunkhwa. According to an official of the polio programme, the affected child is a…"
-   },
-   {
-    "source": "Geo News",
-    "title": "14-month-old girl infected with polio in KP, taking Pakistan's 2026 tally to 10",
-    "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNNTBHakNWamFrNmdxVkFXXzFJMXVxUW4wM1VYZ2gyRW4yWFl5WncxTU5ySERxN0VfcmdaWnphOHZaTEtTMzQ5eWJmVC15SHg3TEViNU5ZSDMwaDdmNzIySVlHS1djU2FselJpSU13X0s0V1VKT2M3MW9LSVhwQXprUlpLU3M3SlYzNEZweGJVS0ZGaHlVUHJCeDM2aUcyTlJfT2pueHVmaDRRS1JaV2VwN01KMkwxb0Y0?oc=5",
-    "published": "2026-11-25T15:37:56Z",
-    "used_text": ""
-   }
-  ],
-  "created": "2026-11-25T23:36:38Z",
-  "url": "a/2026-11-25-pakistan-reports-tenth-polio-case-of-2026-in-khyber-1dcb.html"
- },
- {
-  "id": "1fcaa3f31b2fcbc1",
-  "region": "local",
-  "category": "news",
-  "title": "Pakistan and Russia Target $5 Billion Bilateral Trade by 2030",
-  "summary": "Pakistan and Russia have set an ambitious target to expand bilateral trade to $5 billion by the year 2030.",
-  "paragraphs": [
-   "The Express Tribune and Aaj News both reported that Pakistan and Russia agreed to target expanding bilateral trade to $5 billion by 2030.",
-   "Additionally, ARY News reported that Russia pledged to expand economic and energy cooperation with Pakistan during their bilateral discussions."
-  ],
-  "sources": [
-   {
-    "source": "ARY News",
-    "title": "Russia pledges to expand economic and energy cooperation with Pakistan",
-    "link": "https://arynews.tv/russia-pledges-to-expand-economic-and-energy-cooperation-with-pakistan",
-    "published": "2026-11-25T18:12:26Z",
-    "used_text": "Russia pledges to expand economic and energy cooperation with Pakistan"
-   },
-   {
-    "source": "Express Tribune",
-    "title": "Pakistan, Russia target $5b trade by 2030",
-    "link": "https://tribune.com.pk/story/2642348/pakistan-russia-target-5b-trade-by-2030",
-    "published": "2026-11-25T16:28:34Z",
-    "used_text": "."
-   },
-   {
-    "source": "Aaj News",
-    "title": "Pakistan, Russia agree to boost bilateral trade to $5 billion by 2030",
-    "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQa2sxYjZ1N3NWYjhnRDQydGhNemdxU3lLZnFQN01tQVg4WUdEUGF2dTZZd043Y2lYS1lwRDFMVG5xNWMtUkQyZnBjWFdoamxJU0MtTGtDR1lKSURWNENjSUNPUEpkRDA5R29xaUQ3MTZVa2pPaWVxakNoU1ZES3FkVGhHQ29QYUlxdkhVX1BKbXJTbGhKMEpEdlZxX2NxNzgyaURkRHplWmY?oc=5",
-    "published": "2026-11-25T15:57:07Z",
-    "used_text": ""
-   }
-  ],
-  "created": "2026-11-25T23:36:38Z",
-  "url": "a/2026-11-25-pakistan-and-russia-target-5-billion-bilateral-trade-by-1fca.html"
- },
- {
-  "id": "88623cf9a407d8ea",
-  "region": "local",
-  "category": "news",
-  "title": "Government Lowers Petrol and Diesel Prices in Pakistan",
-  "summary": "Fuel prices in Pakistan have been reduced, with diesel dropping below Rs350 and petrol lowered by Rs4.",
-  "paragraphs": [
-   "92 News and Aaj News reported that the government announced new, reduced prices for petrol and diesel. ARY News reported that petrol and diesel prices were revised for the next 24 hours.",
-   "According to Dawn, the price of diesel dropped below Rs350 after 4 months, while the rate of petrol was cut by Rs4."
-  ],
-  "sources": [
-   {
-    "source": "92 News",
-    "title": "Petrol, diesel down as govt announces new prices",
-    "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTE01c1RIbmhXd3J1REROLUtMOXZfNjcxVUdWZTBnc0V1NDNkTWdRNHZ5S0FQMEswUzA1cm9UX2Z2M3lWeG1IbTI5OGppTnMxWkpSSExRWTktdFVINWJiSkNRQzJpTzN3bEt1WDRUeGdBcENoMVU5Ujd3bDVBdlFaZw?oc=5",
-    "published": "2026-11-25T20:00:47Z",
-    "used_text": ""
-   },
-   {
-    "source": "Dawn",
-    "title": "Diesel price dips below Rs350 after 4 months; petrol rate down by Rs4",
-    "link": "https://www.dawn.com/news/2047017/petrol-diesel-price-for-nov-26-2026",
-    "published": "2026-11-25T17:52:25Z",
-    "used_text": "& · ● ●"
-   },
-   {
-    "source": "ARY News",
-    "title": "Petrol, diesel prices revised for next 24 hours",
-    "link": "https://arynews.tv/petrol-diesel-prices-revised-for-next-24-hours",
-    "published": "2026-11-25T17:47:49Z",
-    "used_text": "Petrol, diesel prices revised for next 24 hours"
-   },
-   {
-    "source": "Aaj News",
-    "title": "Govt slashes petrol, diesel prices further",
-    "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxPVDh3bWFvY3RjUHMyRnhhNVdKRlc3bkZkZjhqand1OS1YMUthc0VRRWJFS1N6QWJ5YnZFWjFnRVIzZjhlQ3RaNFZqMm42Zk9CQXZGRkdHSzVGQXFVcHd0NGtnYlZMRDlLTHdla2VMX3BmTENONWQtUjhJdmlZbXI0NHZrRkpTdw?oc=5",
-    "published": "2026-11-25T17:08:53Z",
-    "used_text": ""
-   }
-  ],
-  "created": "2026-11-25T23:36:38Z",
-  "url": "a/2026-11-25-government-lowers-petrol-and-diesel-prices-in-pakistan-8862.html"
- },
- {
-  "id": "1af5a5e6b4c94fb4",
-  "region": "local",
-  "category": "news",
-  "title": "AJK Assembly Proposes Conditional Dialogue With JAAC",
-  "summary": "The Azad Jammu and Kashmir Legislative Assembly has set specific conditions before talks can resume with the proscribed JAAC.",
-  "paragraphs": [
-   "Dawn reported that the Azad Jammu and Kashmir (AJK) Legislative Assembly offered on Wednesday to reopen dialogue with the proscribed Joint Awami Action Committee (JAAC). However, the resumption is conditioned on the disbandment of armed groups and the surrender of individuals allegedly involved in serious crimes.",
-   "The Express Tribune reported that the AJK Assembly adopted a resolution requiring the disbandment of armed groups, an end to sit-ins, and adherence to constitutional procedures before conditional talks could proceed."
-  ],
-  "sources": [
-   {
-    "source": "Dawn",
-    "title": "AJK Assembly sets conditions for resumption of dialogue with proscribed JAAC",
-    "link": "https://www.dawn.com/news/2047024/ajk-assembly-sets-conditions-for-resumption-of-dialogue-with-proscribed-jaac",
-    "published": "2026-11-25T16:47:18Z",
-    "used_text": "MUZAFFARABAD: The Azad Jammu and Kashmir (AJK) Legislative Assembly on Wednesday offered to reopen negotiations with the proscribed Joint Awami Action Committee (JAAC), subject to the disbandment of armed groups, surrender of those allegedly involved in serious crimes and an unequivocal commitment…"
-   },
-   {
-    "source": "Express Tribune",
-    "title": "AJK Assembly offers conditional talks with JAAC, demands disbandment of armed groups",
-    "link": "https://tribune.com.pk/story/2642324/ajk-assembly-offers-conditional-talks-with-jaac-demands-disbandment-of-armed-groups",
-    "published": "2026-11-25T13:23:24Z",
-    "used_text": "Assembly adopts resolution calling for end to sit-ins, adherence to constitutional procedures"
-   }
-  ],
-  "created": "2026-11-25T23:36:38Z",
-  "url": "a/2026-11-25-ajk-assembly-proposes-conditional-dialogue-with-jaac-1af5.html"
- },
- {
-  "id": "ab5f7f9088a94798",
-  "region": "local",
-  "category": "news",
-  "title": "Gold Prices Register Sharp Drop in Pakistan",
-  "summary": "Gold prices across Pakistan experienced a steep decline, with rates falling by Rs11,500 per tola.",
-  "paragraphs": [
-   "92 News reported that the price of gold in Pakistan fell by Rs11,500 per tola. Both ARY News and Samaa noted the drop, with ARY News reporting that gold prices declined sharply across the country.",
-   "Aaj News reported that gold prices plunged in Pakistan following an earlier two-day rally."
-  ],
-  "sources": [
-   {
-    "source": "92 News",
-    "title": "Gold price falls Rs11,500 per tola",
-    "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTFAwZU5Md3BzaEpDOXZDOW5PMlg5bDd3cG1icC1mTW5LNHFyTnJPZ2g1V1lsUUUtU2NLR0xVT254emhMdWFtMzlxbVBHU3o1Ui13dG52UkRSb1BDSGw5MkJQR3ZXV1BDd3B2eUlZ?oc=5",
-    "published": "2026-11-25T20:00:47Z",
-    "used_text": ""
-   },
-   {
-    "source": "ARY News",
-    "title": "Gold prices fall sharply in Pakistan",
-    "link": "https://arynews.tv/gold-prices-fall-sharply-in-pakistan-2",
-    "published": "2026-11-25T17:25:26Z",
-    "used_text": "Gold prices fall sharply in Pakistan"
-   },
-   {
-    "source": "Samaa",
-    "title": "Gold price in Pakistan drops again: Nov 25, 2026",
-    "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxPbjJGSUVrZnZHd0RIck5EQktORm5OU3ZnSnNZMmFESEtIcWVGcU4xUWhGMWN2NU92X3p3YUJ1a0ZXLURmRGZudTFLemhyQUozd3ZfMU8zZG9RUk5nSkswTXp0X2N5TWpEWVBQVGdRdHZDdV83VGhOZWtZWHdiTktMNnBVVEs?oc=5",
-    "published": "2026-11-25T14:36:09Z",
-    "used_text": ""
-   },
-   {
-    "source": "Aaj News",
-    "title": "Gold prices plunge in Pakistan after two-day rally",
-    "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNUHhDZjdCLTROWlZvQTZQMTdYd0gtZUdSUEJfcXVnVXgzVFNMZWhyOUpBLWxEZVdOMXJveGlwY1IzX1l1RFJEMWdJTWFMWjJoNjRPTlFoaF9EaHBQZlJpRVFwRkt4M1JWV0hJMnZMTUZYekV4QnNaaGJDMjN2YTZXWkpqZENxai1yWmZ2TkVxR2lEUQ?oc=5",
-    "published": "2026-11-25T13:39:02Z",
-    "used_text": ""
-   }
-  ],
-  "created": "2026-11-25T23:36:38Z",
-  "url": "a/2026-11-25-gold-prices-register-sharp-drop-in-pakistan-ab5f.html"
- },
- {
-  "id": "c34506548dc8ff00",
-  "region": "local",
-  "category": "sports",
-  "title": "PSL 12 Franchises Secure Overseas Signings Ferguson and Short",
-  "summary": "Quetta Gladiators and Rawalpindiz have confirmed overseas direct signings for the 12th edition of the Pakistan Super League.",
-  "paragraphs": [
-   "Dunya News reported that Quetta Gladiators directly signed New Zealand fast bowler Lockie Ferguson for PSL 12.",
-   "Meanwhile, Dawn reported that Rawalpindiz signed Australian all-rounder Matthew Short as their marquee direct signing for the tournament. The 12th edition of the Pakistan Super League is scheduled to run from March 18 to May 2 next year, while Hyderabad Kingsmen opted out."
-  ],
-  "sources": [
-   {
-    "source": "Dunya News",
-    "title": "Quetta Gladiators directly sign Kiwi pacer Lockie Ferguson for PSL 12",
-    "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQNk1mRnY3TmM5aHdhdVl4c0luQ3lINEN2STBNUl9ZREZSZXkyTlNnWnZJcFgxU0J3U3RWVHVHQS1nOEZQMmxJNkI4Uy1GRU4xR2F0OEo3ZzE2X0dzMTRDR2w3ckdreXRoTGNQenVOZDJmNVM3RVZXWlYwZDBVa2JRNmhzTE91NjU5TXdVdDBFODViX0hkLXlncHVOczdPTjJ1WTc5SUxMRGxRMmtERnpFa0RiY9IBVkFVX3lxTE56RWg4SHpFLUtoTXIteG9UVEVuVkFQMy1xWmJNa1JIWnVWVVVtXzJ3X2d3Sl9kS3FCMHRQS3NYcE9EQ1A2d092cHJBVWhwQ1luS05OZzV3?oc=5",
-    "published": "2026-11-25T17:04:42Z",
-    "used_text": ""
-   },
-   {
-    "source": "Dawn",
-    "title": "Rawalpindiz secure Matthew Short as direct signing; Hyderabad Kingsmen opt out",
-    "link": "https://www.dawn.com/news/2047000/rawalpindiz-secure-matthew-short-as-direct-signing-hyderabad-kingsmen-opt-out",
-    "published": "2026-11-25T12:19:59Z",
-    "used_text": "Rawalpindiz have confirmed the signing of Australian all-rounder Matthew Short as their marquee direct signing for the 12th edition of the Pakistan Super League (PSL), which is scheduled to run from March 18 to May 2 next year. The franchise announced the deal on Wednesday, with Short joining for a…"
-   }
-  ],
-  "created": "2026-11-25T23:36:38Z",
-  "url": "a/2026-11-25-psl-12-franchises-secure-overseas-signings-ferguson-and-short-c345.html"
- },
- {
-  "id": "4ae03df880b9b33c",
-  "region": "international",
-  "category": "news",
-  "title": "Deadly Tanker Crash Triggers Massive Fire Near Cairo",
-  "summary": "Dozens of people have died and others were injured after a vehicle transporting fuel overturned and caught fire on a ring road near Cairo.",
-  "paragraphs": [
-   "A catastrophic vehicle fire on a major ring road near Cairo has resulted in heavy casualties. BBC News reported that 31 people were killed and another 21 sustained injuries after a fuel tanker overturned on the highway. DW also noted that at least 31 individuals lost their lives in the crash on the Ring Road in Giza, adding that health authorities cautioned the death toll could increase as dozens of ambulances intervened.",
-   "Other outlets offered slightly different casualty numbers. Al Jazeera initially reported that at least 30 people were killed and 15 were injured when a vehicle transporting petroleum products flipped and caught fire, while also mentioning in another report that a truck carrying gas cylinders had burned. Euronews similarly stated that at least 30 people died after an overturned fuel truck ignited vehicles on the highway, with officials warning the fatality count might rise."
-  ],
-  "sources": [
-   {
-    "source": "Al Jazeera",
-    "title": "Deadly truck fire is latest of Egypt’s transport disasters",
-    "link": "https://www.aljazeera.com/video/newsfeed/2026/11/25/deadly-truck-fire-is-latest-of-egypts-transport-disasters?traffic_source=rss",
-    "published": "2026-11-25T22:48:47Z",
-    "used_text": "Dozens were killed and injured when a truck carrying gas cylinders caught fire near Cairo’s Ring Road."
-   },
-   {
-    "source": "BBC News",
-    "title": "Thirty-one killed in massive fire as fuel tanker crashes on Cairo highway",
-    "link": "https://www.bbc.co.uk/news/articles/cqy7rn30v314o?at_medium=RSS&at_campaign=rss",
-    "published": "2026-11-25T22:18:06Z",
-    "used_text": "Another 21 are injured after the tanker reportedly overturns on a busy ring road in the Egyptian capital."
-   },
-   {
-    "source": "DW",
-    "title": "Egypt: At least 31 dead after fuel truck overturns on highway",
-    "link": "https://www.dw.com/en/egypt-at-least-31-dead-after-fuel-truck-overturns-on-highway/a-80055175?maca=en-rss-en-all-1573-rdf",
-    "published": "2026-11-25T21:37:00Z",
-    "used_text": "The accident occurred on the packed Ring Road in Giza near Cairo. Dozens of ambulances responded to the crash, and Egyptian health authorities say the death toll could rise."
-   },
-   {
-    "source": "Euronews",
-    "title": "At least 30 killed in highway fire in Cairo district",
-    "link": "https://www.euronews.com/2026/11/25/at-least-30-killed-in-highway-fire-in-cairo-district",
-    "published": "2026-11-25T19:56:45Z",
-    "used_text": "A truck carrying fuel reportedly overturned on a busy highway, setting vehicles ablaze and prompting a major emergency response. Authorities warned that the death toll could rise."
-   },
-   {
-    "source": "Al Jazeera",
-    "title": "Dozens killed in Egypt vehicle fire",
-    "link": "https://www.aljazeera.com/video/newsfeed/2026/11/25/aje-onl-nf_dozens-killed-in-egypt-vehicle-fire-251126?traffic_source=rss",
-    "published": "2026-11-25T19:41:14Z",
-    "used_text": "At least 30 have been ⁠killed and ⁠15 injured when a vehicle carrying ‌petroleum products caught fire in Egypt."
-   },
-   {
-    "source": "Al Jazeera",
-    "title": "At least 30 killed in Egypt vehicle fire, health ministry says",
-    "link": "https://www.aljazeera.com/news/2026/11/25/at-least-30-killed-in-egypt-vehicle-fire-health-ministry-says?traffic_source=rss",
-    "published": "2026-11-25T18:55:23Z",
-    "used_text": "An additional 15 were injured in blaze after vehicle carrying petroleum products flipped on a major road."
-   }
-  ],
-  "created": "2026-11-25T23:36:38Z",
-  "url": "a/2026-11-25-deadly-tanker-crash-triggers-massive-fire-near-cairo-4ae0.html"
- },
- {
-  "id": "8e688b26ba841042",
-  "region": "international",
-  "category": "news",
-  "title": "Reports Allege Russian War Fatalities in Ukraine Have Reached 700,000",
-  "summary": "Independent media reports estimating 700,000 Russian military deaths in Ukraine have been rejected or left unaddressed by the Kremlin.",
-  "paragraphs": [
-   "Analyses of leaked Russian official figures indicate that approximately 700,000 Russian troops may have lost their lives during the conflict in Ukraine. France 24 reported that independent Russian news outlets updated their fatality estimates after Ukrainian and Belarusian hackers retrieved records from Russia's official statistics agency.",
-   "The claims prompted immediate pushback in Moscow. Fox News reported that Kremlin spokesman Dmitry Peskov dismissed an investigation that reached the 700,000 casualty figure. Meanwhile, France 24 reported that Peskov declined to comment directly on the specific hacked data reports, noting that only the Ministry of Defence is authorized to release casualty information as Russia continues its war effort."
-  ],
-  "sources": [
-   {
-    "source": "Fox News",
-    "title": "Putin's war death toll reportedly tops 700,000 as Russia scrambles for recruits",
-    "link": "https://www.foxnews.com/world/putins-war-death-toll-reportedly-tops-700000-russia-scrambles-recruits",
-    "published": "2026-11-25T19:34:13Z",
-    "used_text": "Kremlin spokesman Dmitry Peskov dismisses an investigation estimating 700,000 Russian troops have died in Vladimir Putin's war against Ukraine."
-   },
-   {
-    "source": "France 24",
-    "title": "Russian casualties in Ukraine war: New reports suggest death toll as high as 700,000",
-    "link": "https://www.france24.com/en/video/20261125-russian-casualties-in-ukraine-war-new-reports-suggest-death-toll-as-high-as-700-000",
-    "published": "2026-11-25T16:17:02Z",
-    "used_text": "New analysis of leaked Russian government data suggests some 700,000 Russian soldiers have died in the war against Ukraine. Independent Russian media outlets have updated their estimates of Moscow's military casualties after Belarusian and Ukrainian hackers obtained figures from the Russian…"
-   },
-   {
-    "source": "France 24",
-    "title": "Kremlin declines comment on reports 700,000 Russian soldiers killed in Ukraine war",
-    "link": "https://www.france24.com/en/europe/20261125-kremlin-declines-comment-reports-700-000-russian-soldiers-killed-ukraine-war",
-    "published": "2026-11-25T15:14:07Z",
-    "used_text": "Kremlin spokesman Dmitry Peskov on Wednesday declined to comment on reports in Russian and international news outlets that around 700,000 Russian soldiers have been killed in the Ukraine war so far. The reports were based on hacked data from Russia's official statistics agency. Peskov said only the…"
-   }
-  ],
-  "created": "2026-11-25T23:36:38Z",
-  "url": "a/2026-11-25-reports-allege-russian-war-fatalities-in-ukraine-have-reached-8e68.html"
- },
- {
-  "id": "730d7b292f9c0ae1",
-  "region": "international",
-  "category": "news",
-  "title": "SpaceX Receives US Clearance for 1 Million Orbital Data Centres",
-  "summary": "US communications regulators have authorized SpaceX to deploy 1 million satellites dedicated to space-based data centres.",
-  "paragraphs": [
-   "The United States Federal Communications Commission has granted authorization to SpaceX to launch a massive network in space. Sky News reported that the regulatory agency cleared the aerospace company to send 1 million satellites into orbit to operate as off-planet data hubs.",
-   "According to Al Jazeera, the project is known as Starmind. Company founder Elon Musk celebrated the regulatory approval from the FCC, describing the ambitious space-based data centre project as an important asset for both the United States and global technological infrastructure."
-  ],
-  "sources": [
-   {
-    "source": "Al Jazeera",
-    "title": "US grants SpaceX approval for 1 million space data centres",
-    "link": "https://www.aljazeera.com/news/2026/11/25/us-grants-spacex-approval-for-1-million-space-data-centres?traffic_source=rss",
-    "published": "2026-11-25T19:13:02Z",
-    "used_text": "Elon Musk hails FCC's approval of SpaceX's Starmind project as 'a great asset to America and the world.'"
-   },
-   {
-    "source": "Sky News",
-    "title": "US authorises SpaceX to deploy one million satellites to space",
-    "link": "https://news.sky.com/story/us-authorises-elon-musks-spacex-to-deploy-one-million-satellites-to-space-13616493",
-    "published": "2026-11-25T18:03:00Z",
-    "used_text": "The US' Federal Communications Commission is authorising SpaceX to send a million satellites for data centres in space, the agency said."
-   }
-  ],
-  "created": "2026-11-25T23:36:38Z",
-  "url": "a/2026-11-25-spacex-receives-us-clearance-for-1-million-orbital-data-730d.html"
- },
- {
-  "id": "638010b7aef9af35",
-  "region": "international",
-  "category": "sports",
-  "title": "Manchester United Held by Sporting Lisbon in Lisbon Draw",
-  "summary": "Bruno Fernandes scored twice for Manchester United in a 2-2 Champions League draw against Sporting Lisbon.",
-  "paragraphs": [
-   "Manchester United played out an eventful 2-2 draw away against Sporting Lisbon in the UEFA Champions League. Al Jazeera reported that United captain Bruno Fernandes scored 2 goals on his return to Lisbon, while officiating decisions drew substantial attention throughout the fixture.",
-   "The match also frustrated United manager Mauricio Pochettino, denying him a first win, according to Al Jazeera. Meanwhile, BBC News reported that an error from goalkeeper Senne Lammens in an incident-packed encounter helped prevent Manchester United from securing the away victory."
-  ],
-  "sources": [
-   {
-    "source": "Al Jazeera",
-    "title": "Man United denied at Sporting as referee overshadows Fernandes double",
-    "link": "https://www.aljazeera.com/sports/2026/11/25/man-united-denied-at-sporting-as-referee-overshadows-fernandes-double?traffic_source=rss",
-    "published": "2026-11-25T22:15:59Z",
-    "used_text": "Bruno Fernandes nets twice in Lisbon, but referee's decisions in spotlight as Mauricio Pochettino denied first win."
-   },
-   {
-    "source": "BBC News",
-    "title": "Lammens howler denies Man Utd victory against Sporting in incident-packed game",
-    "link": "https://www.bbc.co.uk/sport/football/videos/c6ly5145gg1do?at_medium=RSS&at_campaign=rss",
-    "published": "2026-11-25T22:32:51Z",
-    "used_text": "Goalkeeper Senne Lammens endures a topsy-turvy night as Manchester United draw with Sporting.controversial decisions."
-   },
-   {
-    "source": "Al Jazeera",
-    "title": "Sporting Lisbon 2-2 Manchester United: UEFA Champions League – updates",
-    "link": "https://www.aljazeera.com/sports/liveblog/2026/11/25/sporting-lisbon-vs-manchester-united-live-uefa-champions-league?traffic_source=rss",
-    "published": "2026-11-25T17:01:26Z",
-    "used_text": "Updates with the build-up and team news coverage from our live text commentary stream as Bruno Fernandes headlined."
-   }
-  ],
-  "created": "2026-11-25T23:36:38Z",
-  "url": "a/2026-11-25-manchester-united-held-by-sporting-lisbon-in-lisbon-draw-6380.html"
  }
 ]
