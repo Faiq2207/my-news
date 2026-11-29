@@ -1,5 +1,737 @@
 [
  {
+  "id": "4d6b9223390a1a08",
+  "region": "local",
+  "category": "news",
+  "title": "Pakistani Astronaut Zeeshan Ali Begins Journey Back to Earth from Space Station",
+  "summary": "Chinese state news agency Xinhua reported that the Shenzhou-23 spacecraft carrying Pakistani astronaut Zeeshan Ali undocked from the Tiangong space station and started its return to Earth.",
+  "paragraphs": [
+   "According to Dawn and Samaa, the Shenzhou-23 spacecraft carrying Pakistan's Zeeshan Ali undocked from the Tiangong space station to begin its journey back to Earth. Xinhua reported the undocking occurred on Sunday at 11:42pm (8:42pm PKT).",
+   "The Express Tribune noted that Ali spent five days aboard China's Tiangong space station during the mission, becoming the first foreign astronaut to visit the facility."
+  ],
+  "sources": [
+   {
+    "source": "Dawn",
+    "title": "China's Shenzhou-23 spacecraft carrying Pakistani astronaut Zeeshan Ali begins journey back to Earth",
+    "link": "https://www.dawn.com/news/2047916/chinas-shenzhou-23-spacecraft-carrying-pakistani-astronaut-zeeshan-ali-begins-journey-back-to-earth",
+    "published": "2026-11-29T19:04:56Z",
+    "used_text": "China’s Shenzhou-23 spacecraft, carrying three astronauts including Pakistan’s Zeeshan Ali, undocked from the Tiangong space station on Sunday at 11:42pm (8:42pm PKT) and began its journey back to Earth, Chinese state news agency Xinhua reported. Ali, the first foreign astronaut to visit China’s…"
+   },
+   {
+    "source": "Samaa",
+    "title": "Pakistani astronaut Muhammad Zeeshan Ali begins journey back to earth",
+    "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPaVlFR0U0QXVUZHRTUmFPRTZhcF9wOTdxTXhLVklsMkJXUmVfRm9zY1ZmQWphUmVQN1Jud2toZ05DaW01UUE1YnBwY3RnYWROT0NnNERwZi1VeUFPdHl6cnl3cXBuZk5VYmI0X2lHaEstS3hXdldLajBpS1RDSW5tNDJEbVNUREpRNGJwOVBjZklJa1Rlcl9iajlEOVBQYUQwTWVIbmd1ODdPcTlleEpFT3dMa01rdw?oc=5",
+    "published": "2026-11-29T18:56:15Z",
+    "used_text": ""
+   },
+   {
+    "source": "Express Tribune",
+    "title": "China's Shenzhou-23 spacecraft carrying Pakistani astronaut begins journey back to earth",
+    "link": "https://tribune.com.pk/story/2643010/chinas-shenzhou-23-spacecraft-carrying-pakistani-astronaut-begins-journey-back-to-earth",
+    "published": "2026-11-29T11:34:07Z",
+    "used_text": "Ali spent five days aboard China's Tiangong space station"
+   }
+  ],
+  "created": "2026-11-29T22:09:12Z",
+  "url": "a/2026-11-29-pakistani-astronaut-zeeshan-ali-begins-journey-back-to-earth-4d6b.html"
+ },
+ {
+  "id": "97aef505a4f3a173",
+  "region": "local",
+  "category": "news",
+  "title": "Tragic Coal Mine Attack in Balochistan's Kohlu Leaves 11 Dead",
+  "summary": "Police reported that 11 local coal miners were kidnapped and killed by armed men in Balochistan's Kohlu.",
+  "paragraphs": [
+   "According to Dawn and ARY News, 11 coal miners were kidnapped and subsequently killed by armed men in Balochistan’s Kohlu on Sunday.",
+   "Kohlu Senior Superintendent of Police (SSP) Tayyab Iqbal stated that the victims worked at the Chamalang coal mines in the province before being abducted."
+  ],
+  "sources": [
+   {
+    "source": "Dawn",
+    "title": "11 coal miners killed by armed men in Balochistan's Kohlu: police",
+    "link": "https://www.dawn.com/news/2047910/11-coal-miners-killed-by-armed-men-in-balochistans-kohlu-police",
+    "published": "2026-11-29T18:11:53Z",
+    "used_text": "QUETTA: Eleven coal miners were kidnapped and later killed by armed men in Balochistan’s Kohlu on Sunday, according to police. Kohlu Senior Superintendent of Police (SSP) Tayyab Iqbal said the deceased used to work at Chamalang coal mines in the province. “They were abducted by armed men in the…"
+   },
+   {
+    "source": "ARY News",
+    "title": "Kohlu attack: 11 local coal mine workers martyred, police confirm",
+    "link": "https://arynews.tv/kohlu-attack-11-local-coal-mine-workers-martyred-police-confirm",
+    "published": "2026-11-29T15:00:42Z",
+    "used_text": "Kohlu attack: 11 local coal mine workers martyred, police confirm"
+   }
+  ],
+  "created": "2026-11-29T22:09:12Z",
+  "url": "a/2026-11-29-tragic-coal-mine-attack-in-balochistan-s-kohlu-leaves-97ae.html"
+ },
+ {
+  "id": "a20d6de57ce026bb",
+  "region": "local",
+  "category": "news",
+  "title": "PIA Plans Record-Breaking Order for Over 50 Aircraft in Aviation History",
+  "summary": "Pakistan International Airlines announced plans to place the single largest aircraft order in the nation's history.",
+  "paragraphs": [
+   "According to Dawn, Samaa, and Aaj News, Pakistan International Airlines (PIA) plans to place a record order of more than 50 aircraft.",
+   "Dawn reported that airline chief executive officer Adrian Hamilton-Manns shared the details during an interview with Aviation Week, describing it as the largest single order in Pakistan’s aviation history."
+  ],
+  "sources": [
+   {
+    "source": "Samaa",
+    "title": "PIA plans record order for over 50 aircraft in 2027",
+    "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxQeWZueHltWjU1a1c5aWVHRXlCb05EUnVXU2ktS3Bsam5odmk5S1labHZXR2pXaUFFYVdoUDRYZFZrS1g3cjdFUmY4TjFzc1JPbklPRnhOZEoyOVZ5ZHJpZVJELTE4dlg3ekY3Z1hYMEQzS09CMUpzM1VqMlAyTjdhV1Q1aUR1cGdRdHdvQXE1Vm45LU1KZVZvYXEwcWxNdw?oc=5",
+    "published": "2026-11-29T18:11:15Z",
+    "used_text": ""
+   },
+   {
+    "source": "Dawn",
+    "title": "PIA plans to place single largest aircraft order in Pakistan's history: CEO",
+    "link": "https://www.dawn.com/news/2047899/pia-plans-to-place-single-largest-aircraft-order-in-pakistans-history-ceo",
+    "published": "2026-11-29T15:27:33Z",
+    "used_text": "RAWALPINDI: Pakistan International Airlines (PIA) has said it plans to place the “largest single” order — of more than 50 aircraft — in Pakistan’s aviation history. The plan was shared by the airline’s chief executive officer, Adrian Hamilton-Manns, during an interview with the Aviation Week…"
+   },
+   {
+    "source": "Aaj News",
+    "title": "PIA eyes biggest fleet expansion in Its 75-year history",
+    "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNTEVObXNMTjhTaHBPVFl6Zy1POExTNWlqVFAtdkoySzAyMzVDRUEwS29WNWdMZU5BcmxzdlZDbEtYcG1Ka2lCelBRTnJCMm5iYUE1RzhiTUZ3ZGxOa3FGR2pRUUZxbW15ZllFTEI1QXpmRHBUMXVmNTFEVGU5aVZWZFZTU0JQSU1UbGJaLWVpUlZ2V2I3NzJXUw?oc=5",
+    "published": "2026-11-29T11:26:57Z",
+    "used_text": ""
+   }
+  ],
+  "created": "2026-11-29T22:09:12Z",
+  "url": "a/2026-11-29-pia-plans-record-breaking-order-for-over-50-aircraft-a20d.html"
+ },
+ {
+  "id": "866e460870430a84",
+  "region": "local",
+  "category": "news",
+  "title": "Maulana Fazlur Rehman Discharged from Hospital Following Medical Checks",
+  "summary": "JUI-F chief Maulana Fazlur Rehman was discharged from the Chaudhry Pervaiz Elahi Institute of Cardiology in Multan after undergoing medical tests.",
+  "paragraphs": [
+   "According to Dawn and Samaa, JUI-F chief Maulana Fazlur Rehman was discharged from the Chaudhry Pervaiz Elahi Institute of Cardiology in Multan after undergoing multiple medical tests on Sunday.",
+   "Hospital and police officials informed Dawn that the JUI-F leader had been moved to the hospital earlier that day."
+  ],
+  "sources": [
+   {
+    "source": "Dawn",
+    "title": "Fazl discharged from hospital, taken to his Multan residence: officials",
+    "link": "https://www.dawn.com/news/2047885/fazl-discharged-from-hospital-taken-to-his-multan-residence-officials",
+    "published": "2026-11-29T17:58:43Z",
+    "used_text": "LAHORE: Jamiat Ulema-i-Islam-Fazl (JUI-F) chief Maulana Fazlur Rehman was discharged from the Chaudhry Pervaiz Elahi Institute of Cardiology in Multan after he underwent multiple tests on Sunday, hospital and police officials told Dawn . The JUI-F chief was moved to the hospital the same day as a…"
+   },
+   {
+    "source": "Samaa",
+    "title": "Fazlur Rehman discharged from Multan hospital after medical tests",
+    "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQWjJYQ1FsOU9aSE1ZZE1nRVpzZWxuZ083RzVxS3BYWUpieGNUNGlPT0dEUFVSaEtydTZTN21NTWJxOGRXR2xaX3dBTThBV3lyOVJ3V3cxWU9lYkpvRDNfRzNZbDM5LTV6RVJLaW9uYzJGRlhqOFZqMGdicGRnRnl4TEx1TXJlSjFid05JQ3AzVGluMnBGRXVBN0ItNU5oV1N4QVBhc19lS25QUTNPdVhxNA?oc=5",
+    "published": "2026-11-29T16:23:43Z",
+    "used_text": ""
+   },
+   {
+    "source": "Samaa",
+    "title": "Fazlur Rehman taken to Multan cardiology institute after falling ill",
+    "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQQkNCZi1TSV96akdfTXBKXzE0VElDel9xeDJsNFJvcUJVOUJkanZudkpPTjV6Y3VWQ2JUMktlNnY5ZmxnbnMwRGFYbUJZcklzeGdsdHg5WFNZbUVlR3RxS2N0U1c3bTVRaGlPR1VWUF9Sa3ZKZll2THB1M0ljY2QxU0dyMFpPUTRGcHJoX0NGOUV5NlhFUXk0azQ2MGxjcnVmTzU4MlBDT2xBS25La2VLTFpPNk0?oc=5",
+    "published": "2026-11-29T14:44:19Z",
+    "used_text": ""
+   },
+   {
+    "source": "Geo News",
+    "title": "Maulana Fazlur Rehman taken to Multan hospital for checkup",
+    "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxOZ0RuQkpGekJ1SFRrSVFTUzd0TXFaTHZYclpZeU5FTHhfUGE2TWhrWFlpSEd0RnhkclBKaE1hQTljaExkSk1nUk9fX3RVc05hS0lHQ1Y4aGk2WkRTNVBkMEN2eFVDRTNQWXhpWUI4aVFTT1JqZHY0SXVlTVEwc3ZGYjdZZW4yYXJhZkVmclNqUUVQQkYxd3ZtYkJ2RE1MUQ?oc=5",
+    "published": "2026-11-29T12:06:00Z",
+    "used_text": ""
+   }
+  ],
+  "created": "2026-11-29T22:09:12Z",
+  "url": "a/2026-11-29-maulana-fazlur-rehman-discharged-from-hospital-following-medical-checks-866e.html"
+ },
+ {
+  "id": "18e5d5ddaeec0956",
+  "region": "local",
+  "category": "news",
+  "title": "Karachi Traffic Diverted as Nationalist Party Rally Concludes",
+  "summary": "Karachi Traffic Police issued alternative routes after roads in Saddar remained closed following a nationalist party rally.",
+  "paragraphs": [
+   "According to Dawn and 92 News, multiple roads in Karachi's Saddar area, particularly around Fawara Chowk, remained closed due to a nationalist party's planned rally.",
+   "Karachi Traffic Police (KTP) issued alternative routes for commuters, though four of the earlier blocked routes had already been reopened."
+  ],
+  "sources": [
+   {
+    "source": "Dawn",
+    "title": "Few roads reopen, multiple remain closed in Karachi as nationalist party concludes rally",
+    "link": "https://www.dawn.com/news/2047872/few-roads-reopen-multiple-remain-closed-in-karachi-as-nationalist-party-concludes-rally",
+    "published": "2026-11-29T19:08:26Z",
+    "used_text": "KARACHI: Multiple roads in the city’s Saddar area, particularly around the Fawara Chowk, remained closed on Sunday due to a nationalist party’s planned rally, with Karachi Traffic Police (KTP) issuing alternative routes for commuters. However, four of the earlier blocked routes had been reopened by…"
+   },
+   {
+    "source": "92 News",
+    "title": "Karachi police issue traffic advisory ahead of political party's rally",
+    "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOanBkV0h5d0JnNWJRQkJFT0RGYV9hc3Zkc1RERm1FVG5HeExuMGFLdWxzbHJkdmxiZmo4bWE4SmtUb2laMEc1VkpVa1ZrV1FoWDJtcDNLRE9JYW1JX3pRRURnTElQbUFfakgtcVVTcVJtc2JTY0ZIY2ptVlJSdzdJOG5hRjV0cC1fcHVsQkNpVmJnMTJ6MnE3dlJFaw?oc=5",
+    "published": "2026-11-29T11:54:33Z",
+    "used_text": ""
+   }
+  ],
+  "created": "2026-11-29T22:09:12Z",
+  "url": "a/2026-11-29-karachi-traffic-diverted-as-nationalist-party-rally-concludes-18e5.html"
+ },
+ {
+  "id": "e4cf9f1d3fb47f18",
+  "region": "local",
+  "category": "news",
+  "title": "Pakistan's Freelance Exports Register 47 Percent Increase",
+  "summary": "Official reports indicate that Pakistan's freelance exports rose by 47pc to reach $760 million over a four-month period.",
+  "paragraphs": [
+   "According to Dunya News, Pakistan's freelance exports experienced a 47pc increase, reaching $760 million in a span of four months."
+  ],
+  "sources": [
+   {
+    "source": "Dunya News",
+    "title": "Pakistan's freelance exports rise 47pc to $760 million in four months",
+    "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNSHAwZk14ZHNSQmlIaVo1MFVKa3hDdG4xa3BYMkNra2ViaFpkTDNnRjhMZ1FrTDNnWXFOWXVlTVV4UUpLZ1V2eThWTG9FNlFiczBJQmxUeGdLRGVlNHdhRVQxUUpiN2w2M1dqX2hmN1ZIQnRLekJwSWhiRnpISnU2ZkdkbjNwY2htazlJWS1jY2o2NDdJZjZ3a1RUcEgtT2hCUk1iaV85NjJHdzdoSndqQ2hB0gFWQVVfeXFMUHVnTFRBZURya1JiWnVrNHZQcFZnLTh6aHdaX3l0Nlhzem5XYWRsNVAycXgzUENqM0NrOHY0ZjlTa2NVMDdvWW5zRUNYNkY5WURpZGFMekE?oc=5",
+    "published": "2026-11-29T16:06:21Z",
+    "used_text": ""
+   },
+   {
+    "source": "Dunya News",
+    "title": "Pakistan's freelance exports rise 47pc to $760 million in four months",
+    "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOcjFCY1RERk1oa1pKT3Q4MEpZaEZNUnUxZWs4eEQ0QVhSc2d1dHJfTWxJNnVRRjhRLWVxbUpBNnR6V3lFYkJZTHY1VmVCdXp0V20wYUZndFZINVdYcW5ZUk1ockoyd1F5cUtlcVZwVGdCNktiWmllNXI4cjQtZGhJRFJiWmxkWEJoX1lNRmhUWFhFZWc1UHgzRXRNMl9EeGFsTkhPenJRamNiUdIBVkFVX3lxTFB1Z0xUQWVEcmtSYlp1azR2UHBWZy04emh3Wl95dDZYc3puV2FkbDVQMnF4M1BDajNDazh2NGY5U2tjVTA3b1luc0VDWDZGOVlEaWRhTHpB?oc=5",
+    "published": "2026-11-29T11:43:46Z",
+    "used_text": ""
+   }
+  ],
+  "created": "2026-11-29T22:09:12Z",
+  "url": "a/2026-11-29-pakistan-s-freelance-exports-register-47-percent-increase-e4cf.html"
+ },
+ {
+  "id": "79ee8bbe572f6ebf",
+  "region": "local",
+  "category": "news",
+  "title": "Rana Sanaullah Emphasizes Consensus on Creation of New Provinces",
+  "summary": "Adviser to the Prime Minister on Political Affairs Rana Sanaullah stated that any referendum on new provinces requires full consensus.",
+  "paragraphs": [
+   "According to Dawn and Samaa, Adviser to the Prime Minister on Political Affairs Rana Sanaullah stated that the decision to hold a referendum regarding new provinces must be built on consensus.",
+   "He warned that a disputed exercise would not provide any benefit to the country amid the ongoing debate over creating new administrative units."
+  ],
+  "sources": [
+   {
+    "source": "Dawn",
+    "title": "Rana Sana urges consensus on new provinces referendum, says 'disputed' exercise will not benefit country",
+    "link": "https://www.dawn.com/news/2047903/rana-sana-urges-consensus-on-new-provinces-referendum-says-disputed-exercise-will-not-benefit-country",
+    "published": "2026-11-29T15:53:45Z",
+    "used_text": "Adviser to the Prime Minister on Political Affairs Rana Sanaullah on Sunday said that the decision to hold a referendum on new provinces should be based on consensus, warning that a “disputed” exercise would not be beneficial. The remarks come amid a debate over the proposed creation of new…"
+   },
+   {
+    "source": "Samaa",
+    "title": "Sanaullah calls for consensus on new provinces through parliament",
+    "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPd3RVYVpSdU5EcXZFNzZqeGdQUzdxRWlRSXI0Ry01Q1hpeXNlOHZRV1dPaHRwbEotSkdjMjVvYlRqbEFUQkFCd1hQZU5hWXdMdERmZTlnMTdYbGFrY1htNWRwTXlpQzFSNUp4QTRzN0p3ei1UYVlXV1M5U0VSUFBmbTZ1a0w2SmdOQTNsRGpiN2F1ZEYxVkJZajB1akpxR0x5TkNuTEQwRDFlQVo4MXEzQw?oc=5",
+    "published": "2026-11-29T14:57:16Z",
+    "used_text": ""
+   },
+   {
+    "source": "Dunya News",
+    "title": "Rana Sanaullah calls for parliamentary consensus on creation of new provinces",
+    "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPN2xITG1OaDFPcDJSSGUxeWhNWGR6T3lEUGlnOTEyWk1VeEY5V0VjMXZEQ1BCNU9kSlFSYi1IRU5DY3VFTWxpVzkwa3lybFBMUXdycDNPbTBqTV90VFd5SF8zdkJEbWZOaWxyTkpidmZLSmR4SUNwbk1aSkdqQURwdzBwYlFiWHpiNU9mcjJPcWJla3hNQnJ4b2VxU0dxVTZ4U0V2WndCb3JjYkhKVFVF0gFWQVVfeXFMUGZ0UURsbFNLOTBQNEdGamdjcEpsUG1ZQXBSaHUwNFhQeWpkWlZjS1FLZFBZYndfMnBUc3lyVWtIX2NQeGk3VnU5RU5fNVg2Q01adkIwY0E?oc=5",
+    "published": "2026-11-29T12:14:39Z",
+    "used_text": ""
+   }
+  ],
+  "created": "2026-11-29T22:09:12Z",
+  "url": "a/2026-11-29-rana-sanaullah-emphasizes-consensus-on-creation-of-new-provinces-79ee.html"
+ },
+ {
+  "id": "998eb66fa13a4438",
+  "region": "local",
+  "category": "news",
+  "title": "NCCIA Busts Online Beauty Products Fraud Network in Karachi",
+  "summary": "Authorities cracked down on an online fraud network operating in Karachi involving fake beauty products and data misuse.",
+  "paragraphs": [
+   "According to ARY News, the NCCIA successfully busted an online beauty products fraud network operating in Karachi.",
+   "Additional reports from Aaj News noted that the operation targeted customer data theft and cybercrime associated with the scam."
+  ],
+  "sources": [
+   {
+    "source": "Aaj News",
+    "title": "Fake Beauty Products | NCCIA Operation | Hyderabad Arrest | Data Misuse",
+    "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE9Cbm8xeDZxTWs0S1RCVUk4dkpxSXJ0VG9YaU5tODNhbVl5TVQtVHd5NGNXZk9MS0E0QUUwR0Y5YXVrc0lHcUpWakpqX1JBbklxQkVJ?oc=5",
+    "published": "2026-11-29T17:07:07Z",
+    "used_text": ""
+   },
+   {
+    "source": "Aaj News",
+    "title": "Karachi Online Fraud | Beauty Products Scam | Customer Data Theft | Cyber Crime - Aaj Digital",
+    "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxNbjNrQks3ZTRRQ2cyS1VSalpBNUxUMDJpeHZlNTNpaTMwZXVUNG1lMG5oaHE0Yk9JNWw5S2N1c09rRkIxT2Zpakw2Rlp3OVlYUmI4bFIxbzdwd085d1pZc2dWdnVUQklRRzVtX28zaTVDMnNPM1BoWUxQRFhVUHRBOUZQOUZTMmZWaHUwTDhfaXU0UEtJS01ySjJuMk1uMVZrVGRncHkzUjJaR1dqTmVJa3JIdVNwMjl4aV83eExfS0g?oc=5",
+    "published": "2026-11-29T15:02:08Z",
+    "used_text": ""
+   },
+   {
+    "source": "ARY News",
+    "title": "NCCIA busts online beauty products fraud network in Karachi",
+    "link": "https://arynews.tv/nccia-busts-online-beauty-products-fraud-network-in-karachi",
+    "published": "2026-11-29T13:42:59Z",
+    "used_text": "NCCIA busts online beauty products fraud network in Karachi"
+   }
+  ],
+  "created": "2026-11-29T22:09:12Z",
+  "url": "a/2026-11-29-nccia-busts-online-beauty-products-fraud-network-in-karachi-998e.html"
+ },
+ {
+  "id": "2a08cfc285f42643",
+  "region": "local",
+  "category": "sports",
+  "title": "Sri Lanka A Edges Pakistan Shaheens to Win Asia Cup Rising Stars Title",
+  "summary": "Sri Lanka A secured a dramatic one-wicket victory over the defending champions Pakistan Shaheens in the Asia Cup Rising Stars final.",
+  "paragraphs": [
+   "According to Dawn and ARY News, Sri Lanka A defeated defending champions Pakistan Shaheens by one wicket to win the Asia Cup Rising Stars title at the West End Park International Cricket Stadium in Doha on Sunday.",
+   "Chasing a target of 217, Sri Lanka A reached 220 for nine in 41.3 overs to seal the victory in a thrilling last-wicket finish."
+  ],
+  "sources": [
+   {
+    "source": "ARY News",
+    "title": "Sri Lanka A beat Pakistan Shaheens to win Asia Cup Rising Stars",
+    "link": "https://arynews.tv/sri-lanka-a-beat-pakistan-shaheens-to-win-asia-cup-rising-stars",
+    "published": "2026-11-29T18:12:38Z",
+    "used_text": "Sri Lanka A beat Pakistan Shaheens to win Asia Cup Rising Stars"
+   },
+   {
+    "source": "Dawn",
+    "title": "Sri Lanka A clinch Asia Cup Rising Stars title with thrilling one-wicket win over Pakistan Shaheens",
+    "link": "https://www.dawn.com/news/2047897/sri-lanka-a-clinch-asia-cup-rising-stars-title-with-thrilling-one-wicket-win-over-pakistan-shaheens",
+    "published": "2026-11-29T18:09:28Z",
+    "used_text": "Sri Lanka A produced a dramatic last-wicket finish to defeat defending champions Pakistan Shaheens by one wicket in the final of the Asia Cup Rising Stars at the West End Park International Cricket Stadium in Doha on Sunday. Chasing a target of 217, Sri Lanka A reached 220 for nine in 41.3 overs,…"
+   }
+  ],
+  "created": "2026-11-29T22:09:12Z",
+  "url": "a/2026-11-29-sri-lanka-a-edges-pakistan-shaheens-to-win-asia-2a08.html"
+ },
+ {
+  "id": "04759f31438bd582",
+  "region": "local",
+  "category": "sports",
+  "title": "Pakistan's Irfan and Mubashir Claim Silver at IBSF Team World Cup",
+  "summary": "Pakistani cueists Rana Irfan and Mubashir Raza finished with the silver medal after a narrow loss to India in the final.",
+  "paragraphs": [
+   "According to Dawn and the Express Tribune, Pakistan's Rana Irfan and Mubashir Raza secured the silver medal at the IBSF Team World Cup in Muscat after falling 3-2 to the Indian duo of Pankaj Advani and Aditya Mehta in the final.",
+   "Both publications highlighted the encounter at the Active Oman Sports and Entertainment Hub as a thrilling and closely contested match."
+  ],
+  "sources": [
+   {
+    "source": "Dawn",
+    "title": "Pakistan's Irfan and Mubashir settle for silver as India claim IBSF Team World Cup title",
+    "link": "https://www.dawn.com/news/2047913/pakistans-irfan-and-mubashir-settle-for-silver-as-india-claim-ibsf-team-world-cup-title",
+    "published": "2026-11-29T15:28:17Z",
+    "used_text": "Pakistan’s Rana Irfan and Mubashir Raza saw their remarkable run at the IBSF Team World Cup come to a heartbreaking end on Sunday, falling 3-2 to the Indian duo of Pankaj Advani and Aditya Mehta in the final at the Active Oman Sports and Entertainment Hub in Muscat to settle for the silver medal.…"
+   },
+   {
+    "source": "Express Tribune",
+    "title": "India edge Pakistan to win Snooker World Cup",
+    "link": "https://tribune.com.pk/story/2643009/India-edge-Pakistan-to-win-Snooker-World-Cup",
+    "published": "2026-11-29T11:31:10Z",
+    "used_text": "Pankaj Advani and Aditya Mehta edge past Irfan and Mubashir in a thrilling 3-2 encounter"
+   }
+  ],
+  "created": "2026-11-29T22:09:12Z",
+  "url": "a/2026-11-29-pakistan-s-irfan-and-mubashir-claim-silver-at-ibsf-0475.html"
+ },
+ {
+  "id": "e4a1d1d820a39815",
+  "region": "international",
+  "category": "news",
+  "title": "Exit Polls Signal Right-Wing Parliamentary Majority in Spanish Elections",
+  "summary": "Exit polling from Spain's snap general election indicates the conservative People's Party and far-right Vox are positioned to capture a parliamentary majority.",
+  "paragraphs": [
+   "Surveys released after voting booths closed on the mainland at 8 p.m. indicate that the conservative People's Party (PP) and the right-wing party Vox are on track to achieve a governing majority, according to France 24 and Euronews. The snap election could bring an end to eight years of governance under Socialist Prime Minister Pedro Sanchez. Al Jazeera noted that voter surveys project Sanchez's party finishing in second place as official ballot tallies get underway.",
+   "The vote saw an exceptional surge in voter participation. Euronews reported that turnout jumped to 68%, representing an increase of 15 percentage points compared to 2023, while France 24 noted that participation levels recorded by 6 p.m. reached the highest mark seen in 40 years. Prior to the balloting, Fox News reported that both right-leaning parties were pushing toward the decisive 176-seat threshold to control the legislature.",
+   "The general election was largely seen as a referendum on Sanchez's administration, with major campaign topics centering on housing affordability, according to France 24. Far-right leader Santiago Abascal urged citizens to cast ballots courageously, while candidates Pedro Sanchez and Alberto Nunez-Feijoo also cast their votes in Madrid earlier in the day, as reported by Euronews."
+  ],
+  "sources": [
+   {
+    "source": "France 24",
+    "title": "Spain vote count under way in election that could see right unseat Sanchez",
+    "link": "https://www.france24.com/en/spain-vote-count-under-way-in-election-that-could-see-right-unseat-sanchez",
+    "published": "2026-11-29T20:23:22Z",
+    "used_text": "Sarah Morris is live from Madrid."
+   },
+   {
+    "source": "France 24",
+    "title": "Spain holds breath as polls close in vote on Sanchez era",
+    "link": "https://www.france24.com/en/spain-holds-breath-as-polls-close-in-vote-on-sanchez-era",
+    "published": "2026-11-29T20:01:04Z",
+    "used_text": "Spain's conservative opposition People's ​Party (PP) and the far-right Vox ​appeared likely to secure a parliamentary majority in Sunday's snap election, according to ​a ‌voter survey released ⁠after polling stations closed on the Spanish mainland ‌at 8 p.m."
+   },
+   {
+    "source": "Euronews",
+    "title": "PP and Vox projected to secure narrow parliamentary majority in poll as schools close in Spain",
+    "link": "https://www.euronews.com/2026/11/29/pp-and-vox-projected-to-secure-narrow-parliamentary-majority-in-poll-as-schools-close-in-s",
+    "published": "2026-11-29T19:29:48Z",
+    "used_text": "A poll projects Spain's right-wing PP and far-right Vox could secure a parliamentary majority, potentially ending eight years of Socialist rule under Pedro Sánchez. Official results are expected shortly."
+   },
+   {
+    "source": "Al Jazeera",
+    "title": "Vote counting underway after polls close across Spain",
+    "link": "https://www.aljazeera.com/news/2026/11/29/exit-poll-puts-spains-conservatives-and-far-right-within-reach-of-majority?traffic_source=rss",
+    "published": "2026-11-29T19:20:37Z",
+    "used_text": "A voter survey projected Socialist Prime Minister Pedro Sanchez's party would finish second."
+   },
+   {
+    "source": "Al Jazeera",
+    "title": "Spain election results live: Exit polls soon as Sanchez, Feijoo in PM race",
+    "link": "https://www.aljazeera.com/news/liveblog/2026/11/29/spain-election-results-live-exit-polls-soon-as-sanchez-feijoo-in-pm-race?traffic_source=rss",
+    "published": "2026-11-29T18:27:24Z",
+    "used_text": "Millions of people have cast ballots in snap general election called by Prime Minister Pedro Sanchez."
+   },
+   {
+    "source": "France 24",
+    "title": "Spanish vote turnout at 6pm highest in 40 years says officials",
+    "link": "https://www.france24.com/en/spanish-vote-turnout-at-6pm-highest-in-40-years-says-officials",
+    "published": "2026-11-29T17:36:19Z",
+    "used_text": "Sarah Morris is live from Salamanca, Spain."
+   },
+   {
+    "source": "Euronews",
+    "title": "Spain's election sees voter turnout surge to 68%, up 15 percentage points from 2023",
+    "link": "https://www.euronews.com/2026/11/29/spanish-election-turnout-hits-4574-by-2-pm-highest-on-record-at-this-hour",
+    "published": "2026-11-29T15:34:08Z",
+    "used_text": "Record turnout expected in pivotal Spanish elections amid deep political polarisation."
+   },
+   {
+    "source": "Al Jazeera",
+    "title": "Spanish far-right leader tells people to ‘vote without fear’",
+    "link": "https://www.aljazeera.com/video/newsfeed/2026/11/29/spanish-far-right-leader-tells-people-to-vote-without?traffic_source=rss",
+    "published": "2026-11-29T14:57:25Z",
+    "used_text": "The leader of Spain’s rising far-right Vox Party Santiago Abascal says he hopes voters head to the polls with ‘courage'."
+   },
+   {
+    "source": "France 24",
+    "title": "Spanish election dominated by concerns over housing affordability",
+    "link": "https://www.france24.com/en/spanish-election-dominated-by-concerns-over-housing-affordability",
+    "published": "2026-11-29T14:20:45Z",
+    "used_text": "Millions of Spaniards are voting Sunday in an election dominated by concerns over housing affordability that could see the far right enter the national government for the first time since Spain’s dictatorship ended more than a half-century ago. The election is seen as a referendum on incumbent…"
+   },
+   {
+    "source": "Euronews",
+    "title": "Spanish election: A sharp shift to the right? It depends, writes our Europe Editor",
+    "link": "https://www.euronews.com/2026/11/29/spanish-election-a-sharp-shift-to-the-right-it-depends-writes-our-europe-editor",
+    "published": "2026-11-29T11:34:22Z",
+    "used_text": "A return to Franco it is not, writes Euronews’ editor Maria Tadeo from Madrid. Spain’s election is largely a referendum on Pedro Sánchez: will he stay or go? Polls point to a PP-led government, but the devil is in the details with Vox."
+   },
+   {
+    "source": "Euronews",
+    "title": "Spain's Sánchez and Feijóo vote in Madrid, urge massive election turnout",
+    "link": "https://www.euronews.com/2026/11/29/spains-sanchez-and-feijoo-vote-in-madrid-urge-massive-election-turnout",
+    "published": "2026-11-29T11:14:23Z",
+    "used_text": "Pedro Sánchez and Alberto Núñez-Feijóo have already voted in the \"29N\" elections. Both urge massive turnout and stress the importance of accepting the result. Sánchez predicts record participation, while Feijóo calls for voting \"without fear\" and \"with memory\"."
+   },
+   {
+    "source": "Fox News",
+    "title": "Spain's right eyes election victory to end Socialist PM Sánchez's eight-year rule",
+    "link": "https://www.foxnews.com/world/spains-right-eyes-election-victory-end-socialist-pm-sanchezs-eight-year-rule",
+    "published": "2026-11-29T11:11:54Z",
+    "used_text": "Spain's election could end Pedro Sánchez's eight years of Socialist rule as polls show the People's Party and Vox nearing the 176-seat majority mark."
+   }
+  ],
+  "created": "2026-11-29T22:09:12Z",
+  "url": "a/2026-11-29-exit-polls-signal-right-wing-parliamentary-majority-in-spanish-e4a1.html"
+ },
+ {
+  "id": "cbda790c0faa4489",
+  "region": "international",
+  "category": "news",
+  "title": "SpaceX Strongly Rejects Claims of Iranian Military Using Starlink",
+  "summary": "SpaceX and Elon Musk have strongly dismissed reports that Iranian armed forces utilized Starlink systems against United States military units.",
+  "paragraphs": [
+   "SpaceX and Elon Musk have vehemently denied allegations that the Iranian military utilized Starlink satellite internet services to carry out strikes against United States forces, according to DW and Al Jazeera. The claims were originally published by The Washington Post.",
+   "In response to the publication, SpaceX labelled the reporting \"patently false\" and \"grossly inaccurate,\" as detailed by Sky News. CNBC and Al Jazeera further noted that the aerospace enterprise has demanded a formal retraction from The Washington Post over the story as oversight surrounding its contracts increases."
+  ],
+  "sources": [
+   {
+    "source": "Al Jazeera",
+    "title": "‘Patently false’: SpaceX denies claims that Iran used Starlink to attack US",
+    "link": "https://www.aljazeera.com/news/2026/11/29/patently-false-spacex-denies-claims-that-iran-used-starlink-to-attack-us?traffic_source=rss",
+    "published": "2026-11-29T21:14:23Z",
+    "used_text": "The aerospace company has demanded a retraction from The Washington Post, claiming the story it published was untrue."
+   },
+   {
+    "source": "DW",
+    "title": "Musk's SpaceX denies report Iran used Starlink against US forces",
+    "link": "https://www.dw.com/en/musk-s-spacex-denies-report-iran-used-starlink-against-us-forces/a-80093027?maca=en-rss-en-all-1573-rdf",
+    "published": "2026-11-29T20:33:00Z",
+    "used_text": "The Washington Post had reported that the Iranian military had used Starlink to coordinate attacks on US forces. Elon Musk and his SpaceX deny the reports."
+   },
+   {
+    "source": "CNBC",
+    "title": "Musk's SpaceX denies Post report Iran used Starlink against U.S. forces, demands retraction",
+    "link": "https://www.cnbc.com/2026/11/29/elon-musk-spacex-starlink-iran-us-military.html",
+    "published": "2026-11-29T18:46:46Z",
+    "used_text": "Elon Musk's SpaceX is demanding a Washington Post retraction over Iran's alleged use of Starlink against U.S. forces as scrutiny of its contracts mounts."
+   },
+   {
+    "source": "Sky News",
+    "title": "SpaceX rejects report Starlink was used by Iran against US forces",
+    "link": "https://news.sky.com/story/spacex-rejects-report-starlink-was-used-by-iran-against-us-forces-13618113",
+    "published": "2026-11-29T18:09:00Z",
+    "used_text": "SpaceX has strongly rejected a Washington Post report claiming Iran used the company's Starlink satellite internet services in attacks against US forces, describing the article as \"patently false\" and \"grossly inaccurate\"."
+   }
+  ],
+  "created": "2026-11-29T22:09:12Z",
+  "url": "a/2026-11-29-spacex-strongly-rejects-claims-of-iranian-military-using-starlink-cbda.html"
+ },
+ {
+  "id": "6806dc4092a4f0c3",
+  "region": "international",
+  "category": "news",
+  "title": "Israel Approves Initial International Stabilization Force Deployment in Gaza",
+  "summary": "The Israeli government has given authorization for a pilot deployment of a multinational force into the Gaza Strip to disarm Hamas.",
+  "paragraphs": [
+   "Israel's caretaker government announced on Sunday that it approved the deployment of an initial pilot team of the International Stabilization Force (ISF) into the Gaza Strip, according to reports from France 24 and CNBC.",
+   "The authorized mission of the multinational unit is to disarm the Palestinian militant faction Hamas. France 24 added that the multinational stabilization force formed part of a 2025 ceasefire agreement negotiated by the United States to conclude the war in Gaza."
+  ],
+  "sources": [
+   {
+    "source": "France 24",
+    "title": "Israel authorises pilot deployment of Gaza stabilisation force to ‘disarm Hamas’",
+    "link": "https://www.france24.com/en/middle-east/20261129-israel-pilot-deployment-gaza-stabilisation-force-disarming-hamas-ceasefire-civilians",
+    "published": "2026-11-29T21:15:54Z",
+    "used_text": "Israel’s caretaker government on Sunday announced it had given the go-ahead to a pilot deployment of the International Stabilization Force (ISF) in the Gaza Strip. The multinational force was part of the 2025 ceasefire deal the United States brokered to end the war in Gaza. The Israeli government…"
+   },
+   {
+    "source": "CNBC",
+    "title": "Israel says it will allow an initial pilot of International Stabilization Force into Gaza",
+    "link": "https://www.cnbc.com/2026/11/29/israel-international-stabilization-force-gaza.html",
+    "published": "2026-11-29T20:51:15Z",
+    "used_text": "The Israeli cabinet approved the entry into Gaza of an initial pilot of the International Stabilization Force to disarm the Palestinian militant group Hamas."
+   }
+  ],
+  "created": "2026-11-29T22:09:12Z",
+  "url": "a/2026-11-29-israel-approves-initial-international-stabilization-force-deployment-in-gaza-6806.html"
+ },
+ {
+  "id": "608051f59d9fffaa",
+  "region": "international",
+  "category": "news",
+  "title": "Talks on Israeli Unity Government Falter Between Eisenkot and Netanyahu",
+  "summary": "Discussions between Gadi Eisenkot and caretaker Prime Minister Benjamin Netanyahu over forming an Israeli unity government have stalled.",
+  "paragraphs": [
+   "Negotiations between Israeli Prime Minister-designate Gadi Eisenkot and caretaker Prime Minister Benjamin Netanyahu failed to produce an agreement on a new coalition, according to Euronews and DW. The discussions occurred three weeks after Israel's president tasked Eisenkot with trying to establish a government, France 24 reported.",
+   "Although the leaders held what Al Jazeera termed a \"businesslike\" session, Eisenkot played down the likelihood of establishing a shared administration. Netanyahu had presented an offer to temporarily step back and rotate power in a power-sharing arrangement, according to reports from Al Jazeera and DW. Fox News subsequently reported that the unity government effort collapsed after Eisenkot rejected the proposal as he nears an alternative coalition."
+  ],
+  "sources": [
+   {
+    "source": "Al Jazeera",
+    "title": "Eisenkot plays down prospect of forming unity government with Netanyahu",
+    "link": "https://www.aljazeera.com/news/2026/11/29/eisenkot-plays-down-prospect-of-forming-unity-government-with-netanyahu?traffic_source=rss",
+    "published": "2026-11-29T20:16:24Z",
+    "used_text": "Two hold a 'businesslike' meeting after Netanyahu offers to temporarily relinquish power in a unity Israeli government."
+   },
+   {
+    "source": "Al Jazeera",
+    "title": "Where things stand after Eisenkot-Netanyahu coalition talks",
+    "link": "https://www.aljazeera.com/video/newsfeed/2026/11/29/where-things-stand-after-eisenkot-netanyahu-coalition-talks?traffic_source=rss",
+    "published": "2026-11-29T19:32:45Z",
+    "used_text": "Israel’s Prime Minister-designate Gadi Eisenkot is downplaying the prospect of forming a unity government."
+   },
+   {
+    "source": "Fox News",
+    "title": "Netanyahu's push for unity government collapses in Israel",
+    "link": "https://www.foxnews.com/world/netanyahu-push-unity-government-collapses-israel",
+    "published": "2026-11-29T17:22:39Z",
+    "used_text": "Gadi Eisenkot rejected Benjamin Netanyahu's unity government offer, per the Times of Israel, as the ex-military chief nears an ousting coalition."
+   },
+   {
+    "source": "Al Jazeera",
+    "title": "Jerusalem Daily: Netanyahu offers to rotate Israeli premiership",
+    "link": "https://www.aljazeera.com/video/newsfeed/2026/11/29/jerusalem-daily-netanyahu-offers-to-rotate-israeli-premiership?traffic_source=rss",
+    "published": "2026-11-29T17:10:25Z",
+    "used_text": "Israeli caretaker Prime Minister Benjamin Netanyahu has proposed a rotating premiership with his rival Gadi Eisenkot."
+   },
+   {
+    "source": "DW",
+    "title": "Israel: Eisenkot, Netanyahu hold 'unity government' talks",
+    "link": "https://www.dw.com/en/israel-eisenkot-netanyahu-hold-unity-government-talks/a-80090741?maca=en-rss-en-all-1573-rdf",
+    "published": "2026-11-29T15:39:00Z",
+    "used_text": "The political rivals met for inconclusive talks after incumbent PM Netanyahu offered a power-sharing agreement. It was quickly met with skepticism by Eisenkot's bloc, which is still trying to form a government."
+   },
+   {
+    "source": "Euronews",
+    "title": "Netanyahu-Eisenkot meeting ends without deal on formation of new government",
+    "link": "https://www.euronews.com/2026/11/29/netanyahu-eisenkot-meeting-ends-without-deal-on-formation-of-new-government",
+    "published": "2026-11-29T15:36:40Z",
+    "used_text": "Gadi Eisenkot, who was tasked with forming a government, met with caretaker PM Benjamin Netanyahu to try and find an agreement on a possible coalition, without apparent success, according to media reports."
+   },
+   {
+    "source": "Al Jazeera",
+    "title": "Eisenkot, Netanyahu hold talks: Can they agree on a unity government?",
+    "link": "https://www.aljazeera.com/news/2026/11/29/eisenkot-netanyahu-hold-talks-can-they-agree-on-a-unity-government?traffic_source=rss",
+    "published": "2026-11-29T13:26:13Z",
+    "used_text": "The talks come a month after October 27 elections left neither political bloc with majority to form government."
+   },
+   {
+    "source": "France 24",
+    "title": "Israel: Netanyahu-Einsenkot coalition talks have ended",
+    "link": "https://www.france24.com/en/israel-netanyahu-einsenkot-coalition-talks-have-ended",
+    "published": "2026-11-29T12:30:40Z",
+    "used_text": "Noga Tarnopolsky is live from Jerusalem."
+   },
+   {
+    "source": "France 24",
+    "title": "Israel's Netanyahu and Eisenkot meet to discuss forming unity government",
+    "link": "https://www.france24.com/en/israel-s-netanyahu-and-eisenkot-meet-to-discuss-forming-unity-government",
+    "published": "2026-11-29T12:27:26Z",
+    "used_text": "Israel's Prime Minister Benjamin Netanyahu and opposition leader Gadi Eisenkot met to discuss forming a unity government on Sunday morning — three weeks to the day after Israel's president tasked Eisenkot with trying to form a government for the deeply divided country after inconclusive national…"
+   }
+  ],
+  "created": "2026-11-29T22:09:12Z",
+  "url": "a/2026-11-29-talks-on-israeli-unity-government-falter-between-eisenkot-and-6080.html"
+ },
+ {
+  "id": "4bad751c1fc9abd0",
+  "region": "international",
+  "category": "news",
+  "title": "Protesters and Police Clash for Second Day in Albanian Capital",
+  "summary": "Demonstrations in Tirana demanding the resignation of Albanian Prime Minister Edi Rama turned violent for a second day, leaving dozens injured.",
+  "paragraphs": [
+   "Violent confrontations between anti-government protesters and law enforcement officers broke out in Albania's capital, Tirana, for a second straight day on Sunday, 29 November 2026, Euronews reported. Protesters took to the streets demanding the immediate resignation of Prime Minister Edi Rama.",
+   "The clashes on Sunday followed demonstrations that also turned violent on Saturday, France 24 noted. Thousands of participants joined the rallies, with Euronews reporting that the resulting altercations left 61 people needing medical treatment."
+  ],
+  "sources": [
+   {
+    "source": "Euronews",
+    "title": "Albania: Clashes erupt for second day as protesters demand PM's resignation",
+    "link": "https://www.euronews.com/video/2026/11/29/albania-clashes-erupt-for-second-day-as-protesters-demand-pms-resignation",
+    "published": "2026-11-29T21:18:28Z",
+    "used_text": "Clashes erupted between police and anti-government protesters in Albania's capital for a second consecutive day, on Sunday 29 November 2026. Demonstrators are demanding the resignation of Prime Minister Edi Rama."
+   },
+   {
+    "source": "Euronews",
+    "title": "Protests continue in Tirana as violent clashes broke out between police and protesters",
+    "link": "https://www.euronews.com/2026/11/29/protests-continue-in-tirana-as-violent-clashes-broke-out-between-police-and-protesters",
+    "published": "2026-11-29T20:26:52Z",
+    "used_text": "Thousands protested in Tirana demanding Prime Minister Edi Rama’s resignation, with clashes leaving 61 people needing medical treatment."
+   },
+   {
+    "source": "France 24",
+    "title": "Clashes erupt in Albania as protesters call for PM Edi Rama to resign",
+    "link": "https://www.france24.com/en/clashes-erupt-in-albania-as-protesters-call-for-pm-edi-rama-to-resign",
+    "published": "2026-11-29T11:50:40Z",
+    "used_text": "Clashes broke out Saturday between police and protesters in Albania's capital, Tirana, as thousands of people called for the resignation of Prime Minister Edi Rama in the latest of a long series of anti-government protests."
+   }
+  ],
+  "created": "2026-11-29T22:09:12Z",
+  "url": "a/2026-11-29-protesters-and-police-clash-for-second-day-in-albanian-4bad.html"
+ },
+ {
+  "id": "7ca09c5357c81105",
+  "region": "international",
+  "category": "news",
+  "title": "Switzerland Votes to Relax Strict Weapons Export Regulations",
+  "summary": "Swiss voters have approved a referendum loosening laws to allow arms sales to 36 Western countries engaged in armed conflict.",
+  "paragraphs": [
+   "Swiss citizens voted to loosen national restrictions that previously prohibited the export of weapons to countries embroiled in armed hostilities, according to BBC News and France 24. Early projections revealed that 54% of participating voters supported easing the regulations, Euronews reported.",
+   "The ballot outcome authorizes Switzerland to export arms to 36 Western nations even if those destinations are at war, BBC News reported. While the referendum continues past efforts to loosen arms laws, critics and opponents argue that changing these export rules directly undermines Switzerland's historical neutrality, according to BBC News and Euronews."
+  ],
+  "sources": [
+   {
+    "source": "BBC News",
+    "title": "Switzerland votes to ease strict arms export rules",
+    "link": "https://www.bbc.co.uk/news/articles/cm93r0zgwnreo?at_medium=RSS&at_campaign=rss",
+    "published": "2026-11-29T14:09:46Z",
+    "used_text": "The move will allow arms sales to 36 Western countries even if they are at war, but opponents warn it threatens the country's neutrality."
+   },
+   {
+    "source": "Euronews",
+    "title": "Swiss voters set to ease arms export rules in tightly contested referendum, polling forecast says",
+    "link": "https://www.euronews.com/2026/11/29/swiss-voters-set-to-ease-arms-export-rules-in-tightly-contested-referendum-polling-forecas",
+    "published": "2026-11-29T13:11:13Z",
+    "used_text": "Initial projections show that 54% of Swiss voters agreed to facilitate weapons export in a referendum following several previous decisions loosening arms regulations."
+   },
+   {
+    "source": "France 24",
+    "title": "Neutral Swiss vote on whether to ease restrictions on arms exports",
+    "link": "https://www.france24.com/en/europe/20261129-neutral-swiss-vote-to-decide-whether-to-ease-restrictions-on-arms-exports",
+    "published": "2026-11-29T11:21:19Z",
+    "used_text": "Swiss voters cast their ballots Sunday on a referendum deciding whether the neutral country would ease restrictions on arms exports that currently prevent Switzerland from selling weapons to countries actively engaged in armed conflicts. An exit poll released shortly after voting finished suggested…"
+   }
+  ],
+  "created": "2026-11-29T22:09:12Z",
+  "url": "a/2026-11-29-switzerland-votes-to-relax-strict-weapons-export-regulations-7ca0.html"
+ },
+ {
+  "id": "fb76aa27e1f88b97",
+  "region": "international",
+  "category": "sports",
+  "title": "Kimi Antonelli Claims Victory in Qatar Grand Prix as Mercedes Teammates Battle",
+  "summary": "Formula One world champion Kimi Antonelli secured first place at the Qatar Grand Prix after teammate George Russell suffered vehicle damage.",
+  "paragraphs": [
+   "Formula One champion Kimi Antonelli captured victory at the Qatar Grand Prix on Sunday, finishing ahead of his Mercedes teammate George Russell, Al Jazeera and BBC News reported. Antonelli is the youngest world champion in the history of Formula One, Al Jazeera noted.",
+   "Russell had led the race for most of the contest but was thwarted by car damage and debris in the later stages, according to BBC News and Al Jazeera. BBC News highlighted that Antonelli offered victory to Russell during their on-track Mercedes contest before claiming the top spot himself."
+  ],
+  "sources": [
+   {
+    "source": "Al Jazeera",
+    "title": "Can new champion Kimi Antonelli overtake F1 legend Lewis Hamilton?",
+    "link": "https://www.aljazeera.com/video/newsfeed/2026/11/29/can-new-champion-kimi-antonelli-overtake-f1-legend-lewis-hamilton?traffic_source=rss",
+    "published": "2026-11-29T20:55:32Z",
+    "used_text": "Formula One’s youngest world champion, Kimi Antonelli, won Sunday’s Qatar Grand Prix."
+   },
+   {
+    "source": "BBC News",
+    "title": "Antonelli wins in Qatar despite offering victory to Russell",
+    "link": "https://www.bbc.co.uk/sport/formula1/articles/c3pw4v8z9p2yo?at_medium=RSS&at_campaign=rss",
+    "published": "2026-11-29T18:40:36Z",
+    "used_text": "Kimi Antonelli beats George Russell in a private Mercedes battle for victory in the Qatar after the Briton was delayed by car damage."
+   },
+   {
+    "source": "Al Jazeera",
+    "title": "F1 champ Antonelli wins dramatic Qatar GP as debris dashes Russell’s hopes",
+    "link": "https://www.aljazeera.com/sports/2026/11/29/f1-champ-antonelli-wins-dramatic-qatar-gp-as-debris-dashes-russells-hopes?traffic_source=rss",
+    "published": "2026-11-29T18:08:22Z",
+    "used_text": "World champ finishes ahead of Mercedes teammate George Russell, who led for most of the race but was unlucky in the end."
+   }
+  ],
+  "created": "2026-11-29T22:09:12Z",
+  "url": "a/2026-11-29-kimi-antonelli-claims-victory-in-qatar-grand-prix-as-fb76.html"
+ },
+ {
+  "id": "ca7012f9258211bd",
+  "region": "international",
+  "category": "sports",
+  "title": "France Edges South Africa 40-34 in Nations Championship Final",
+  "summary": "France claimed the inaugural rugby Nations Championship at Twickenham after scoring a last-gasp try to defeat South Africa 40-34.",
+  "paragraphs": [
+   "France captured the inaugural Nations Championship rugby title at Twickenham on Sunday, defeating South Africa 40-34 in a dramatic final, France 24 and BBC News reported. The French squad withstood a significant second-half rally by the Springboks to secure the silverware.",
+   "The contest concluded with late drama when France's Theo Attissogbe scored a decisive try in the dying moments of the match, according to BBC News. Attissogbe's late score broke a looming South African victory to seal the tournament championship for France, BBC News noted."
+  ],
+  "sources": [
+   {
+    "source": "BBC News",
+    "title": "France win Nations Championship after remarkable late drama",
+    "link": "https://www.bbc.co.uk/sport/rugby-union/videos/cw62p9rn2qy2o?at_medium=RSS&at_campaign=rss",
+    "published": "2026-11-29T19:48:07Z",
+    "used_text": "France win the Nations Championship in an all-time classic game against South Africa, with Theo Attissogbe scoring a try in the closing seconds of the match to break Sprinboks hearts."
+   },
+   {
+    "source": "BBC News",
+    "title": "France score sensational last-gasp try to win Nations Championship",
+    "link": "https://www.bbc.co.uk/sport/rugby-union/videos/ckge35yqj8j5o?at_medium=RSS&at_campaign=rss",
+    "published": "2026-11-29T19:43:40Z",
+    "used_text": "A South Africa victory in the final of the Nations Championship looks imminent until Theo Attissogbe scores one of the most dramatic tries of all time, earning France the title in the dying embers of an incredible game."
+   },
+   {
+    "source": "BBC News",
+    "title": "France beat Springboks to win Nations Championship in all-time classic",
+    "link": "https://www.bbc.co.uk/sport/rugby-union/articles/c6zxvkg8zxggo?at_medium=RSS&at_campaign=rss",
+    "published": "2026-11-29T19:20:51Z",
+    "used_text": "France beat South Africa in an all-time classic to claim the inaugural Nations Championship title at Twickenham."
+   },
+   {
+    "source": "France 24",
+    "title": "France beat Sout Africa to win rugby’s inaugural Nations Championship",
+    "link": "https://www.france24.com/en/sport/20261129-france-beat-sout-africa-to-win-rugby-s-inaugural-nations-championship",
+    "published": "2026-11-29T19:17:17Z",
+    "used_text": "France held off a remarkable second-half comeback from South Africa to win the Nations Championships on Sunday. Les Bleus fought off the Springboks 40-34 in a nail-biting final of the inaugural tournament."
+   }
+  ],
+  "created": "2026-11-29T22:09:12Z",
+  "url": "a/2026-11-29-france-edges-south-africa-40-34-in-nations-championship-ca70.html"
+ },
+ {
   "id": "b14159690e0242b0",
   "region": "local",
   "category": "news",
@@ -3791,753 +4523,5 @@
   ],
   "created": "2026-11-26T23:48:37Z",
   "url": "a/2026-11-26-french-far-right-figure-jordan-bardella-faces-antisemitism-allegations-b2b9.html"
- },
- {
-  "id": "b7b2fcd86d3af37e",
-  "region": "local",
-  "category": "news",
-  "title": "Maulana Fazlur Rehman and JUI-F Leaders Barred From Sargodha",
-  "summary": "JUI-F chief Maulana Fazlur Rehman and several party leaders have been barred from entering Sargodha district for 30 days.",
-  "paragraphs": [
-   "According to Dawn, Jamiat Ulema-i-Islam (JUI-F) chief Maulana Fazlur Rehman is among nine party leaders prohibited from entering, residing, or remaining in Sargodha district for 30 days. The notification was issued by the deputy commissioner as the party was planning to hold a rally.",
-   "Additionally, Dawn reported that several senior JUI-F leaders were detained in Sargodha late on Wednesday, leading the party to demand their immediate release. Police confirmed the detentions, which occurred amid ongoing tensions between Fazl and the federal government that started in mid-October."
-  ],
-  "sources": [
-   {
-    "source": "Dawn",
-    "title": "JUI-F chief Maulana Fazl among nine party leaders barred from Sargodha district for 30 days",
-    "link": "https://www.dawn.com/news/2047215/jui-f-chief-maulana-fazl-among-nine-party-leaders-barred-from-sargodha-district-for-30-days",
-    "published": "2026-11-26T12:21:08Z",
-    "used_text": "LAHORE: Jamiat Ulema-i-Islam (JUI-F) chief Maulana Fazlur Rehman is among nine party leaders barred from entering, residing or remaining in Sargodha district for 30 days, according to a notification issued by the deputy commissioner. The development came as the party was scheduled to hold a rally…"
-   },
-   {
-    "source": "Dawn",
-    "title": "MNA among senior JUI-F leaders detained in Sargodha: police",
-    "link": "https://www.dawn.com/news/2047178/mna-among-senior-jui-f-leaders-detained-in-sargodha-police",
-    "published": "2026-11-26T07:21:45Z",
-    "used_text": "Several senior Jamiat Ulema-i-Islam-Fazl (JUI-F) leaders were detained in Sargodha late on Wednesday, police said, prompting the party to demand their “immediate release”. The developments come amid tensions between Fazl and the federal government, which have been ongoing since mid-October.…"
-   }
-  ],
-  "created": "2026-11-26T12:23:11Z",
-  "url": "a/2026-11-26-maulana-fazlur-rehman-and-jui-f-leaders-barred-from-b7b2.html"
- },
- {
-  "id": "e1b1fa994f4fcb11",
-  "region": "local",
-  "category": "news",
-  "title": "PIA Restores UK Flights Following Norse Atlantic Disruption",
-  "summary": "Pakistan International Airlines has restored normal flight operations to and from the United Kingdom after a temporary disruption.",
-  "paragraphs": [
-   "Pakistan International Airlines (PIA) stated on Thursday that normal flight operations to and from the United Kingdom have been restored. ARY News and Dawn reported that the normalization follows a disruption caused when wet-lease partner Norse Atlantic abruptly suspended operations on Wednesday, resulting in two flight cancellations just as passengers prepared to board.",
-   "Separately, ARY News noted that the Civil Aviation Authority (CAA) permitted PIA to utilize Saudi airlines aircraft on a charter basis."
-  ],
-  "sources": [
-   {
-    "source": "Dawn",
-    "title": "PIA restores UK flight operations after Norse Atlantic disruption",
-    "link": "https://www.dawn.com/news/2047217/pia-restores-uk-flight-operations-after-norse-atlantic-disruption",
-    "published": "2026-11-26T11:52:27Z",
-    "used_text": "Pakistan International Airlines (PIA) said on Thursday that it had restored normal flight operations to and from the United Kingdom, a day after two flights were cancelled by wet-lease partner Norse Atlantic as passengers prepared to board. Norse Atlantic abruptly suspended operations on Wednesday,…"
-   },
-   {
-    "source": "ARY News",
-    "title": "PIA’s UK operations disrupted after Norse Atlantic suspends aircraft supply",
-    "link": "https://arynews.tv/pias-uk-operations-disrupted-after-norse-atlantic-suspends-aircraft-supply",
-    "published": "2026-11-26T07:19:59Z",
-    "used_text": "PIA’s UK operations disrupted after Norse Atlantic suspends aircraft supply"
-   },
-   {
-    "source": "ARY News",
-    "title": "CAA ‘permits’ PIA to use Saudi airlines aircraft on charter basis",
-    "link": "https://arynews.tv/caa-permits-pia-to-use-saudi-airlines-aircraft-on-charter-basis",
-    "published": "2026-11-26T07:02:18Z",
-    "used_text": "CAA ‘permits’ PIA to use Saudi airlines aircraft on charter basis"
-   }
-  ],
-  "created": "2026-11-26T12:23:11Z",
-  "url": "a/2026-11-26-pia-restores-uk-flights-following-norse-atlantic-disruption-e1b1.html"
- },
- {
-  "id": "df30acfbe46901e5",
-  "region": "local",
-  "category": "news",
-  "title": "Prime Minister Shehbaz Sharif Launches Mehfooz Dawa App",
-  "summary": "Prime Minister Shehbaz Sharif launched the Mehfooz Dawa application to combat counterfeit and substandard medicines.",
-  "paragraphs": [
-   "According to Dawn and Samaa, Prime Minister Shehbaz Sharif launched the \"Mehfooz Dawa\" app on Thursday to prevent the circulation of counterfeit and substandard medicines in Pakistan. The prime minister described the software as a major milestone designed to help restore public confidence in the national healthcare system.",
-   "ARY News also reported on the nationwide launch of the application, emphasizing its role in curbing fake medicines across the country."
-  ],
-  "sources": [
-   {
-    "source": "Dawn",
-    "title": "PM Shehbaz launches ‘Mehfooz Dawa’ app to combat counterfeit and substandard medicines",
-    "link": "https://www.dawn.com/news/2047200/pm-shehbaz-launches-mehfooz-dawa-app-to-combat-counterfeit-and-substandard-medicines",
-    "published": "2026-11-26T10:45:44Z",
-    "used_text": "Prime Minister Shehbaz Sharif on Thursday launched the “Mehfooz Dawa” app to prevent the circulation of counterfeit and substandard medicines, calling it “a major milestone” and saying the initiative would help restore public confidence in the healthcare system. The prime minister said education…"
-   },
-   {
-    "source": "Samaa",
-    "title": "Shehbaz Sharif launches Mehfooz Dawa app to check fake medicines",
-    "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNS3JNSmt5dG84bEVpcmN4Mmp6LVRQOEdQWkVOcFU3bk5jOVAzRTJtcERFWXgxeG9oNEJoLXNXanRRbXprQ2FvcjBmY0dBQkotd2ZvbWhaZjRwSGdnMFRIVlNxZU5MQ01HcTBYNU1LVTJ6M1JkOGtfS2V0eFFVOEowdWZ2bVRYTFFLTFlEcDF3d1FpUTFjNmd0SldNMmM?oc=5",
-    "published": "2026-11-26T10:10:04Z",
-    "used_text": ""
-   },
-   {
-    "source": "ARY News",
-    "title": "Mehfooz Dawa application launched to curb counterfeit medicines in Pakistan",
-    "link": "https://arynews.tv/mehfooz-dawa-application-launched-to-curb-counterfeit-medicines-in-pakistan",
-    "published": "2026-11-26T09:57:35Z",
-    "used_text": "Mehfooz Dawa application launched to curb counterfeit medicines in Pakistan"
-   }
-  ],
-  "created": "2026-11-26T12:23:11Z",
-  "url": "a/2026-11-26-prime-minister-shehbaz-sharif-launches-mehfooz-dawa-app-df30.html"
- },
- {
-  "id": "0c9708f7038cb35c",
-  "region": "local",
-  "category": "news",
-  "title": "Sindh Chief Minister Orders Action After Karachi Building Collapse",
-  "summary": "Sindh Chief Minister Murad Ali Shah ordered sweeping administrative suspensions and termed a building collapse murder.",
-  "paragraphs": [
-   "Following the collapse of an under-construction building in Karachi's Baloch Colony and Karachi Admin Society, Sindh Chief Minister Murad Ali Shah declared the tragedy a murder rather than an accident, according to Dawn and ARY News. The chief minister ordered the suspension of Sindh Local Government Secretary and Sindh Building Control Authority (SBCA) Director General Waseem Shamshad, along with DC East and SSP East.",
-   "ARY News reported that 17 people remained missing after the collapse. Furthermore, Dawn and ARY News noted that Sindh CM Murad Ali Shah announced a complete reset in the SBCA, while an ABAD leader alleged that town, KMC, and police personnel were involved in illegal constructions."
-  ],
-  "sources": [
-   {
-    "source": "ARY News",
-    "title": "Sindh CM Murad Ali Shah announces reset in SBCA",
-    "link": "https://arynews.tv/sindh-cm-murad-ali-shah-announces-reset-in-sbca",
-    "published": "2026-11-26T10:36:34Z",
-    "used_text": "Sindh CM Murad Ali Shah announces reset in SBCA"
-   },
-   {
-    "source": "Dawn",
-    "title": "SBCA chief removed as CM Murad orders sweeping action over building collapse in Karachi's Baloch Colony",
-    "link": "https://www.dawn.com/news/2047189/sbca-chief-removed-as-cm-murad-orders-sweeping-action-over-building-collapse-in-karachis-baloch-colony",
-    "published": "2026-11-26T09:34:41Z",
-    "used_text": "KARACHI: Sindh Local Government Secretary Waseem Shamshad, who also served as the Sindh Building Control Authority (SBCA) director general, was removed from both the posts on Thursday on Chief Minister Murad Ali Shah’s directives following the collapse of an under-construction building in Karachi’s…"
-   },
-   {
-    "source": "ARY News",
-    "title": "Karachi building collapse: ABAD leader alleges town, KMC, police involved in illegal constructions",
-    "link": "https://arynews.tv/karachi-building-collapse-abad-leader-alleges-town-kmc-police-involved-in-illegal-constructions",
-    "published": "2026-11-26T09:25:11Z",
-    "used_text": "Karachi building collapse: ABAD leader alleges town, KMC, police involved in illegal constructions"
-   },
-   {
-    "source": "ARY News",
-    "title": "Karachi building collapse was murder, not accident: Sindh CM",
-    "link": "https://arynews.tv/karachi-building-collapse-was-murder-not-accident-sindh-cm",
-    "published": "2026-11-26T08:33:04Z",
-    "used_text": "Karachi building collapse was murder, not accident: Sindh CM"
-   },
-   {
-    "source": "ARY News",
-    "title": "Sindh CM orders suspension of Local Govt Secretary, DG SBCA, DC East, SSP East",
-    "link": "https://arynews.tv/sindh-cm-orders-suspension-of-local-govt-secretary-dg-sbca-dc-east-ssp-east",
-    "published": "2026-11-26T07:12:49Z",
-    "used_text": "Sindh CM orders suspension of Local Govt Secretary, DG SBCA, DC East, SSP East"
-   },
-   {
-    "source": "ARY News",
-    "title": "17 people remain missing after Karachi Admin Society building collapse",
-    "link": "https://arynews.tv/17-people-remain-missing-after-karachi-admin-society-building-collapse",
-    "published": "2026-11-26T06:32:32Z",
-    "used_text": "17 people remain missing after Karachi Admin Society building collapse"
-   }
-  ],
-  "created": "2026-11-26T12:23:11Z",
-  "url": "a/2026-11-26-sindh-chief-minister-orders-action-after-karachi-building-collapse-0c97.html"
- },
- {
-  "id": "f8f224da05f11158",
-  "region": "local",
-  "category": "news",
-  "title": "Security Forces Eliminate 12 Terrorists in Balochistan Operations",
-  "summary": "Pakistan security forces killed 12 India-sponsored terrorists during intelligence-based operations in Balochistan.",
-  "paragraphs": [
-   "According to Dawn and Dunya News, security forces killed 12 India-sponsored terrorists in four separate intelligence-based operations (IBOs) conducted in Balochistan between November 20 and 23.",
-   "The military’s media wing, the Inter-Services Public Relations (ISPR), stated that the operations targeted a terrorist hideout in the province."
-  ],
-  "sources": [
-   {
-    "source": "Dunya News",
-    "title": "Security forces kill 12 Indian-sponsored terrorists in Balochistan operations",
-    "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQRXd3NUhfenRCd0VrRldEeFg4RUJIOXVEUGVzblExUWhhX1N0TklSMHVva1p1NHplUlp4QW93WUpJc3ZCNVZvRHVqdkdMSEtIRHU0Y1JhSjZqRVcybGlxU1VKdnBnR2tsRGZUTk4tb1JnWEhtTlcycHFSTWYtYlE2RWRHM3pqRDh1S09Pc3BGNmM4aU9vYXc5RVNxZS0tWUI2RnJnTjgyXy1vZ2NrekxEOWNjRWRyUdIBVkFVX3lxTE5CdzZzM1l0b0poV190ajRJalNUUm1meGhOYWQ4ZjllcVozYUY2SERMYjdZaDZncG9CZkRNRGNQdElYbnQwYWJXQk1JbndPRVZ4V2o3OWl3?oc=5",
-    "published": "2026-11-26T09:02:15Z",
-    "used_text": ""
-   },
-   {
-    "source": "Dawn",
-    "title": "Security forces kill 12 India-sponsored terrorists in multiple IBOs in Balochistan: ISPR",
-    "link": "https://www.dawn.com/news/2047181/security-forces-kill-12-india-sponsored-terrorists-in-multiple-ibos-in-balochistan-ispr",
-    "published": "2026-11-26T07:38:08Z",
-    "used_text": "Security forces killed 12 India-sponsored terrorists in four separate intelligence-based operations (IBOs) in Balochistan between November 20 and 23, the military’s media wing said on Thursday. According to the Inter-Services Public Relations (ISPR), security forces targeted a terrorist hideout in…"
-   }
-  ],
-  "created": "2026-11-26T12:23:11Z",
-  "url": "a/2026-11-26-security-forces-eliminate-12-terrorists-in-balochistan-operations-f8f2.html"
- },
- {
-  "id": "b7d1b94d9cf1d6c3",
-  "region": "local",
-  "category": "news",
-  "title": "Lahore Tops Global Air Pollution Rankings as AQI Reaches 451",
-  "summary": "Lahore recorded an air quality index of 451, ranking as the world's most polluted city.",
-  "paragraphs": [
-   "According to 92 News, Lahore topped the list of the world's most polluted cities after its Air Quality Index (AQI) reached 451.",
-   "Dunya News similarly reported that Punjab continues to grapple with persistent air pollution as Lahore remains at the top of the global list."
-  ],
-  "sources": [
-   {
-    "source": "92 News",
-    "title": "Lahore tops world’s most polluted cities as AQI hits 451",
-    "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQZmhyZjg0TExpSUhyUHNIOUlBaVVraEN0RVpGd1FTcjhXSER3Rm9VMjctVTE2Q3VsXzJ4eTVRQW9ZMzV1Rk9Zb2o2cDBYUzM1ckgzM0FORS1Najd3bVc4VjVLTHdOZEhtczJPNnctUjNNczk4cWRwUTBqQnZiSlltdUp6NDl2ZC1Y?oc=5",
-    "published": "2026-11-26T10:33:01Z",
-    "used_text": ""
-   },
-   {
-    "source": "Dunya News",
-    "title": "Punjab grapples with persistent air pollution as Lahore tops global list",
-    "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPR3VGTGN1Y09wUjlWYVZQbmxjcldaZnNid0I1SkJOQlpvSm9QZkdnYXBtSUpGM2VDbExhckxYalBGVENWUy1tMWdGYWpQdDFvS2tNVFdPYnJ6VVB4MkVyaXg0cDdYX1JxcktKcUhaMnVGaF9BQ0RXbkl2ckh2VmdMQ0VEN1p5OXByOU1mVTNIYjBLbDVTMmpHT0JBcnZmV1RVYXo1b2JDWnJyTGZFbkZobk53UGtXeFnSAVZBVV95cUxOX1gzeGNsVXNtbDRTTEYwanVBbG52clZRT3ZWNk50dkdZMzNUWHZEQUgyOThiTGxoTXg3OUNxRm5QUHFkMHFyeGRVdVdRb2ZIbFE5NVNGdw?oc=5",
-    "published": "2026-11-26T09:02:17Z",
-    "used_text": ""
-   }
-  ],
-  "created": "2026-11-26T12:23:11Z",
-  "url": "a/2026-11-26-lahore-tops-global-air-pollution-rankings-as-aqi-reaches-b7d1.html"
- },
- {
-  "id": "5e43043ef2de4f0b",
-  "region": "local",
-  "category": "news",
-  "title": "Pakistan and China Mark Shenzhou-24 Mission and Bilateral Ties",
-  "summary": "Prime Minister Shehbaz Sharif praised the Shenzhou-24 mission as proof of the ironclad friendship between Pakistan and China.",
-  "paragraphs": [
-   "According to a statement issued by the Prime Minister’s Office (PMO) and reported by Dawn, Prime Minister Shehbaz Sharif on Thursday described the Shenzhou-24 mission as \"living proof of the ironclad friendship\" between Pakistan and China.",
-   "The prime minister made these remarks during a meeting with the Chinese Ambassador in Pakistan."
-  ],
-  "sources": [
-   {
-    "source": "Dawn",
-    "title": "‘To the moon and beyond’: PM says Shenzhou-24 mission ‘living proof’ of Pak-China friendship",
-    "link": "https://www.dawn.com/news/2047206/to-the-moon-and-beyond-pm-says-shenzhou-24-mission-living-proof-of-pak-china-friendship",
-    "published": "2026-11-26T10:26:48Z",
-    "used_text": "Prime Minister Shehbaz Sharif on Thursday described the Shenzhou-24 mission as “living proof of the ironclad friendship” between Pakistan and China, according to a statement issued by the Prime Minister’s Office (PMO). The prime minister made the remarks during a meeting with Chinese Ambassador…"
-   }
-  ],
-  "created": "2026-11-26T12:23:11Z",
-  "url": "a/2026-11-26-pakistan-and-china-mark-shenzhou-24-mission-and-bilateral-5e43.html"
- },
- {
-  "id": "8017d567c8a8f9cb",
-  "region": "local",
-  "category": "news",
-  "title": "Islamabad High Court Extends Suspension of Federal Capital Local Government Polls",
-  "summary": "The Islamabad High Court extended its interim order suspending local government elections in Islamabad for two weeks.",
-  "paragraphs": [
-   "According to Dawn, Justice Umair Majeed Malik of the Islamabad High Court (IHC) heard petitions on Thursday and extended the interim order suspending local government elections in the federal capital by another two weeks.",
-   "The court also sought para-wise comments from the Election Commission of Pakistan (ECP) regarding the matter."
-  ],
-  "sources": [
-   {
-    "source": "Dawn",
-    "title": "IHC extends stay on Islamabad LG polls for two weeks",
-    "link": "https://www.dawn.com/news/2047198/ihc-extends-stay-on-islamabad-lg-polls-for-two-weeks",
-    "published": "2026-11-26T09:31:59Z",
-    "used_text": "ISLAMABAD: The Islamabad High Court (IHC) on Thursday extended its interim order suspending local government elections in the federal capital by another two weeks and sought para-wise comments from the Election Commission of Pakistan (ECP). Justice Umair Majeed Malik was hearing petitions…"
-   }
-  ],
-  "created": "2026-11-26T12:23:11Z",
-  "url": "a/2026-11-26-islamabad-high-court-extends-suspension-of-federal-capital-local-8017.html"
- },
- {
-  "id": "be15657e78891370",
-  "region": "local",
-  "category": "sports",
-  "title": "Ireland Men's Cricket Team Set for Historic Maiden Tour of Pakistan",
-  "summary": "The Ireland men's cricket team will tour Pakistan in January to play three One-Day Internationals.",
-  "paragraphs": [
-   "According to the Pakistan Cricket Board (PCB) and reports by Dunya News, Dawn, and ARY News, the Ireland men’s team will embark on its maiden tour of Pakistan next month to play a series of three One-Day Internationals (ODIs).",
-   "The cricket boards of both countries announced that the visiting team is scheduled to arrive in Pakistan in January for their first-ever ODI series in the country."
-  ],
-  "sources": [
-   {
-    "source": "ARY News",
-    "title": "Ireland to tour Pakistan for first ODI series in January",
-    "link": "https://arynews.tv/ireland-to-tour-pakistan-for-first-odi-series-in-january",
-    "published": "2026-11-26T10:42:45Z",
-    "used_text": "Ireland to tour Pakistan for first ODI series in January"
-   },
-   {
-    "source": "Dawn",
-    "title": "Ireland men set for maiden tour of Pakistan next month, to play three ODIs",
-    "link": "https://www.dawn.com/news/2047197/ireland-men-set-for-maiden-tour-of-pakistan-next-month-to-play-three-odis",
-    "published": "2026-11-26T09:01:52Z",
-    "used_text": "The Ireland men’s team will tour Pakistan next month for the first time to play three One-day Internationals against the hosts, the cricket boards of both countries announced on Thursday. The visitors, according to the Pakistan Cricket Board (PCB), are scheduled to arrive in the country on January…"
-   },
-   {
-    "source": "Samaa",
-    "title": "Ireland to make historic first men's cricket tour of Pakistan",
-    "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPTWlGM1dQQU55NTFlWnNIbk8zbXBMNXNvdUZfUE9JVFdtalQwRGQtUDlzclBTY3liMFF6QTIxNFI5eHdLOHRQTmpKRUtwN3JLYVo1R29UZ0dPaFJlWnA2QXhrUVN0U19ONlI5YzcybTJ4OTVLcWtjRUNhZ282SGRXdVhGekdQTVRzQzlsNzd1eHE5VmxBWVQ0OQ?oc=5",
-    "published": "2026-11-26T06:55:03Z",
-    "used_text": ""
-   }
-  ],
-  "created": "2026-11-26T12:23:11Z",
-  "url": "a/2026-11-26-ireland-men-s-cricket-team-set-for-historic-maiden-be15.html"
- },
- {
-  "id": "3a9d25b2301dadfd",
-  "region": "local",
-  "category": "sports",
-  "title": "Shaun Tait Appointed Head Coach of Lahore Qalandars",
-  "summary": "Former Australian fast bowler Shaun Tait has been appointed as the head coach of the Lahore Qalandars.",
-  "paragraphs": [
-   "According to ARY News and Express Tribune, the Lahore Qalandars have appointed former Australian fast bowler Shaun Tait as their new head coach.",
-   "Express Tribune noted that Tait previously worked with the team during the Global Super League in Guyana."
-  ],
-  "sources": [
-   {
-    "source": "ARY News",
-    "title": "Lahore Qalandars appoint Shaun Tait as head coach",
-    "link": "https://arynews.tv/lahore-qalandars-appoint-shaun-tait-as-head-coach",
-    "published": "2026-11-26T09:49:59Z",
-    "used_text": "Lahore Qalandars appoint Shaun Tait as head coach"
-   },
-   {
-    "source": "Dunya News",
-    "title": "Former Australian fast bowler Shaun Tait appointed Lahore Qalandars head coach",
-    "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPWDQwVGF5dTNyMFJnZW4wVjFyR0RCUXNfbWx4a2tmOHl0ODZ6VGhrUFkteW1BUTQwMV9pMnIzeGdiWTdxUTh4SnFpNUEtTUtXZDREeVNsMnpLc0pubm9BZkdISjVhTWdnNzF5djEtMi1VWG1vaWx0YTVYdVZIVmFjcUxjYTBOTGExLTMwNGN6UHQyMlBPOVJ5TWlKZm4wbFAzazlnYmlpamR5NzUwcDdIVGJCSVrSAVZBVV95cUxPajVpalJBZWY1STkzYWIzeVNRQy1uMnEzUV9VWW9YdXNFbnpvRW9VY0xxZTA2UTFJampqUnhHTXhhSGQ2eldTRG9YbW8zMUlBa0lYdmZGZw?oc=5",
-    "published": "2026-11-26T09:02:16Z",
-    "used_text": ""
-   },
-   {
-    "source": "Express Tribune",
-    "title": "Shaun Tait appointed Lahore Qalandars head coach for PSL 12",
-    "link": "https://tribune.com.pk/story/2642448/shaun-tait-appointed-lahore-qalandars-head-coach-for-psl-12",
-    "published": "2026-11-26T03:20:16Z",
-    "used_text": "The Australian previously worked with the team during the Global Super League in Guyan"
-   }
-  ],
-  "created": "2026-11-26T12:23:11Z",
-  "url": "a/2026-11-26-shaun-tait-appointed-head-coach-of-lahore-qalandars-3a9d.html"
- },
- {
-  "id": "3edc0da045425d5f",
-  "region": "international",
-  "category": "news",
-  "title": "Diesel Tanker Sinks Off Ibiza",
-  "summary": "A diesel tanker carrying up to 7,000 tonnes of fuel sank off the coast of Ibiza, resulting in the death of one crew member.",
-  "paragraphs": [
-   "According to DW and BBC News, a diesel tanker sank off the Spanish island of Ibiza after carrying up to 7,000 tonnes of diesel. Authorities successfully rescued 17 crew members, but tragically one crew member later died in the hospital, as reported by DW.",
-   "Euronavs and BBC News noted that Spain's sea rescue service and local authorities have activated a contingency plan to assess and monitor potential marine pollution. Euronews added that any pollution could impact vulnerable Mediterranean seagrasses that absorb large amounts of carbon dioxide."
-  ],
-  "sources": [
-   {
-    "source": "DW",
-    "title": "Crew member dies after diesel tanker sinks off Ibiza coast",
-    "link": "https://www.dw.com/en/crew-member-dies-after-diesel-tanker-sinks-off-ibiza-coast/a-80059054?maca=en-rss-en-all-1573-rdf",
-    "published": "2026-11-26T11:58:00Z",
-    "used_text": "Authorities rescued 17 crew members but one later died in hospital after a diesel tanker sank off the Spanish island of Ibiza. A contingency plan against possible pollution damage is now in place."
-   },
-   {
-    "source": "BBC News",
-    "title": "Diesel tanker carrying up to 7,000 tonnes sinks near Ibiza, killing one",
-    "link": "https://www.bbc.co.uk/news/articles/c9gklryvj24do?at_medium=RSS&at_campaign=rss",
-    "published": "2026-11-26T11:27:42Z",
-    "used_text": "The possible environmental damage is still being assessed by Spain's sea rescue service."
-   },
-   {
-    "source": "Euronews",
-    "title": "'Vulnerable waters': Spain scrambles to stop huge oil spill after ship sinks near Ibiza",
-    "link": "https://www.euronews.com/2026/11/26/vulnerable-waters-spain-scrambles-to-stop-huge-oil-spill-after-ship-sinks-near-ibiza",
-    "published": "2026-11-26T11:00:56Z",
-    "used_text": "Any pollution entering the water could have a possible impact on Mediterranean seagrasses that absorb substantial quantities of climate-heating carbon dioxide."
-   },
-   {
-    "source": "Euronews",
-    "title": "Ship transporting 7,000 tonnes of diesel sinks off Ibiza, one crewman dead",
-    "link": "https://www.euronews.com/2026/11/26/ship-transporting-7000-tonnes-of-diesel-sinks-off-ibiza-one-crewman-dead",
-    "published": "2026-11-26T07:30:10Z",
-    "used_text": "The other 16 crew members are reported to have survived. The authorities have activated emergency plans and are monitoring the risk of marine pollution."
-   }
-  ],
-  "created": "2026-11-26T12:23:11Z",
-  "url": "a/2026-11-26-diesel-tanker-sinks-off-ibiza-3edc.html"
- },
- {
-  "id": "7565bed76343c58e",
-  "region": "international",
-  "category": "news",
-  "title": "Explosion Hits Bangkok Oil Facility",
-  "summary": "A powerful explosion at an oil depot in Bangkok, Thailand, sent thick black smoke into the air and prompted evacuations.",
-  "paragraphs": [
-   "According to Euronews, a powerful explosion rocked an oil depot in Bangkok, Thailand, sending thick black smoke and flames into the sky and prompting evacuation warnings for local residents. NHK World and BBC News reported that the blast at the oil refinery left seven people injured, four of them critically.",
-   "Emergency services responded immediately to the incident at the facility in eastern Bangkok, while authorities urged people living nearby to evacuate their homes, as detailed by Euronews and Al Jazeera."
-  ],
-  "sources": [
-   {
-    "source": "NHK World",
-    "title": "Fire, explosion hit Bangkok refinery",
-    "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE9SS0Z4QU9leDZJd19tMDFBYlhKaXBBbDd6aTEyX0VvdU56bXJTU29iZUQyWUJNcXBUVnN2SUZham4tUWFyT2ROTkcxZF80Qjd0N1hWUjUtQjNOZENHR0p0ODd0NA?oc=5",
-    "published": "2026-11-26T12:09:19Z",
-    "used_text": ""
-   },
-   {
-    "source": "Euronews",
-    "title": "Flames and thick smoke billow from Bangkok oil facility after massive explosion",
-    "link": "https://www.euronews.com/video/2026/11/26/flames-and-thick-smoke-billow-from-bangkok-oil-facility-after-massive-explosion",
-    "published": "2026-11-26T11:40:52Z",
-    "used_text": "A powerful explosion rocks an oil depot in Bangkok, Thailand, sending thick black smoke into the sky and prompting evacuation warnings."
-   },
-   {
-    "source": "BBC News",
-    "title": "Seven injured, four critically, after Bangkok oil refinery explosion",
-    "link": "https://www.bbc.co.uk/news/articles/crx209kwk4kzo?at_medium=RSS&at_campaign=rss",
-    "published": "2026-11-26T11:21:50Z",
-    "used_text": "Black smoke could be seen across Bangkok's skyline after the blast, while officials urged residents to leave the area."
-   },
-   {
-    "source": "Al Jazeera",
-    "title": "Explosion rocks Bangkok oil depot",
-    "link": "https://www.aljazeera.com/video/newsfeed/2026/11/26/explosion-rocks-bangkok-oil-depot?traffic_source=rss",
-    "published": "2026-11-26T09:30:24Z",
-    "used_text": "A Large explosion at an oil depot in Bangkok sent flames and smoke into the sky."
-   },
-   {
-    "source": "Euronews",
-    "title": "Huge explosion at Bangkok oil depot sends black smoke over Thai capital",
-    "link": "https://www.euronews.com/video/2026/11/26/huge-explosion-at-bangkok-oil-depot-sends-black-smoke-over-thai-capital",
-    "published": "2026-11-26T09:25:01Z",
-    "used_text": "A major explosion at a Bangchak oil facility in eastern Bangkok sent flames and thick black smoke into the sky on Thursday. Authorities urged people living nearby to evacuate as emergency services responded to the incident."
-   },
-   {
-    "source": "Al Jazeera",
-    "title": "Explosion occurs at oil facility in Thailand’s Bangkok",
-    "link": "https://www.aljazeera.com/news/2026/11/26/explosion-occurs-at-oil-facility-in-thailands-bangkok?traffic_source=rss",
-    "published": "2026-11-26T08:49:20Z",
-    "used_text": "Authorities urge residents in area surrounding oil depot in eastern Bangkok to evacuate their homes."
-   },
-   {
-    "source": "France 24",
-    "title": "Huge explosion at oil depot in Bangkok sends fireball into sky",
-    "link": "https://www.france24.com/en/asia-pacific/20261126-huge-explosion-at-oil-depot-in-bangkok-sends-fireball-into-sky",
-    "published": "2026-11-26T08:27:20Z",
-    "used_text": "An explosion at an oil depot in Bangkok sent a large fireball and thick black smoke into the sky, journalists said Thursday, as local authorities urged people nearby to evacuate."
-   }
-  ],
-  "created": "2026-11-26T12:23:11Z",
-  "url": "a/2026-11-26-explosion-hits-bangkok-oil-facility-7565.html"
- },
- {
-  "id": "f1e5ca4a53af5b5f",
-  "region": "international",
-  "category": "news",
-  "title": "Deadly Highway Crash in Egypt",
-  "summary": "At least 31 people were killed on a Cairo highway after a fuel tanker overturned and caught fire.",
-  "paragraphs": [
-   "According to France 24 and BBC News, at least 31 people were killed in Cairo after a fuel tanker overturned on a busy highway and a large fire broke out. Egypt's public prosecutor's office stated that the suspected driver was arrested on Thursday.",
-   "Euronews reported that the deadly crash occurred on Giza's Ring Road in Waraq, leaving 31 dead and 21 injured and highlighting the country's severe road safety risks. Al Jazeera noted that the tragedy has renewed discussions regarding the safety of Egypt's roads."
-  ],
-  "sources": [
-   {
-    "source": "France 24",
-    "title": "Egypt: 31 people killed in Cairo after fuel truck overturns",
-    "link": "https://www.france24.com/en/video/20261126-egypt-31-people-killed-in-cairo-after-fuel-truck-overturns",
-    "published": "2026-11-26T11:28:29Z",
-    "used_text": "A fire broke out on a busy highway in Egypt’s capital, Cairo, on Wednesday, killing at least 31 people after a fuel truck reportedly overturned. The suspected driver was arrested on Thursday, according to Egypt’s public prosecutor’s office."
-   },
-   {
-    "source": "Al Jazeera",
-    "title": "Highway explosion in Giza: How deadly are Egypt’s roads and railways?",
-    "link": "https://www.aljazeera.com/news/2026/11/26/highway-explosion-in-giza-how-deadly-are-egypts-roads-and-railways?traffic_source=rss",
-    "published": "2026-11-26T11:22:59Z",
-    "used_text": "Egypt has suffered another tragedy as a deadly road explosion kills 31 and injures dozens."
-   },
-   {
-    "source": "Euronews",
-    "title": "Wreckage and burnt vehicles as fuel tanker fire kills 31 on Cairo highway",
-    "link": "https://www.euronews.com/video/2026/11/26/wreckage-and-burnt-vehicles-as-fuel-tanker-fire-kills-31-on-cairo-highway",
-    "published": "2026-11-26T09:30:05Z",
-    "used_text": "A massive fire from a fuel tanker crash on Giza’s Ring Road in Waraq killed at least 31 and injured 21, highlighting Egypt’s deadly road risks."
-   },
-   {
-    "source": "BBC News",
-    "title": "Deadly fire erupts near Cairo killing dozens of people",
-    "link": "https://www.bbc.co.uk/news/videos/c52e8ndplvemo?at_medium=RSS&at_campaign=rss",
-    "published": "2026-11-26T09:09:49Z",
-    "used_text": "At least 31 people have died in a large fire on a busy highway in Cairo, after a fuel tanker overturned, says Egypt's health ministry."
-   }
-  ],
-  "created": "2026-11-26T12:23:11Z",
-  "url": "a/2026-11-26-deadly-highway-crash-in-egypt-f1e5.html"
- },
- {
-  "id": "0ff0d4e568d5fd4c",
-  "region": "international",
-  "category": "news",
-  "title": "US Imposes New Tariffs on Major Trade Partners",
-  "summary": "The United States proposed new tariffs on 14 trading partners due to alleged unfair industrial capacity.",
-  "paragraphs": [
-   "According to France 24 and CNBC, US President Donald Trump announced a new tariff salvo targeting 14 major trading partners, including China, Japan, and the European Union. The administration proposed maximum potential tariffs of up to 20 percent following a probe into alleged global overcapacity.",
-   "France 24 and Al Jazeera reported that major economies, including China and the EU, criticized the move as 'unacceptable', raising concerns over renewed trade tensions. Meanwhile, CNBC noted that Washington offered lower rates to certain countries if they successfully secure trade deals."
-  ],
-  "sources": [
-   {
-    "source": "France 24",
-    "title": "Trump unveils new tariffs on 14 trade partners over 'unfair' industrial capacity",
-    "link": "https://www.france24.com/en/video/20261126-trump-unveils-new-tariffs-on-14-trade-partners-over-unfair-industrial-capacity",
-    "published": "2026-11-26T11:20:39Z",
-    "used_text": "US President Donald Trump fired a new tariff salvo on Wednesday on 14 major trading partners including China, Japan and the European Union, undeterred in his protectionist push by the losses his Republican Party suffered in US midterm elections. His administration proposed new maximum potential…"
-   },
-   {
-    "source": "Al Jazeera",
-    "title": "Are Trump’s tariffs aimed at securing US-friendly trade deals?",
-    "link": "https://www.aljazeera.com/news/2026/11/26/are-trumps-tariffs-aimed-at-securing-us-friendly-trade-deals?traffic_source=rss",
-    "published": "2026-11-26T11:07:30Z",
-    "used_text": "New US policy threatens further tariff hikes on China, India, Vietnam if trade negotiations fall through."
-   },
-   {
-    "source": "CNBC",
-    "title": "U.S. tariff-hike threats pile pressure on partners to sign trade deals",
-    "link": "https://www.cnbc.com/2026/11/26/us-tariffs-hike-trade-agreement.html",
-    "published": "2026-11-26T08:09:39Z",
-    "used_text": "The U.S. planned a fresh tariff salvo on 14 trading partners, while offering some countries lower rates if they secure trade deals with Washington."
-   },
-   {
-    "source": "France 24",
-    "title": "'Unacceptable': China, EU among major economies against new US tariffs",
-    "link": "https://www.france24.com/en/americas/20261126-unacceptable-major-economies-push-back-against-new-us-tariffs",
-    "published": "2026-11-26T07:16:41Z",
-    "used_text": "China, the European Union and other major trading partners on Thursday criticised new US tariffs of up to 20 percent proposed by US President Donald Trump after a probe into alleged global overcapacity, raising the prospect of fresh trade tensions with allies and rivals alike."
-   },
-   {
-    "source": "DW",
-    "title": "India news: Resolve tariff concerns in trade talks — India tells US",
-    "link": "https://www.dw.com/en/india-news-resolve-tariff-concerns-in-trade-talks-india-tells-us/live-80056202?maca=en-rss-en-all-1573-rdf",
-    "published": "2026-11-26T06:59:00Z",
-    "used_text": "India has denied US claims that New Delhi's policies promote excess manufacturing capacity. Further headlines from India include Constitution Day celebrations. DW has more."
-   }
-  ],
-  "created": "2026-11-26T12:23:11Z",
-  "url": "a/2026-11-26-us-imposes-new-tariffs-on-major-trade-partners-0ff0.html"
- },
- {
-  "id": "91bf50b7a9afd595",
-  "region": "international",
-  "category": "news",
-  "title": "EU Leaders Clash at Brussels Budget Summit",
-  "summary": "European Union leaders gathered in Brussels to negotiate the bloc's long-term budget and future funding for Ukraine.",
-  "paragraphs": [
-   "According to France 24 and Euronews, European Union leaders met in Brussels for a summit focused on the bloc's seven-year budget for 2028 to 2034. European Council President Antonio Costa urged leaders to seek compromise and listen to each other to secure a budget deal before the end of the year.",
-   "France 24 and Euronews also reported that the discussions involve deep divisions over a proposed €45 billion loan to keep Ukraine funded through 2027. Additionally, France is seeking to protect subsidies for the Common Agricultural Policy."
-  ],
-  "sources": [
-   {
-    "source": "France 24",
-    "title": "EU chief urges leaders to 'compromise' for budget deal by year-end",
-    "link": "https://www.france24.com/en/video/20261126-eu-chief-urges-leaders-to-compromise-for-budget-deal-by-year-end",
-    "published": "2026-11-26T11:49:28Z",
-    "used_text": "European Council President Antonio Costa urged European leaders to seek compromise on the bloc's long-term budget at a summit Thursday, as Brussels pushes to lock in the plans before next year's French election where far-right leader Marine Le Pen is leading in opinion polls. \"Now it is time for…"
-   },
-   {
-    "source": "France 24",
-    "title": "EU Budget talks: France seeks to protect Common Agricultural Policy subsidies",
-    "link": "https://www.france24.com/en/video/20261126-eu-budget-talks-france-seeks-to-protect-common-agricultural-policy-subsidies",
-    "published": "2026-11-26T11:22:37Z",
-    "used_text": "Leaders from EU countries are meeting in Brussels on Thursday and Friday for another round of talks on the EU's next multi-year budget. For France, the main aim of the negotiations is to prevent a reduction in the funding allocated to the Common Agricultural Policy, a subsidy vital for French…"
-   },
-   {
-    "source": "Euronews",
-    "title": "EU must find new revenue or scale back spending plans, MEP says",
-    "link": "https://www.euronews.com/video/2026/11/26/eu-must-find-new-revenue-or-scale-back-spending-plans-mep-says",
-    "published": "2026-11-26T10:34:54Z",
-    "used_text": "EU leaders are meeting in Brussels to discuss the bloc’s next seven-year budget."
-   },
-   {
-    "source": "DW",
-    "title": "EU leaders seek agreement on long-term budget and Ukraine at summit",
-    "link": "https://www.dw.com/en/eu-leaders-seek-agreement-on-long-term-budget-and-ukraine-at-summit/live-80056415?maca=en-rss-en-all-1573-rdf",
-    "published": "2026-11-26T07:31:00Z",
-    "used_text": "Leaders of the EU's 27 member states are expected to thrash out the EU's budget for 2028 to 2034. Ukraine and European Central Bank leadership are also up for discussion. DW has more."
-   },
-   {
-    "source": "Euronews",
-    "title": "Europe’s €2 trillion punch-up: Welcome to the Brussels fight club",
-    "link": "https://www.euronews.com/2026/11/26/europes-2-trillion-punch-up-welcome-to-the-brussels-fight-club",
-    "published": "2026-11-26T07:24:16Z",
-    "used_text": "Good morning. Leo Cendrowicz here with your Thursday newsletter. We have almighty punch-up on our agenda today, as EU leaders gather in Brussels to brawl over their seven-year budget – a slugfest that almost certainly won’t be resolved by the end of the summit."
-   },
-   {
-    "source": "Euronews",
-    "title": "Europe Today: EU leaders in Brussels for budget talks and Latvian PM Kulbergs on Euronews",
-    "link": "https://www.euronews.com/2026/11/26/europe-today-eu-leaders-in-brussels-for-budget-talks-and-latvian-pm-kulbergs-on-euronews",
-    "published": "2026-11-26T07:02:49Z",
-    "used_text": "The EU’s 27 heads of state are meeting in Brussels for a European Council summit, which some are forecasting to be a long-term budget bust-up like no other. We speak with the Latvian prime minister Andris Kulbergs."
-   },
-   {
-    "source": "Euronews",
-    "title": "EU summit: 'Listen to each other,' Costa tells leaders at budget talks",
-    "link": "https://www.euronews.com/2026/11/26/eu-summit-leaders-ready-to-spar-over-new-budget-and-ukraine-aid",
-    "published": "2026-11-26T07:00:51Z",
-    "used_text": "EU leaders are set to clash over the next EU budget and future support for Ukraine at a crucial summit in Brussels."
-   },
-   {
-    "source": "France 24",
-    "title": "EU leaders face showdown over Ukraine funding as divisions deepen",
-    "link": "https://www.france24.com/en/europe/20261126-eu-leaders-face-showdown-over-ukraine-funding-as-divisions-deepen",
-    "published": "2026-11-26T06:56:20Z",
-    "used_text": "European Union leaders on Thursday are set to tackle deep divisions as they meet in Brussels to discuss the bloc's long-term budget in Brussels, which includes a proposed €45 billion loan to keep Ukraine funded through 2027."
-   }
-  ],
-  "created": "2026-11-26T12:23:11Z",
-  "url": "a/2026-11-26-eu-leaders-clash-at-brussels-budget-summit-91bf.html"
- },
- {
-  "id": "dad70969ec760dd2",
-  "region": "international",
-  "category": "news",
-  "title": "Norse Atlantic Suspends Flights Amid Bankruptcy Warnings",
-  "summary": "Low-cost carrier Norse Atlantic grounded all flights and warned of potential bankruptcy following surging fuel costs.",
-  "paragraphs": [
-   "According to Euronews and CNBC, Norwegian low-cost carrier Norse Atlantic suspended all flights and warned that it is teetering on the verge of bankruptcy after a collapse in its share price.",
-   "The airline stated that its financial position became critical after it was hit hard by surging jet fuel prices resulting from the war against Iran, leading to the cancellation of all flights for the day."
-  ],
-  "sources": [
-   {
-    "source": "Euronews",
-    "title": "Norwegian low-cost carrier Norse Atlantic suspends flights as bankruptcy looms",
-    "link": "https://www.euronews.com/2026/11/26/norwegian-low-cost-carrier-norse-atlantic-suspends-flights-as-bankruptcy-looms",
-    "published": "2026-11-26T11:46:33Z",
-    "used_text": "Norwegian low-cost carrier Norse Atlantic, hit by surging jet fuel prices due to the war against Iran, said on Thursday that it was teetering on the verge of bankruptcy as it cancelled all flights for the day."
-   },
-   {
-    "source": "CNBC",
-    "title": "Norse Atlantic suspends all flights, warns it may file for bankruptcy after share price collapse",
-    "link": "https://www.cnbc.com/2026/11/26/norse-airline-finance-business.html",
-    "published": "2026-11-26T09:02:30Z",
-    "used_text": "Norse Atlantic has suspended all flights and said it may it have to file for bankruptcy, a day after it warned its financial position was \"critical.\""
-   }
-  ],
-  "created": "2026-11-26T12:23:11Z",
-  "url": "a/2026-11-26-norse-atlantic-suspends-flights-amid-bankruptcy-warnings-dad7.html"
- },
- {
-  "id": "69e382747789d97b",
-  "region": "international",
-  "category": "news",
-  "title": "Fatal Flooding at Illegal Indonesian Gold Mine",
-  "summary": "Heavy rains flooded an illegal gold mine in West Java, leaving at least 13 miners dead.",
-  "paragraphs": [
-   "According to Al Jazeera and BBC News, rescue workers recovered bodies after heavy rain triggered a flood at an illegal gold mine in West Java, Indonesia. At least 13 miners died in the disaster, and another 13 remain missing.",
-   "BBC News and Al Jazeera noted that rescue efforts have been severely hindered by tough conditions, including narrow, deep, and slippery excavation pits with minimal lighting."
-  ],
-  "sources": [
-   {
-    "source": "Al Jazeera",
-    "title": "Rescuers recover bodies after flood at illegal Indonesia gold mine",
-    "link": "https://www.aljazeera.com/video/newsfeed/2026/11/26/rescuers-recover-bodies-after-flood-at-illegal-indonesia-gold-mine?traffic_source=rss",
-    "published": "2026-11-26T08:23:51Z",
-    "used_text": "At least 13 miners died and others remain missing after heavy rain flooded an illegal gold mine in West Java, Indonesia."
-   },
-   {
-    "source": "Al Jazeera",
-    "title": "At least 13 dead in Indonesia gold mine flood as rescue efforts intensify",
-    "link": "https://www.aljazeera.com/news/2026/11/26/at-least-13-dead-in-indonesia-gold-mine-flood-as-rescue-efforts-intensify?traffic_source=rss",
-    "published": "2026-11-26T07:38:00Z",
-    "used_text": "Rescue workers facing tough conditions, with narrow, deep and slippery excavation pits and minimal lighting."
-   },
-   {
-    "source": "BBC News",
-    "title": "Thirteen dead as mine disaster highlights illegal hunt for gold",
-    "link": "https://www.bbc.co.uk/news/articles/cmde1zr0nlyro?at_medium=RSS&at_campaign=rss",
-    "published": "2026-11-26T07:31:24Z",
-    "used_text": "Indonesian authorities say another 13 are missing in the illegal gold mine, which flooded on Monday."
-   }
-  ],
-  "created": "2026-11-26T12:23:11Z",
-  "url": "a/2026-11-26-fatal-flooding-at-illegal-indonesian-gold-mine-69e3.html"
- },
- {
-  "id": "42e64fb17ad6122f",
-  "region": "international",
-  "category": "news",
-  "title": "FedEx Plane Overshoots Miami Airport Runway",
-  "summary": "A FedEx cargo plane ran past a runway at Miami airport on the eve of Thanksgiving, causing flight delays.",
-  "paragraphs": [
-   "According to DW and BBC News, a FedEx cargo plane arriving from Memphis overshot the end of a runway at Miami airport on Wednesday evening. The incident occurred on the eve of the US Thanksgiving holiday.",
-   "BBC News reported that the mishap led to a brief suspension of flights and caused several hours of delays at the airport during one of the busiest travel days of the year."
-  ],
-  "sources": [
-   {
-    "source": "DW",
-    "title": "FedEx plane overshoots runway at Miami airport on Thanksgiving eve",
-    "link": "https://www.dw.com/en/fedex-plane-overshoots-runway-at-miami-airport-on-thanksgiving-eve/a-80056541?maca=en-rss-en-all-1573-rdf",
-    "published": "2026-11-26T08:01:00Z",
-    "used_text": "A FedEx plane from Memphis ran past the end of a runway at Miami airport, shutting most runways and causing delays of several hours on the eve of the US holiday."
-   },
-   {
-    "source": "BBC News",
-    "title": "FedEx plane overshoots Miami runway, causing brief suspension of flights at airport",
-    "link": "https://www.bbc.co.uk/news/articles/ckm2mz3prq77o?at_medium=RSS&at_campaign=rss",
-    "published": "2026-11-26T07:34:47Z",
-    "used_text": "The brief stoppage came on the eve of the US Thanksgiving holiday, one of the busiest travel days of the year."
-   }
-  ],
-  "created": "2026-11-26T12:23:11Z",
-  "url": "a/2026-11-26-fedex-plane-overshoots-miami-airport-runway-42e6.html"
- },
- {
-  "id": "9915d59bed29c4f4",
-  "region": "international",
-  "category": "sports",
-  "title": "Jannik Sinner Ruled Out of Australian Open After Surgery",
-  "summary": "Two-time champion Jannik Sinner will miss the Australian Open following knee surgery.",
-  "paragraphs": [
-   "According to BBC News and Al Jazeera, tennis player Jannik Sinner has been officially ruled out of the Australian Open in January following an operation on his knee.",
-   "Al Jazeera noted that Sinner is a two-time champion at Melbourne Park and has not played a competitive match since winning the Wimbledon title in July."
-  ],
-  "sources": [
-   {
-    "source": "BBC News",
-    "title": "Diesel tanker carrying up to 7,000 tonnes sinks near Ibiza, killing one",
-    "link": "https://www.bbc.co.uk/news/articles/c9gklryvj24do?at_medium=RSS&at_campaign=rss",
-    "published": "2026-11-26T11:27:42Z",
-    "used_text": "The possible environmental damage is still being assessed by Spain's sea rescue service."
-   },
-   {
-    "source": "Al Jazeera",
-    "title": "Jannik Sinner ruled out of 2027 Australian Open after knee surgery",
-    "link": "https://www.aljazeera.com/sports/2026/11/26/jannik-sinner-australian-open-2027-knee-injury-surgery-tennis?traffic_source=rss",
-    "published": "2026-11-26T06:32:48Z",
-    "used_text": "Sinner, a two-time champion at Melbourne Park, has not played a match since winning the 2026 Wimbledon title in July."
-   }
-  ],
-  "created": "2026-11-26T12:23:11Z",
-  "url": "a/2026-11-26-jannik-sinner-ruled-out-of-australian-open-after-surgery-9915.html"
- },
- {
-  "id": "fea4788a4676b6b5",
-  "region": "international",
-  "category": "sports",
-  "title": "Cameron Norrie Wins Opening Davis Cup Match",
-  "summary": "Cameron Norrie defeated Jan-Lennard Struff in three sets to give Great Britain an early lead in the Davis Cup quarter-finals.",
-  "paragraphs": [
-   "According to BBC News, British number two Cameron Norrie secured a victory in the opening match of the Davis Cup quarter-final tie in Bologna.",
-   "Norrie defeated Germany's Jan-Lennard Struff in three sets to give Great Britain the perfect start in the competition."
-  ],
-  "sources": [
-   {
-    "source": "BBC News",
-    "title": "Norrie holds nerve to beat Struff in Davis Cup quarter-final",
-    "link": "https://www.bbc.co.uk/sport/tennis/videos/cmly7j2lzelyo?at_medium=RSS&at_campaign=rss",
-    "published": "2026-11-26T11:54:18Z",
-    "used_text": "British number two Cameron Norrie gives Great Britain the perfect start to their Davis Cup quarter-final against Germany, as he beats Jan-Lennard Struff in three sets in the opening match of their tie in Bolgona."
-   }
-  ],
-  "created": "2026-11-26T12:23:11Z",
-  "url": "a/2026-11-26-cameron-norrie-wins-opening-davis-cup-match-fea4.html"
  }
 ]

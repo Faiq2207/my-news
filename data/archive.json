@@ -1,5 +1,737 @@
 [
  {
+  "id": "4d6b9223390a1a08",
+  "region": "local",
+  "category": "news",
+  "title": "Pakistani Astronaut Zeeshan Ali Begins Journey Back to Earth from Space Station",
+  "summary": "Chinese state news agency Xinhua reported that the Shenzhou-23 spacecraft carrying Pakistani astronaut Zeeshan Ali undocked from the Tiangong space station and started its return to Earth.",
+  "paragraphs": [
+   "According to Dawn and Samaa, the Shenzhou-23 spacecraft carrying Pakistan's Zeeshan Ali undocked from the Tiangong space station to begin its journey back to Earth. Xinhua reported the undocking occurred on Sunday at 11:42pm (8:42pm PKT).",
+   "The Express Tribune noted that Ali spent five days aboard China's Tiangong space station during the mission, becoming the first foreign astronaut to visit the facility."
+  ],
+  "sources": [
+   {
+    "source": "Dawn",
+    "title": "China's Shenzhou-23 spacecraft carrying Pakistani astronaut Zeeshan Ali begins journey back to Earth",
+    "link": "https://www.dawn.com/news/2047916/chinas-shenzhou-23-spacecraft-carrying-pakistani-astronaut-zeeshan-ali-begins-journey-back-to-earth",
+    "published": "2026-11-29T19:04:56Z",
+    "used_text": "China’s Shenzhou-23 spacecraft, carrying three astronauts including Pakistan’s Zeeshan Ali, undocked from the Tiangong space station on Sunday at 11:42pm (8:42pm PKT) and began its journey back to Earth, Chinese state news agency Xinhua reported. Ali, the first foreign astronaut to visit China’s…"
+   },
+   {
+    "source": "Samaa",
+    "title": "Pakistani astronaut Muhammad Zeeshan Ali begins journey back to earth",
+    "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPaVlFR0U0QXVUZHRTUmFPRTZhcF9wOTdxTXhLVklsMkJXUmVfRm9zY1ZmQWphUmVQN1Jud2toZ05DaW01UUE1YnBwY3RnYWROT0NnNERwZi1VeUFPdHl6cnl3cXBuZk5VYmI0X2lHaEstS3hXdldLajBpS1RDSW5tNDJEbVNUREpRNGJwOVBjZklJa1Rlcl9iajlEOVBQYUQwTWVIbmd1ODdPcTlleEpFT3dMa01rdw?oc=5",
+    "published": "2026-11-29T18:56:15Z",
+    "used_text": ""
+   },
+   {
+    "source": "Express Tribune",
+    "title": "China's Shenzhou-23 spacecraft carrying Pakistani astronaut begins journey back to earth",
+    "link": "https://tribune.com.pk/story/2643010/chinas-shenzhou-23-spacecraft-carrying-pakistani-astronaut-begins-journey-back-to-earth",
+    "published": "2026-11-29T11:34:07Z",
+    "used_text": "Ali spent five days aboard China's Tiangong space station"
+   }
+  ],
+  "created": "2026-11-29T22:09:12Z",
+  "url": "a/2026-11-29-pakistani-astronaut-zeeshan-ali-begins-journey-back-to-earth-4d6b.html"
+ },
+ {
+  "id": "97aef505a4f3a173",
+  "region": "local",
+  "category": "news",
+  "title": "Tragic Coal Mine Attack in Balochistan's Kohlu Leaves 11 Dead",
+  "summary": "Police reported that 11 local coal miners were kidnapped and killed by armed men in Balochistan's Kohlu.",
+  "paragraphs": [
+   "According to Dawn and ARY News, 11 coal miners were kidnapped and subsequently killed by armed men in Balochistan’s Kohlu on Sunday.",
+   "Kohlu Senior Superintendent of Police (SSP) Tayyab Iqbal stated that the victims worked at the Chamalang coal mines in the province before being abducted."
+  ],
+  "sources": [
+   {
+    "source": "Dawn",
+    "title": "11 coal miners killed by armed men in Balochistan's Kohlu: police",
+    "link": "https://www.dawn.com/news/2047910/11-coal-miners-killed-by-armed-men-in-balochistans-kohlu-police",
+    "published": "2026-11-29T18:11:53Z",
+    "used_text": "QUETTA: Eleven coal miners were kidnapped and later killed by armed men in Balochistan’s Kohlu on Sunday, according to police. Kohlu Senior Superintendent of Police (SSP) Tayyab Iqbal said the deceased used to work at Chamalang coal mines in the province. “They were abducted by armed men in the…"
+   },
+   {
+    "source": "ARY News",
+    "title": "Kohlu attack: 11 local coal mine workers martyred, police confirm",
+    "link": "https://arynews.tv/kohlu-attack-11-local-coal-mine-workers-martyred-police-confirm",
+    "published": "2026-11-29T15:00:42Z",
+    "used_text": "Kohlu attack: 11 local coal mine workers martyred, police confirm"
+   }
+  ],
+  "created": "2026-11-29T22:09:12Z",
+  "url": "a/2026-11-29-tragic-coal-mine-attack-in-balochistan-s-kohlu-leaves-97ae.html"
+ },
+ {
+  "id": "a20d6de57ce026bb",
+  "region": "local",
+  "category": "news",
+  "title": "PIA Plans Record-Breaking Order for Over 50 Aircraft in Aviation History",
+  "summary": "Pakistan International Airlines announced plans to place the single largest aircraft order in the nation's history.",
+  "paragraphs": [
+   "According to Dawn, Samaa, and Aaj News, Pakistan International Airlines (PIA) plans to place a record order of more than 50 aircraft.",
+   "Dawn reported that airline chief executive officer Adrian Hamilton-Manns shared the details during an interview with Aviation Week, describing it as the largest single order in Pakistan’s aviation history."
+  ],
+  "sources": [
+   {
+    "source": "Samaa",
+    "title": "PIA plans record order for over 50 aircraft in 2027",
+    "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxQeWZueHltWjU1a1c5aWVHRXlCb05EUnVXU2ktS3Bsam5odmk5S1labHZXR2pXaUFFYVdoUDRYZFZrS1g3cjdFUmY4TjFzc1JPbklPRnhOZEoyOVZ5ZHJpZVJELTE4dlg3ekY3Z1hYMEQzS09CMUpzM1VqMlAyTjdhV1Q1aUR1cGdRdHdvQXE1Vm45LU1KZVZvYXEwcWxNdw?oc=5",
+    "published": "2026-11-29T18:11:15Z",
+    "used_text": ""
+   },
+   {
+    "source": "Dawn",
+    "title": "PIA plans to place single largest aircraft order in Pakistan's history: CEO",
+    "link": "https://www.dawn.com/news/2047899/pia-plans-to-place-single-largest-aircraft-order-in-pakistans-history-ceo",
+    "published": "2026-11-29T15:27:33Z",
+    "used_text": "RAWALPINDI: Pakistan International Airlines (PIA) has said it plans to place the “largest single” order — of more than 50 aircraft — in Pakistan’s aviation history. The plan was shared by the airline’s chief executive officer, Adrian Hamilton-Manns, during an interview with the Aviation Week…"
+   },
+   {
+    "source": "Aaj News",
+    "title": "PIA eyes biggest fleet expansion in Its 75-year history",
+    "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNTEVObXNMTjhTaHBPVFl6Zy1POExTNWlqVFAtdkoySzAyMzVDRUEwS29WNWdMZU5BcmxzdlZDbEtYcG1Ka2lCelBRTnJCMm5iYUE1RzhiTUZ3ZGxOa3FGR2pRUUZxbW15ZllFTEI1QXpmRHBUMXVmNTFEVGU5aVZWZFZTU0JQSU1UbGJaLWVpUlZ2V2I3NzJXUw?oc=5",
+    "published": "2026-11-29T11:26:57Z",
+    "used_text": ""
+   }
+  ],
+  "created": "2026-11-29T22:09:12Z",
+  "url": "a/2026-11-29-pia-plans-record-breaking-order-for-over-50-aircraft-a20d.html"
+ },
+ {
+  "id": "866e460870430a84",
+  "region": "local",
+  "category": "news",
+  "title": "Maulana Fazlur Rehman Discharged from Hospital Following Medical Checks",
+  "summary": "JUI-F chief Maulana Fazlur Rehman was discharged from the Chaudhry Pervaiz Elahi Institute of Cardiology in Multan after undergoing medical tests.",
+  "paragraphs": [
+   "According to Dawn and Samaa, JUI-F chief Maulana Fazlur Rehman was discharged from the Chaudhry Pervaiz Elahi Institute of Cardiology in Multan after undergoing multiple medical tests on Sunday.",
+   "Hospital and police officials informed Dawn that the JUI-F leader had been moved to the hospital earlier that day."
+  ],
+  "sources": [
+   {
+    "source": "Dawn",
+    "title": "Fazl discharged from hospital, taken to his Multan residence: officials",
+    "link": "https://www.dawn.com/news/2047885/fazl-discharged-from-hospital-taken-to-his-multan-residence-officials",
+    "published": "2026-11-29T17:58:43Z",
+    "used_text": "LAHORE: Jamiat Ulema-i-Islam-Fazl (JUI-F) chief Maulana Fazlur Rehman was discharged from the Chaudhry Pervaiz Elahi Institute of Cardiology in Multan after he underwent multiple tests on Sunday, hospital and police officials told Dawn . The JUI-F chief was moved to the hospital the same day as a…"
+   },
+   {
+    "source": "Samaa",
+    "title": "Fazlur Rehman discharged from Multan hospital after medical tests",
+    "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQWjJYQ1FsOU9aSE1ZZE1nRVpzZWxuZ083RzVxS3BYWUpieGNUNGlPT0dEUFVSaEtydTZTN21NTWJxOGRXR2xaX3dBTThBV3lyOVJ3V3cxWU9lYkpvRDNfRzNZbDM5LTV6RVJLaW9uYzJGRlhqOFZqMGdicGRnRnl4TEx1TXJlSjFid05JQ3AzVGluMnBGRXVBN0ItNU5oV1N4QVBhc19lS25QUTNPdVhxNA?oc=5",
+    "published": "2026-11-29T16:23:43Z",
+    "used_text": ""
+   },
+   {
+    "source": "Samaa",
+    "title": "Fazlur Rehman taken to Multan cardiology institute after falling ill",
+    "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQQkNCZi1TSV96akdfTXBKXzE0VElDel9xeDJsNFJvcUJVOUJkanZudkpPTjV6Y3VWQ2JUMktlNnY5ZmxnbnMwRGFYbUJZcklzeGdsdHg5WFNZbUVlR3RxS2N0U1c3bTVRaGlPR1VWUF9Sa3ZKZll2THB1M0ljY2QxU0dyMFpPUTRGcHJoX0NGOUV5NlhFUXk0azQ2MGxjcnVmTzU4MlBDT2xBS25La2VLTFpPNk0?oc=5",
+    "published": "2026-11-29T14:44:19Z",
+    "used_text": ""
+   },
+   {
+    "source": "Geo News",
+    "title": "Maulana Fazlur Rehman taken to Multan hospital for checkup",
+    "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxOZ0RuQkpGekJ1SFRrSVFTUzd0TXFaTHZYclpZeU5FTHhfUGE2TWhrWFlpSEd0RnhkclBKaE1hQTljaExkSk1nUk9fX3RVc05hS0lHQ1Y4aGk2WkRTNVBkMEN2eFVDRTNQWXhpWUI4aVFTT1JqZHY0SXVlTVEwc3ZGYjdZZW4yYXJhZkVmclNqUUVQQkYxd3ZtYkJ2RE1MUQ?oc=5",
+    "published": "2026-11-29T12:06:00Z",
+    "used_text": ""
+   }
+  ],
+  "created": "2026-11-29T22:09:12Z",
+  "url": "a/2026-11-29-maulana-fazlur-rehman-discharged-from-hospital-following-medical-checks-866e.html"
+ },
+ {
+  "id": "18e5d5ddaeec0956",
+  "region": "local",
+  "category": "news",
+  "title": "Karachi Traffic Diverted as Nationalist Party Rally Concludes",
+  "summary": "Karachi Traffic Police issued alternative routes after roads in Saddar remained closed following a nationalist party rally.",
+  "paragraphs": [
+   "According to Dawn and 92 News, multiple roads in Karachi's Saddar area, particularly around Fawara Chowk, remained closed due to a nationalist party's planned rally.",
+   "Karachi Traffic Police (KTP) issued alternative routes for commuters, though four of the earlier blocked routes had already been reopened."
+  ],
+  "sources": [
+   {
+    "source": "Dawn",
+    "title": "Few roads reopen, multiple remain closed in Karachi as nationalist party concludes rally",
+    "link": "https://www.dawn.com/news/2047872/few-roads-reopen-multiple-remain-closed-in-karachi-as-nationalist-party-concludes-rally",
+    "published": "2026-11-29T19:08:26Z",
+    "used_text": "KARACHI: Multiple roads in the city’s Saddar area, particularly around the Fawara Chowk, remained closed on Sunday due to a nationalist party’s planned rally, with Karachi Traffic Police (KTP) issuing alternative routes for commuters. However, four of the earlier blocked routes had been reopened by…"
+   },
+   {
+    "source": "92 News",
+    "title": "Karachi police issue traffic advisory ahead of political party's rally",
+    "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOanBkV0h5d0JnNWJRQkJFT0RGYV9hc3Zkc1RERm1FVG5HeExuMGFLdWxzbHJkdmxiZmo4bWE4SmtUb2laMEc1VkpVa1ZrV1FoWDJtcDNLRE9JYW1JX3pRRURnTElQbUFfakgtcVVTcVJtc2JTY0ZIY2ptVlJSdzdJOG5hRjV0cC1fcHVsQkNpVmJnMTJ6MnE3dlJFaw?oc=5",
+    "published": "2026-11-29T11:54:33Z",
+    "used_text": ""
+   }
+  ],
+  "created": "2026-11-29T22:09:12Z",
+  "url": "a/2026-11-29-karachi-traffic-diverted-as-nationalist-party-rally-concludes-18e5.html"
+ },
+ {
+  "id": "e4cf9f1d3fb47f18",
+  "region": "local",
+  "category": "news",
+  "title": "Pakistan's Freelance Exports Register 47 Percent Increase",
+  "summary": "Official reports indicate that Pakistan's freelance exports rose by 47pc to reach $760 million over a four-month period.",
+  "paragraphs": [
+   "According to Dunya News, Pakistan's freelance exports experienced a 47pc increase, reaching $760 million in a span of four months."
+  ],
+  "sources": [
+   {
+    "source": "Dunya News",
+    "title": "Pakistan's freelance exports rise 47pc to $760 million in four months",
+    "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNSHAwZk14ZHNSQmlIaVo1MFVKa3hDdG4xa3BYMkNra2ViaFpkTDNnRjhMZ1FrTDNnWXFOWXVlTVV4UUpLZ1V2eThWTG9FNlFiczBJQmxUeGdLRGVlNHdhRVQxUUpiN2w2M1dqX2hmN1ZIQnRLekJwSWhiRnpISnU2ZkdkbjNwY2htazlJWS1jY2o2NDdJZjZ3a1RUcEgtT2hCUk1iaV85NjJHdzdoSndqQ2hB0gFWQVVfeXFMUHVnTFRBZURya1JiWnVrNHZQcFZnLTh6aHdaX3l0Nlhzem5XYWRsNVAycXgzUENqM0NrOHY0ZjlTa2NVMDdvWW5zRUNYNkY5WURpZGFMekE?oc=5",
+    "published": "2026-11-29T16:06:21Z",
+    "used_text": ""
+   },
+   {
+    "source": "Dunya News",
+    "title": "Pakistan's freelance exports rise 47pc to $760 million in four months",
+    "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOcjFCY1RERk1oa1pKT3Q4MEpZaEZNUnUxZWs4eEQ0QVhSc2d1dHJfTWxJNnVRRjhRLWVxbUpBNnR6V3lFYkJZTHY1VmVCdXp0V20wYUZndFZINVdYcW5ZUk1ockoyd1F5cUtlcVZwVGdCNktiWmllNXI4cjQtZGhJRFJiWmxkWEJoX1lNRmhUWFhFZWc1UHgzRXRNMl9EeGFsTkhPenJRamNiUdIBVkFVX3lxTFB1Z0xUQWVEcmtSYlp1azR2UHBWZy04emh3Wl95dDZYc3puV2FkbDVQMnF4M1BDajNDazh2NGY5U2tjVTA3b1luc0VDWDZGOVlEaWRhTHpB?oc=5",
+    "published": "2026-11-29T11:43:46Z",
+    "used_text": ""
+   }
+  ],
+  "created": "2026-11-29T22:09:12Z",
+  "url": "a/2026-11-29-pakistan-s-freelance-exports-register-47-percent-increase-e4cf.html"
+ },
+ {
+  "id": "79ee8bbe572f6ebf",
+  "region": "local",
+  "category": "news",
+  "title": "Rana Sanaullah Emphasizes Consensus on Creation of New Provinces",
+  "summary": "Adviser to the Prime Minister on Political Affairs Rana Sanaullah stated that any referendum on new provinces requires full consensus.",
+  "paragraphs": [
+   "According to Dawn and Samaa, Adviser to the Prime Minister on Political Affairs Rana Sanaullah stated that the decision to hold a referendum regarding new provinces must be built on consensus.",
+   "He warned that a disputed exercise would not provide any benefit to the country amid the ongoing debate over creating new administrative units."
+  ],
+  "sources": [
+   {
+    "source": "Dawn",
+    "title": "Rana Sana urges consensus on new provinces referendum, says 'disputed' exercise will not benefit country",
+    "link": "https://www.dawn.com/news/2047903/rana-sana-urges-consensus-on-new-provinces-referendum-says-disputed-exercise-will-not-benefit-country",
+    "published": "2026-11-29T15:53:45Z",
+    "used_text": "Adviser to the Prime Minister on Political Affairs Rana Sanaullah on Sunday said that the decision to hold a referendum on new provinces should be based on consensus, warning that a “disputed” exercise would not be beneficial. The remarks come amid a debate over the proposed creation of new…"
+   },
+   {
+    "source": "Samaa",
+    "title": "Sanaullah calls for consensus on new provinces through parliament",
+    "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPd3RVYVpSdU5EcXZFNzZqeGdQUzdxRWlRSXI0Ry01Q1hpeXNlOHZRV1dPaHRwbEotSkdjMjVvYlRqbEFUQkFCd1hQZU5hWXdMdERmZTlnMTdYbGFrY1htNWRwTXlpQzFSNUp4QTRzN0p3ei1UYVlXV1M5U0VSUFBmbTZ1a0w2SmdOQTNsRGpiN2F1ZEYxVkJZajB1akpxR0x5TkNuTEQwRDFlQVo4MXEzQw?oc=5",
+    "published": "2026-11-29T14:57:16Z",
+    "used_text": ""
+   },
+   {
+    "source": "Dunya News",
+    "title": "Rana Sanaullah calls for parliamentary consensus on creation of new provinces",
+    "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPN2xITG1OaDFPcDJSSGUxeWhNWGR6T3lEUGlnOTEyWk1VeEY5V0VjMXZEQ1BCNU9kSlFSYi1IRU5DY3VFTWxpVzkwa3lybFBMUXdycDNPbTBqTV90VFd5SF8zdkJEbWZOaWxyTkpidmZLSmR4SUNwbk1aSkdqQURwdzBwYlFiWHpiNU9mcjJPcWJla3hNQnJ4b2VxU0dxVTZ4U0V2WndCb3JjYkhKVFVF0gFWQVVfeXFMUGZ0UURsbFNLOTBQNEdGamdjcEpsUG1ZQXBSaHUwNFhQeWpkWlZjS1FLZFBZYndfMnBUc3lyVWtIX2NQeGk3VnU5RU5fNVg2Q01adkIwY0E?oc=5",
+    "published": "2026-11-29T12:14:39Z",
+    "used_text": ""
+   }
+  ],
+  "created": "2026-11-29T22:09:12Z",
+  "url": "a/2026-11-29-rana-sanaullah-emphasizes-consensus-on-creation-of-new-provinces-79ee.html"
+ },
+ {
+  "id": "998eb66fa13a4438",
+  "region": "local",
+  "category": "news",
+  "title": "NCCIA Busts Online Beauty Products Fraud Network in Karachi",
+  "summary": "Authorities cracked down on an online fraud network operating in Karachi involving fake beauty products and data misuse.",
+  "paragraphs": [
+   "According to ARY News, the NCCIA successfully busted an online beauty products fraud network operating in Karachi.",
+   "Additional reports from Aaj News noted that the operation targeted customer data theft and cybercrime associated with the scam."
+  ],
+  "sources": [
+   {
+    "source": "Aaj News",
+    "title": "Fake Beauty Products | NCCIA Operation | Hyderabad Arrest | Data Misuse",
+    "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE9Cbm8xeDZxTWs0S1RCVUk4dkpxSXJ0VG9YaU5tODNhbVl5TVQtVHd5NGNXZk9MS0E0QUUwR0Y5YXVrc0lHcUpWakpqX1JBbklxQkVJ?oc=5",
+    "published": "2026-11-29T17:07:07Z",
+    "used_text": ""
+   },
+   {
+    "source": "Aaj News",
+    "title": "Karachi Online Fraud | Beauty Products Scam | Customer Data Theft | Cyber Crime - Aaj Digital",
+    "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxNbjNrQks3ZTRRQ2cyS1VSalpBNUxUMDJpeHZlNTNpaTMwZXVUNG1lMG5oaHE0Yk9JNWw5S2N1c09rRkIxT2Zpakw2Rlp3OVlYUmI4bFIxbzdwd085d1pZc2dWdnVUQklRRzVtX28zaTVDMnNPM1BoWUxQRFhVUHRBOUZQOUZTMmZWaHUwTDhfaXU0UEtJS01ySjJuMk1uMVZrVGRncHkzUjJaR1dqTmVJa3JIdVNwMjl4aV83eExfS0g?oc=5",
+    "published": "2026-11-29T15:02:08Z",
+    "used_text": ""
+   },
+   {
+    "source": "ARY News",
+    "title": "NCCIA busts online beauty products fraud network in Karachi",
+    "link": "https://arynews.tv/nccia-busts-online-beauty-products-fraud-network-in-karachi",
+    "published": "2026-11-29T13:42:59Z",
+    "used_text": "NCCIA busts online beauty products fraud network in Karachi"
+   }
+  ],
+  "created": "2026-11-29T22:09:12Z",
+  "url": "a/2026-11-29-nccia-busts-online-beauty-products-fraud-network-in-karachi-998e.html"
+ },
+ {
+  "id": "2a08cfc285f42643",
+  "region": "local",
+  "category": "sports",
+  "title": "Sri Lanka A Edges Pakistan Shaheens to Win Asia Cup Rising Stars Title",
+  "summary": "Sri Lanka A secured a dramatic one-wicket victory over the defending champions Pakistan Shaheens in the Asia Cup Rising Stars final.",
+  "paragraphs": [
+   "According to Dawn and ARY News, Sri Lanka A defeated defending champions Pakistan Shaheens by one wicket to win the Asia Cup Rising Stars title at the West End Park International Cricket Stadium in Doha on Sunday.",
+   "Chasing a target of 217, Sri Lanka A reached 220 for nine in 41.3 overs to seal the victory in a thrilling last-wicket finish."
+  ],
+  "sources": [
+   {
+    "source": "ARY News",
+    "title": "Sri Lanka A beat Pakistan Shaheens to win Asia Cup Rising Stars",
+    "link": "https://arynews.tv/sri-lanka-a-beat-pakistan-shaheens-to-win-asia-cup-rising-stars",
+    "published": "2026-11-29T18:12:38Z",
+    "used_text": "Sri Lanka A beat Pakistan Shaheens to win Asia Cup Rising Stars"
+   },
+   {
+    "source": "Dawn",
+    "title": "Sri Lanka A clinch Asia Cup Rising Stars title with thrilling one-wicket win over Pakistan Shaheens",
+    "link": "https://www.dawn.com/news/2047897/sri-lanka-a-clinch-asia-cup-rising-stars-title-with-thrilling-one-wicket-win-over-pakistan-shaheens",
+    "published": "2026-11-29T18:09:28Z",
+    "used_text": "Sri Lanka A produced a dramatic last-wicket finish to defeat defending champions Pakistan Shaheens by one wicket in the final of the Asia Cup Rising Stars at the West End Park International Cricket Stadium in Doha on Sunday. Chasing a target of 217, Sri Lanka A reached 220 for nine in 41.3 overs,…"
+   }
+  ],
+  "created": "2026-11-29T22:09:12Z",
+  "url": "a/2026-11-29-sri-lanka-a-edges-pakistan-shaheens-to-win-asia-2a08.html"
+ },
+ {
+  "id": "04759f31438bd582",
+  "region": "local",
+  "category": "sports",
+  "title": "Pakistan's Irfan and Mubashir Claim Silver at IBSF Team World Cup",
+  "summary": "Pakistani cueists Rana Irfan and Mubashir Raza finished with the silver medal after a narrow loss to India in the final.",
+  "paragraphs": [
+   "According to Dawn and the Express Tribune, Pakistan's Rana Irfan and Mubashir Raza secured the silver medal at the IBSF Team World Cup in Muscat after falling 3-2 to the Indian duo of Pankaj Advani and Aditya Mehta in the final.",
+   "Both publications highlighted the encounter at the Active Oman Sports and Entertainment Hub as a thrilling and closely contested match."
+  ],
+  "sources": [
+   {
+    "source": "Dawn",
+    "title": "Pakistan's Irfan and Mubashir settle for silver as India claim IBSF Team World Cup title",
+    "link": "https://www.dawn.com/news/2047913/pakistans-irfan-and-mubashir-settle-for-silver-as-india-claim-ibsf-team-world-cup-title",
+    "published": "2026-11-29T15:28:17Z",
+    "used_text": "Pakistan’s Rana Irfan and Mubashir Raza saw their remarkable run at the IBSF Team World Cup come to a heartbreaking end on Sunday, falling 3-2 to the Indian duo of Pankaj Advani and Aditya Mehta in the final at the Active Oman Sports and Entertainment Hub in Muscat to settle for the silver medal.…"
+   },
+   {
+    "source": "Express Tribune",
+    "title": "India edge Pakistan to win Snooker World Cup",
+    "link": "https://tribune.com.pk/story/2643009/India-edge-Pakistan-to-win-Snooker-World-Cup",
+    "published": "2026-11-29T11:31:10Z",
+    "used_text": "Pankaj Advani and Aditya Mehta edge past Irfan and Mubashir in a thrilling 3-2 encounter"
+   }
+  ],
+  "created": "2026-11-29T22:09:12Z",
+  "url": "a/2026-11-29-pakistan-s-irfan-and-mubashir-claim-silver-at-ibsf-0475.html"
+ },
+ {
+  "id": "e4a1d1d820a39815",
+  "region": "international",
+  "category": "news",
+  "title": "Exit Polls Signal Right-Wing Parliamentary Majority in Spanish Elections",
+  "summary": "Exit polling from Spain's snap general election indicates the conservative People's Party and far-right Vox are positioned to capture a parliamentary majority.",
+  "paragraphs": [
+   "Surveys released after voting booths closed on the mainland at 8 p.m. indicate that the conservative People's Party (PP) and the right-wing party Vox are on track to achieve a governing majority, according to France 24 and Euronews. The snap election could bring an end to eight years of governance under Socialist Prime Minister Pedro Sanchez. Al Jazeera noted that voter surveys project Sanchez's party finishing in second place as official ballot tallies get underway.",
+   "The vote saw an exceptional surge in voter participation. Euronews reported that turnout jumped to 68%, representing an increase of 15 percentage points compared to 2023, while France 24 noted that participation levels recorded by 6 p.m. reached the highest mark seen in 40 years. Prior to the balloting, Fox News reported that both right-leaning parties were pushing toward the decisive 176-seat threshold to control the legislature.",
+   "The general election was largely seen as a referendum on Sanchez's administration, with major campaign topics centering on housing affordability, according to France 24. Far-right leader Santiago Abascal urged citizens to cast ballots courageously, while candidates Pedro Sanchez and Alberto Nunez-Feijoo also cast their votes in Madrid earlier in the day, as reported by Euronews."
+  ],
+  "sources": [
+   {
+    "source": "France 24",
+    "title": "Spain vote count under way in election that could see right unseat Sanchez",
+    "link": "https://www.france24.com/en/spain-vote-count-under-way-in-election-that-could-see-right-unseat-sanchez",
+    "published": "2026-11-29T20:23:22Z",
+    "used_text": "Sarah Morris is live from Madrid."
+   },
+   {
+    "source": "France 24",
+    "title": "Spain holds breath as polls close in vote on Sanchez era",
+    "link": "https://www.france24.com/en/spain-holds-breath-as-polls-close-in-vote-on-sanchez-era",
+    "published": "2026-11-29T20:01:04Z",
+    "used_text": "Spain's conservative opposition People's ​Party (PP) and the far-right Vox ​appeared likely to secure a parliamentary majority in Sunday's snap election, according to ​a ‌voter survey released ⁠after polling stations closed on the Spanish mainland ‌at 8 p.m."
+   },
+   {
+    "source": "Euronews",
+    "title": "PP and Vox projected to secure narrow parliamentary majority in poll as schools close in Spain",
+    "link": "https://www.euronews.com/2026/11/29/pp-and-vox-projected-to-secure-narrow-parliamentary-majority-in-poll-as-schools-close-in-s",
+    "published": "2026-11-29T19:29:48Z",
+    "used_text": "A poll projects Spain's right-wing PP and far-right Vox could secure a parliamentary majority, potentially ending eight years of Socialist rule under Pedro Sánchez. Official results are expected shortly."
+   },
+   {
+    "source": "Al Jazeera",
+    "title": "Vote counting underway after polls close across Spain",
+    "link": "https://www.aljazeera.com/news/2026/11/29/exit-poll-puts-spains-conservatives-and-far-right-within-reach-of-majority?traffic_source=rss",
+    "published": "2026-11-29T19:20:37Z",
+    "used_text": "A voter survey projected Socialist Prime Minister Pedro Sanchez's party would finish second."
+   },
+   {
+    "source": "Al Jazeera",
+    "title": "Spain election results live: Exit polls soon as Sanchez, Feijoo in PM race",
+    "link": "https://www.aljazeera.com/news/liveblog/2026/11/29/spain-election-results-live-exit-polls-soon-as-sanchez-feijoo-in-pm-race?traffic_source=rss",
+    "published": "2026-11-29T18:27:24Z",
+    "used_text": "Millions of people have cast ballots in snap general election called by Prime Minister Pedro Sanchez."
+   },
+   {
+    "source": "France 24",
+    "title": "Spanish vote turnout at 6pm highest in 40 years says officials",
+    "link": "https://www.france24.com/en/spanish-vote-turnout-at-6pm-highest-in-40-years-says-officials",
+    "published": "2026-11-29T17:36:19Z",
+    "used_text": "Sarah Morris is live from Salamanca, Spain."
+   },
+   {
+    "source": "Euronews",
+    "title": "Spain's election sees voter turnout surge to 68%, up 15 percentage points from 2023",
+    "link": "https://www.euronews.com/2026/11/29/spanish-election-turnout-hits-4574-by-2-pm-highest-on-record-at-this-hour",
+    "published": "2026-11-29T15:34:08Z",
+    "used_text": "Record turnout expected in pivotal Spanish elections amid deep political polarisation."
+   },
+   {
+    "source": "Al Jazeera",
+    "title": "Spanish far-right leader tells people to ‘vote without fear’",
+    "link": "https://www.aljazeera.com/video/newsfeed/2026/11/29/spanish-far-right-leader-tells-people-to-vote-without?traffic_source=rss",
+    "published": "2026-11-29T14:57:25Z",
+    "used_text": "The leader of Spain’s rising far-right Vox Party Santiago Abascal says he hopes voters head to the polls with ‘courage'."
+   },
+   {
+    "source": "France 24",
+    "title": "Spanish election dominated by concerns over housing affordability",
+    "link": "https://www.france24.com/en/spanish-election-dominated-by-concerns-over-housing-affordability",
+    "published": "2026-11-29T14:20:45Z",
+    "used_text": "Millions of Spaniards are voting Sunday in an election dominated by concerns over housing affordability that could see the far right enter the national government for the first time since Spain’s dictatorship ended more than a half-century ago. The election is seen as a referendum on incumbent…"
+   },
+   {
+    "source": "Euronews",
+    "title": "Spanish election: A sharp shift to the right? It depends, writes our Europe Editor",
+    "link": "https://www.euronews.com/2026/11/29/spanish-election-a-sharp-shift-to-the-right-it-depends-writes-our-europe-editor",
+    "published": "2026-11-29T11:34:22Z",
+    "used_text": "A return to Franco it is not, writes Euronews’ editor Maria Tadeo from Madrid. Spain’s election is largely a referendum on Pedro Sánchez: will he stay or go? Polls point to a PP-led government, but the devil is in the details with Vox."
+   },
+   {
+    "source": "Euronews",
+    "title": "Spain's Sánchez and Feijóo vote in Madrid, urge massive election turnout",
+    "link": "https://www.euronews.com/2026/11/29/spains-sanchez-and-feijoo-vote-in-madrid-urge-massive-election-turnout",
+    "published": "2026-11-29T11:14:23Z",
+    "used_text": "Pedro Sánchez and Alberto Núñez-Feijóo have already voted in the \"29N\" elections. Both urge massive turnout and stress the importance of accepting the result. Sánchez predicts record participation, while Feijóo calls for voting \"without fear\" and \"with memory\"."
+   },
+   {
+    "source": "Fox News",
+    "title": "Spain's right eyes election victory to end Socialist PM Sánchez's eight-year rule",
+    "link": "https://www.foxnews.com/world/spains-right-eyes-election-victory-end-socialist-pm-sanchezs-eight-year-rule",
+    "published": "2026-11-29T11:11:54Z",
+    "used_text": "Spain's election could end Pedro Sánchez's eight years of Socialist rule as polls show the People's Party and Vox nearing the 176-seat majority mark."
+   }
+  ],
+  "created": "2026-11-29T22:09:12Z",
+  "url": "a/2026-11-29-exit-polls-signal-right-wing-parliamentary-majority-in-spanish-e4a1.html"
+ },
+ {
+  "id": "cbda790c0faa4489",
+  "region": "international",
+  "category": "news",
+  "title": "SpaceX Strongly Rejects Claims of Iranian Military Using Starlink",
+  "summary": "SpaceX and Elon Musk have strongly dismissed reports that Iranian armed forces utilized Starlink systems against United States military units.",
+  "paragraphs": [
+   "SpaceX and Elon Musk have vehemently denied allegations that the Iranian military utilized Starlink satellite internet services to carry out strikes against United States forces, according to DW and Al Jazeera. The claims were originally published by The Washington Post.",
+   "In response to the publication, SpaceX labelled the reporting \"patently false\" and \"grossly inaccurate,\" as detailed by Sky News. CNBC and Al Jazeera further noted that the aerospace enterprise has demanded a formal retraction from The Washington Post over the story as oversight surrounding its contracts increases."
+  ],
+  "sources": [
+   {
+    "source": "Al Jazeera",
+    "title": "‘Patently false’: SpaceX denies claims that Iran used Starlink to attack US",
+    "link": "https://www.aljazeera.com/news/2026/11/29/patently-false-spacex-denies-claims-that-iran-used-starlink-to-attack-us?traffic_source=rss",
+    "published": "2026-11-29T21:14:23Z",
+    "used_text": "The aerospace company has demanded a retraction from The Washington Post, claiming the story it published was untrue."
+   },
+   {
+    "source": "DW",
+    "title": "Musk's SpaceX denies report Iran used Starlink against US forces",
+    "link": "https://www.dw.com/en/musk-s-spacex-denies-report-iran-used-starlink-against-us-forces/a-80093027?maca=en-rss-en-all-1573-rdf",
+    "published": "2026-11-29T20:33:00Z",
+    "used_text": "The Washington Post had reported that the Iranian military had used Starlink to coordinate attacks on US forces. Elon Musk and his SpaceX deny the reports."
+   },
+   {
+    "source": "CNBC",
+    "title": "Musk's SpaceX denies Post report Iran used Starlink against U.S. forces, demands retraction",
+    "link": "https://www.cnbc.com/2026/11/29/elon-musk-spacex-starlink-iran-us-military.html",
+    "published": "2026-11-29T18:46:46Z",
+    "used_text": "Elon Musk's SpaceX is demanding a Washington Post retraction over Iran's alleged use of Starlink against U.S. forces as scrutiny of its contracts mounts."
+   },
+   {
+    "source": "Sky News",
+    "title": "SpaceX rejects report Starlink was used by Iran against US forces",
+    "link": "https://news.sky.com/story/spacex-rejects-report-starlink-was-used-by-iran-against-us-forces-13618113",
+    "published": "2026-11-29T18:09:00Z",
+    "used_text": "SpaceX has strongly rejected a Washington Post report claiming Iran used the company's Starlink satellite internet services in attacks against US forces, describing the article as \"patently false\" and \"grossly inaccurate\"."
+   }
+  ],
+  "created": "2026-11-29T22:09:12Z",
+  "url": "a/2026-11-29-spacex-strongly-rejects-claims-of-iranian-military-using-starlink-cbda.html"
+ },
+ {
+  "id": "6806dc4092a4f0c3",
+  "region": "international",
+  "category": "news",
+  "title": "Israel Approves Initial International Stabilization Force Deployment in Gaza",
+  "summary": "The Israeli government has given authorization for a pilot deployment of a multinational force into the Gaza Strip to disarm Hamas.",
+  "paragraphs": [
+   "Israel's caretaker government announced on Sunday that it approved the deployment of an initial pilot team of the International Stabilization Force (ISF) into the Gaza Strip, according to reports from France 24 and CNBC.",
+   "The authorized mission of the multinational unit is to disarm the Palestinian militant faction Hamas. France 24 added that the multinational stabilization force formed part of a 2025 ceasefire agreement negotiated by the United States to conclude the war in Gaza."
+  ],
+  "sources": [
+   {
+    "source": "France 24",
+    "title": "Israel authorises pilot deployment of Gaza stabilisation force to ‘disarm Hamas’",
+    "link": "https://www.france24.com/en/middle-east/20261129-israel-pilot-deployment-gaza-stabilisation-force-disarming-hamas-ceasefire-civilians",
+    "published": "2026-11-29T21:15:54Z",
+    "used_text": "Israel’s caretaker government on Sunday announced it had given the go-ahead to a pilot deployment of the International Stabilization Force (ISF) in the Gaza Strip. The multinational force was part of the 2025 ceasefire deal the United States brokered to end the war in Gaza. The Israeli government…"
+   },
+   {
+    "source": "CNBC",
+    "title": "Israel says it will allow an initial pilot of International Stabilization Force into Gaza",
+    "link": "https://www.cnbc.com/2026/11/29/israel-international-stabilization-force-gaza.html",
+    "published": "2026-11-29T20:51:15Z",
+    "used_text": "The Israeli cabinet approved the entry into Gaza of an initial pilot of the International Stabilization Force to disarm the Palestinian militant group Hamas."
+   }
+  ],
+  "created": "2026-11-29T22:09:12Z",
+  "url": "a/2026-11-29-israel-approves-initial-international-stabilization-force-deployment-in-gaza-6806.html"
+ },
+ {
+  "id": "608051f59d9fffaa",
+  "region": "international",
+  "category": "news",
+  "title": "Talks on Israeli Unity Government Falter Between Eisenkot and Netanyahu",
+  "summary": "Discussions between Gadi Eisenkot and caretaker Prime Minister Benjamin Netanyahu over forming an Israeli unity government have stalled.",
+  "paragraphs": [
+   "Negotiations between Israeli Prime Minister-designate Gadi Eisenkot and caretaker Prime Minister Benjamin Netanyahu failed to produce an agreement on a new coalition, according to Euronews and DW. The discussions occurred three weeks after Israel's president tasked Eisenkot with trying to establish a government, France 24 reported.",
+   "Although the leaders held what Al Jazeera termed a \"businesslike\" session, Eisenkot played down the likelihood of establishing a shared administration. Netanyahu had presented an offer to temporarily step back and rotate power in a power-sharing arrangement, according to reports from Al Jazeera and DW. Fox News subsequently reported that the unity government effort collapsed after Eisenkot rejected the proposal as he nears an alternative coalition."
+  ],
+  "sources": [
+   {
+    "source": "Al Jazeera",
+    "title": "Eisenkot plays down prospect of forming unity government with Netanyahu",
+    "link": "https://www.aljazeera.com/news/2026/11/29/eisenkot-plays-down-prospect-of-forming-unity-government-with-netanyahu?traffic_source=rss",
+    "published": "2026-11-29T20:16:24Z",
+    "used_text": "Two hold a 'businesslike' meeting after Netanyahu offers to temporarily relinquish power in a unity Israeli government."
+   },
+   {
+    "source": "Al Jazeera",
+    "title": "Where things stand after Eisenkot-Netanyahu coalition talks",
+    "link": "https://www.aljazeera.com/video/newsfeed/2026/11/29/where-things-stand-after-eisenkot-netanyahu-coalition-talks?traffic_source=rss",
+    "published": "2026-11-29T19:32:45Z",
+    "used_text": "Israel’s Prime Minister-designate Gadi Eisenkot is downplaying the prospect of forming a unity government."
+   },
+   {
+    "source": "Fox News",
+    "title": "Netanyahu's push for unity government collapses in Israel",
+    "link": "https://www.foxnews.com/world/netanyahu-push-unity-government-collapses-israel",
+    "published": "2026-11-29T17:22:39Z",
+    "used_text": "Gadi Eisenkot rejected Benjamin Netanyahu's unity government offer, per the Times of Israel, as the ex-military chief nears an ousting coalition."
+   },
+   {
+    "source": "Al Jazeera",
+    "title": "Jerusalem Daily: Netanyahu offers to rotate Israeli premiership",
+    "link": "https://www.aljazeera.com/video/newsfeed/2026/11/29/jerusalem-daily-netanyahu-offers-to-rotate-israeli-premiership?traffic_source=rss",
+    "published": "2026-11-29T17:10:25Z",
+    "used_text": "Israeli caretaker Prime Minister Benjamin Netanyahu has proposed a rotating premiership with his rival Gadi Eisenkot."
+   },
+   {
+    "source": "DW",
+    "title": "Israel: Eisenkot, Netanyahu hold 'unity government' talks",
+    "link": "https://www.dw.com/en/israel-eisenkot-netanyahu-hold-unity-government-talks/a-80090741?maca=en-rss-en-all-1573-rdf",
+    "published": "2026-11-29T15:39:00Z",
+    "used_text": "The political rivals met for inconclusive talks after incumbent PM Netanyahu offered a power-sharing agreement. It was quickly met with skepticism by Eisenkot's bloc, which is still trying to form a government."
+   },
+   {
+    "source": "Euronews",
+    "title": "Netanyahu-Eisenkot meeting ends without deal on formation of new government",
+    "link": "https://www.euronews.com/2026/11/29/netanyahu-eisenkot-meeting-ends-without-deal-on-formation-of-new-government",
+    "published": "2026-11-29T15:36:40Z",
+    "used_text": "Gadi Eisenkot, who was tasked with forming a government, met with caretaker PM Benjamin Netanyahu to try and find an agreement on a possible coalition, without apparent success, according to media reports."
+   },
+   {
+    "source": "Al Jazeera",
+    "title": "Eisenkot, Netanyahu hold talks: Can they agree on a unity government?",
+    "link": "https://www.aljazeera.com/news/2026/11/29/eisenkot-netanyahu-hold-talks-can-they-agree-on-a-unity-government?traffic_source=rss",
+    "published": "2026-11-29T13:26:13Z",
+    "used_text": "The talks come a month after October 27 elections left neither political bloc with majority to form government."
+   },
+   {
+    "source": "France 24",
+    "title": "Israel: Netanyahu-Einsenkot coalition talks have ended",
+    "link": "https://www.france24.com/en/israel-netanyahu-einsenkot-coalition-talks-have-ended",
+    "published": "2026-11-29T12:30:40Z",
+    "used_text": "Noga Tarnopolsky is live from Jerusalem."
+   },
+   {
+    "source": "France 24",
+    "title": "Israel's Netanyahu and Eisenkot meet to discuss forming unity government",
+    "link": "https://www.france24.com/en/israel-s-netanyahu-and-eisenkot-meet-to-discuss-forming-unity-government",
+    "published": "2026-11-29T12:27:26Z",
+    "used_text": "Israel's Prime Minister Benjamin Netanyahu and opposition leader Gadi Eisenkot met to discuss forming a unity government on Sunday morning — three weeks to the day after Israel's president tasked Eisenkot with trying to form a government for the deeply divided country after inconclusive national…"
+   }
+  ],
+  "created": "2026-11-29T22:09:12Z",
+  "url": "a/2026-11-29-talks-on-israeli-unity-government-falter-between-eisenkot-and-6080.html"
+ },
+ {
+  "id": "4bad751c1fc9abd0",
+  "region": "international",
+  "category": "news",
+  "title": "Protesters and Police Clash for Second Day in Albanian Capital",
+  "summary": "Demonstrations in Tirana demanding the resignation of Albanian Prime Minister Edi Rama turned violent for a second day, leaving dozens injured.",
+  "paragraphs": [
+   "Violent confrontations between anti-government protesters and law enforcement officers broke out in Albania's capital, Tirana, for a second straight day on Sunday, 29 November 2026, Euronews reported. Protesters took to the streets demanding the immediate resignation of Prime Minister Edi Rama.",
+   "The clashes on Sunday followed demonstrations that also turned violent on Saturday, France 24 noted. Thousands of participants joined the rallies, with Euronews reporting that the resulting altercations left 61 people needing medical treatment."
+  ],
+  "sources": [
+   {
+    "source": "Euronews",
+    "title": "Albania: Clashes erupt for second day as protesters demand PM's resignation",
+    "link": "https://www.euronews.com/video/2026/11/29/albania-clashes-erupt-for-second-day-as-protesters-demand-pms-resignation",
+    "published": "2026-11-29T21:18:28Z",
+    "used_text": "Clashes erupted between police and anti-government protesters in Albania's capital for a second consecutive day, on Sunday 29 November 2026. Demonstrators are demanding the resignation of Prime Minister Edi Rama."
+   },
+   {
+    "source": "Euronews",
+    "title": "Protests continue in Tirana as violent clashes broke out between police and protesters",
+    "link": "https://www.euronews.com/2026/11/29/protests-continue-in-tirana-as-violent-clashes-broke-out-between-police-and-protesters",
+    "published": "2026-11-29T20:26:52Z",
+    "used_text": "Thousands protested in Tirana demanding Prime Minister Edi Rama’s resignation, with clashes leaving 61 people needing medical treatment."
+   },
+   {
+    "source": "France 24",
+    "title": "Clashes erupt in Albania as protesters call for PM Edi Rama to resign",
+    "link": "https://www.france24.com/en/clashes-erupt-in-albania-as-protesters-call-for-pm-edi-rama-to-resign",
+    "published": "2026-11-29T11:50:40Z",
+    "used_text": "Clashes broke out Saturday between police and protesters in Albania's capital, Tirana, as thousands of people called for the resignation of Prime Minister Edi Rama in the latest of a long series of anti-government protests."
+   }
+  ],
+  "created": "2026-11-29T22:09:12Z",
+  "url": "a/2026-11-29-protesters-and-police-clash-for-second-day-in-albanian-4bad.html"
+ },
+ {
+  "id": "7ca09c5357c81105",
+  "region": "international",
+  "category": "news",
+  "title": "Switzerland Votes to Relax Strict Weapons Export Regulations",
+  "summary": "Swiss voters have approved a referendum loosening laws to allow arms sales to 36 Western countries engaged in armed conflict.",
+  "paragraphs": [
+   "Swiss citizens voted to loosen national restrictions that previously prohibited the export of weapons to countries embroiled in armed hostilities, according to BBC News and France 24. Early projections revealed that 54% of participating voters supported easing the regulations, Euronews reported.",
+   "The ballot outcome authorizes Switzerland to export arms to 36 Western nations even if those destinations are at war, BBC News reported. While the referendum continues past efforts to loosen arms laws, critics and opponents argue that changing these export rules directly undermines Switzerland's historical neutrality, according to BBC News and Euronews."
+  ],
+  "sources": [
+   {
+    "source": "BBC News",
+    "title": "Switzerland votes to ease strict arms export rules",
+    "link": "https://www.bbc.co.uk/news/articles/cm93r0zgwnreo?at_medium=RSS&at_campaign=rss",
+    "published": "2026-11-29T14:09:46Z",
+    "used_text": "The move will allow arms sales to 36 Western countries even if they are at war, but opponents warn it threatens the country's neutrality."
+   },
+   {
+    "source": "Euronews",
+    "title": "Swiss voters set to ease arms export rules in tightly contested referendum, polling forecast says",
+    "link": "https://www.euronews.com/2026/11/29/swiss-voters-set-to-ease-arms-export-rules-in-tightly-contested-referendum-polling-forecas",
+    "published": "2026-11-29T13:11:13Z",
+    "used_text": "Initial projections show that 54% of Swiss voters agreed to facilitate weapons export in a referendum following several previous decisions loosening arms regulations."
+   },
+   {
+    "source": "France 24",
+    "title": "Neutral Swiss vote on whether to ease restrictions on arms exports",
+    "link": "https://www.france24.com/en/europe/20261129-neutral-swiss-vote-to-decide-whether-to-ease-restrictions-on-arms-exports",
+    "published": "2026-11-29T11:21:19Z",
+    "used_text": "Swiss voters cast their ballots Sunday on a referendum deciding whether the neutral country would ease restrictions on arms exports that currently prevent Switzerland from selling weapons to countries actively engaged in armed conflicts. An exit poll released shortly after voting finished suggested…"
+   }
+  ],
+  "created": "2026-11-29T22:09:12Z",
+  "url": "a/2026-11-29-switzerland-votes-to-relax-strict-weapons-export-regulations-7ca0.html"
+ },
+ {
+  "id": "fb76aa27e1f88b97",
+  "region": "international",
+  "category": "sports",
+  "title": "Kimi Antonelli Claims Victory in Qatar Grand Prix as Mercedes Teammates Battle",
+  "summary": "Formula One world champion Kimi Antonelli secured first place at the Qatar Grand Prix after teammate George Russell suffered vehicle damage.",
+  "paragraphs": [
+   "Formula One champion Kimi Antonelli captured victory at the Qatar Grand Prix on Sunday, finishing ahead of his Mercedes teammate George Russell, Al Jazeera and BBC News reported. Antonelli is the youngest world champion in the history of Formula One, Al Jazeera noted.",
+   "Russell had led the race for most of the contest but was thwarted by car damage and debris in the later stages, according to BBC News and Al Jazeera. BBC News highlighted that Antonelli offered victory to Russell during their on-track Mercedes contest before claiming the top spot himself."
+  ],
+  "sources": [
+   {
+    "source": "Al Jazeera",
+    "title": "Can new champion Kimi Antonelli overtake F1 legend Lewis Hamilton?",
+    "link": "https://www.aljazeera.com/video/newsfeed/2026/11/29/can-new-champion-kimi-antonelli-overtake-f1-legend-lewis-hamilton?traffic_source=rss",
+    "published": "2026-11-29T20:55:32Z",
+    "used_text": "Formula One’s youngest world champion, Kimi Antonelli, won Sunday’s Qatar Grand Prix."
+   },
+   {
+    "source": "BBC News",
+    "title": "Antonelli wins in Qatar despite offering victory to Russell",
+    "link": "https://www.bbc.co.uk/sport/formula1/articles/c3pw4v8z9p2yo?at_medium=RSS&at_campaign=rss",
+    "published": "2026-11-29T18:40:36Z",
+    "used_text": "Kimi Antonelli beats George Russell in a private Mercedes battle for victory in the Qatar after the Briton was delayed by car damage."
+   },
+   {
+    "source": "Al Jazeera",
+    "title": "F1 champ Antonelli wins dramatic Qatar GP as debris dashes Russell’s hopes",
+    "link": "https://www.aljazeera.com/sports/2026/11/29/f1-champ-antonelli-wins-dramatic-qatar-gp-as-debris-dashes-russells-hopes?traffic_source=rss",
+    "published": "2026-11-29T18:08:22Z",
+    "used_text": "World champ finishes ahead of Mercedes teammate George Russell, who led for most of the race but was unlucky in the end."
+   }
+  ],
+  "created": "2026-11-29T22:09:12Z",
+  "url": "a/2026-11-29-kimi-antonelli-claims-victory-in-qatar-grand-prix-as-fb76.html"
+ },
+ {
+  "id": "ca7012f9258211bd",
+  "region": "international",
+  "category": "sports",
+  "title": "France Edges South Africa 40-34 in Nations Championship Final",
+  "summary": "France claimed the inaugural rugby Nations Championship at Twickenham after scoring a last-gasp try to defeat South Africa 40-34.",
+  "paragraphs": [
+   "France captured the inaugural Nations Championship rugby title at Twickenham on Sunday, defeating South Africa 40-34 in a dramatic final, France 24 and BBC News reported. The French squad withstood a significant second-half rally by the Springboks to secure the silverware.",
+   "The contest concluded with late drama when France's Theo Attissogbe scored a decisive try in the dying moments of the match, according to BBC News. Attissogbe's late score broke a looming South African victory to seal the tournament championship for France, BBC News noted."
+  ],
+  "sources": [
+   {
+    "source": "BBC News",
+    "title": "France win Nations Championship after remarkable late drama",
+    "link": "https://www.bbc.co.uk/sport/rugby-union/videos/cw62p9rn2qy2o?at_medium=RSS&at_campaign=rss",
+    "published": "2026-11-29T19:48:07Z",
+    "used_text": "France win the Nations Championship in an all-time classic game against South Africa, with Theo Attissogbe scoring a try in the closing seconds of the match to break Sprinboks hearts."
+   },
+   {
+    "source": "BBC News",
+    "title": "France score sensational last-gasp try to win Nations Championship",
+    "link": "https://www.bbc.co.uk/sport/rugby-union/videos/ckge35yqj8j5o?at_medium=RSS&at_campaign=rss",
+    "published": "2026-11-29T19:43:40Z",
+    "used_text": "A South Africa victory in the final of the Nations Championship looks imminent until Theo Attissogbe scores one of the most dramatic tries of all time, earning France the title in the dying embers of an incredible game."
+   },
+   {
+    "source": "BBC News",
+    "title": "France beat Springboks to win Nations Championship in all-time classic",
+    "link": "https://www.bbc.co.uk/sport/rugby-union/articles/c6zxvkg8zxggo?at_medium=RSS&at_campaign=rss",
+    "published": "2026-11-29T19:20:51Z",
+    "used_text": "France beat South Africa in an all-time classic to claim the inaugural Nations Championship title at Twickenham."
+   },
+   {
+    "source": "France 24",
+    "title": "France beat Sout Africa to win rugby’s inaugural Nations Championship",
+    "link": "https://www.france24.com/en/sport/20261129-france-beat-sout-africa-to-win-rugby-s-inaugural-nations-championship",
+    "published": "2026-11-29T19:17:17Z",
+    "used_text": "France held off a remarkable second-half comeback from South Africa to win the Nations Championships on Sunday. Les Bleus fought off the Springboks 40-34 in a nail-biting final of the inaugural tournament."
+   }
+  ],
+  "created": "2026-11-29T22:09:12Z",
+  "url": "a/2026-11-29-france-edges-south-africa-40-34-in-nations-championship-ca70.html"
+ },
+ {
   "id": "b14159690e0242b0",
   "region": "local",
   "category": "news",
