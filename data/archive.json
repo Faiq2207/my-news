@@ -1,5 +1,639 @@
 [
  {
+  "id": "ad69401fe83f2f0b",
+  "region": "local",
+  "category": "news",
+  "title": "Pakistan strongly condemns Houthi missile attack on Riyadh",
+  "summary": "Pakistan expressed its solidarity with Saudi Arabia following a Houthi missile attack on Riyadh.",
+  "paragraphs": [
+   "Pakistan on Thursday strongly condemned a missile attack by Yemen's Houthis on Riyadh, according to Dawn and 92 News reports. The strike resulted in several injuries.",
+   "In response to the incident, Islamabad expressed its solidarity with Saudi Arabia. Reports noted that Saudi Arabia has been facing a surge in attacks amid the ongoing conflict in neighbouring Yemen, where Riyadh backs the government."
+  ],
+  "sources": [
+   {
+    "source": "Dawn",
+    "title": "Pakistan condemns Houthi missile attack on Riyadh, expresses solidarity with Saudi Arabia",
+    "link": "https://www.dawn.com/news/2048798/pakistan-condemns-houthi-missile-attack-on-riyadh-expresses-solidarity-with-saudi-arabia",
+    "published": "2026-12-03T17:05:11Z",
+    "used_text": "Pakistan on Thursday strongly condemned an attack by Yemen’s Houthis on Riyadh in which several people were injured and expressed its solidarity with Saudi Arabia. Saudi Arabia has been battling a surge in attacks since fighting reignited in neighbouring Yemen’s civil war, where Riyadh backs the…"
+   },
+   {
+    "source": "92 News",
+    "title": "Pakistan condemns Houthi attacks on Saudi territory",
+    "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxOZXJQS0dZOXNGci1oejBQWGNLb2tpdnZOTGZBYnpaMzJKTkJDbUtPTER0Z0k3X1R0Zk5Td0pWVlhjWlJEV2RteFE1aFdoZjBzQWoxQnpzLTVOYmRKa3VPRU84MWN4SXYwTWJaYWZEdEhfUlhBelRIcmNQdGtfS3FxUlhxVQ?oc=5",
+    "published": "2026-12-03T11:59:15Z",
+    "used_text": ""
+   }
+  ],
+  "created": "2026-12-03T17:16:04Z",
+  "url": "a/2026-12-03-pakistan-strongly-condemns-houthi-missile-attack-on-riyadh-ad69.html"
+ },
+ {
+  "id": "438e804cc32230be",
+  "region": "local",
+  "category": "news",
+  "title": "Pakistan Navy chief receives Saudi Arabia's highest military award",
+  "summary": "Admiral Naveed Ashraf was honored with the King Abdulaziz Medal of Excellence during his visit to Saudi Arabia.",
+  "paragraphs": [
+   "Chief of Naval Staff Admiral Naveed Ashraf was conferred with Saudi Arabia's highest military award during his official visit to the kingdom, Aaj News and Dawn reported.",
+   "According to statements released by the Inter-Services Public Relations (ISPR) and reported by media outlets, the King Abdulaziz Medal of Excellence was presented to the Pakistani naval chief."
+  ],
+  "sources": [
+   {
+    "source": "Aaj News",
+    "title": "Saudi Arabia confers King Abdulaziz Medal on Pakistan Navy chief",
+    "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQYkVmbWkzbExhM1BFZlVJYVExcEhRWkd5enY1a0J1WXpCbFFudTl4ZnpRZlVQTzNGWFhLNGtTWlFKMDR5WDctUzUtV0Z6U01EZUtqX2xSWmVlYUpfMHQwUWpzUUxDVU1xekNNQ1djd1RHaWJJaFFGcS1TTHpRZk1kanZwMkU2M2FXS1dSSDNaRDF2N1BWQVMyOFVmb2cxeEQ0b3lXWQ?oc=5",
+    "published": "2026-12-03T15:09:12Z",
+    "used_text": ""
+   },
+   {
+    "source": "Dawn",
+    "title": "Saudi Arabia's highest military award conferred on naval chief: ISPR",
+    "link": "https://www.dawn.com/news/2048782/saudi-arabias-highest-military-award-conferred-on-naval-chief-ispr",
+    "published": "2026-12-03T13:46:45Z",
+    "used_text": "The military’s media affairs wing said on Thursday that Saudi Arabia’s highest military award was conferred on Chief of Naval Staff Admiral Naveed Ashraf during his visit to the kingdom. In a statement, Inter-Services Public Relations (ISPR) said the King Abdulaziz Medal of Excellence was awarded…"
+   }
+  ],
+  "created": "2026-12-03T17:16:04Z",
+  "url": "a/2026-12-03-pakistan-navy-chief-receives-saudi-arabia-s-highest-military-438e.html"
+ },
+ {
+  "id": "fcb4e91810c96adb",
+  "region": "local",
+  "category": "news",
+  "title": "Pakistan and China open Green Channel at Khunjerab border crossing",
+  "summary": "A new Green Channel has been launched at the Khunjerab border to expedite trade between Pakistan and China.",
+  "paragraphs": [
+   "Dawn reported that Pakistan and China officially opened a Green Channel at the Khunjerab border crossing on Thursday. To mark the launch, five trucks carrying Xinjiang walnuts and two trucks of Pakistani pine nuts crossed the border.",
+   "The new initiative provides priority processing designed to cut clearance times by approximately 30 percent and allow same-day release for eligible goods. Additionally, an upgraded passenger facilitation centre and a Customs Complex were inaugurated at Sost."
+  ],
+  "sources": [
+   {
+    "source": "Dawn",
+    "title": "Pakistan, China open ‘Green Channel’ at Khunjerab border crossing",
+    "link": "https://www.dawn.com/news/2048676/pakistan-china-open-green-channel-at-khunjerab-border-crossing",
+    "published": "2026-12-03T10:00:42Z",
+    "used_text": "• Five trucks of Xinjiang walnuts, two of Pakistani pine nuts cross border to mark launch • Priority processing under initiative to cut clearance time by about 30pc, allow same-day release for eligible goods • Upgraded passenger facilitation centre, Customs Complex inaugurated at Sost GILGIT:…"
+   }
+  ],
+  "created": "2026-12-03T17:16:04Z",
+  "url": "a/2026-12-03-pakistan-and-china-open-green-channel-at-khunjerab-border-fcb4.html"
+ },
+ {
+  "id": "7c3bf26577c9c955",
+  "region": "local",
+  "category": "news",
+  "title": "Federal Investigation Agency confirms victims of Libya boat tragedy belong to Bajaur",
+  "summary": "The FIA has confirmed that all 35 victims of the recent boat tragedy in Libya were from Bajaur.",
+  "paragraphs": [
+   "The Federal Investigation Agency (FIA) has confirmed that all 35 victims of the fatal boat tragedy in Libya belonged to the Bajaur district, according to ARY News."
+  ],
+  "sources": [
+   {
+    "source": "ARY News",
+    "title": "Libya boat tragedy: All 35 victims belonged to Bajaur, FIA confirms",
+    "link": "https://arynews.tv/libya-boat-tragedy-all-35-victims-belonged-to-bajaur-fia-confirms",
+    "published": "2026-12-03T10:17:44Z",
+    "used_text": "Libya boat tragedy: All 35 victims belonged to Bajaur, FIA confirms"
+   }
+  ],
+  "created": "2026-12-03T17:16:04Z",
+  "url": "a/2026-12-03-federal-investigation-agency-confirms-victims-of-libya-boat-tragedy-7c3b.html"
+ },
+ {
+  "id": "77e278cf486c6cde",
+  "region": "local",
+  "category": "news",
+  "title": "Gold prices record significant surge across Pakistan",
+  "summary": "Gold and silver prices increased significantly across Pakistan, with gold jumping by Rs6,600 per tola.",
+  "paragraphs": [
+   "Gold and silver prices marked an increase in Pakistan on Thursday, according to ARY News. Dunya News and Aaj News further specified that the price of gold surged by Rs6,600 per tola."
+  ],
+  "sources": [
+   {
+    "source": "ARY News",
+    "title": "Gold, silver prices increase in Pakistan",
+    "link": "https://arynews.tv/gold-silver-prices-increase-in-pakistan",
+    "published": "2026-12-03T12:13:24Z",
+    "used_text": "Gold, silver prices increase in Pakistan"
+   },
+   {
+    "source": "Aaj News",
+    "title": "Gold price jumps by Rs6,600 per tola in Pakistan",
+    "link": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE90azctemxMbXg5czY5Ukxhc2s1MkpZUVUzcTFGVG04akFuOUhZbklCT1lZem1wOW5UWGVwcXBac2xSNDhzX09IazdMUkVJUQ?oc=5",
+    "published": "2026-12-03T11:10:36Z",
+    "used_text": ""
+   },
+   {
+    "source": "Dunya News",
+    "title": "Gold prices surge by Rs6,600 per tola in Pakistan",
+    "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQbzdMc2lLMWFWZTFZYmhZRmpFRjkzWHFzbTZXTktpbnZyZEdQVGJjczMzZ0Y3TzZRWjdFdnFwYS1tTTU5TVlORFU2SjZBMDEtaE0tSHlVaHVfRV9RWDN1ZjhTeEdFWTBfdXlYWVdwM0lzR2lRVFBWTHZjaU81YlZPNUhmMUlMRFVodFdCbVdjdlZPQdIBVkFVX3lxTE83VnNBV0NDaUd1d1NNT2t2N2pkbFhWVV9HZWJOS09ZSk9NbFpxUmZ2RzlDRVE5YXNUYm1ETlJQY2xZTGY1b0FJekFNbFBFUUp3TDRRTUln?oc=5",
+    "published": "2026-12-03T10:34:18Z",
+    "used_text": ""
+   }
+  ],
+  "created": "2026-12-03T17:16:04Z",
+  "url": "a/2026-12-03-gold-prices-record-significant-surge-across-pakistan-77e2.html"
+ },
+ {
+  "id": "6bc4dde1d4ec7013",
+  "region": "local",
+  "category": "news",
+  "title": "Pakistan Stock Exchange experiences sharp decline as KSE-100 plunges",
+  "summary": "The Pakistan Stock Exchange suffered a major drop, with the KSE-100 index losing thousands of points.",
+  "paragraphs": [
+   "The Pakistan Stock Exchange (PSX) faced heavy selling pressure, continuing a bearish trend from Wednesday when profit-taking caused a 486-point dip, Dawn reported.",
+   "According to ARY News and Dawn, the benchmark KSE-100 index plunged significantly, losing over 2,000 to nearly 3,000 points. Dawn specifically reported a drop of 3,134.07 points, or 1.77 per cent."
+  ],
+  "sources": [
+   {
+    "source": "ARY News",
+    "title": "PSX: Stock ends lower as KSE-100 index losses over 2,000 points",
+    "link": "https://arynews.tv/psx-stock-ends-lower-as-kse-100-index-losses-over-2000-points",
+    "published": "2026-12-03T12:27:26Z",
+    "used_text": "PSX: Stock ends lower as KSE-100 index losses over 2,000 points"
+   },
+   {
+    "source": "Dawn",
+    "title": "Bears take charge as PSX plunges by 2,800 points",
+    "link": "https://www.dawn.com/news/2048742/bears-take-charge-as-psx-plunges-by-2800-points",
+    "published": "2026-12-03T12:03:42Z",
+    "used_text": "The Pakistan Stock Exchange’s (PSX) benchmark KSE-100 index plunged by nearly 3,000 points on Thursday. The PSX continued its bearish momentum from Wednesday , when investors took profits, resulting in the KSE-100 closing 486 points lower. The KSE-100 index dropped by 3,134.07 points, or 1.77 per…"
+   }
+  ],
+  "created": "2026-12-03T17:16:04Z",
+  "url": "a/2026-12-03-pakistan-stock-exchange-experiences-sharp-decline-as-kse-100-6bc4.html"
+ },
+ {
+  "id": "4ffeb1f0f758bd18",
+  "region": "local",
+  "category": "news",
+  "title": "Prime Minister Shehbaz Sharif to attend ECO summit in Tehran",
+  "summary": "Prime Minister Shehbaz Sharif is scheduled to visit Iran to attend the 18th ECO summit in Tehran.",
+  "paragraphs": [
+   "Prime Minister Shehbaz Sharif will travel to Iran on Friday (Dec 4) following a trip to Russia to participate in the 18th summit of the Economic Cooperation Organisation (ECO) in Tehran, the Foreign Office announced and 92 News reported.",
+   "According to Dawn, the summit is set to be held under the theme “Prosperous ECO Region through Stronger Solidarity and Integration”."
+  ],
+  "sources": [
+   {
+    "source": "Aaj News",
+    "title": "Shehbaz Sharif Iran Visit | ECO Summit | Tehran | Iran President Meeting - 6PM HEADLINES 03 Dec",
+    "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxQWFJraDlOMnZZaUdLU3k3b1hzS21TcmlBQVU1UllDTDlaZjJfcUh1RnhkNnB1dkprUjMxa3JJbzJxcktHWDRLUnhWdnBWRHJ0ZUpOME9MWlQ3WHhtOERIUTdnTlI4ZzcwZGhpUXBBZ0VVcVdVWjVmclJkaWZhQnQtVmJuWG9WVDI3OHJLNWZvQkhrNjdQR3JRU2wtSUVUUl9WODBXQnNfQXY5M2RNOVJ3UlNsRzZkT0NIQWNVYjJ2dlc2Y2M?oc=5",
+    "published": "2026-12-03T13:57:08Z",
+    "used_text": ""
+   },
+   {
+    "source": "Dawn",
+    "title": "PM Shehbaz to visit Iran after Russia trip for ECO summit on Dec 4",
+    "link": "https://www.dawn.com/news/2048769/pm-shehbaz-to-visit-iran-after-russia-trip-for-eco-summit-on-dec-4",
+    "published": "2026-12-03T12:08:02Z",
+    "used_text": "Prime Minister Shehbaz Sharif will visit Iran on Friday (Dec 4) to attend the 18th summit of the Economic Cooperation Organisation (ECO) in Tehran, the Foreign Office (FO) said on Thursday. The summit will be held under the theme “Prosperous ECO Region through Stronger Solidarity and Integration”.…"
+   },
+   {
+    "source": "92 News",
+    "title": "PM Shehbaz to attend ECO summit in Tehran today",
+    "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTE1tdk1WUHJIc1dEQkxGbXpxZnU2a3dkWlBYaTd6TWFQRDdLM1FuMkIyTlp3emZpN2lZUVpYd21jRmxYUlBLeUVyYWdJY0FrSThJNDdwX1NvQ01WR2o5M3QxREQwZC1pbnViSjlKVGFSOGhvY2V4T0dLdXpIYUc4QQ?oc=5",
+    "published": "2026-12-03T11:59:15Z",
+    "used_text": ""
+   }
+  ],
+  "created": "2026-12-03T17:16:04Z",
+  "url": "a/2026-12-03-prime-minister-shehbaz-sharif-to-attend-eco-summit-in-4ffe.html"
+ },
+ {
+  "id": "506e36099947ac83",
+  "region": "local",
+  "category": "news",
+  "title": "PTI announces participation in Punjab local government polls while expressing reservations",
+  "summary": "PTI leadership announced participation in the upcoming Punjab local body elections while demanding a postponement due to scheduling concerns.",
+  "paragraphs": [
+   "Pakistan Tehreek-e-Insaf (PTI) Chairman Barrister Gohar Ali Khan announced that the party would actively participate in the upcoming local government elections in Punjab, as reported by 92 News and Aaj News.",
+   "However, Dawn noted that hours after the announcement, the party expressed reservations over the election schedule and demanded that the electoral process be postponed for the first phase of local polls covering 21 districts."
+  ],
+  "sources": [
+   {
+    "source": "92 News",
+    "title": "PTI to actively participate in upcoming local bodies elections in Punjab",
+    "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxOREpxRm1NbHlMTjQwcXFCd3VDRG5qd0Rfa3RIQjFGUnpDOFJOWEZYVW1KVkVhWG0xNDl2S3BaRzQ5Wmd3ZEptMmZidmVCRmZvenZQN3ZyQjRaQV8yTTNPRmpsRVpoOEVXTWh5QjQ3XzE5SGtJWlpweEVwYjlqRVZreUM0cDAzNi1pRUxadWpuOFJDNU1EU3FPdVpXR09KUQ?oc=5",
+    "published": "2026-12-03T15:45:02Z",
+    "used_text": ""
+   },
+   {
+    "source": "Dawn",
+    "title": "PTI demands suspension of LG elections in Punjab hours after Gohar says party will 'fully participate'",
+    "link": "https://www.dawn.com/news/2048764/pti-demands-suspension-of-lg-elections-in-punjab-hours-after-gohar-says-party-will-fully-participate",
+    "published": "2026-12-03T15:23:17Z",
+    "used_text": "ISLAMABAD: Hours after PTI Chairman Barrister Gohar Ali Khan’s claim that the party would participate in the upcoming local government (LG) polls in Punjab, the party expressed reservations over the schedule and demanded that the electoral process be postponed. The first phase of LG elections in 21…"
+   },
+   {
+    "source": "Aaj News",
+    "title": "Barrister Gohar Announces PTI’s Full Participation in Punjab Local Elections",
+    "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxOQlY5dlcxR2lqTHg1R1RXWm9FcTFfSUNUVjg1Tk02YlhzX0RpcDhNTXFNbFlRLVlGU3QtQUl0VjlDTmxBamtLdVJoSVlKdTY5SVhEVjRrdEFTaDRWRm1RWFUxV3BqY3hsTGNpRVkwZEhJTkhhTnM2dHFQcEtJLUdxMDBoYnpPQ21vMjFHTlNOTzJlbDVqRWYxLVhiZTVXS2tvdVQ3LWFDaUhydDlMcTNYVXNFQ050RzFIQ3JTV3Zybw?oc=5",
+    "published": "2026-12-03T11:32:08Z",
+    "used_text": ""
+   }
+  ],
+  "created": "2026-12-03T17:16:04Z",
+  "url": "a/2026-12-03-pti-announces-participation-in-punjab-local-government-polls-while-506e.html"
+ },
+ {
+  "id": "27da2d9fecea40d6",
+  "region": "local",
+  "category": "sports",
+  "title": "Pakistan unveils squad for upcoming Women's Under-19 Asia Cup",
+  "summary": "Pakistan announced its national squad for the upcoming Women's Under-19 Asia Cup.",
+  "paragraphs": [
+   "Pakistan officially unveiled its squad for the upcoming Women’s Under-19 Asia Cup, according to reports from 92 News and Dunya News.",
+   "Further details regarding the selected players and tournament preparations were highlighted across regional sports platforms."
+  ],
+  "sources": [
+   {
+    "source": "92 News",
+    "title": "Pakistan unveils squad for upcoming Women’s Under-19 Asia Cup",
+    "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxOZUJCQkhBeXZVR1NpYlJMc3hhbjVwV2JMLTQwdTZZX2pQMDJpRDVRd3FEQ0xRQ0Y2bVk4Q2JCdXpPVzBmdnV2WENoc05PUldtT290a0Vsd0tGQVgyTGxieExhbTNCUVMxQi15OFptWUVPRmJaMm1rSFJxSzl2T3lDRmdTOGd2Y3RlR3dfeEFIbw?oc=5",
+    "published": "2026-12-03T11:59:15Z",
+    "used_text": ""
+   },
+   {
+    "source": "Dunya News",
+    "title": "Pakistan announce Women's U19 Asia Cup squad",
+    "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNdmcwa0JrRnlmYUhCV0JoNHRNQXMycEtKNWI5QzJJVHo5Z29ZcWsyMFUzeVJCQXdKWWhuVXJJdUI2Ym9CSEU1Wl94dG1YNUdjWktSMGhhX2tpX3I5R0RDV21xcE9TM3pHNlNXd1dGZV9OSUZUT3I0RDJ4T0dETWZMY01MYmpjZ2VD0gFWQVVfeXFMTnoyOWE0TEFSTnRXSkpGdnNBeDl5NkgtYmIwb0o4VUJOMWhlRUVvU1RUaG9BdEJXTnVwa0VPZ0MxTy04eV93b3liN2oyTE45YTJfNmtCX0E?oc=5",
+    "published": "2026-12-03T06:29:23Z",
+    "used_text": ""
+   }
+  ],
+  "created": "2026-12-03T17:16:04Z",
+  "url": "a/2026-12-03-pakistan-unveils-squad-for-upcoming-women-s-under-19-27da.html"
+ },
+ {
+  "id": "eda897f76339cfe4",
+  "region": "local",
+  "category": "sports",
+  "title": "Peshawar defeats Multan to win National Physical Disability T20 Cricket Championship",
+  "summary": "Peshawar secured a 19-run victory over defending champions Multan in the National Physical Disability T20 Cricket Championship final.",
+  "paragraphs": [
+   "Peshawar emerged victorious in the final of the International Committee of the Red Cross (ICRC) National Physical Disability T20 Cricket Championship, defeating six-time defending champions Multan by 19 runs, Dawn reported.",
+   "The tournament was jointly organised by the ICRC and the Pakistan cricket authorities, culminating in a competitive final match in Karachi."
+  ],
+  "sources": [
+   {
+    "source": "Dawn",
+    "title": "National Physical Disability T20 Cricket Championship: Peshawar defeat 6-time champions Multan by 19 runs",
+    "link": "https://www.dawn.com/news/2048783/national-physical-disability-t20-cricket-championship-peshawar-defeat-6-time-champions-multan-by-19-runs",
+    "published": "2026-12-03T14:14:10Z",
+    "used_text": "KARACHI: The final of the International Committee of the Red Cross (ICRC) National Physical Disability T20 Cricket Championship was played on Thursday, with Peshawar defeating defending six-time champions Multan by 19 runs. The final of the tournament, organised by the ICRC and the Pakistan…"
+   }
+  ],
+  "created": "2026-12-03T17:16:04Z",
+  "url": "a/2026-12-03-peshawar-defeats-multan-to-win-national-physical-disability-t20-eda8.html"
+ },
+ {
+  "id": "458b8aefcebc1928",
+  "region": "international",
+  "category": "news",
+  "title": "Winter Rains Bring Flooding and Distress to Gaza",
+  "summary": "Heavy winter rains and strong winds have caused severe flooding and damaged makeshift tents across Gaza, compounding the crisis for the territory's population.",
+  "paragraphs": [
+   "According to DW, Gaza's population of 2 million people faced severe weather conditions as winter rains and winds damaged and flooded numerous makeshift tents. Al Jazeera reported that a five-year-old boy drowned after heavy rains flooded the area, leaving displaced Palestinians struggling to survive amid ongoing rebuilding delays and the continued presence of Israel's military in most of the territory.",
+   "France 24 and Al Jazeera noted that the torrential downpours also flooded schools and hospitals, leaving aid pleas unanswered and resulting in collapsed shelters and overwhelmed medical facilities."
+  ],
+  "sources": [
+   {
+    "source": "DW",
+    "title": "Gaza's embattled population struck by rains, winds",
+    "link": "https://www.dw.com/en/gaza-s-embattled-population-struck-by-rains-winds/a-80134616?maca=en-rss-en-all-1573-rdf",
+    "published": "2026-12-03T17:06:00Z",
+    "used_text": "The enclave's 2 million people saw many of their makeshift tents damaged and flooded as a result of winter rains. Gaza's rebuilding is yet to be agreed, with Israel's military still presesnt in most of the territory."
+   },
+   {
+    "source": "Al Jazeera",
+    "title": "Jerusalem Daily: Child drowns after heavy rain floods Gaza",
+    "link": "https://www.aljazeera.com/video/newsfeed/2026/12/3/jerusalem-daily-child-drowns-after-heavy-rain-floods-gaza?traffic_source=rss",
+    "published": "2026-12-03T16:18:50Z",
+    "used_text": "A five-year-old boy has drowned as heavy rains flood Gaza, leaving displaced Palestinians struggling to survive."
+   },
+   {
+    "source": "France 24",
+    "title": "Heavy rain floods tents, schools, hospitals in war-battered Gaza",
+    "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOS3pZQ1l0dS1nVERUMFpTVWZ5bGFyY0Y0NWVYVDBDWWEwRFoyVkZjS193OEo5cmNWalliOHF2R0xDckFSZkpoYkh0MlNMQVB4VVY5ZjNsLXRBZzZiTVpaNUV5V2dXRTYzaXZsQUQ2MFhzMExzWlIzR3B4MWxsMm0wMDhkRTFzRXJ6R2dWeHNtbC1uRTUya3hzLVFHLV91WXZNRV84X3JEbmM?oc=5",
+    "published": "2026-12-03T15:05:09Z",
+    "used_text": ""
+   },
+   {
+    "source": "Al Jazeera",
+    "title": "‘Tragedy’: Rains flood tents, hospitals in Gaza amid Israeli aid curbs",
+    "link": "https://www.aljazeera.com/news-analysis/2026/12/3/tragedy-rains-flood-tents-hospitals-in-gaza-amid-israeli-aid-curbs?traffic_source=rss",
+    "published": "2026-12-03T13:52:13Z",
+    "used_text": "Aid pleas go unanswered as Gaza reels from torrential rain, resulting in collapsed shelters and overwhelmed hospitals."
+   },
+   {
+    "source": "Al Jazeera",
+    "title": "Mother grieves drowned child amid flooding in Gaza",
+    "link": "https://www.aljazeera.com/video/newsfeed/2026/12/3/mother-grieves-drowned-child-amid-flooding-in-gaza?traffic_source=rss",
+    "published": "2026-12-03T12:08:55Z",
+    "used_text": "A Palestinian child has drowned amid severe flooding in Gaza."
+   }
+  ],
+  "created": "2026-12-03T17:16:04Z",
+  "url": "a/2026-12-03-winter-rains-bring-flooding-and-distress-to-gaza-458b.html"
+ },
+ {
+  "id": "8115fbabde9ba035",
+  "region": "international",
+  "category": "news",
+  "title": "Tech Giants and Security Agencies Issue Quantum Encryption Warnings",
+  "summary": "Major technology companies and security agencies have warned that advancements in AI and quantum computing threaten current encryption standards.",
+  "paragraphs": [
+   "According to CNBC and Euronews, major tech firms and the NSA issued urgent calls for businesses to adopt stronger encryption to protect against theoretical threats posed by artificial intelligence and quantum computing to next-generation cryptographic standards. Euronews added that Cloudflare's CEO warned users that two common cryptographic methods should be considered affected, including one utilized by Bitcoin to sign transactions.",
+   "DW reported that investors rushed to offload cryptocurrency holdings following the warnings, which contributed to a sharp tumble in bitcoin and crypto share prices."
+  ],
+  "sources": [
+   {
+    "source": "CNBC",
+    "title": "AI, quantum computing and encryption security explained",
+    "link": "https://www.cnbc.com/2026/12/03/ai-quantum-encryption-security.html",
+    "published": "2026-12-03T15:59:54Z",
+    "used_text": "Cryptography, encryption, post-quantum cryptography — these are all terms you may have come across. Let's break down what's happened and what it all means."
+   },
+   {
+    "source": "CNBC",
+    "title": "'Do not ignore this’: Tech giants urge post-quantum encryption after NSA cybersecurity warning",
+    "link": "https://www.cnbc.com/2026/12/03/tech-microsoft-anthropic-quantum-crypto-nsa-warning.html",
+    "published": "2026-12-03T15:00:11Z",
+    "used_text": "Tech giants issued a call on Thursday for firms to adopt stronger encryption to resist quantum computers after a breakthrough in cryptographic discoveries."
+   },
+   {
+    "source": "BBC News",
+    "title": "Tech companies issue urgent call for advanced security over AI threat",
+    "link": "https://www.bbc.co.uk/news/articles/cm9w9xrkqk5no?at_medium=RSS&at_campaign=rss",
+    "published": "2026-12-03T14:55:41Z",
+    "used_text": "Major tech firms are calling for encryption upgrades after a warning from US security agency the NSA."
+   },
+   {
+    "source": "CNBC",
+    "title": "Tech companies give markets a scare about encryption. What investors need to know",
+    "link": "https://www.cnbc.com/2026/12/02/anthropic-cryptography-post-quantum-security.html",
+    "published": "2026-12-03T14:13:57Z",
+    "used_text": "A leak from Anthropic is posing theoretical threats to next-gen cryptographic standards"
+   },
+   {
+    "source": "DW",
+    "title": "Bitcoin, crypto shares tumble after AI giants' encryption warning",
+    "link": "https://www.dw.com/en/bitcoin-crypto-shares-tumble-after-ai-giants-encryption-warning/a-80129587?maca=en-rss-en-all-1573-rdf",
+    "published": "2026-12-03T13:45:00Z",
+    "used_text": "Investors rushed to offload cryptocurrency holdings as trading ramped up on Thursday. This followed warnings from US security agencies and tech giants about the encryption standards that underpin cryptocurrencies."
+   },
+   {
+    "source": "Euronews",
+    "title": "Bitcoin plunges to two-year low after NSA warns AI discoveries threaten cryptography",
+    "link": "https://www.euronews.com/2026/12/03/bitcoin-plunges-to-two-year-low-after-nsa-warns-ai-discoveries-threaten-cryptography",
+    "published": "2026-12-03T11:38:31Z",
+    "used_text": "Bitcoin and Ether tumbled on Thursday after the NSA warned that AI discoveries and advances in quantum computing threaten cryptography. Cloudflare's CEO said users should assume two common cryptographic methods are affected, including one Bitcoin uses to sign transactions."
+   },
+   {
+    "source": "Euronews",
+    "title": "Could AI one day break the encryption that keeps our banking, emails and messages safe?",
+    "link": "https://www.euronews.com/2026/12/03/could-ai-one-day-break-the-encryption-that-keeps-our-banking-emails-and-messages-safe",
+    "published": "2026-12-03T11:23:10Z",
+    "used_text": "The US, UK and German governments and Big Tech have issued warnings that increasingly advanced AI models could undermine existing encrypted communications. They're now calling for a transition to post-quantum cryptography as soon as possible."
+   }
+  ],
+  "created": "2026-12-03T17:16:04Z",
+  "url": "a/2026-12-03-tech-giants-and-security-agencies-issue-quantum-encryption-warnings-8115.html"
+ },
+ {
+  "id": "a9ce09f012832b16",
+  "region": "international",
+  "category": "news",
+  "title": "Record Migration and Boat Tragedies Highlight Atlantic Route",
+  "summary": "Spain's interior ministry reported record migrant arrivals in November, while families mourn relatives lost in a shipwreck.",
+  "paragraphs": [
+   "According to BBC News, a record 15,754 migrants reached Spain's Canary Islands by boat from West Africa in November, based on figures from Spain's interior ministry. In a separate tragedy reported by the BBC, families in Senegal expressed deep grief after an overcrowded boat carrying migrants ran aground off the coast of Mauritania, leaving more than 100 people feared dead."
+  ],
+  "sources": [
+   {
+    "source": "BBC News",
+    "title": "'Seven of my relatives secretly left on a boat from Senegal for Europe, they all died'",
+    "link": "https://www.bbc.co.uk/news/articles/c63egdj4p3wqo?at_medium=RSS&at_campaign=rss",
+    "published": "2026-12-03T16:46:35Z",
+    "used_text": "A record 15,754 migrants reached Spain's Canary Islands by boat from West Africa in November, according to Spain's interior ministry."
+   },
+   {
+    "source": "BBC News",
+    "title": "What we know about the Senegal migrant boat tragedy",
+    "link": "https://www.bbc.co.uk/news/videos/c8752xd211k3o?at_medium=RSS&at_campaign=rss",
+    "published": "2026-12-03T16:26:47Z",
+    "used_text": "More than 100 people are feared to have died after an overcrowded boat carrying migrants from Senegal ran aground."
+   },
+   {
+    "source": "BBC News",
+    "title": "Senegal families mourn after more than 100 dead in migrant boat tragedy",
+    "link": "https://www.bbc.co.uk/news/videos/cqx2wgrjzeejo?at_medium=RSS&at_campaign=rss",
+    "published": "2026-12-03T13:58:20Z",
+    "used_text": "Families in Senegal tell the BBC of their grief after the overcrowded boat carrying migrants ran aground off the coast of Mauritania."
+   }
+  ],
+  "created": "2026-12-03T17:16:04Z",
+  "url": "a/2026-12-03-record-migration-and-boat-tragedies-highlight-atlantic-route-a9ce.html"
+ },
+ {
+  "id": "2f56c490940c5a25",
+  "region": "international",
+  "category": "news",
+  "title": "UN Warns Strongest El Niño on Record Set to Peak",
+  "summary": "The World Meteorological Organization warns that the strongest El Niño event since 1950 is expected to peak around December or January.",
+  "paragraphs": [
+   "According to Euronews and Al Jazeera, the World Meteorological Organization reported that the current El Niño is the strongest since modern measurements began in 1950. The UN agency warned that the weather phenomenon is set to peak around December or January, with its impacts expected to continue well into 2027.",
+   "DW noted that the record-breaking conditions unfold in a world where higher temperatures and drought conditions have already reshaped lives, economies, and the planet."
+  ],
+  "sources": [
+   {
+    "source": "Euronews",
+    "title": "Strongest El Niño on record set to peak in coming weeks, UN warns",
+    "link": "https://www.euronews.com/video/2026/12/03/strongest-el-nino-on-record-set-to-peak-in-coming-weeks-un-warns",
+    "published": "2026-12-03T15:01:44Z",
+    "used_text": "The current El Niño is the strongest since modern measurements began in 1950 and is expected to peak around December or January, the World Meteorological Organization says. The UN agency warns its impacts will continue well into 2027."
+   },
+   {
+    "source": "DW",
+    "title": "Record-breaking El Nino to last through March 2027",
+    "link": "https://www.dw.com/en/record-breaking-el-nino-to-last-through-march-2027/a-80127028?maca=en-rss-en-all-1573-rdf",
+    "published": "2026-12-03T12:25:00Z",
+    "used_text": "This year's El Nino, on track to be the strongest since 1950, takes place in a world where higher temperatures and drought conditions have reshaped people's lives, economy and the planet."
+   },
+   {
+    "source": "Al Jazeera",
+    "title": "‘Strongest El Nino on record’ to peak in December-January, UN warns",
+    "link": "https://www.aljazeera.com/news/2026/12/3/strongest-el-nino-on-record-to-peak-in-december-and-january-un-warns?traffic_source=rss",
+    "published": "2026-12-03T12:01:23Z",
+    "used_text": "Strongest El Nino event since modern records began is expected to persist well into next year, UN weather agency warns."
+   }
+  ],
+  "created": "2026-12-03T17:16:04Z",
+  "url": "a/2026-12-03-un-warns-strongest-el-ni-o-on-record-set-2f56.html"
+ },
+ {
+  "id": "b7810cba0be1262c",
+  "region": "international",
+  "category": "news",
+  "title": "Norway Ousts Nobel Peace Prize Committee Chair in Historic Move",
+  "summary": "Norway's ruling party has decided not to renew the mandate of Nobel Peace Prize committee president Jørgen Watne Frydnes.",
+  "paragraphs": [
+   "According to BBC News and Euronews, Norway's ruling Labour Party decided not to renew the mandate of Nobel Peace Prize committee president Jørgen Watne Frydnes, marking an unprecedented move in the award's 125-year history. BBC News reported that defenders of the prize believe the departure could call into question the committee's independence."
+  ],
+  "sources": [
+   {
+    "source": "BBC News",
+    "title": "Norway ousts Nobel Peace Prize chair in rare move",
+    "link": "https://www.bbc.co.uk/news/articles/cw987n7qrqnyo?at_medium=RSS&at_campaign=rss",
+    "published": "2026-12-03T15:17:53Z",
+    "used_text": "Defenders of the Nobel Peace Prize believe Jørgen Watne Frydnes's departure could call into question the committee's independence."
+   },
+   {
+    "source": "Euronews",
+    "title": "Norway's ruling party axes Nobel Peace Prize committee chief in historic first",
+    "link": "https://www.euronews.com/2026/12/03/norways-ruling-party-axes-nobel-peace-prize-committee-chief-in-historic-first",
+    "published": "2026-12-03T12:49:11Z",
+    "used_text": "Norway's ruling Labour Party has decided not to renew the mandate of Nobel Peace Prize committee president Jørgen Watne Frydnes, marking an unprecedented move in the award's 125-year history."
+   },
+   {
+    "source": "CNBC",
+    "title": "Nobel Peace Prize chair removed after unprecedented snub by Norwegian government",
+    "link": "https://www.cnbc.com/2026/12/03/norway-nobel-peace-chair-trump-slammed-prize.html",
+    "published": "2026-12-03T12:09:32Z",
+    "used_text": "Norway has ousted the chair of the Nobel Peace Prize committee, Jørgen Watne Frydnes, in an unprecedented move."
+   }
+  ],
+  "created": "2026-12-03T17:16:04Z",
+  "url": "a/2026-12-03-norway-ousts-nobel-peace-prize-committee-chair-in-historic-b781.html"
+ },
+ {
+  "id": "9d249f92ec657fa4",
+  "region": "international",
+  "category": "news",
+  "title": "European Commission Accuses Meta Over Scam Ads",
+  "summary": "The European Commission has accused Meta of failing to protect Facebook and Instagram users from deceptive advertisements and scams.",
+  "paragraphs": [
+   "According to Euronews and DW, the European Commission stated that Meta did not do enough to spot scam advertisements, including AI-generated content, on Facebook and Instagram. An EU Commission official noted that financial scams have cost Europeans billions in euros, with the Commission threatening potential fines against the company for the deceptive ads."
+  ],
+  "sources": [
+   {
+    "source": "CNBC",
+    "title": "Meta faces hefty fines as EU accuses it of failing to protect Facebook, Instagram users from scammers",
+    "link": "https://www.cnbc.com/2026/12/03/meta-faces-hefty-fines-as-eu-accuses-it-of-failing-to-protect-facebook-instagram-users-from-scammers.html",
+    "published": "2026-12-03T14:56:20Z",
+    "used_text": "An EU Commission official said financial scams cost Europeans billions in euros."
+   },
+   {
+    "source": "DW",
+    "title": "EU says Meta failed to spot scam AI ads on Facebook and Instagram",
+    "link": "https://www.dw.com/en/eu-says-meta-failed-to-spot-scam-ai-ads-on-facebook-and-instagram/a-80129793?maca=en-rss-en-all-1573-rdf",
+    "published": "2026-12-03T14:29:00Z",
+    "used_text": "The European Commission said Meta didn't do enough to spot scam advertisements, including AI-generated content, on its platforms. The Commission threatened to fine the company over the \"deceptive advertisements.\""
+   },
+   {
+    "source": "France 24",
+    "title": "EU says Meta failing to protect Facebook, Instagram users from scam ads",
+    "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOTkNRZlRid2F1Q3AyNTU3TEtsbUt2R1V1c0RVN2MtblAtQlhrcDktVW9Zb0FFbmZscWljWkdXVmtYemNKY3NoSWgwdmVrNmRrTDZiY1pnLVBFX1h0RDJuVm1faExmYUk4UmFSOXJhd01IU3BBNGZpQ3VadmFycW9JMHJ0SlJSUVJRZ29WMVdLWlJSNUMwZG9oSWM0ZkVseUxyeGZGSW12Rm53WnhVNC1vcElteXJwYzNa?oc=5",
+    "published": "2026-12-03T11:19:21Z",
+    "used_text": ""
+   }
+  ],
+  "created": "2026-12-03T17:16:04Z",
+  "url": "a/2026-12-03-european-commission-accuses-meta-over-scam-ads-9d24.html"
+ },
+ {
+  "id": "a1b0e271ffe6ea1b",
+  "region": "international",
+  "category": "news",
+  "title": "Nvidia CEO Testifies Before Senate on Chip Controls",
+  "summary": "Nvidia CEO Jensen Huang testified before the Senate regarding AI chip export controls and China supply chain leakages.",
+  "paragraphs": [
+   "According to CNBC, Nvidia CEO Jensen Huang faced questions from the Senate regarding AI chip export controls, China-related questions, and stock reactions. DW reported that in his first public testimony concerning his affair with a suspected Chinese intelligence asset, Huang stated his belief that some restricted Nvidia chips had reached China via supply chain leakages."
+  ],
+  "sources": [
+   {
+    "source": "CNBC",
+    "title": "Jensen Huang testimony focuses on affairs, China chip diversion: Live updates",
+    "link": "https://www.cnbc.com/2026/12/03/nvidia-ceo-jensen-huang-testimony-live-updates.html",
+    "published": "2026-12-03T17:14:16Z",
+    "used_text": "Follow Nvidia CEO Jensen Huang's testimony today before the Senate on AI chip export controls, China questions and Nvidia stock reaction."
+   },
+   {
+    "source": "DW",
+    "title": "Nvidia's Jensen Huang tells Senate of 'leakages' in chip supply chain",
+    "link": "https://www.dw.com/en/nvidia-s-jensen-huang-tells-senate-of-leakages-in-chip-supply-chain/a-80131631?maca=en-rss-en-all-1573-rdf",
+    "published": "2026-12-03T14:57:00Z",
+    "used_text": "In his first public testimony about his affair with a suspected Chinese intelligence asset, Jensen Huang said that he did believe some restricted Nvidia chips reached China via supply chain \"leakages.\""
+   },
+   {
+    "source": "Al Jazeera",
+    "title": "LIVE: Nvidia CEO Jensen Huang testifies at Senate hearing on China chips",
+    "link": "https://www.aljazeera.com/news/liveblog/2026/12/3/live-nvidia-ceo-jensen-huang-faces-us-senate-hearing-over-china-ties?traffic_source=rss",
+    "published": "2026-12-03T12:00:00Z",
+    "used_text": "The CEO is grilled by both Republican and Democratic members of the Senate Banking Committee."
+   }
+  ],
+  "created": "2026-12-03T17:16:04Z",
+  "url": "a/2026-12-03-nvidia-ceo-testifies-before-senate-on-chip-controls-a1b0.html"
+ },
+ {
+  "id": "81b9c70e01b24d2b",
+  "region": "international",
+  "category": "sports",
+  "title": "Lamine Yamal Ruled Out for the Rest of the Year with Hamstring Injury",
+  "summary": "Barcelona forward Lamine Yamal will miss the remainder of the year and the upcoming Champions League match against Manchester City due to a hamstring injury.",
+  "paragraphs": [
+   "According to Fox News, Barcelona star and World Cup champion Lamine Yamal is expected to miss the rest of the year due to a hamstring injury. BBC News reported that the forward is ruled out until at least the new year, meaning he will miss fixtures including the Champions League game against Manchester City."
+  ],
+  "sources": [
+   {
+    "source": "Fox News",
+    "title": "What We Know About Barcelona, Spain Star Lamine Yamal's Hamstring Injury",
+    "link": "https://www.foxnews.com/sports/lamine-yamal-injury-update-barcelona-news-spain-world-cup",
+    "published": "2026-12-03T14:58:35Z",
+    "used_text": "Barcelona star and World Cup champion Lamine Yamal is expected to miss the rest of the year due to a hamstring injury."
+   },
+   {
+    "source": "BBC News",
+    "title": "Lamine Yamal out for a month & will miss Man City Champions League game",
+    "link": "https://www.bbc.co.uk/sport/football/articles/c5y4jg8dymdko?at_medium=RSS&at_campaign=rss",
+    "published": "2026-12-03T14:27:23Z",
+    "used_text": "Barcelona forward Lamine Yamal is ruled out until at least the new year with a hamstring injury."
+   }
+  ],
+  "created": "2026-12-03T17:16:04Z",
+  "url": "a/2026-12-03-lamine-yamal-ruled-out-for-the-rest-of-the-81b9.html"
+ },
+ {
+  "id": "e4bb990d2233b7a8",
+  "region": "international",
+  "category": "sports",
+  "title": "Football Stars Push for Permanent Players' Council Within FIFA",
+  "summary": "A group of prominent current and former football players is calling for the creation of a permanent Players' Council with voting rights inside FIFA.",
+  "paragraphs": [
+   "According to DW and BBC News, a group of current and former players—including Ilkay Gündogan, Mario Götze, Mesut Özil, Rio Ferdinand, and Ada Hegerberg—are calling for the establishment of a permanent Players' Council with a real vote inside FIFA. The initiative aims to allow the voices of players and fans to help shape the future of football, arriving just months before the FIFA presidential election."
+  ],
+  "sources": [
+   {
+    "source": "BBC News",
+    "title": "Ferdinand, Hegerberg join stars telling Fifa: Let players be game's guardians",
+    "link": "https://www.bbc.co.uk/sport/football/articles/c6kgdn7d4le5o?at_medium=RSS&at_campaign=rss",
+    "published": "2026-12-03T12:40:59Z",
+    "used_text": "More than 40 current and former footballers call for a Players' Council to have permanent voting rights within the Fifa Council to allow the \"voices of players and fans\" to help shape the future of football."
+   },
+   {
+    "source": "DW",
+    "title": "Gündogan, Götze and Özil lead push for player voice at FIFA",
+    "link": "https://www.dw.com/en/gündogan-götze-and-özil-lead-push-for-player-voice-at-fifa/a-80127172?maca=en-rss-en-all-1573-rdf",
+    "published": "2026-12-03T11:54:00Z",
+    "used_text": "A group of current and former players including Ilkay Gündogan, Mario Götze and Mesut Özil are calling for a permanent Players' Council with a real vote inside FIFA — just months before the FIFA presidential election."
+   }
+  ],
+  "created": "2026-12-03T17:16:04Z",
+  "url": "a/2026-12-03-football-stars-push-for-permanent-players-council-within-fifa-e4bb.html"
+ },
+ {
   "id": "24a1531b9cf719d5",
   "region": "local",
   "category": "news",
