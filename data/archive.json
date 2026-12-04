@@ -1,5 +1,731 @@
 [
  {
+  "id": "68fe8d66b5785bd8",
+  "region": "local",
+  "category": "news",
+  "title": "PM Shehbaz Offers to Host Iran-US Talks During ECO Summit in Tehran",
+  "summary": "Prime Minister Shehbaz Sharif arrived in Tehran for the 18th ECO summit and reiterated an offer to host de-escalation talks between Iran and the United States in Islamabad.",
+  "paragraphs": [
+   "Prime Minister Shehbaz Sharif landed in Tehran to attend the 18th Economic Cooperation Organisation (ECO) summit, according to reports by ARY News, Dunya News, Aaj News, Samaa, and Dawn. Dawn noted that Shehbaz arrived in the Iranian capital following the conclusion of his first official visit to Russia, with the summit organized under the theme \"Prosperous ECO Region through Stronger Cooperation.\"",
+   "While addressing the summit, Shehbaz again invited Iran and the United States to Islamabad to conduct talks for de-escalation, Dawn reported. In addition, Samaa stated that the prime minister told Iranian President Pezeshkian that diplomacy represents a sustainable approach to securing peace."
+  ],
+  "sources": [
+   {
+    "source": "Dawn",
+    "title": "At ECO summit, PM Shehbaz offers to again host Iran-US talks in Islamabad",
+    "link": "https://www.dawn.com/news/2048980/at-eco-summit-pm-shehbaz-offers-to-again-host-iran-us-talks-in-islamabad",
+    "published": "2026-12-04T13:36:02Z",
+    "used_text": "Prime Minister Shehbaz Sharif again invited Iran and the United States to Islamabad to hold talks for de-escalation. He extended the offer while addressing the 18th Economic Coo­pe­ra­tion Organisation (ECO) summit in Tehran — being held under the theme “Prosperous ECO Region through Stronger…"
+   },
+   {
+    "source": "Samaa",
+    "title": "Diplomacy sustainable way to achieve peace, Shehbaz tells Pezeshkian",
+    "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPYUdtTnlHS0FQTnZGanczbDkwUlBOT1NxMmNwOGkyM3p3b0lJUVN2MlJ3ZEt4SjhGc3RnUlVzMjBrU0diS1NkMi01SDRHcmp6RERGc1VsazF0ams3djcya2hHS1N2V2dXVjNPV2czR1BRSTRxQ1RnZkt6Vm94T3N0WFo2NzRMWGxIRXRvclA3ZWhuNHlpVnRRelc5a190ZXZE?oc=5",
+    "published": "2026-12-04T13:26:35Z",
+    "used_text": ""
+   },
+   {
+    "source": "ARY News",
+    "title": "PM Shehbaz Sharif lands in Iran to attend ECO Summit",
+    "link": "https://arynews.tv/shehbaz-sharif-lands-in-iran-to-attend-eco-summit",
+    "published": "2026-12-04T10:06:19Z",
+    "used_text": "PM Shehbaz Sharif lands in Iran to attend ECO Summit"
+   },
+   {
+    "source": "Dunya News",
+    "title": "PM Shehbaz arrives in Tehran to attend 18th ECO summit",
+    "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNZW1xLTlZaEs5MHBGcDhuSG5YaFpOMEJsV3ZTUFU2Q21FNW5WU0tjNVRRbjk5ckNiWkxUTk81TjVDeElXZGozRTI0RDByV2lYcjExMDVOcmpVNlBxc3RQdGtnaUZmTUdUdHdTOEhUQTF6VkFrWlI3YW5pRVk1U1JBLXA0Q0ZGdkRpUFlBcVpZdjg5a1BHc2d3YjVlNExUZUFmOXfSAVZBVV95cUxPa1VYTEpheXZramMxUHk4bWR4YUU2VmpEOHlqMExRRzE4bHBEbVpYVk5ERnJZUkZWTWhWYUhJb0l3bmxtdGtabER6UVIybHR4VkllRVg1QQ?oc=5",
+    "published": "2026-12-04T10:03:52Z",
+    "used_text": ""
+   },
+   {
+    "source": "Aaj News",
+    "title": "Shehbaz Sharif arrives in Iran for ECO summit",
+    "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxQbG9NSWNtLWllNXJjUE44cXo4Z0MwUkVTanpDOExxckN5OGx1RzY4Y3kxaXJuN1JlX2VoTDU1c1M5ODZfa0pUczJnV0hrZ1BuUllXWDlVQi16enVNRFNtU3pDM2FHck5zRjRlb0ZyUjMtLTd6bnRuV3BxMVBzTTBvcXZsWVZnaFJLTm00?oc=5",
+    "published": "2026-12-04T09:47:48Z",
+    "used_text": ""
+   },
+   {
+    "source": "Samaa",
+    "title": "PM Shehbaz reaches Tehran for 18th ECO summit",
+    "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxQcEVBR2hoR0x2RGdKMUNoTTlOM3BaanBKR0dRZld4c2YwcFl5SDlLaDZIb0pCcGdkYnUwUDhMTnFVSUx2bjBXbkpuU25mUUsyTGxNeEF0ZU1Ra1hwb09nQTRfQmlYNHdQd3Y1Q3RZY1AyT1VSdG4tNG9OajBRUENWUHJucw?oc=5",
+    "published": "2026-12-04T09:41:30Z",
+    "used_text": ""
+   },
+   {
+    "source": "Dawn",
+    "title": "PM Shehbaz arrives in Tehran to attend ECO meeting",
+    "link": "https://www.dawn.com/news/2048980/pm-shehbaz-arrives-in-tehran-to-attend-eco-meeting",
+    "published": "2026-12-04T09:21:49Z",
+    "used_text": "Prime Minister Shehbaz Sharif on Friday reached Tehran after concluding his first official visit to Russia . The premier is scheduled to attend the 18th summit of the Economic Coo­pe­ra­tion Organisation (ECO) in the Iranian capital. The summit is being held under the theme “Prosperous ECO Region…"
+   },
+   {
+    "source": "Geo News",
+    "title": "PM Shehbaz arrives in Tehran to attend 18th ECO summit",
+    "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNVTlsZlN2STFKMDJESEJrNDR2OFAtcE42dWdkaVR6V3VHS3ZNVHlqQVRFM1NndjNhNmtHd01MMEJnWjVxR05hekg5dGcybHB1OTBhazNDckpUWDZJbFBLQjcwdGxsd1NsWEx6WWtBaDRuYmFDeTVrLWIxTUlKUzR1ZUc0N1hmbmthSTdyMmpQLXo?oc=5",
+    "published": "2026-12-04T09:06:00Z",
+    "used_text": ""
+   }
+  ],
+  "created": "2026-12-04T13:46:55Z",
+  "url": "a/2026-12-04-pm-shehbaz-offers-to-host-iran-us-talks-during-68fe.html"
+ },
+ {
+  "id": "217085d4432523f7",
+  "region": "local",
+  "category": "news",
+  "title": "Foreign Office Clarifies Role and Scope of Troop Deployment to Saudi Arabia",
+  "summary": "The Foreign Office stated that Pakistani soldiers deployed in Saudi Arabia will remain within the kingdom's territory to aid self-defence without undermining regional mediation efforts.",
+  "paragraphs": [
+   "The Pakistani Foreign Office has provided clarity regarding the deployment of national troops to Saudi Arabia under the Makkah defence pact. According to Geo News, the deployment is specifically intended to support the kingdom's self-defence, while Aaj News reported that the military personnel will remain stationed strictly within Saudi territory.",
+   "Foreign Office spokesperson Sajjad Haider Khan explained that sending troops under the pact is not expected to harm Islamabad's standing as a facilitator for regional dialogue and peaceful resolution of conflicts, Dawn reported. In related regional developments, Dunya News noted that the Saudi ambassador met with Pakistan's interior minister to evaluate the regional situation, and Samaa reported that Saudi Arabia intercepted a cruise missile directed toward central Riyadh."
+  ],
+  "sources": [
+   {
+    "source": "Geo News",
+    "title": "Troop deployment in Saudi Arabia aimed at supporting kingdom's self-defence: FO",
+    "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxOSlBEVkNPNmYxeTF4QnFJZVNFdV91UnF6cm94REZfNjVlcklmcWNkcFNNaUlkSGs5U0lYaW51ZVhLdjNCQnAxeTBKQW1iQkpnR2x5ejQ3N2xXMjk1V3VZYU53dElNdHdKSkdPclJZV29ZMmdMNkl1NUV3YTVpZlhhTklmMlJjREJ4N19DQ0c5eFI4NFRFSXFwRGRzQmptLXBkWEhWNXEtX05qY09VR3VzSEV1RFFzb2s?oc=5",
+    "published": "2026-12-04T13:01:00Z",
+    "used_text": ""
+   },
+   {
+    "source": "Aaj News",
+    "title": "Pakistani troops to remain within Saudi territory: FO",
+    "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPX2JrS2FjcU01ZVNlcDVOTk84UElCRVR4OENiRUNRZ1RXcWwzMXkyb3U0OVBQbnZzWExHcGZjR1RmVkRBYnZndXQzc1paczlEdGdmWm1FcGdKY3BsQnhJaVBtWllpaWtwcTV3SWFPa0dhSE9LWjZfVlhpYjNxa1NzNlFSckpxaEtOUU81R2N2TTk2aHhz?oc=5",
+    "published": "2026-12-04T12:33:17Z",
+    "used_text": ""
+   },
+   {
+    "source": "Dawn",
+    "title": "Troop deployment in Saudi Arabia 'not expected' to compromise Pakistan's role as facilitator of regional dialogue: FO",
+    "link": "https://www.dawn.com/news/2048998/troop-deployment-in-saudi-arabia-not-expected-to-compromise-pakistans-role-as-facilitator-of-regional-dialogue-fo",
+    "published": "2026-12-04T10:31:03Z",
+    "used_text": "Foreign Office spokesperson Sajjad Haider Khan clarified on Friday that the deployment of Pakistan’s troops in Saudi Arabia under the Makkah defence pact was “not expected” to compromise Islamabad’s role as a facilitator of regional dialogue aimed at peaceful resolution of disputes. Pakistan, Saudi…"
+   },
+   {
+    "source": "Dunya News",
+    "title": "Saudi ambassador meets interior minister, discusses regional situation",
+    "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPUm8tc3dEcHg4aDhrQVZNMUxyQXJOOGhGWWFqXzNESURXbC1RWEtId3FYcFJmT01Ia25DZ2t1UU05V1dyX1RNZk9WYXpOVnZUV3JHSDRhdGdZVlFYd0lfVXM4OXNHWXV0bTEwZmVkck1IUDg3OWwwR3I1MXlGckV0UHZnUVk2MGdJalU5N2FhbjUwQi1EUVhHNWxiWEM4WldFXzNmc016Q3BxYkJMSGJ1LWJpdkVjUdIBVkFVX3lxTE9FVnFsTjlIbkN3c3dtakVKS19BY1VidGJBRjlBUUlnN3p5Q05CTnpockhrdGRRbGtpdFdXQ3NHdjVqN2I3QjZzSWZtYm1EbXRYb0xTeUZR?oc=5",
+    "published": "2026-12-04T10:03:52Z",
+    "used_text": ""
+   },
+   {
+    "source": "Samaa",
+    "title": "Saudi Arabia intercepts cruise missile targeting central Riyadh",
+    "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPbG5aejBRbzJDakxVMUpPeldBVldIaXlVWUVnTHZRTFQ2NlA4QzlZU0s5a25jYnBLX2pMSzVpWW9XNUxYdkQ5OWtfMDJ1Z24xcExYZUtxQ3RFVkRuajh3bFF1cERoSjFuSHhZTjdNWkN4S2hYbHhSMTlfOEFyLVBmOXhNUC1KY1UxWGZfTGtQUjY0Q0toYlVNX0RVOA?oc=5",
+    "published": "2026-12-04T09:22:40Z",
+    "used_text": ""
+   }
+  ],
+  "created": "2026-12-04T13:46:55Z",
+  "url": "a/2026-12-04-foreign-office-clarifies-role-and-scope-of-troop-deployment-2170.html"
+ },
+ {
+  "id": "148bcf2ee1a21e9d",
+  "region": "local",
+  "category": "news",
+  "title": "Bannu Records Pakistan's 12th Poliovirus Case of 2026",
+  "summary": "Pakistan confirmed its twelfth polio case of 2026 after a five-year-old child in Bannu tested positive for the virus.",
+  "paragraphs": [
+   "A new poliovirus infection has been confirmed in Khyber Pakhtunkhwa, bringing Pakistan's national count for 2026 to 12 cases, according to ARY News and Aaj News.",
+   "Dawn reported that the latest case involves a five-year-old boy from Bannu. The National Emergency Operations Centre for Polio Eradication (NEOC) revealed in an official statement that this diagnosis marks the fourth confirmed polio case originating from the Bannu district during the ongoing year."
+  ],
+  "sources": [
+   {
+    "source": "ARY News",
+    "title": "12th poliovirus case of 2026 reported in Bannu",
+    "link": "https://arynews.tv/12th-poliovirus-case-of-2026-reported-in-bannu",
+    "published": "2026-12-04T13:39:43Z",
+    "used_text": "12th poliovirus case of 2026 reported in Bannu"
+   },
+   {
+    "source": "Aaj News",
+    "title": "Pakistan reports 12th polio case of 2026 from Bannu",
+    "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxORlZzUWpyMEl2VDhpMnNha0doMS12MXRadlEySVZTWTNNVFFlVnYyYk9ZaXNiRHQ3QkdrbVVJTFlPQjNnNkdoRF9iZnVlUjRSUVBvbVJuRkwtQlFBRWRDdEVoOE9VZ3FvLTd2Z3hBM0xZeVg1d2VzSEw2ZHZzSTY4aDI2MHJqaU9zaVR4Tm9ZOW91ZlU?oc=5",
+    "published": "2026-12-04T13:08:32Z",
+    "used_text": ""
+   },
+   {
+    "source": "Dawn",
+    "title": "4th polio case from Bannu takes Pakistan's 2026 tally to 12",
+    "link": "https://www.dawn.com/news/2049000/4th-polio-case-from-bannu-takes-pakistans-2026-tally-to-12",
+    "published": "2026-12-04T11:52:13Z",
+    "used_text": "ISLAMABAD: Pakistan reported its 12th polio case of the ongoing year on Friday, with a five-year-old boy from Khyber Pakhtunkhwa’s Bannu testing positive. The National Emergency Operations Centre for Polio Eradication (NEOC) said in a statement that this was the fourth polio case reported this year…"
+   }
+  ],
+  "created": "2026-12-04T13:46:55Z",
+  "url": "a/2026-12-04-bannu-records-pakistan-s-12th-poliovirus-case-of-2026-148b.html"
+ },
+ {
+  "id": "aed2fb25ec00dd7e",
+  "region": "local",
+  "category": "news",
+  "title": "Unesco Enlists Four Additional Sindh Sites on Heritage Tentative List",
+  "summary": "Four historical locations across Sindh have been included in the Unesco World Heritage Tentative List, raising Pakistan's total to 41.",
+  "paragraphs": [
+   "The United Nations Educational, Scientific and Cultural Organisation (Unesco) has formally included four sites from Sindh on its World Heritage Tentative List, according to Dawn and Dunya News.",
+   "Dawn reported on Friday that this new addition elevates the total number of heritage locations from Pakistan on the tentative list to 41. Among the recognized locations is the Jamia Mosque situated in Khudabad within the Dadu district."
+  ],
+  "sources": [
+   {
+    "source": "Dawn",
+    "title": "Unesco adds 4 more sites from Sindh to world heritage tentative list",
+    "link": "https://www.dawn.com/news/2049008/unesco-adds-4-more-sites-from-sindh-to-world-heritage-tentative-list",
+    "published": "2026-12-04T12:59:12Z",
+    "used_text": "The United Nations Educational, Scientific and Cultural Organisation (Unesco) has added four sites from Sindh to the World Heritage Tentative List, it emerged on Friday. The addition has taken the number of sites from Pakistan on the list to 41. The sites are Jamia Mosque in Dadu’s Khudabad, the…"
+   },
+   {
+    "source": "Dunya News",
+    "title": "UNESCO adds four more Pakistani sites to World Heritage Tentative List",
+    "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQWVRWVDI0RVdYMThScHdFLWxQT25iYXM5bjZGemRfZU00allTOXdfWjJkWnpkTWtXN1BkYWhLaWxsd21NeDB3aWRzVlZJcEJvTlltbG9Gd0JuNU91QlFZWm5WNnk3S3hSSmJlV0VZOVJ4R3puUS15aUtnNlZCb29YLUNZM05YdkVvTXdFeElyd1I1YS14QjRXR0dON0pjeDhHSi1pMWMxaTJPM2YxZW5ndWw3WWNmcGFTVmJ2dXNWSEpsUdIBVkFVX3lxTFBjVVdMS21XMUJLWVB5VzhYbjF3Z2tZdkFWQ1VoLXkxUWpfN0VhT0x3c2RjUENGS3BYTE9nMlBtaGQ5dnRQeDFLX3piX211WWwtU1hUOEpB?oc=5",
+    "published": "2026-12-04T10:03:51Z",
+    "used_text": ""
+   }
+  ],
+  "created": "2026-12-04T13:46:55Z",
+  "url": "a/2026-12-04-unesco-enlists-four-additional-sindh-sites-on-heritage-tentative-aed2.html"
+ },
+ {
+  "id": "2e4e38a184d28d99",
+  "region": "local",
+  "category": "news",
+  "title": "German Foreign Minister Scheduled for Two-Day Official Visit to Pakistan",
+  "summary": "German Foreign Minister Johann David Wadephul will visit Pakistan on December 5 and 6 following an invitation from Foreign Minister Ishaq Dar.",
+  "paragraphs": [
+   "German Foreign Minister Johann David Wadephul will arrive in Pakistan on Saturday for a two-day official visit running from Dec 5 to Dec 6, according to a Foreign Office announcement reported by Dawn.",
+   "The visit takes place at the invitation of Deputy Prime Minister and Foreign Minister Ishaq Dar. The Foreign Office noted that the official trip coincides with the 75th anniversary of bilateral relations between Germany and Pakistan."
+  ],
+  "sources": [
+   {
+    "source": "Dawn",
+    "title": "German foreign minister to visit Pakistan on Dec 5-6: FO",
+    "link": "https://www.dawn.com/news/2049004/german-foreign-minister-to-visit-pakistan-on-dec-5-6-fo",
+    "published": "2026-12-04T12:19:57Z",
+    "used_text": "German Foreign Minister Johann David Wadephul will arrive in Pakistan on Saturday for a two-day official visit at the invitation of Deputy Prime Minister and Foreign Minister Ishaq Dar, the Foreign Office (FO) said on Friday. The visit coincides with the 75th anniversary of the establishment of…"
+   }
+  ],
+  "created": "2026-12-04T13:46:55Z",
+  "url": "a/2026-12-04-german-foreign-minister-scheduled-for-two-day-official-visit-2e4e.html"
+ },
+ {
+  "id": "146c90d6454660ed",
+  "region": "local",
+  "category": "news",
+  "title": "Sindh Government Announces Winter Vacations for Educational Institutions",
+  "summary": "The Sindh government has scheduled winter holidays for schools and colleges starting December 19 through January 3.",
+  "paragraphs": [
+   "The government of Sindh has officially announced the winter vacation schedule for educational institutions across the province, according to ARY News, Geo News, and Samaa.",
+   "Dawn reported that the holidays will commence on Dec 19 and continue until Jan 3. The provincial School Education and Literacy Department directed that the order applies to all public and private educational institutions operating under its administrative jurisdiction."
+  ],
+  "sources": [
+   {
+    "source": "Dawn",
+    "title": "Sindh govt announces winter holidays for schools from Dec 19 to Jan 3",
+    "link": "https://www.dawn.com/news/2049007/sindh-govt-announces-winter-holidays-for-schools-from-dec-19-to-jan-3",
+    "published": "2026-12-04T12:26:01Z",
+    "used_text": "The Sindh government on Friday announced that the winter vacations for schools in the province would begin on Dec 19 and last till Jan 3. “All public and private educational institutions under the administrative control of the School Education and Literacy Department, government of Sindh, shall…"
+   },
+   {
+    "source": "Geo News",
+    "title": "Sindh announces winter vacation for schools, colleges",
+    "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQYkR1X080UHlrOVFKTnotVm1jeGVwN3E5MW1jZXU5M2Z6RV9aTGp5akxPbDQ0UG5qVXNYOXJ5WFRPc1QzMlhCcEhYSzV2OW9EQXRZVDFtUWlHV0NuM3Fkd3ByeFh3b3Z5YWRmLVIxTmF6VmVQekZvZTdhM2VkZHBXT2p5ck1TNFBNWnJDaEZPSQ?oc=5",
+    "published": "2026-12-04T10:04:00Z",
+    "used_text": ""
+   },
+   {
+    "source": "ARY News",
+    "title": "Sindh announces winter vacation schedule for educational institutions",
+    "link": "https://arynews.tv/sindh-announces-winter-vacations-for-schools-from-december-19",
+    "published": "2026-12-04T09:39:42Z",
+    "used_text": "Sindh announces winter vacation schedule for educational institutions"
+   },
+   {
+    "source": "Samaa",
+    "title": "Sindh announces winter holidays for schools",
+    "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxNWFpqRFlfWDNINGFwcFRCcVEzbGctZVFpMlFKcF9rU1VuZEFHRXpXRFVyVnh1b05UOG0xVTAxeXloTzZrRzQ4YnBPdXp1NFlMZUlwUnhTZnh6RXpwVXlhYUlwZUxtVmJmTmZfektCY0hUMV8tNDExOVJvT19kd2RmMURR?oc=5",
+    "published": "2026-12-04T09:31:53Z",
+    "used_text": ""
+   }
+  ],
+  "created": "2026-12-04T13:46:55Z",
+  "url": "a/2026-12-04-sindh-government-announces-winter-vacations-for-educational-institutions-146c.html"
+ },
+ {
+  "id": "ca1168e28f2883ed",
+  "region": "local",
+  "category": "news",
+  "title": "Short-Term Inflation Decreases to 9.91 Per Cent Driven by Key Essentials",
+  "summary": "Official statistics show Pakistan's short-term inflation rate dropped to 9.91 per cent year-on-year for the week ending December 3.",
+  "paragraphs": [
+   "Pakistan's short-term inflation fell to 9.91 per cent year-on-year during the week ending on Dec 3, according to official data released by the Pakistan Bureau of Statistics (PBS) and reported by Dawn.",
+   "The PBS index monitors 51 items. The bureau reported that the latest reading was largely influenced by movements in the prices of energy products, chicken, and wheat flour."
+  ],
+  "sources": [
+   {
+    "source": "Dawn",
+    "title": "Short-term inflation falls to 9.91pc year-on-year, PBS data shows",
+    "link": "https://www.dawn.com/news/2048999/short-term-inflation-falls-to-991pc-year-on-year-pbs-data-shows",
+    "published": "2026-12-04T11:09:18Z",
+    "used_text": "ISLAMABAD: Short-term inflation was recorded at 9.91 per cent year-on-year in the week ending on Dec 3, driven largely by higher prices of wheat flour, chicken and energy products, according to official data released by the Pakistan Bureau of Statistics (PBS) on Friday. The index comprises 51…"
+   }
+  ],
+  "created": "2026-12-04T13:46:55Z",
+  "url": "a/2026-12-04-short-term-inflation-decreases-to-9-91-per-cent-ca11.html"
+ },
+ {
+  "id": "fc0320a0acac93b2",
+  "region": "local",
+  "category": "news",
+  "title": "Punjab Relaxes School Uniform Rules as Severe Smog and Fog Persist",
+  "summary": "Punjab authorities eased winter uniform rules in schools amid dense fog and rising smog-related health concerns.",
+  "paragraphs": [
+   "The Punjab government has relaxed regular uniform regulations for schools across the province for the winter season, ARY News and Samaa reported.",
+   "This decision comes amid widespread environmental issues throughout the region. Dunya News reported that severe air pollution has taken hold of Punjab, with Kasur ranking as Pakistan's most polluted city, while smog has triggered more than 34,000 cases of respiratory illness in Lahore. Dunya News also noted that motorways were shut down due to dense fog."
+  ],
+  "sources": [
+   {
+    "source": "ARY News",
+    "title": "Punjab relaxes uniform rules in schools for winter season",
+    "link": "https://arynews.tv/punjab-relaxes-uniform-rules-in-schools-for-winter-season",
+    "published": "2026-12-04T10:35:37Z",
+    "used_text": "Punjab relaxes uniform rules in schools for winter season"
+   },
+   {
+    "source": "Dunya News",
+    "title": "Severe air pollution grips Punjab as Kasur emerges Pakistan's most polluted city",
+    "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOUU1DZnhXeTBlemMtWllPcGVucjBwNldCZE5GanlaUG5vQlYyejRMTVBrRTcxLWJZMDU0M0lYdnl6N0pFajU5Z3cyZy0zUlN0bEtXMFk0LTA0UVRSUWRqcy1Wa2Y1ankzM1I1VUZ6eWhRWVpzQ1NndVNhUE9CNGs1TGxfQWJJcVp5azg2NFQtaXdWOTdFdGxSZElfSjRoazRoMXRpSHM5NXQ3TzdqZ1Mzd2N3azNXZ9IBVkFVX3lxTE55SE1zMGF3cEQtZ1ZENTVZVFdvaXdYOGk5N1dfQ1pFUUFST1A5NXMyV1lfTWJRZ1hEcDd1Y2hCOEdrR1kzSzRjREY3OEJMQXRKSWViSGd3?oc=5",
+    "published": "2026-12-04T10:03:52Z",
+    "used_text": ""
+   },
+   {
+    "source": "Dunya News",
+    "title": "Smog triggers surge in respiratory illnesses in Lahore, over 34,000 patients reported",
+    "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPNUNSRVR4WGMzVDVBUUVkeGQ5dXN3OUk5UHhJX0NIZjh6dmZYZC1FejNRWlNzdEo0N2JIUnZJc0ZmVTUyQ0hQRXJOTGk0elV4bEQ3cFNEMFdzNEVQSTlyWWRCdlJCaFFIU1dhRjRPS1FFRTBqSWhKejRjSnp1M20zYkJxSnc5SHA0cHdvV1ZHTUJITUlvSkRBdG0xYnpacHJKREFCMTg1TUoxcGVOR2dtUkZB0gFWQVVfeXFMUGtILTRYclJTbFVfam81Sl9CNkNqZVg2TFVxV1ZhMFB2ZzNkTUMxTWdzaTI3RFdaWVRzNlIxNDZBQ241ZVBjSm1CUTdORE1QQ1BNYk5oNEE?oc=5",
+    "published": "2026-12-04T10:03:50Z",
+    "used_text": ""
+   },
+   {
+    "source": "Dunya News",
+    "title": "Motorways Closed Due to Dense Fog! When Will Roads Reopen? Weather Forecast | Dunya News",
+    "link": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxQZEc1bXN4YkFnRDFBNVZQeEc4aUtkSEY0UklNTDhPT1ZEa0xtd3Q1ZFB3UzhVY09qX3BBTDdDblVtbm5jTHlIRmEzMnRnYndzRkhNSF9wMmlXMElxOUNPZ255NS04T3lqdWdlenlPVnpuNkhvRmxrZ2txMFRBNFpZX3h4UEVGSlJCcDNBMmp1WnBnb01VYUhVRzVGUl9mSDdXMEYtWXJBTnNxSHZFd0kwOWVkSm0zSnMxcEc2bWxsMnZnUHk4XzZydkhYOE5NRkR0dUFPUVZzdFJLQVU?oc=5",
+    "published": "2026-12-04T09:34:30Z",
+    "used_text": ""
+   },
+   {
+    "source": "Samaa",
+    "title": "New uniform rules for schools in Punjab",
+    "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNa3RId1hpcHZwSjEwbUN3Tlc3VlNKVUV2LUtjRjZ3S0RwYVI4MVhXZExNdnpLMjFVZ01TZzVHX2h3NTZuT3gzUlZJdU1DbzhaMHlyQk8tTkZOVkstS3hFZVdPa1R0YVBENE9la2wtNkFQbHZmMzNldUViQXRpTlh2WlQ0ZmM?oc=5",
+    "published": "2026-12-04T09:29:48Z",
+    "used_text": ""
+   }
+  ],
+  "created": "2026-12-04T13:46:55Z",
+  "url": "a/2026-12-04-punjab-relaxes-school-uniform-rules-as-severe-smog-and-fc03.html"
+ },
+ {
+  "id": "ff8b008e1cd90e8f",
+  "region": "local",
+  "category": "sports",
+  "title": "Pakistan Cricket Board Awards Central Contracts to 38 Players",
+  "summary": "The Pakistan Cricket Board announced fresh central contracts for 38 cricketers covering the period through June 2027.",
+  "paragraphs": [
+   "The Pakistan Cricket Board (PCB) has officially announced its latest list of central contracts for national players, 92 News reported on Friday.",
+   "According to the report, the PCB awarded contracts to a total of 38 cricketers. The contractual terms will remain in place until June 2027."
+  ],
+  "sources": [
+   {
+    "source": "92 News",
+    "title": "PCB announces central contracts for 38 cricketers until June 2027",
+    "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxNQS12TllQR3lKNHpsNUZ4RU1jUkNORnBWdmNjdXZJcHp5UzJtVnZ1a05iTWd2cFVxR3owcFpvQkhGRU9SOGU3b1oyUW1qbHFKakt1V2ZXUnhzb0dCR1JrbmxqSVVGMDNCUVl1bDI3V0FzV1o4dVpSRFNvTHRCbE1yZFVSZXZrTTJMZHJDRHRTTG4wWF81emhoNktiQ2dQUQ?oc=5",
+    "published": "2026-12-04T08:05:29Z",
+    "used_text": ""
+   }
+  ],
+  "created": "2026-12-04T13:46:55Z",
+  "url": "a/2026-12-04-pakistan-cricket-board-awards-central-contracts-to-38-players-ff8b.html"
+ },
+ {
+  "id": "a8b291759bd4cd37",
+  "region": "local",
+  "category": "sports",
+  "title": "Foreign Players Land in Karachi as Salman Withdraws from Sindh Open Squash",
+  "summary": "International squash competitors have reached Karachi for the Sindh Open Squash championship following the withdrawal of Egypt's Youssef Salman.",
+  "paragraphs": [
+   "International squash athletes have begun arriving in Karachi to compete in the Sindh Open Squash tournament, Dunya News reported.",
+   "The tournament lineup saw an adjustment prior to competition as Egypt's player Youssef Salman withdrew from the event, according to Dunya News."
+  ],
+  "sources": [
+   {
+    "source": "Dunya News",
+    "title": "Sindh Open Squash: Egypt's Youssef Salman withdraws as foreign players arrive in Karachi",
+    "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNdlF4Vk0ycTAwRlctUm9BQzZrdHAyanVyNm1uVzhicnVvX2Q2dTVEdUNxVld0dVlINnJrVlR4Uk1JUXFzWkl6ZUw0NGRFUmQxay05eC1FYVlmVVE1TTZreDJPZnNKSy1zTUZidlRtRldQbDdMZ2kwSG1TMHZvY2dkSFozTzJ2UmhKcFd6Q2xjdmpVdGJEWXphY2hFQjliM2Y3b3hZZ1hwZWtNaVh4QnlUa01B0gFWQVVfeXFMTWFqQk80dVZmQlE2TWltWnI3XzdZWWNDcG5MVWZmb0VvQzlKbl9fNkJOTXNkZHZjNmo5aUZ5d3JFa3RfZVVBX282a2Y3SFM2bERlajFSUGc?oc=5",
+    "published": "2026-12-04T10:03:50Z",
+    "used_text": ""
+   },
+   {
+    "source": "Dunya News",
+    "title": "Sindh Open Squash: Egypt's Youssef Salman withdraws as foreign players arrive in Karachi",
+    "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxONFV3dEF1ZlpjVC0xZVctVVhXdHNsdXpubXE5VFUzbEctb1h3NUpjTXNCR1VWMkljdlR2T25KUk9VbUEwcm9SdjZSMWhUNG1zYVQ4Q25CeUdGeGM5R0Z6UEJ0R0o2VzBGS0hka1Z1RlQzekFGN0VCTWhyeVFLREM5T092SXU5dzY3bEYxaklBTElRN295aEhzNzlQWTltZ3ZPenphNV9OYzVNQdIBVkFVX3lxTE1hakJPNHVWZkJRNk1pbVpyN183WVljQ3BuTFVmZm9Fb0M5Sm5fXzZCTk1zZGR2YzZqOWlGeXdyRWt0X2VVQV9vNmtmN0hTNmxEZWoxUlBn?oc=5",
+    "published": "2026-12-04T07:52:30Z",
+    "used_text": ""
+   }
+  ],
+  "created": "2026-12-04T13:46:55Z",
+  "url": "a/2026-12-04-foreign-players-land-in-karachi-as-salman-withdraws-from-a8b2.html"
+ },
+ {
+  "id": "4a77ece8ef00ab3e",
+  "region": "international",
+  "category": "news",
+  "title": "Five Workers Killed in Fatal Incident at Russian Nuclear Facility",
+  "summary": "Five staff members have died following an incident at the Russian Federal Nuclear Centre located in the town of Sarov.",
+  "paragraphs": [
+   "Five staff members were killed in an incident at the Russian Federal Nuclear Centre situated in the closed city of Sarov, according to reports from DW, CNBC, and BBC News. DW stated that the fatalities took place at an experimental assembly site following an explosion, while NHK World and Al Jazeera reported that a fire occurred at the facility.",
+   "Euronews reported that the event happened on Thursday evening during routine work and was described by authorities as an abnormal situation with serious consequences. Facility management and local officials cited by Euronews and BBC News insisted that the public and environment face no threat, and Al Jazeera added that emergency services recorded radiation levels within normal ranges."
+  ],
+  "sources": [
+   {
+    "source": "DW",
+    "title": "Explosion at Russian nuclear research center kills 5 employees",
+    "link": "https://www.dw.com/en/explosion-at-russian-nuclear-research-center-kills-5-employees/a-80138476?maca=en-rss-en-all-1573-rdf",
+    "published": "2026-12-04T12:17:00Z",
+    "used_text": "The five people killed worked at an \"experimental assembly site\" in the secretive Russian city of Sarov."
+   },
+   {
+    "source": "NHK World",
+    "title": "Tass: 5 dead in Russian nuclear-related center fire",
+    "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE1qTUV1UU53bHY1NUFOaGY0SG1lS0JPWTZ6cFZtUl9hbDdoNHN4enl6WklOSWNIOGY2OEhJQlhIcjhzdzVHWEhiQWQwYy1MU2tPelJSS3ZBOXd2OU5XQlA0MkVMRQ?oc=5",
+    "published": "2026-12-04T12:09:34Z",
+    "used_text": ""
+   },
+   {
+    "source": "CNBC",
+    "title": "Five staff at Russian nuclear arms research facility killed in unspecified incident",
+    "link": "https://www.cnbc.com/2026/12/04/five-staff-at-russian-nuclear-arms-research-facility-killed-in-unspecified-incident.html",
+    "published": "2026-12-04T10:46:12Z",
+    "used_text": "The incident occurred on Thursday evening at the Russian Federal Nuclear Centre, which is located in Sarov."
+   },
+   {
+    "source": "BBC News",
+    "title": "Five dead in serious incident at Russian nuclear centre, officials say",
+    "link": "https://www.bbc.co.uk/news/articles/c8zx9325q13eo?at_medium=RSS&at_campaign=rss",
+    "published": "2026-12-04T09:21:24Z",
+    "used_text": "A key research facility in the closed town of Sarov has reported an accident, but local officials say there is no cause for concern."
+   },
+   {
+    "source": "Euronews",
+    "title": "Five dead in Russian nuclear centre incident with casualties among staff",
+    "link": "https://www.euronews.com/2026/12/04/five-dead-in-russian-nuclear-centre-incident-with-casualties-among-staff",
+    "published": "2026-12-04T09:16:00Z",
+    "used_text": "On Thursday evening at the Russian Federal Nuclear Centre in Sarov an \"abnormal situation\" occurred \"during routine work\", with \"serious consequences\". Management insists there is \"no threat to the population or the environment\"."
+   },
+   {
+    "source": "DW",
+    "title": "Fire at Russian nuclear research centre kills five employees",
+    "link": "https://www.dw.com/en/fire-at-russian-nuclear-research-centre-kills-five-employees/a-80138476?maca=en-rss-en-all-1573-rdf",
+    "published": "2026-12-04T08:55:00Z",
+    "used_text": "Details are scarce, but the incident reportedly occurred during routine work. The Russian nuclear research center in Sarov said there was no danger to the environment or public."
+   },
+   {
+    "source": "Al Jazeera",
+    "title": "Five staff killed in fire ‘incident’ at Russian nuclear research centre",
+    "link": "https://www.aljazeera.com/news/2026/12/4/five-staff-killed-in-incident-at-russian-nuclear-research-centre?traffic_source=rss",
+    "published": "2026-12-04T08:54:56Z",
+    "used_text": "Emergency services say radiation levels are within normal range after incident."
+   }
+  ],
+  "created": "2026-12-04T13:46:55Z",
+  "url": "a/2026-12-04-five-workers-killed-in-fatal-incident-at-russian-nuclear-4a77.html"
+ },
+ {
+  "id": "7401b550a7f51ef9",
+  "region": "international",
+  "category": "news",
+  "title": "US Lawmakers Scrutinize Nvidia CEO Over AI Chip Access in China",
+  "summary": "Nvidia CEO Jensen Huang faced intense questioning before the United States Senate regarding chip controls and sales connected to China.",
+  "paragraphs": [
+   "Nvidia Chief Executive Officer Jensen Huang underwent a grueling hearing before United States lawmakers over the smuggling of artificial intelligence chips and national security considerations, BBC News and Euronews reported. According to CNBC, Senator Kevin Cramer argued that Huang downplayed risks related to China and appeared too cozy with the nation.",
+   "In contrast, Donald Trump remarked that he saw nothing criminal in Huang's testimony and urged Congress to conclude the hearings, CNBC reported. Euronews noted that Nvidia's quarterly filing is scheduled for Friday as legislators demand details on Singapore sales, while CNBC reported that Commerce Secretary Howard Lutnick is set to testify under oath before the Senate Banking Committee on Dec. 17."
+  ],
+  "sources": [
+   {
+    "source": "CNBC",
+    "title": "Trump says he ‘saw nothing criminal’ in Huang’s testimony, wants Congress to wrap hearings",
+    "link": "https://www.cnbc.com/2026/12/04/trump-jensen-huang-nvidia-china.html",
+    "published": "2026-12-04T13:44:53Z",
+    "used_text": ""
+   },
+   {
+    "source": "CNBC",
+    "title": "Sen. Kevin Cramer says Nvidia CEO Jensen Huang is ‘too cozy’ with China",
+    "link": "https://www.cnbc.com/2026/12/04/kevin-cramer-jensen-huang-china-chip-risks.html",
+    "published": "2026-12-04T13:39:52Z",
+    "used_text": "Sen. Kevin Cramer told CNBC that Nvidia CEO Jensen Huang downplayed the risks of doing business with China, as lawmakers scrutinize U.S. chip export controls."
+   },
+   {
+    "source": "CNBC",
+    "title": "Jensen Huang’s brutal congressional hearing was just the start for Nvidia. Here’s what comes next",
+    "link": "https://www.cnbc.com/2026/12/04/jensen-huang-hearing-nvidia-tech-download.html",
+    "published": "2026-12-04T12:26:31Z",
+    "used_text": "The pressure is set to continue, with Commerce Secretary Howard Lutnick due to testify under oath before the Senate Banking Committee on Dec. 17."
+   },
+   {
+    "source": "Euronews",
+    "title": "Are Nvidia's AI chips still reaching China? What Jensen Huang's admission shows",
+    "link": "https://www.euronews.com/2026/12/04/are-nvidias-ai-chips-still-reaching-china-what-jensen-huangs-admission-shows",
+    "published": "2026-12-04T10:01:14Z",
+    "used_text": "Nvidia CEO Jensen Huang's Senate testimony puts chip smuggling and remote access in the spotlight. Here is what to know about US export controls and China's access to the company's chips."
+   },
+   {
+    "source": "Euronews",
+    "title": "What’s next for Nvidia after Jensen Huang’s Senate grilling?",
+    "link": "https://www.euronews.com/2026/12/04/whats-next-for-nvidia-after-jensen-huangs-senate-grilling",
+    "published": "2026-12-04T07:41:15Z",
+    "used_text": "Nvidia shares recovered most of their losses as Jensen Huang faced questions in the US Senate over how the company's chips reach China. Nvidia's quarterly filing is due on Friday as lawmakers press the company to explain how it reports sales through Singapore."
+   },
+   {
+    "source": "BBC News",
+    "title": "Jensen Huang says AI chips were smuggled into China in bruising Senate hearing",
+    "link": "https://www.bbc.co.uk/news/articles/cmrrgn7k29wdo?at_medium=RSS&at_campaign=rss",
+    "published": "2026-12-04T07:16:32Z",
+    "used_text": "The Nvidia boss faced an intense grilling from US lawmakers over AI chip smuggling, his affair with an alleged Chinese spy and national security concerns."
+   }
+  ],
+  "created": "2026-12-04T13:46:55Z",
+  "url": "a/2026-12-04-us-lawmakers-scrutinize-nvidia-ceo-over-ai-chip-access-7401.html"
+ },
+ {
+  "id": "5feb6e7df1ac5b14",
+  "region": "international",
+  "category": "news",
+  "title": "Diplomatic Dispute Erupts Over Disputed Macron-Burnham Audio Transcript",
+  "summary": "France and Britain have rejected an alleged phone transcript involving Emmanuel Macron as a forgery following diplomatic summons by Moscow.",
+  "paragraphs": [
+   "A diplomatic conflict escalated after Russia summoned the French and British ambassadors over what it claimed was a telephone discussion between French President Emmanuel Macron and Andy Burnham, France 24 and Al Jazeera reported. Russian media asserted the pair discussed extending the war in Ukraine until 2029, according to Euronews and Al Jazeera.",
+   "Both Britain and France dismissed the purported conversation as entirely fake, with Euronews terming it a crude forgery. In response to Moscow's actions, French Foreign Minister Jean-Noël Barrot announced on Friday, December 4, that France would summon Russia's chargé d'affaires in Paris, France 24 reported."
+  ],
+  "sources": [
+   {
+    "source": "France 24",
+    "title": "Russia: Diplomatic row over alleged Macron-Burnham transcript",
+    "link": "https://www.france24.com/en/video/20261204-russia-diplomatic-row-over-alleged-macron-burnham-transcript",
+    "published": "2026-12-04T13:39:23Z",
+    "used_text": "On Friday, December 4, French Foreign Minister Jean-Noël Barrot announced that France would summon Russia’s chargé d’affaires in Paris, in response to Moscow’s decision to summon the French and British ambassadors in Russia over a purported phone conversation between French President Emmanuel…"
+   },
+   {
+    "source": "France 24",
+    "title": "Paranoia? Why Russia is angry over a 'fake call' between Britain and France",
+    "link": "https://www.france24.com/en/tv-shows/press-review/20261204-paranoia-why-russia-is-angry-over-a-fake-call-between-britain-and-france",
+    "published": "2026-12-04T12:43:19Z",
+    "used_text": "PRESS REVIEW – Friday, December 4: Russian media accuse French and British leaders Emmanuel Macron and Andy Burnham of plotting against Moscow in a phone conversation that Britain and France say is fake. But first: a national homage for the victims of an racist attack in France turns political.…"
+   },
+   {
+    "source": "Al Jazeera",
+    "title": "UK, France ambassadors summoned by Russia after ‘fake’ call: What we know",
+    "link": "https://www.aljazeera.com/news/2026/12/4/uk-france-ambassadors-summoned-by-russia-after-fake-call-what-we-know?traffic_source=rss",
+    "published": "2026-12-04T10:24:28Z",
+    "used_text": "UK and France say 'transcript' of call in which leaders allegedly discussed prolonging the Ukraine war is fake."
+   },
+   {
+    "source": "Euronews",
+    "title": "France summons Russian envoy over 'crude forgery' of Macron-Burnham call",
+    "link": "https://www.euronews.com/2026/12/04/france-summons-russian-envoy-over-crude-forgery-of-macron-burnham-call",
+    "published": "2026-12-04T08:55:37Z",
+    "used_text": "The text, which Russian officials hinted was genuine, has the French president supposedly saying the war in Ukraine should run until 2029."
+   }
+  ],
+  "created": "2026-12-04T13:46:55Z",
+  "url": "a/2026-12-04-diplomatic-dispute-erupts-over-disputed-macron-burnham-audio-transcript-5feb.html"
+ },
+ {
+  "id": "ce3a69126cc1fe93",
+  "region": "international",
+  "category": "news",
+  "title": "Dozens Killed as Severe Unrest Sweeps Across Indonesia's Papua Region",
+  "summary": "Violent riots linked to Papua independence have claimed more than 60 lives and caused mass displacement across Indonesia.",
+  "paragraphs": [
+   "Deadly rioting has broken out across Indonesia's Papua region and other parts of the country, leaving dozens dead. DW reported that over 60 people were killed, while France 24 and Al Jazeera cited police figures confirming at least 62 deaths, with France 24 adding that thousands of residents have been displaced from their homes.",
+   "Sources offered differing accounts regarding the exact trigger of the violence. DW reported that riots were ignited after an attack on a university residence in Kendari on Sulawesi island left a Papuan student dead, while another report from DW noted that false news alleging 18 students had been killed on campus sparked the unrest. Al Jazeera stated that violence flared following confrontations between security forces and independence rallies."
+  ],
+  "sources": [
+   {
+    "source": "DW",
+    "title": "Indonesia: Over 60 killed in Papua region riots",
+    "link": "https://www.dw.com/en/indonesia-over-60-killed-in-papua-region-riots/a-80138282?maca=en-rss-en-all-1573-rdf",
+    "published": "2026-12-04T11:11:00Z",
+    "used_text": "The death of a Papuan student and injuries to several others in an attack on a university residence in Kendari on Sulawesi island triggered riots in Papua and elsewhere in Indonesia."
+   },
+   {
+    "source": "France 24",
+    "title": "Dozens killed and thousands displaced as riots sweep Indonesia's Papua region",
+    "link": "https://www.france24.com/en/asia-pacific/20261204-dozens-killed-and-thousands-displaced-as-riots-sweep-indonesia-s-papua-region",
+    "published": "2026-12-04T10:55:02Z",
+    "used_text": "Riots that broke out in Indonesia's Papua region this week have killed 62 people and driven thousands more from their homes, police said Friday. Indonesia took control of the western reaches of New Guinea after the region declared its independence from the Dutch 65 years ago this week, and has…"
+   },
+   {
+    "source": "DW",
+    "title": "Indonesia: Over 60 killed in riots over Papua independence",
+    "link": "https://www.dw.com/en/indonesia-over-60-killed-in-riots-over-papua-independence/a-80138282?maca=en-rss-en-all-1573-rdf",
+    "published": "2026-12-04T09:38:00Z",
+    "used_text": "Fake news reports about the killing of 18 students on a university campus triggered the riots in several parts of Indonesia."
+   },
+   {
+    "source": "Al Jazeera",
+    "title": "Indonesian police report at least 62 people killed in Papua unrest",
+    "link": "https://www.aljazeera.com/news/2026/12/4/indonesian-police-report-at-least-62-people-killed-in-papua-unrest?traffic_source=rss",
+    "published": "2026-12-04T07:57:49Z",
+    "used_text": "Separatist violence and rioting flaring in the annexed region after independence rallies confronted by security forces."
+   }
+  ],
+  "created": "2026-12-04T13:46:55Z",
+  "url": "a/2026-12-04-dozens-killed-as-severe-unrest-sweeps-across-indonesia-s-ce3a.html"
+ },
+ {
+  "id": "0204320781289b5a",
+  "region": "international",
+  "category": "news",
+  "title": "Philippine Vice President Duterte Testifies in Senate Impeachment Trial",
+  "summary": "Vice President Sara Duterte appeared before the Philippine Senate to defend herself against impeachment charges.",
+  "paragraphs": [
+   "Philippine Vice President Sara Duterte took the witness stand for the first time during her Senate impeachment proceedings, NHK World and Al Jazeera reported. Demonstrators gathered outside the Senate building demanding her conviction, according to Al Jazeera.",
+   "During her testimony, Duterte pushed back strongly against the process, condemning the trial as persecution while answering inquiries regarding her personal wealth, real estate, and business holdings, Al Jazeera reported."
+  ],
+  "sources": [
+   {
+    "source": "NHK World",
+    "title": "Philippine VP Duterte takes stand in impeachment trial | NHK WORLD-JAPAN News",
+    "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE92UWdpZGZTS3U2MnlrRzFrUW5PVHJFS29fUWx5YVJXMm4zTFFDMFItY2pBNnlzbElPTi1QR2lBZm1ZOWlWMER2aXc3d21KVDlUYUUwUUhvNlhoazVCY2N4NEVHSQ?oc=5",
+    "published": "2026-12-04T10:15:20Z",
+    "used_text": ""
+   },
+   {
+    "source": "Al Jazeera",
+    "title": "Philippine VP Duterte blasts ‘persecution’ at impeachment trial",
+    "link": "https://www.aljazeera.com/news/2026/12/4/philippine-vp-duterte-blasts-persecution-at-impeachment-trial?traffic_source=rss",
+    "published": "2026-12-04T09:39:19Z",
+    "used_text": "Duterte faces questions about her wealth, business and real estate holdings while taking the stand for the first time."
+   },
+   {
+    "source": "Al Jazeera",
+    "title": "Philippine VP Sara Duterte testifies at impeachment trial",
+    "link": "https://www.aljazeera.com/video/newsfeed/2026/12/4/philippine-vp-sara-duterte-testifies-at-impeachment-trial?traffic_source=rss",
+    "published": "2026-12-04T09:23:45Z",
+    "used_text": "Protesters gathered outside the Senate demanding Philippine Vice President's conviction."
+   }
+  ],
+  "created": "2026-12-04T13:46:55Z",
+  "url": "a/2026-12-04-philippine-vice-president-duterte-testifies-in-senate-impeachment-trial-0204.html"
+ },
+ {
+  "id": "950db2f3c414f352",
+  "region": "international",
+  "category": "news",
+  "title": "Fort Hood Shooter Mounts Last-Minute Supreme Court Appeal Ahead of Execution",
+  "summary": "Nidal Hasan has petitioned the Supreme Court to halt his scheduled execution by firing squad.",
+  "paragraphs": [
+   "Former US Army psychiatrist Nidal Hasan has submitted an emergency appeal to the Supreme Court seeking to block his death sentence, France 24 reported. Hasan, 56, was condemned to death by a military jury after killing 13 people during a 2009 mass shooting at the Fort Hood military installation in Texas.",
+   "The US Army is preparing to carry out the sentence by firing squad on Saturday, which France 24 noted would mark its first execution conducted by firing squad in more than half a century."
+  ],
+  "sources": [
+   {
+    "source": "France 24",
+    "title": "Fort Hood shooter appeals to Supreme Court ahead of planned firing squad execution",
+    "link": "https://www.france24.com/en/video/20261204-fort-hood-shooter-appeals-to-supreme-court-ahead-of-planned-firing-squad-execution",
+    "published": "2026-12-04T11:01:29Z",
+    "used_text": "The former US Army officer scheduled to be executed by firing squad on Saturday for a mass shooting at a military base has filed a last-minute appeal against his death sentence to the Supreme Court. Nidal Hasan, 56, a former psychiatrist, was sentenced to death by a military jury for the 2009…"
+   },
+   {
+    "source": "France 24",
+    "title": "Fort Hood shooter Nidal Hasan files last-ditch appeal as US Army prepares for firing squad execution",
+    "link": "https://www.france24.com/en/americas/20261204-fort-hood-shooter-nidal-hasan-files-last-ditch-appeal-as-us-army-prepares-for-firing-squad-execution",
+    "published": "2026-12-04T08:31:29Z",
+    "used_text": "The US Army is preparing to carry out its first execution by firing squad in more than half a century on Saturday, as Nidal Hasan, the man who killed 13 people in a shooting spree at Fort Hood in Texas, filed a last-minute appeal to the Supreme Court."
+   }
+  ],
+  "created": "2026-12-04T13:46:55Z",
+  "url": "a/2026-12-04-fort-hood-shooter-mounts-last-minute-supreme-court-appeal-950d.html"
+ },
+ {
+  "id": "bd4819349f398c46",
+  "region": "international",
+  "category": "news",
+  "title": "Bitcoin Tumbles Toward $50,000 as Crypto Investors Absorb Historic Losses",
+  "summary": "A massive cryptocurrency sell-off triggered $4 billion in realized losses and put financial pressure on leveraged corporate debt.",
+  "paragraphs": [
+   "Bitcoin approached the $50,000 threshold following what blockchain analytics firm Glassnode described as its largest capitulation day ever on Thursday, CNBC reported. The platform noted that coin holders realized $4 billion in losses during the downturn.",
+   "The severe market slump has also created financial complications outside the digital asset space. According to CNBC, the drop in value has tested Trump Media's recently refinanced $200 million loan, as a lender could potentially liquidate the underlying bitcoin that collateralizes the debt."
+  ],
+  "sources": [
+   {
+    "source": "CNBC",
+    "title": "Bitcoin flirts with breaking $50,000 mark after 'largest capitulation' ever",
+    "link": "https://www.cnbc.com/2026/12/04/bitcoin-price-today-quantum-fears.html",
+    "published": "2026-12-04T13:45:39Z",
+    "used_text": "Bitcoin saw its \"largest capitulation day ever,\" on Thursday, according to data platform Glassnode, with holders realizing $4 billion in losses."
+   },
+   {
+    "source": "CNBC",
+    "title": "Bitcoin sell-off tests Trump Media’s new $200 million loan",
+    "link": "https://www.cnbc.com/2026/12/04/bitcoin-sell-off-tests-trump-media-new-200-million-loan.html",
+    "published": "2026-12-04T11:52:59Z",
+    "used_text": "Bitcoin's plunge exposed a risk in Trump Media's newly refinanced debt, where one of the lenders could liquidate the bitcoin backing a $200 million loan."
+   }
+  ],
+  "created": "2026-12-04T13:46:55Z",
+  "url": "a/2026-12-04-bitcoin-tumbles-toward-50-000-as-crypto-investors-absorb-bd48.html"
+ },
+ {
+  "id": "1fccb1703cd27b54",
+  "region": "international",
+  "category": "sports",
+  "title": "Dutch Football Players Apologize Following Historical Racist Social Media Posts",
+  "summary": "Netherlands footballers Caitlin Dijkstra, Janou Levels, and Marisa Olislagers have issued apologies after past discriminatory comments surfaced.",
+  "paragraphs": [
+   "Dutch football players Caitlin Dijkstra, Janou Levels, and Marisa Olislagers issued apologies after facing widespread backlash for using racist language in historical social media posts, BBC News reported. BBC News highlighted that Dijkstra and Olislagers play in the Women's Super League, while Levels is their Netherlands national teammate.",
+   "According to Al Jazeera, the comments originated in 2017. The statements prompted public condemnation from the Dutch football association, which criticized all 3 players over the discriminatory material."
+  ],
+  "sources": [
+   {
+    "source": "Al Jazeera",
+    "title": "Dutch FA condemns 3 players for racist remarks on old social media posts",
+    "link": "https://www.aljazeera.com/sports/2026/12/4/dutch-fa-condemns-three-players-for-racist-comments-on-old-social-media-pos?traffic_source=rss",
+    "published": "2026-12-04T12:15:52Z",
+    "used_text": "Posts by Caitlin Dijkstra, ⁠Janou Levels ⁠and Marisa Olislagers in 2017 have led to criticism from their football body."
+   },
+   {
+    "source": "BBC News",
+    "title": "Two WSL players apologise for racist language",
+    "link": "https://www.bbc.co.uk/sport/football/articles/c6174zy1ylv8o?at_medium=RSS&at_campaign=rss",
+    "published": "2026-12-04T11:39:33Z",
+    "used_text": "WSL players Caitlin Dijkstra and Marisa Olislagers, alongside Netherlands team-mate Janou Levels, apologise for using racist language in historic social media comments."
+   }
+  ],
+  "created": "2026-12-04T13:46:55Z",
+  "url": "a/2026-12-04-dutch-football-players-apologize-following-historical-racist-social-media-1fcc.html"
+ },
+ {
+  "id": "1a7ce00d0372f387",
+  "region": "international",
+  "category": "sports",
+  "title": "Mansell Misses Australian Open Cut as McIlroy Stays in Contention",
+  "summary": "Rory McIlroy advanced into contention at Kingston Heath while opening co-leader Richard Mansell crashed out of the tournament.",
+  "paragraphs": [
+   "English golfer Richard Mansell suffered a dramatic exit at the Australian Open after missing the tournament cut at Kingston Heath, according to BBC News. Mansell had entered the day holding a share of the lead following the opening round before struggling through a difficult second round.",
+   "Meanwhile, Rory McIlroy showed noticeable improvement during his second round, according to BBC News, ensuring he safely made the cut and kept himself firmly in contention for the championship title."
+  ],
+  "sources": [
+   {
+    "source": "BBC News",
+    "title": "First-round co-leader Mansell misses cut as McIlroy improves in Melbourne",
+    "link": "https://www.bbc.co.uk/sport/golf/articles/cw05302jy1pro?at_medium=RSS&at_campaign=rss",
+    "published": "2026-12-04T09:24:00Z",
+    "used_text": "England's Richard Mansell, who shared the Australian Open lead after the first round, misses the cut at Kingston Heath following a nightmare second round but an improving Rory McIlroy keeps himself in title contention."
+   }
+  ],
+  "created": "2026-12-04T13:46:55Z",
+  "url": "a/2026-12-04-mansell-misses-australian-open-cut-as-mcilroy-stays-in-1a7c.html"
+ },
+ {
   "id": "ad69401fe83f2f0b",
   "region": "local",
   "category": "news",
