@@ -1,5 +1,768 @@
 [
  {
+  "id": "2a7932d775273588",
+  "region": "local",
+  "category": "news",
+  "title": "Rescue Operation Ends Following Terror Attack on Reko Diq Camp",
+  "summary": "Authorities concluded a rescue operation at Balochistan's Reko Diq mining project camp after an armed assault left eight people dead and seven terrorists killed.",
+  "paragraphs": [
+   "According to Dawn and Samaa, eight people, including three foreigners according to Dawn and eight employees according to Samaa, were killed when terrorists targeted the Reko Diq mining project camp in Balochistan's Chagai district. Both outlets reported that security forces killed all seven terrorists involved in the assault.",
+   "ARY News reported that more than 900 people were rescued following the incident, citing Mohsin Naqvi, while the Chief Minister's Advisor had earlier stated that 98 percent of the site was cleared with 22 people reportedly held hostage. ARY News also reported statements from the Balochistan Chief Minister alleging that an Indian-backed militant group carried out the attack.",
+   "Officials and international partners condemned the violence. Samaa reported that President Asif Ali Zardari and Prime Minister Shehbaz Sharif condemned the attack and honored a fallen soldier, while Interior Minister Mohsin Naqvi and Balochistan Chief Minister Sarfraz Bugti pledged joint action against terrorism. Additionally, Saudi Arabia issued a condemnation of the armed assault, as reported by ARY News, Samaa, and Aaj News."
+  ],
+  "sources": [
+   {
+    "source": "Samaa",
+    "title": "Naqvi, Bugti vow joint action against terrorism after Reko Diq attack",
+    "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNdlY5aFd1NWpuSEx1UHk1bVF3UEhDd0pkLXFiaTUwU2IxTldNUW9nckhVd2wybFJpZk5McXQxLWYxV2tESHBXQVVxbXZ0OWtGeUJtVTZvV2dzaUotdlpBc0taWEtzRmxOQVhqY1FBUkdVTU5kRl8wejZFaXhmTTJYNmVPX1I4d0gtSWNWMlpzdmdvOVp0TWVqQ0ZEb181UnBYU2FLdS1odWtmMGZJVFpvRmxocXA?oc=5",
+    "published": "2026-12-05T19:01:56Z",
+    "used_text": ""
+   },
+   {
+    "source": "Samaa",
+    "title": "Zardari, Shehbaz condemn Reko Diq terrorist attack, pay tribute to fallen soldier",
+    "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxOa1VrVU9IVndsazB5Ym5ka3RWdnFsZ0o1WHNnQ0I1cTJpS0RhS2tPUmdXSnhZR1U3bjBMcVBnY0MxUG0xUDhQS09icll4M1RFMzRVblotS2dEM08yLWY2Ni1tSEJXMXg4ejZ1Y2JLS0p0Vjk5TGhMWkU5R2U3QUtWT3BwQzJveGN1UnhJNjN6T0RuWEUwVTFyV3FxRDFfd1c0N2dNRElfNWM1UzhSajlQRWxOZkZqV2ZReGIzZGRoU0hoOGs?oc=5",
+    "published": "2026-12-05T19:01:56Z",
+    "used_text": ""
+   },
+   {
+    "source": "Samaa",
+    "title": "Reko Diq rescue operation ends, all seven terrorists killed; eight employees dead",
+    "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPOURCakhMNEtlc3ZZTjBZWkhMeVAydngzVkNOTGtGUGt4dkZVbHFoRm9tMG1kNmdYNnlvRXJLNDZLbjBhWGR0Y1QwaHpid01aM2xwU08tRFJ0bFhna2xmS1ZoQ2RoRzVIMTdLcVRQX0EwR3hrajJQbkxIX2RWMUNmdk55eERfRkdvNThLaEpnS29wa1VndGFCcUl5Vm8xS1lwRGxhd1RvRjdfSHIwWS1JVVl5Zi12MVBjaURJY0oxLW5QeTg?oc=5",
+    "published": "2026-12-05T19:01:56Z",
+    "used_text": ""
+   },
+   {
+    "source": "Dawn",
+    "title": "Govt says 8, including 3 foreigners, martyred in terrorist attack on Reko Diq camp as rescue operation concludes",
+    "link": "https://www.dawn.com/news/2049174/govt-says-8-including-3-foreigners-martyred-in-terrorist-attack-on-reko-diq-camp-as-rescue-operation-concludes",
+    "published": "2026-12-05T18:14:02Z",
+    "used_text": "The government said on Saturday that eight people, including three foreigners, were martyred while seven terrorists were killed in a terrorist attack on the Reko Diq mining project camp in Balochistan’s Chagai district. In a post on the social media platform X, the government said: “On the night of…"
+   },
+   {
+    "source": "ARY News",
+    "title": "Reko Diq hostage rescue operation successfully completed",
+    "link": "https://arynews.tv/pakistan-says-reko-diq-hostage-rescue-operation-successfully-completed",
+    "published": "2026-12-05T17:55:29Z",
+    "used_text": "Reko Diq hostage rescue operation successfully completed"
+   },
+   {
+    "source": "ARY News",
+    "title": "98 percent of Reko Diq site cleared, 22 people reportedly held hostage: CM’s Advisor",
+    "link": "https://arynews.tv/98-percent-of-reko-diq-site-cleared-22-people-reportedly-held-hostage-cms-advisor",
+    "published": "2026-12-05T15:40:10Z",
+    "used_text": "98 percent of Reko Diq site cleared, 22 people reportedly held hostage: CM’s Advisor"
+   },
+   {
+    "source": "ARY News",
+    "title": "Indian backed militant group attacked Reko Diq mining project: Says CM Balochistan",
+    "link": "https://arynews.tv/indian-backed-militant-group-attacked-reko-diq-mining-project-says-cm-balochistan",
+    "published": "2026-12-05T14:56:27Z",
+    "used_text": "Indian backed militant group attacked Reko Diq mining project: Says CM Balochistan"
+   },
+   {
+    "source": "ARY News",
+    "title": "More than 900 people rescued after Reko Diq incident: says Mohsin Naqvi",
+    "link": "https://arynews.tv/more-than-900-people-rescued-after-reko-diq-incident-says-mohsin-naqvi",
+    "published": "2026-12-05T14:50:56Z",
+    "used_text": "More than 900 people rescued after Reko Diq incident: says Mohsin Naqvi"
+   },
+   {
+    "source": "ARY News",
+    "title": "Saudi Arabia condemns terrorist attack on workers’ camp at Reko Diq mine in Pakistan",
+    "link": "https://arynews.tv/saudi-arabia-condemns-terrorist-attack-on-workers-camp-at-reko-diq-mine-in-pakistan",
+    "published": "2026-12-05T13:45:45Z",
+    "used_text": "Saudi Arabia condemns terrorist attack on workers’ camp at Reko Diq mine in Pakistan"
+   },
+   {
+    "source": "Samaa",
+    "title": "Saudi Arabia condemns armed attack on Reko Diq workers' camp",
+    "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxONVh1QW5uWWJzVlJfcm9vZk8xcFh6RUUtUzBOTkRSZzFYSDNMOTBXYzhiaWpMNlVXVlpHYXgtanVzckhpT1FpZWJKQ0RNYmdSc0JVMnRYVVV0OW9idmg1VGtWc2M5amQzUzNYR0ZMZGhDRi1lOGtpMmVkQVlWZWxGS3lMcHFlUi1BNDFkbTFKUVVFcjFHSGc?oc=5",
+    "published": "2026-12-05T13:44:06Z",
+    "used_text": ""
+   },
+   {
+    "source": "Aaj News",
+    "title": "Saudi Arabia condemns armed attack on Reko Diq mining camp",
+    "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQVTVCQk5RYUNtUmd4QUJ6QUpBZ19LWDBWelVmTEEwMFBOblJlV2YtNHNFNkx5V1pRSi0tUVA3VTlJYTdwT3NXQnQwZXlvZ3ZNTC1kT1F3NTRaaUktNXJvNWJyVXVhZUszOXpNLTNsTHdsWk1aV3BPVWVmTHhoOWpHeEMyX3dxN1N4ZUxvNjZiUmRERF96dWYxLUVPdm8?oc=5",
+    "published": "2026-12-05T13:09:20Z",
+    "used_text": ""
+   }
+  ],
+  "created": "2026-12-05T22:17:28Z",
+  "url": "a/2026-12-05-rescue-operation-ends-following-terror-attack-on-reko-diq-2a79.html"
+ },
+ {
+  "id": "6c299310904dbc63",
+  "region": "local",
+  "category": "news",
+  "title": "Pakistan Joins Regional Partners in Backing Diplomatic De-escalation",
+  "summary": "Pakistan, Saudi Arabia, Turkiye, and Egypt have reaffirmed their joint support for mediation efforts led by Islamabad and Doha to address regional tensions.",
+  "paragraphs": [
+   "According to Dawn, Pakistan, Saudi Arabia, Turkiye, and Egypt officially reaffirmed their backing for mediation initiatives conducted by Islamabad and Doha aimed at reducing tensions across the region. The Foreign Office stated that the four nations highlighted their dedication to enhancing mutual consultation and coordination.",
+   "In related diplomatic developments, Samaa reported that Pakistan and Iran reaffirmed their bilateral ties and pledged broader cooperation. Aaj News reported that Deputy Prime Minister Ishaq Dar held discussions with the Iranian Foreign Minister concerning the regional situation and diplomatic measures, and also engaged with Egypt's Foreign Minister at the Doha Forum."
+  ],
+  "sources": [
+   {
+    "source": "Samaa",
+    "title": "Pakistan, Iran reaffirm ties; pledge wider cooperation",
+    "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNdnZFT1NLVzgzUkdPdHlVU1pZWXdYbVJURy02b3lWS1Y4UDNZSmRGNUt6c192aEJOU2NqN25KSzE1S3lud3JlU0lTZTBRV3dSaklmcXh6TVhicVpzTXI2dkdrZl82SVQzZ3JFX1hqelpxOXU1eVU1eGNpZkR4ckM2N19jQVltdFc2RzNKT1VzeTFLaGUyRm9keVN2Ymw0V1U?oc=5",
+    "published": "2026-12-05T18:54:30Z",
+    "used_text": ""
+   },
+   {
+    "source": "Aaj News",
+    "title": "Dar, Iranian FM discuss regional situation, diplomatic efforts",
+    "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPcTNqd1ZndmlSZGw3LThlVmRDb2xpcEppZnNpRTM5Z2ZzTjUxZXVZNXdBVEN6RUxBZ0xuZEh5WktRaGE1SXRxSUE5RTFyVS13MU1TeHBrb0t4SWw4MmNKT2NEOHp3QjFlNmI4NzRGcWhqdXFLWnBzeHJpc2JmWnVLZlBWZFBaOS1LeTk5VzZMRmRFV0VnTl9vREVOdzJlcms?oc=5",
+    "published": "2026-12-05T18:35:18Z",
+    "used_text": ""
+   },
+   {
+    "source": "Dawn",
+    "title": "Pakistan, Saudi Arabia, Turkiye, Egypt reaffirm support for US-Iran mediation efforts",
+    "link": "https://www.dawn.com/news/2049185/pakistan-saudi-arabia-turkiye-egypt-reaffirm-support-for-us-iran-mediation-efforts",
+    "published": "2026-12-05T17:55:02Z",
+    "used_text": "Pakistan, Saudi Arabia, Turkiye and Egypt on Saturday reaffirmed their support for mediation efforts by Islamabad and Doha to address tensions in the region and underscored their commitment to strengthening joint coordination and consultation, the Foreign Office (FO) said. The seventh R-4…"
+   },
+   {
+    "source": "Aaj News",
+    "title": "Ishaq Dar | Egypt Foreign Minister | Doha Forum | Pakistan Egypt Relations",
+    "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE5YaVdoMTlObTA5UVRjTjNma0ZBb0pzZ0s0RU1QV1pHaUZpdWR6eWRSbDRacXlQdUNUdk9TaDc5NVU1dHJpUmdnRTQtVzVaMWpMREdF?oc=5",
+    "published": "2026-12-05T11:52:09Z",
+    "used_text": ""
+   }
+  ],
+  "created": "2026-12-05T22:17:28Z",
+  "url": "a/2026-12-05-pakistan-joins-regional-partners-in-backing-diplomatic-de-escalation-6c29.html"
+ },
+ {
+  "id": "fce40b3bf271a58d",
+  "region": "local",
+  "category": "news",
+  "title": "President Zardari Summons Joint Session of Parliament for December 8",
+  "summary": "President Asif Ali Zardari has convened a joint parliamentary session scheduled for December 8 to consider an extension of governor's rule in Khyber Pakhtunkhwa.",
+  "paragraphs": [
+   "Dawn reported that President Asif Ali Zardari has formally summoned a joint sitting of parliament to take place on Dec 8 at 2pm. The announcement was shared by the Presidency on the social media platform X.",
+   "According to Dawn, the upcoming parliamentary sitting is anticipated to consider and approve an extension of governor's rule in the province of Khyber Pakhtunkhwa."
+  ],
+  "sources": [
+   {
+    "source": "Dawn",
+    "title": "President Zardari summons joint session of Parliament on Dec 8",
+    "link": "https://www.dawn.com/news/2049235/president-zardari-summons-joint-session-of-parliament-on-dec-8",
+    "published": "2026-12-05T15:31:30Z",
+    "used_text": "ISLAMABAD: President Asif Ali Zardari has summoned a joint sitting of parliament on Dec 8 (Tuesday) at 2pm, with the session expected to approve an extension in governor’s rule in Khyber Pakhtunkhwa. In a post on social media platform X on Saturday, the Presidency said President Zardari had…"
+   }
+  ],
+  "created": "2026-12-05T22:17:28Z",
+  "url": "a/2026-12-05-president-zardari-summons-joint-session-of-parliament-for-december-fce4.html"
+ },
+ {
+  "id": "a04c16d786f167d7",
+  "region": "local",
+  "category": "news",
+  "title": "Pakistan Gold Prices Cross Rs400,000 per Tola Milestone",
+  "summary": "Domestic gold prices in Pakistan reached a historic high by surpassing Rs400,000 per tola following international market trends.",
+  "paragraphs": [
+   "The Express Tribune reported that the price of gold in Pakistan crossed Rs400,000 per tola after safe-haven values experienced an increase of Rs14,500.",
+   "The publication stated that this sharp upward movement reflected the delayed impact of an ongoing rally in the global gold market."
+  ],
+  "sources": [
+   {
+    "source": "Express Tribune",
+    "title": "Gold crosses Rs400,000 per tola",
+    "link": "https://tribune.com.pk/story/2644096/gold-crosses-rs400000-per-tola",
+    "published": "2026-12-05T16:13:32Z",
+    "used_text": "Safe haven prices jump Rs14,500 over late impact of global rally"
+   }
+  ],
+  "created": "2026-12-05T22:17:28Z",
+  "url": "a/2026-12-05-pakistan-gold-prices-cross-rs400-000-per-tola-milestone-a04c.html"
+ },
+ {
+  "id": "fdd921a4d3bf48d9",
+  "region": "local",
+  "category": "news",
+  "title": "IMF Seeks Detailed Policy Roadmap for Pakistan's Auto Industry",
+  "summary": "The International Monetary Fund has requested concrete plans from Pakistani authorities to meet revenue collection and vehicle export goals.",
+  "paragraphs": [
+   "According to The Express Tribune, the International Monetary Fund has sought an auto policy roadmap from Pakistani officials.",
+   "The lender specifically inquired about actionable measures and practical steps designed to achieve target figures for automotive vehicle exports and domestic revenue collection."
+  ],
+  "sources": [
+   {
+    "source": "Express Tribune",
+    "title": "IMF seeks auto policy roadmap",
+    "link": "https://tribune.com.pk/story/2644095/imf-seeks-auto-policy-roadmap",
+    "published": "2026-12-05T16:13:32Z",
+    "used_text": "Asks about practical steps to meet vehicle export, revenue collection targets"
+   }
+  ],
+  "created": "2026-12-05T22:17:28Z",
+  "url": "a/2026-12-05-imf-seeks-detailed-policy-roadmap-for-pakistan-s-auto-fdd9.html"
+ },
+ {
+  "id": "9983c204963523e2",
+  "region": "local",
+  "category": "news",
+  "title": "Winter Rains and Snowfall Bring Cold Wave to Pakistan as Two Die in Karachi",
+  "summary": "Winter weather intensified across Pakistan following rain and snow, with light showers in Karachi linked to two road fatalities.",
+  "paragraphs": [
+   "Samaa reported that cold weather conditions intensified across Pakistan after widespread rain and snowfall. In Punjab, Dunya News reported the start of a rain spell that brought an end to persistent smog conditions.",
+   "In Sindh, Dawn reported that two people were killed as Karachi experienced its initial spell of winter rainfall on Saturday. Gizri Police Station House Officer Sadruddin Mirani stated that a young man and his mother died when their motorcycle slipped and lost control at a Punjab underpass."
+  ],
+  "sources": [
+   {
+    "source": "Dunya News",
+    "title": "Rain Spell Begins! Big Weather Update for Punjab | Smog Ends | Breaking News | Dunya News",
+    "link": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxQYjl2Y3M4RGFIMTRyQ1lneDczdTEzeXd2RFFPOWxzcFFvZmd4b2t6MkVLR2pPVUZxbnBJSzUtcFF2andzdlVFRFBwcWRmUW1VT09NZmZKNzBJUEY0NXUyVVFRM29aRFJ1bG1JNzhVbk5ycmlSQlNTeXFQZzJUSmxfUlNLd0JKOUtYQ2V6dVVycnU0eGNQRWR3U1VqSTV5eVZiWVJ2SkR5RTVFSTNJQlI5eHVMeXpUVENITDNuSUFGMlZkRUlUb1VzWnlOQlVRSGxnYUpKbEQ4ZGE4eDQ0ZHdRTGo4NXdKWXc?oc=5",
+    "published": "2026-12-05T16:23:35Z",
+    "used_text": ""
+   },
+   {
+    "source": "Samaa",
+    "title": "Cold weather intensifies across Pakistan after snowfall and rain",
+    "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQNEl0M0dxLUdtRXlPNmItRndENUtzX211NWY2RHlUNDNqVVpyb1ZkLWhsQlhVWTBWb2UyX2FYTDdTXzdiYjZNaW1TWU5HeENMWnBCNzZrVWNQVTJRckk1OHdvWl9rZ3NxUlV1cXJRcFRiS3JNQnpsT0hUZ1pZZ2kyVk1BMzNQbUFmTUhmYWEyMk50R3BXVVU0cllaMkNqQ2Z1N0hoZFBndFp6TXQxYktB?oc=5",
+    "published": "2026-12-05T13:44:06Z",
+    "used_text": ""
+   },
+   {
+    "source": "Dawn",
+    "title": "2 killed as Karachi witnesses first spell of winter rainfall",
+    "link": "https://www.dawn.com/news/2049190/2-killed-as-karachi-witnesses-first-spell-of-winter-rainfall",
+    "published": "2026-12-05T12:25:47Z",
+    "used_text": "KARACHI: Two people were killed as light rain was reported in parts of the metropolis on Saturday. Gizri Police Station House Officer (SHO) Sadruddin Mirani said that a young man and his mother were travelling on a motorcycle when it spun out of control and slipped at an underpass at Punjab…"
+   }
+  ],
+  "created": "2026-12-05T22:17:28Z",
+  "url": "a/2026-12-05-winter-rains-and-snowfall-bring-cold-wave-to-pakistan-9983.html"
+ },
+ {
+  "id": "1e8bedbc0facd277",
+  "region": "local",
+  "category": "news",
+  "title": "Supreme Court Rules Long Incarceration Does Not Automatically Commute Death Sentences",
+  "summary": "Pakistan's Supreme Court ruled that extended jail time or procedural delays alone cannot justify commuting a death penalty.",
+  "paragraphs": [
+   "Dawn reported that the Supreme Court of Pakistan ruled on Saturday that lengthy delays or prolonged incarceration cannot independently justify commuting a death sentence.",
+   "The apex court observed that judicial authorities cannot simply counterbalance or provide compensation without evaluating the gravity of the offense committed and the suffering experienced by the victim's family."
+  ],
+  "sources": [
+   {
+    "source": "Dawn",
+    "title": "Prolonged delay or incarceration does not justify commutation of death sentence, SC rules",
+    "link": "https://www.dawn.com/news/2049216/prolonged-delay-or-incarceration-does-not-justify-commutation-of-death-sentence-sc-rules",
+    "published": "2026-12-05T12:38:37Z",
+    "used_text": "ISLAMABAD: The Supreme Court (SC) ruled on Saturday that a prolonged delay or incarceration could not by itself justify commuting a death sentence without considering the gravity of the crime and suffering of the victim’s family. “The court cannot blindly apply compensation or counterbalance the…"
+   }
+  ],
+  "created": "2026-12-05T22:17:28Z",
+  "url": "a/2026-12-05-supreme-court-rules-long-incarceration-does-not-automatically-commute-1e8b.html"
+ },
+ {
+  "id": "9af88c82eb817584",
+  "region": "local",
+  "category": "news",
+  "title": "Petroleum Dealers Propose Weekly Fuel Price Adjustments in Pakistan",
+  "summary": "Petroleum dealers in Pakistan have formally floated a proposal to move toward weekly revisions of domestic fuel prices.",
+  "paragraphs": [
+   "According to a report by Samaa, petroleum dealers in Pakistan have recommended shifting to a weekly schedule for reviewing and adjusting domestic fuel rates.",
+   "The proposal arrives amidst shifting commodity costs across the country, where Aaj News separately reported that recent drops in petrol prices coincided with rising prices for kitchen essentials like flour, fruits, and vegetables."
+  ],
+  "sources": [
+   {
+    "source": "Samaa",
+    "title": "Petroleum dealers propose weekly fuel price revisions",
+    "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOQVFrbG9sREJzYUxzc0dmNUdxSjhYNWo0UF9OQ3BkYlpJcngwYzhsZ3FOSlJqNGo5MVBBajR6VHNsLVdIZGR4eEJUNmJPTnNQbGJuWnlXQ0JYN0hhSjFuaDJVY29BTkhtSVZSUFhaYjZYYmFBWHl2bnhLemFDZXhhSlV3bkNxeVNMUDJtZnppWkY5YmptNTZUQkFVVkJ3bHVa?oc=5",
+    "published": "2026-12-05T18:25:02Z",
+    "used_text": ""
+   },
+   {
+    "source": "Aaj News",
+    "title": "Petrol Prices Fall, But Flour, Fruits and Vegetables Become More Expensive",
+    "link": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE8zWVNKbGNuV0EydEpXdkQzZjE5M3RUY0lEc2Vfd1A0N3ZRR2h2OEh3R0J4bkg5WDlMQlFSdk5XYkRoc3I2ekZ4YjVYdGI?oc=5",
+    "published": "2026-12-05T11:32:08Z",
+    "used_text": ""
+   }
+  ],
+  "created": "2026-12-05T22:17:28Z",
+  "url": "a/2026-12-05-petroleum-dealers-propose-weekly-fuel-price-adjustments-in-pakistan-9af8.html"
+ },
+ {
+  "id": "541ac5580f7c9dea",
+  "region": "local",
+  "category": "sports",
+  "title": "Rain Forces Abandonment of Youth One-Day Match Between Pakistan and England",
+  "summary": "Inclement weather washed out the scheduled youth one-day fixture between Pakistan and England.",
+  "paragraphs": [
+   "According to ARY News, the youth one-day international match scheduled between Pakistan and England was completely washed out due to persistent rain.",
+   "The weather prevented any play from taking place between the two junior sides."
+  ],
+  "sources": [
+   {
+    "source": "ARY News",
+    "title": "Rain washes out youth one-day between Pakistan and England",
+    "link": "https://arynews.tv/rain-washes-out-youth-one-day-between-pakistan-and-england",
+    "published": "2026-12-05T12:36:03Z",
+    "used_text": "Rain washes out youth one-day between Pakistan and England"
+   }
+  ],
+  "created": "2026-12-05T22:17:28Z",
+  "url": "a/2026-12-05-rain-forces-abandonment-of-youth-one-day-match-between-541a.html"
+ },
+ {
+  "id": "cd2b0bd9f8fa416d",
+  "region": "local",
+  "category": "sports",
+  "title": "Pakistan Batter Saim Ayub Begins Wedding Celebrations in Karachi",
+  "summary": "Pakistani international cricketer Saim Ayub has commenced his wedding festivities in Karachi.",
+  "paragraphs": [
+   "ARY News reported that Pakistani cricketer Saim Ayub has kicked off his wedding celebrations in the city of Karachi.",
+   "The festivities for the national player's marriage began over the weekend."
+  ],
+  "sources": [
+   {
+    "source": "ARY News",
+    "title": "Saim Ayub kicks off wedding festivities in Karachi",
+    "link": "https://arynews.tv/saim-ayub-kicks-off-wedding-festivities-in-karachi",
+    "published": "2026-12-05T15:12:30Z",
+    "used_text": "Saim Ayub kicks off wedding festivities in Karachi"
+   }
+  ],
+  "created": "2026-12-05T22:17:28Z",
+  "url": "a/2026-12-05-pakistan-batter-saim-ayub-begins-wedding-celebrations-in-karachi-cd2b.html"
+ },
+ {
+  "id": "04c4dadb48e81234",
+  "region": "international",
+  "category": "news",
+  "title": "US Military Executes Fort Hood Shooter Nidal Hasan",
+  "summary": "Former US Army Major Nidal Hasan has been executed by firing squad for the 2009 mass shooting at Fort Hood.",
+  "paragraphs": [
+   "The US military executed Nidal Hasan by firing squad at Fort Hood, Texas, following a prolonged legal struggle. BBC News, Euronews, and DW reported that Hasan was condemned for the shooting at the Texas military base that resulted in 13 deaths and left more than 30 people injured.",
+   "The execution marked the US military's first capital punishment since 1961, according to BBC News and DW. However, Al Jazeera reported that it was the military's first execution by firing squad since 1945. Euronews noted that the event took place over 17 years after the attack occurred."
+  ],
+  "sources": [
+   {
+    "source": "BBC News",
+    "title": "US military executes Fort Hood attacker by firing squad",
+    "link": "https://www.bbc.co.uk/news/articles/cv8e0507432jo?at_medium=RSS&at_campaign=rss",
+    "published": "2026-12-05T21:48:29Z",
+    "used_text": "The execution, the first carried out by the US military since 1961, had been the subject of a years-long legal battle."
+   },
+   {
+    "source": "Euronews",
+    "title": "US military executes Fort Hood shooter Nidal Hasan by firing squad",
+    "link": "https://www.euronews.com/video/2026/12/05/us-military-executes-fort-hood-shooter-nidal-hasan-by-firing-squad",
+    "published": "2026-12-05T20:40:07Z",
+    "used_text": "Former US Army Major Nidal Hasan has been executed at Fort Hood, more than 17 years after killing 13 people in a shooting at the Texas military base."
+   },
+   {
+    "source": "Al Jazeera",
+    "title": "US Army executes Nidal Hasan by firing squad at Fort Hood",
+    "link": "https://www.aljazeera.com/video/newsfeed/2026/12/5/us-army-executes-nidal-hasan-by-firing-squad-at-fort-hood?traffic_source=rss",
+    "published": "2026-12-05T20:34:40Z",
+    "used_text": "US Army executes Nidal Hasan by firing squad at Fort Hood"
+   },
+   {
+    "source": "DW",
+    "title": "US military executes Fort Hood shooter by firing squad",
+    "link": "https://www.dw.com/en/us-military-executes-fort-hood-shooter-by-firing-squad/a-80151053?maca=en-rss-en-all-1573-rdf",
+    "published": "2026-12-05T19:26:00Z",
+    "used_text": "Nidal Hasan killed 13 people and injured over 30 more in a 2009 shooting. His execution, which he had repeatedly appealed, marked the first time the US military has carried out a death sentence in over 60 years."
+   },
+   {
+    "source": "Al Jazeera",
+    "title": "US Army executes Fort Hood gunman Nidal Hasan by firing squad",
+    "link": "https://www.aljazeera.com/news/2026/12/5/us-executes-fort-hood-gunman-nidal-hasan-by-firing-squad?traffic_source=rss",
+    "published": "2026-12-05T19:24:53Z",
+    "used_text": "Hasan’s execution was the US military’s first by firing squad since 1945."
+   }
+  ],
+  "created": "2026-12-05T22:17:28Z",
+  "url": "a/2026-12-05-us-military-executes-fort-hood-shooter-nidal-hasan-04c4.html"
+ },
+ {
+  "id": "c15d3ea7dc48476c",
+  "region": "international",
+  "category": "news",
+  "title": "MI6 Chief Delivers AI and Disinformation Warning at Doha Forum",
+  "summary": "The head of Britain's MI6 issued warnings about artificial intelligence risks and cyber disruption during a speech in Qatar.",
+  "paragraphs": [
+   "Blaise Metreweli, the head of Britain's MI6, addressed attendees at the Doha Forum in Qatar to issue a stark warning regarding emerging technologies. According to Euronews, DW, and Al Jazeera, the spy chief stressed that leaders must take action to address the catastrophic dangers posed by artificial intelligence.",
+   "Metreweli cautioned that the world is facing a broad and intricate phase of cyber disruption, CNBC and DW reported. She noted that AI could potentially assist in creating chemical, biological, or autonomous weaponry, and threaten vital systems including infrastructure and economic cryptography, CNBC added. France 24 noted that the intelligence head also pointed to mounting Russian disinformation across Europe."
+  ],
+  "sources": [
+   {
+    "source": "Euronews",
+    "title": "UK spy chief describes a new era of 'unpeace', in rare speech at Doha Forum",
+    "link": "https://www.euronews.com/2026/12/05/uk-spy-chief-describes-a-new-era-of-unpeace-in-rare-speech-at-doha-forum",
+    "published": "2026-12-05T19:50:40Z",
+    "used_text": "The head of MI6 warns that humans must control AI which is fuelling conflict, says \"we must talk\" to China and quotes Persian Rumi to Iran: \"There is a field. I'll meet you there.\""
+   },
+   {
+    "source": "Al Jazeera",
+    "title": "UK spy chief urges leaders to ‘act now’ to contain risks posed by AI",
+    "link": "https://www.aljazeera.com/news/2026/12/5/uk-spy-chief-urges-leaders-to-act-now-to-contain-risks-posed-by-ai?traffic_source=rss",
+    "published": "2026-12-05T15:01:59Z",
+    "used_text": "Head of MI6, Blaise Metreweli, says that only a global effort can contain the dangers at stake."
+   },
+   {
+    "source": "CNBC",
+    "title": "British spy chief warns of AI's 'catastrophic risks' and cyber disruption ahead",
+    "link": "https://www.cnbc.com/2026/12/05/british-spy-chief-warns-of-ai-catastrophic-risks-cyber-disruption.html",
+    "published": "2026-12-05T14:45:08Z",
+    "used_text": "AI may be used to develop chemical, biological or autonomous weapons, attacks on critical infrastructure and cryptography that underpins the economy, she said."
+   },
+   {
+    "source": "DW",
+    "title": "'Act now' on AI weapons threat, warns UK spy chief",
+    "link": "https://www.dw.com/en/act-now-on-ai-weapons-threat-warns-uk-spy-chief/a-80149332?maca=en-rss-en-all-1573-rdf",
+    "published": "2026-12-05T13:45:00Z",
+    "used_text": "The head of MI6, Blaise Metreweli, told a security forum in Qatar that the world should expect a \"period of broad, complex cyber disruption ahead.\""
+   },
+   {
+    "source": "France 24",
+    "title": "MI6 chief warns of AI's 'catastropics risks', urges collective action over 'peril'",
+    "link": "https://www.france24.com/en/europe/20261205-mi6-chief-warns-of-ai-s-catastropics-risks-urges-collective-action-over-peril",
+    "published": "2026-12-05T12:17:20Z",
+    "used_text": "In a rare public speech in Doha, Britain's spy chief warned of a coming period of cyber disruption and potentially catastrophic AI-enabled weapons risks, while accusing Russia of escalating disinformation across Europe."
+   }
+  ],
+  "created": "2026-12-05T22:17:28Z",
+  "url": "a/2026-12-05-mi6-chief-delivers-ai-and-disinformation-warning-at-doha-c15d.html"
+ },
+ {
+  "id": "f6336be84f9f99b1",
+  "region": "international",
+  "category": "news",
+  "title": "Hezbollah Supporters Stage Widespread Protests Over Disarmament",
+  "summary": "Hezbollah supporters have demonstrated across Lebanon in opposition to government disarmament measures.",
+  "paragraphs": [
+   "Hezbollah supporters have mobilized in demonstrations, creating roadblocks across parts of Lebanon. According to Al Jazeera, the protests erupted over the issue of group disarmament, and the network reported that Al Mayadeen reporter Abbas Sabbagh was struck live on air by rubber bullets during the events.",
+   "Euronews reported that Hezbollah has declared its demonstrations will continue indefinitely until Israel fully leaves its occupied positions in southern Lebanon. In addition, BBC News and Al Jazeera stated that the organization is establishing a political movement to safeguard its survival, with Hezbollah leader Naim Qassem condemning the government for referring an explosives matter to the Judicial Council."
+  ],
+  "sources": [
+   {
+    "source": "Al Jazeera",
+    "title": "Al Mayadeen correspondent struck by rubber bullets live on air",
+    "link": "https://www.aljazeera.com/video/newsfeed/2026/12/5/al-mayadeen-correspondent-struck-by-rubber-bullets-live-on-air?traffic_source=rss",
+    "published": "2026-12-05T21:37:14Z",
+    "used_text": "Al Mayadeen correspondent Abbas Sabbagh was struck by rubber bullets while reporting live from Hezbollah protests"
+   },
+   {
+    "source": "Al Jazeera",
+    "title": "Hezbollah supporters block roads in protest over disarmament",
+    "link": "https://www.aljazeera.com/video/newsfeed/2026/12/5/hezbollah-supporters-block-roads-in-protest-over-disarmament?traffic_source=rss",
+    "published": "2026-12-05T20:31:14Z",
+    "used_text": "Hezbollah supporters block roads in protest over disarmament"
+   },
+   {
+    "source": "Euronews",
+    "title": "Hezbollah vows to continue protests 'indefinitely' as tensions with Lebanese government escalate",
+    "link": "https://www.euronews.com/2026/12/05/hezbollah-vows-to-continue-protests-indefinitely-as-tensions-with-lebanese-government-esca",
+    "published": "2026-12-05T20:24:09Z",
+    "used_text": "Hezbollah has refused to disarm until Israel withdraws from areas it occupies in southern Lebanon, some of which have been levelled by detonations."
+   },
+   {
+    "source": "BBC News",
+    "title": "Hezbollah says it is launching political movement to defend its existence",
+    "link": "https://www.bbc.co.uk/news/articles/cklyezl0e366o?at_medium=RSS&at_campaign=rss",
+    "published": "2026-12-05T18:55:01Z",
+    "used_text": "It comes after days of protests by Hezbollah supporters, marking a significant escalation of political tensions in Lebanon."
+   },
+   {
+    "source": "Al Jazeera",
+    "title": "Hezbollah chief vows political campaign to defend group’s ‘existence’",
+    "link": "https://www.aljazeera.com/news/2026/12/5/hezbollah-chief-vows-political-campaign-to-defend-groups?traffic_source=rss",
+    "published": "2026-12-05T17:15:37Z",
+    "used_text": "Naim Qassem criticises government after explosives case referred to Judicial Council, says protests will continue."
+   }
+  ],
+  "created": "2026-12-05T22:17:28Z",
+  "url": "a/2026-12-05-hezbollah-supporters-stage-widespread-protests-over-disarmament-f633.html"
+ },
+ {
+  "id": "de32503285bd2f6a",
+  "region": "international",
+  "category": "news",
+  "title": "Conflicting Accounts Surround US F-16 Crash Near Strait of Hormuz",
+  "summary": "A US F-16 fighter jet crashed near the Strait of Hormuz, with reports suggesting potential friendly fire.",
+  "paragraphs": [
+   "A US F-16 fighter jet crashed in the vicinity of the Strait of Hormuz, prompting conflicting explanations. According to France 24, US President Donald Trump announced that the pilot ejected safely and was successfully rescued in good condition off the coast of Oman.",
+   "France 24 reported that Iranian military officials blamed friendly fire, asserting that the aircraft was mistakenly struck down by a second US F-16. While Iranian authorities originally claimed their own forces brought the aircraft down, US Central Command has not confirmed the friendly fire reports, France 24 added."
+  ],
+  "sources": [
+   {
+    "source": "France 24",
+    "title": "Is friendly fire to blame for the US F-16 crash in the Strait of Hormuz?",
+    "link": "https://www.france24.com/en/is-friendly-fire-to-blame-for-the-us-f-16-crash-in-the-strait-of-hormuz",
+    "published": "2026-12-05T16:25:48Z",
+    "used_text": "An F-16 fighter jet that crashed Friday near the Strait of Hormuz appears to have been the victim of friendly fire. Initially, the Iranian military had claimed to have shot down the aircraft, but it now says it was shot down by mistake by another US F-16. US Central Command has not yet confirmed…"
+   },
+   {
+    "source": "France 24",
+    "title": "US rescues F-16 pilot off Oman as Iran says jet was hit by friendly fire",
+    "link": "https://www.france24.com/en/europe/20261205-us-rescues-f-16-pilot-off-oman-as-iran-says-jet-was-hit-by-friendly-fire",
+    "published": "2026-12-05T14:55:22Z",
+    "used_text": "The pilot of a US F-16 lost near Iran is in'great shape' after being rescued off the coast of Oman, US President Donald Trump said on Friday. Trump said it was unclear whether the jet was hit, while Iran's military said it was downed by another US F-16 and the Islamic Revolutionary Guard Corps said…"
+   },
+   {
+    "source": "France 24",
+    "title": "Iran's military blames friendly fire for US F-16 crash in the Strait of Hormuz",
+    "link": "https://www.france24.com/en/iran-s-military-blames-friendly-fire-for-us-f-16-crash-in-the-strait-of-hormuz",
+    "published": "2026-12-05T14:37:16Z",
+    "used_text": "Iran's military headquarters said on Saturday that a US F-16 fighter ​jet ‌that crashed ⁠near the Strait of Hormuz on Friday was ‌mistakenly shot down by another ⁠US F-16. The US military said earlier that the pilot had been rescued after ejecting near the ⁠coast of Oman and was in ⁠good ​condition…"
+   },
+   {
+    "source": "France 24",
+    "title": "Trump says pilot rescued after US F-16 crashes in Strait of Hormuz",
+    "link": "https://www.france24.com/en/trump-says-pilot-rescued-after-us-f-16-crashes-in-strait-of-hormuz",
+    "published": "2026-12-05T14:34:00Z",
+    "used_text": "An F-16 fighter jet that crashed near the Strait of Hormuz on Friday appears to be the victim of friendly fire. Originally, Iran's military said it shot down the jet; it is now saying the plane was mistakenly downed by another US F-16. US Central Command has not yet confirmed this – and officials…"
+   },
+   {
+    "source": "Al Jazeera",
+    "title": "US F-16 aircraft downed near Hormuz: What happened and how?",
+    "link": "https://www.aljazeera.com/news/2026/12/5/us-f-16-aircraft-downed-near-hormuz-what-happened-and-how?traffic_source=rss",
+    "published": "2026-12-05T11:29:30Z",
+    "used_text": "Conflicting reports emerge as US F-16 jet crashes near Iranian waters."
+   }
+  ],
+  "created": "2026-12-05T22:17:28Z",
+  "url": "a/2026-12-05-conflicting-accounts-surround-us-f-16-crash-near-strait-de32.html"
+ },
+ {
+  "id": "ec1c45bd01746bdb",
+  "region": "international",
+  "category": "news",
+  "title": "Saudi Coalition Responds to Houthi Drone and Missile Attacks",
+  "summary": "The Saudi-led coalition initiated military operations following Houthi aerial threats aimed at Riyadh.",
+  "paragraphs": [
+   "The Saudi-led coalition announced an operation against Houthi forces as cross-border tensions expanded, according to reports from DW and Al Jazeera. Al Jazeera reported that coalition strikes hit the Yemeni capital of Sanaa as the Houthis cautioned airlines regarding Saudi airspace.",
+   "According to CNBC, Saudi Arabian authorities intercepted and destroyed a ballistic missile aimed at the Riyadh region by the Houthis. Fox News reported that Saudi defenses also brought down Houthi drones directed toward the capital and southern areas, while an additional ballistic missile struck a pier on Farasan Island."
+  ],
+  "sources": [
+   {
+    "source": "DW",
+    "title": "Yemen: Saudi coalition launches operation against Houthis",
+    "link": "https://www.dw.com/en/yemen-saudi-coalition-launches-operation-against-houthis/a-80150972?maca=en-rss-en-all-1573-rdf",
+    "published": "2026-12-05T18:17:00Z",
+    "used_text": "Hostilities in Yemen continue to escalate as Saudi-led forces announce operation against the Iran-backed Houthis, who in turn have threatened to target key Riyadh landmarks."
+   },
+   {
+    "source": "Fox News",
+    "title": "Saudi-led coalition launches 'decisive' response against Iran-backed Houthis following 'terrorist acts'",
+    "link": "https://www.foxnews.com/world/saudi-led-coalition-launches-decisive-response-against-iran-backed-houthis-following-terrorist-acts",
+    "published": "2026-12-05T15:43:57Z",
+    "used_text": "Saudi air defenses intercepted Houthi drones launched toward Riyadh and the south, as a ballistic missile struck the Farasan Island pier, officials said."
+   },
+   {
+    "source": "CNBC",
+    "title": "Saudi Arabia says it destroyed ballistic missile launched by Iran-backed Houthis towards Riyadh region",
+    "link": "https://www.cnbc.com/2026/12/05/saudi-arabia-says-it-destroyed-ballistic-missile-launched-by-houthis.html",
+    "published": "2026-12-05T14:09:31Z",
+    "used_text": "Saudi Arabia's civil defense issued an alert warning of potential danger in the area, followed shortly by a second message saying the danger had passed."
+   },
+   {
+    "source": "Al Jazeera",
+    "title": "Saudi-led coalition launches response as Houthis threaten Riyadh",
+    "link": "https://www.aljazeera.com/news/2026/12/5/red-sea-port-targeted-by-houthis-as-fighting-continues-with-saudi-coalition?traffic_source=rss",
+    "published": "2026-12-05T12:31:31Z",
+    "used_text": "Houthis warn airlines over Saudi airspace as coalition air raids hit the Yemeni capital, Sanaa."
+   }
+  ],
+  "created": "2026-12-05T22:17:28Z",
+  "url": "a/2026-12-05-saudi-coalition-responds-to-houthi-drone-and-missile-attacks-ec1c.html"
+ },
+ {
+  "id": "091c129ea54176e0",
+  "region": "international",
+  "category": "news",
+  "title": "Highway Tunnel Fire in Southern China Leaves 26 Dead",
+  "summary": "A major fire in a southern Chinese road tunnel has claimed 26 lives.",
+  "paragraphs": [
+   "A major blaze broke out inside a highway tunnel in southern China, killing 26 individuals, according to reports by NHK World and Euronews.",
+   "Euronews reported that the incident represents the deadliest road tunnel fire worldwide in years. The outlet noted that prior devastating tunnel blazes had previously occurred in northern China, South Korea, and the Mont Blanc tunnel between France and Italy."
+  ],
+  "sources": [
+   {
+    "source": "NHK World",
+    "title": "Fire in highway tunnel in southern China kills 26",
+    "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE1nT3k1Q0hRcGdvY0pZOTROdmJWaWRPNmlQY2JfS2NJcDVvRnhudmZwaEUxZkY5WXFkeDVuRlhybUJCYk02cXIzV3pDaXhhWUdTVHIxVWFJVWNiSjZIeU1CWVh4Zw?oc=5",
+    "published": "2026-12-05T16:35:40Z",
+    "used_text": ""
+   },
+   {
+    "source": "Euronews",
+    "title": "China tunnel fire kills 26 in world's deadliest such blaze in years",
+    "link": "https://www.euronews.com/2026/12/05/china-tunnel-fire-kills-26-in-worlds-deadliest-such-blaze-in-years",
+    "published": "2026-12-05T11:33:51Z",
+    "used_text": "The blaze was the world's deadliest road tunnel fire in years. Previous major tunnel fires have occurred in South Korea, northern China and in the Mont Blanc tunnel between France and Italy."
+   }
+  ],
+  "created": "2026-12-05T22:17:28Z",
+  "url": "a/2026-12-05-highway-tunnel-fire-in-southern-china-leaves-26-dead-091c.html"
+ },
+ {
+  "id": "528b9406018b2832",
+  "region": "international",
+  "category": "news",
+  "title": "Mike Waltz Named Donald Trump's White House Press Secretary",
+  "summary": "US Ambassador to the UN Mike Waltz has been chosen to serve as White House press secretary.",
+  "paragraphs": [
+   "Donald Trump has selected US Ambassador to the United Nations Mike Waltz to become the new White House press secretary, Al Jazeera and France 24 reported.",
+   "France 24 noted that the announcement was posted to social media late Friday evening, concluding a search for a top administration spokesperson that had been underway since August. Al Jazeera observed that Waltz will now serve as the public face of the Trump administration."
+  ],
+  "sources": [
+   {
+    "source": "Al Jazeera",
+    "title": "Who is Mike Waltz, Donald Trump’s new White House press secretary?",
+    "link": "https://www.aljazeera.com/news/2026/12/5/who-is-mike-waltz-donald-trumps-new-white-house-press-secretary?traffic_source=rss",
+    "published": "2026-12-05T21:46:35Z",
+    "used_text": "The US ambassador to the UN takes on a new role as the public face of the Trump administration."
+   },
+   {
+    "source": "France 24",
+    "title": "Trump picks Waltz as press secretary despite Signal chat scandal",
+    "link": "https://www.france24.com/en/trump-picks-waltz-as-press-secretary-despite-signal-chat-scandal",
+    "published": "2026-12-05T11:59:54Z",
+    "used_text": "US Ambassador to the United Nations Mike Waltz will be the next White House Press Secretary. Donald Trump made the announcement late Friday night on social media. The president had been searching for a new top spokesperson since August. Details on Walt’z background by Ophelie Jacobson."
+   }
+  ],
+  "created": "2026-12-05T22:17:28Z",
+  "url": "a/2026-12-05-mike-waltz-named-donald-trump-s-white-house-press-528b.html"
+ },
+ {
+  "id": "24fe493377656b72",
+  "region": "international",
+  "category": "news",
+  "title": "Luigi Mangione Requests 25-Year Prison Sentence in Murder Case",
+  "summary": "Luigi Mangione has asked a court for a 25-year maximum term for the killing of Brian Thompson.",
+  "paragraphs": [
+   "Luigi Mangione has asked for a 25-year maximum prison sentence after pleading guilty to federal charges in August for the 2024 killing of UnitedHealthcare chief executive Brian Thompson, according to BBC News.",
+   "Mangione, who is 28 years old, stated that public admiration directed toward him is unwarranted and misplaced, asserting that he is not a hero, Al Jazeera reported."
+  ],
+  "sources": [
+   {
+    "source": "BBC News",
+    "title": "Luigi Mangione's lawyers ask for 25-year maximum sentence",
+    "link": "https://www.bbc.co.uk/news/articles/crgj3zn13qy1o?at_medium=RSS&at_campaign=rss",
+    "published": "2026-12-05T20:46:13Z",
+    "used_text": "Luigi Mangione, 28, pleaded guilty in August to federal charges for the 2024 murder of UnitedHealthcare CEO Brian Thompson."
+   },
+   {
+    "source": "Al Jazeera",
+    "title": "Luigi Mangione says he’s ‘not a hero’ as he requests 25 year jail sentence",
+    "link": "https://www.aljazeera.com/news/2026/12/5/luigi-mangione-says-hes-not-a-hero-as-he-requests-25-year-jail-sentence?traffic_source=rss",
+    "published": "2026-12-05T19:35:28Z",
+    "used_text": "Mangione, who fatally shot UnitedHealthcare CEO Brian Thompson, says popular admiration 'unwarranted and misplaced'."
+   }
+  ],
+  "created": "2026-12-05T22:17:28Z",
+  "url": "a/2026-12-05-luigi-mangione-requests-25-year-prison-sentence-in-murder-24fe.html"
+ },
+ {
+  "id": "2d885faaf0c8715a",
+  "region": "international",
+  "category": "sports",
+  "title": "Chelsea Cruise to 3-0 Premier League Win Over Liverpool",
+  "summary": "Chelsea secured a decisive 3-0 victory against 10-man Liverpool at Stamford Bridge.",
+  "paragraphs": [
+   "Chelsea defeated Liverpool 3-0 in a Premier League match held at Stamford Bridge. According to Al Jazeera and BBC News, Chelsea secured the win via goals scored by Moises Caicedo, Emmanuel Emegha, and Estevao Willian. Liverpool were reduced to 10 players following a red card given to Bradley Barcola.",
+   "Chelsea manager Xabi Alonso called the performance his team's most complete of the season, BBC News reported. Meanwhile, Liverpool boss Andoni Iraola acknowledged that his team's opening half fell short of required standards, as noted by BBC News."
+  ],
+  "sources": [
+   {
+    "source": "BBC News",
+    "title": "Caicedo in midfield, Welbeck up top - Alonso's Chelsea click",
+    "link": "https://www.bbc.co.uk/sport/football/articles/cwm2mr8v3z47o?at_medium=RSS&at_campaign=rss",
+    "published": "2026-12-05T16:36:06Z",
+    "used_text": "Xabi Alonso says Chelsea produced their \"most complete performance of the year\" in a dominant 3-0 win against Liverpool at Stamford Bridge."
+   },
+   {
+    "source": "Al Jazeera",
+    "title": "Chelsea beat Liverpool 3-0 as Caicedo shines, but Barcola sent off for Reds",
+    "link": "https://www.aljazeera.com/sports/2026/12/5/chelsea-beat-liverpool-3-0-as-caicedo-shines-but-barcola-sent-off-for-reds?traffic_source=rss",
+    "published": "2026-12-05T15:19:25Z",
+    "used_text": "Moises Caicedo, Emmanuel Emegha and Estevao Willian net for Blues in Premier League, but Reds' Bradley Barcola sent off."
+   },
+   {
+    "source": "BBC News",
+    "title": "Chelsea's 'most complete' performance of season - Alonso",
+    "link": "https://www.bbc.co.uk/sport/football/videos/cqdj1nvx84mjo?at_medium=RSS&at_campaign=rss",
+    "published": "2026-12-05T15:12:29Z",
+    "used_text": "Chelsea manager Xabi Alonso says his sides 3-0 victory over Liverpool was their \"most complete performance\" of the season."
+   },
+   {
+    "source": "BBC News",
+    "title": "First-half display not at expected 'standards' - Iraola",
+    "link": "https://www.bbc.co.uk/sport/football/videos/cvlyj5dp04peo?at_medium=RSS&at_campaign=rss",
+    "published": "2026-12-05T15:04:48Z",
+    "used_text": "Liverpool manager Andoni Iraola admits his side's performance in the first half was not up to the \"standards\" expected after they lost 3-0 against Chelsea at Stamford Bridge."
+   },
+   {
+    "source": "BBC News",
+    "title": "Nightmare for Barcola and Caicedo runs show - Chelsea v Liverpool player ratings",
+    "link": "https://www.bbc.co.uk/sport/football/articles/c3pw40qpy217o?at_medium=RSS&at_campaign=rss",
+    "published": "2026-12-05T14:34:01Z",
+    "used_text": "Chelsea beat 10-man Liverpool 3-0 thanks to goals from Moises Caicedo, Emmanuel Emegha and Estevao - here's how we rated the players, and how you rated them."
+   }
+  ],
+  "created": "2026-12-05T22:17:28Z",
+  "url": "a/2026-12-05-chelsea-cruise-to-3-0-premier-league-win-over-2d88.html"
+ },
+ {
+  "id": "cfcefefc815b92fc",
+  "region": "international",
+  "category": "sports",
+  "title": "Protesting Fans Delay Manchester United Match Against Coventry",
+  "summary": "Manchester United's match against Coventry was delayed after fans blocked the team bus at Carrington.",
+  "paragraphs": [
+   "Manchester United's fixture against Coventry City experienced a significant delay on Saturday when supporters obstructed the team bus. BBC News reported that the match commenced 1 hour and 35 minutes late, or 95 minutes past the scheduled time, because fans prevented the vehicle from exiting the Carrington training base.",
+   "According to Fox News, head coach Mauricio Pochettino had to speak directly with the protesting supporters to calm the situation. BBC News later reported that Manchester United went on to win the game 3-1 at Old Trafford, giving Pochettino his first win since taking charge."
+  ],
+  "sources": [
+   {
+    "source": "Al Jazeera",
+    "title": "Man United fans block team bus, delaying Coventry match",
+    "link": "https://www.aljazeera.com/video/newsfeed/2026/12/5/man-united-fans-block-team-bus-delaying-coventry-match?traffic_source=rss",
+    "published": "2026-12-05T20:52:02Z",
+    "used_text": "Man United fans blocked the team’s bus from leaving the training ground, delaying their match against Coventry City."
+   },
+   {
+    "source": "BBC News",
+    "title": "Pochettino credits players after 'tough' day",
+    "link": "https://www.bbc.co.uk/sport/football/videos/crd61wdp85njo?at_medium=RSS&at_campaign=rss",
+    "published": "2026-12-05T19:40:41Z",
+    "used_text": "Manchester United head coach Mauricio Pochettino is full of praise for his players following their 3-1 win over Coventry at Old Trafford, his first win since taking the job."
+   },
+   {
+    "source": "Fox News",
+    "title": "Manchester United Chaos As Game Delayed, Pochettino Talks Down Protesting Fans",
+    "link": "https://www.foxnews.com/sports/man-united-match-in-premier-league-game-delayed-after-chaotic-trainingground-protest-by-fans",
+    "published": "2026-12-05T17:01:20Z",
+    "used_text": "Mauricio Pochettino had to talk down protestors who blocked Manchester United's team bus ahead of its game vs. Coventry."
+   },
+   {
+    "source": "BBC News",
+    "title": "Man Utd v Coventry kicks off 95 minutes late after fan blockade",
+    "link": "https://www.bbc.co.uk/sport/football/articles/cqn0de2xn63wo?at_medium=RSS&at_campaign=rss",
+    "published": "2026-12-05T16:38:39Z",
+    "used_text": "Manchester United's game against Coventry City on Saturday starts one hour and 35 minutes after scheduled after fans blocked players from leaving the Old Trafford club's Carrington training ground."
+   },
+   {
+    "source": "Al Jazeera",
+    "title": "Manchester United vs Coventry: Masked protest stops team bus delaying game",
+    "link": "https://www.aljazeera.com/sports/2026/12/5/manchester-united-protestors-stop-team-bus-doubts-over-coventry-epl-game?traffic_source=rss",
+    "published": "2026-12-05T14:00:29Z",
+    "used_text": "Man United fans have long protested against the ownership of the Premier League club, but have now taken direct action."
+   }
+  ],
+  "created": "2026-12-05T22:17:28Z",
+  "url": "a/2026-12-05-protesting-fans-delay-manchester-united-match-against-coventry-cfce.html"
+ },
+ {
   "id": "79c0650746069b1b",
   "region": "local",
   "category": "news",
