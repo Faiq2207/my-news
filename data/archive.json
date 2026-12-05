@@ -1,5 +1,759 @@
 [
  {
+  "id": "79c0650746069b1b",
+  "region": "local",
+  "category": "news",
+  "title": "Deadly Militant Assault Hits Reko Diq Mining Camp in Balochistan",
+  "summary": "A terrorist raid on the Reko Diq project camp in Balochistan resulted in casualties, prompt hostage rescues, and continuing clearance operations.",
+  "paragraphs": [
+   "A major terrorist attack targeted the Reko Diq mining project camp in Balochistan's Chagai district, triggering security operations and political condemnation across Pakistan. Dawn reported via the Balochistan government that at least 5 individuals, consisting of one security official and four civilians, were martyred following the assault and ensuing gunfire. Dunya News reported that 5 people were killed and 10 were injured during the attack while security operations continued.",
+   "The situation also involved hostages being taken by the attackers, according to Samaa and ARY News. Express Tribune reported that Prime Minister Shehbaz Sharif commended security forces for successfully rescuing 950 individuals from the site, while ARY News confirmed that around two dozen hostages remained held and foreign nationals were among those captured. ARY News further noted that President Asif Ali Zardari condemned the incident, describing the attackers as backed by India to damage national economic development."
+  ],
+  "sources": [
+   {
+    "source": "Dawn",
+    "title": "At least 5 people, including security official, martyred in terrorist attack on Reko Diq mining camp; clearance operation underway: govt",
+    "link": "https://www.dawn.com/news/2049174/at-least-5-people-including-security-official-martyred-in-terrorist-attack-on-reko-diq-mining-camp-clearance-operation-underway-govt",
+    "published": "2026-12-05T10:41:19Z",
+    "used_text": "The Balochistan government said on Saturday that a security forces official and four civilians were martyred in a terrorist attack on the Reko Diq mining project camp in Chagai district and the subsequent exchange of fire. “Clearance operation by security forces against terrorists belonging to…"
+   },
+   {
+    "source": "Dunya News",
+    "title": "Five killed, 10 injured in attack on Reko Diq camp as clearance operation continues",
+    "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPeW9CN0VOZHpVajZuZ2VRVUtaNjhKelJIeVMwc18tOUE5bDhwNTZnOXI4ZU9OOUwtbHZNakxmWU92TTN4WDVnTTJvTS1kV2NFLVpZNVY4VUV4b1lYa3VHQmR4ei13UTg5MDBPVDdialJUcDAwbWFnekR4X3dvRGtYa09SZGdTeS1CUDBCeHcyVFVpOE5QRXdkMzNDMExnRGV1OVo5dWdYeF8wamNrQ1FQTzV3bzhBZ9IBVkFVX3lxTFBZTEY1R3pId05uTlhuWUw0QzBPM1d5TnJ0Q1NiQUVMQW5UMzhFRFlQSHY3Nk9MZUFLS0RTXzB5WTN3UExaUkM0RHB2d1NYeXRvU1FGcTZn?oc=5",
+    "published": "2026-12-05T10:02:12Z",
+    "used_text": ""
+   },
+   {
+    "source": "Samaa",
+    "title": "Reko Diq project camp attacked in Balochistan, hostages taken",
+    "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOcmtLWVBXd3pYajloZlpaZGtlNFhXcm5lVDZIcnptNWtaaUVhZU5SNE1Vc01tcnRvMHBleTNBbHFTRlJudXdxQndXMThfU2N3ci1yMURYMEozdm9zY0NXdUd3N1pDRjIybEMzUnNWTlJjQTJmMjUzcGlZYVNLbGpjdlJtdTlFa1dLUjZTLTZWVjBaNnJuQ1RmamF6Q00?oc=5",
+    "published": "2026-12-05T08:14:25Z",
+    "used_text": ""
+   },
+   {
+    "source": "ARY News",
+    "title": "Reko Diq attack: President says India-backed terrorists seek to sabotage Pakistan’s economic development",
+    "link": "https://arynews.tv/reko-diq-attack-president-says-india-backed-terrorists-seek-to-sabotage-pakistans-economic-development",
+    "published": "2026-12-05T07:57:07Z",
+    "used_text": "Reko Diq attack: President says India-backed terrorists seek to sabotage Pakistan’s economic development"
+   },
+   {
+    "source": "ARY News",
+    "title": "Reko Diq attack: 950 rescued, two dozen hostages still held",
+    "link": "https://arynews.tv/reko-diq-attack-950-rescued-two-dozen-hostages-still-held",
+    "published": "2026-12-05T07:44:32Z",
+    "used_text": "Reko Diq attack: 950 rescued, two dozen hostages still held"
+   },
+   {
+    "source": "Dunya News",
+    "title": "PM Shehbaz condemns terrorist attack on Reko Diq project camp",
+    "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxObGJvVTE4b0VIOU50QWw5UDUtQl9nckZXai0yT0NPWk1ZempCc3VseGpVSnltSEVDeXV2Qi10VWFic2daR2NqSUpGMzlfNlROaDZqaWJOTmlvZjI5TU9oZnRFa01uVUhxX3YtaXRrNGtsMDJuMnRhRm1CazZkYUtCRGNuZGhvRG42YWZXMnZQeVdyZXREU2QwMk13V2sxQ1E5QjBvYjdELUFPa2vSAVZBVV95cUxOSDRDc0FfRVBRVm9neHhaWHNScGJvbUc2OFZCNTFUeFRXaThVX0g1T1ExTG1DblgwMmhGRjZmcEJMdmwzSUppWmJ6U29fUDJXQ0pnZzdZQQ?oc=5",
+    "published": "2026-12-05T07:02:21Z",
+    "used_text": ""
+   },
+   {
+    "source": "ARY News",
+    "title": "Reko Diq attack: PM calls safe recovery of hostages government’s top priority",
+    "link": "https://arynews.tv/reko-diq-attack-pm-calls-safe-recovery-of-hostages-governments-top-priority",
+    "published": "2026-12-05T07:01:02Z",
+    "used_text": "Reko Diq attack: PM calls safe recovery of hostages government’s top priority"
+   },
+   {
+    "source": "ARY News",
+    "title": "Reko Diq attack: Foreign nationals among hostages as security operation underway",
+    "link": "https://arynews.tv/reko-diq-attack-foreign-nationals-among-hostages-as-security-operation-underway",
+    "published": "2026-12-05T05:31:52Z",
+    "used_text": "Reko Diq attack: Foreign nationals among hostages as security operation underway"
+   },
+   {
+    "source": "Express Tribune",
+    "title": "PM Shehbaz assures Bugti of Centre's full support after attack on Reko Diq camp",
+    "link": "https://tribune.com.pk/story/2644052/pm-shehbaz-assures-bugti-of-centres-full-support-after-attack-on-reko-diq-camp",
+    "published": "2026-12-05T05:26:37Z",
+    "used_text": "Premier praises security forces' bravery for safely recovering 950 from mining project camp in telephone conversation"
+   }
+  ],
+  "created": "2026-12-05T11:51:39Z",
+  "url": "a/2026-12-05-deadly-militant-assault-hits-reko-diq-mining-camp-in-79c0.html"
+ },
+ {
+  "id": "c298ba81452b34bc",
+  "region": "local",
+  "category": "news",
+  "title": "Punjab Counter-Terrorism Department Detains 22 Suspects in Extensive Raids",
+  "summary": "The Punjab Counter-Terrorism Department arrested 22 suspected terrorists during provincial intelligence-based operations.",
+  "paragraphs": [
+   "The Counter-Terrorism Department executed intelligence-based operations across various parts of Punjab, resulting in multiple arrests. Dawn and Dunya News reported that 22 suspected terrorists were apprehended during these wide-ranging actions across the province.",
+   "According to Dawn, a spokesperson for the department stated that security officials carried out 384 intelligence-based operations across Punjab. During the broader crackdown, personnel took 383 suspects into custody."
+  ],
+  "sources": [
+   {
+    "source": "Dunya News",
+    "title": "CTD arrests 22 suspected terrorists in intelligence-based operations across Punjab",
+    "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNaW00azl6OUdkdU9jVDU2Y2hEbU5idjZXRl9TVVVnZjROeURMc2MtMkN3dWMyX2s0UlN3NUVIYlNxNmRTbndNdGttcjZ6M0xqWkdSblpsVFQwRlhkWU9lejJ1SVRFR3FtajFQZm8zQW9Fa2w0bWZzakZBb3NVRGNCZDVqekIzTGg2LUx1SnRBbGtHQUt1ckZDeFdWXzdKOWRXVDh3WkRhYmdTQzhWV25JeXRjeVdqZ9IBVkFVX3lxTE5pbUNkSk5wekRrdTVJTHpuanlPSDNyWXlGVEw2Z1d2blAyelZKb1NENE93c0hYWTVNc01NaTJ2Wnh3cjJZNm5BSW9GVm5RQVdJX1hvTWNB?oc=5",
+    "published": "2026-12-05T10:02:16Z",
+    "used_text": ""
+   },
+   {
+    "source": "Dawn",
+    "title": "CTD arrests 22 suspected terrorists in intelligence-based operations across Punjab",
+    "link": "https://www.dawn.com/news/2049199/ctd-arrests-22-suspected-terrorists-in-intelligence-based-operations-across-punjab",
+    "published": "2026-12-05T08:19:18Z",
+    "used_text": "LAHORE: The Counter-Terrorism Department (CTD) claimed on Saturday to have arrested 22 suspected terrorists during intelligence-based operations (IBOs) in different parts of Punjab. A CTD spokesperson said 384 IBOs were conducted across the province, during which 383 suspects were taken into…"
+   }
+  ],
+  "created": "2026-12-05T11:51:39Z",
+  "url": "a/2026-12-05-punjab-counter-terrorism-department-detains-22-suspects-in-extensive-c298.html"
+ },
+ {
+  "id": "574984912662fe30",
+  "region": "local",
+  "category": "news",
+  "title": "DPM Ishaq Dar Holds High-Level Diplomacy at Doha Forum",
+  "summary": "Deputy Prime Minister Ishaq Dar arrived in Qatar to participate in the Doha Forum and engaged with foreign counterparts.",
+  "paragraphs": [
+   "Deputy Prime Minister and Foreign Minister Ishaq Dar travelled to Doha to take part in the 24th Doha Forum following an official invitation from the government of Qatar, according to Dawn.",
+   "Dawn reported that Dar used the sidelines of the international gathering to hold meetings with Egypt's Foreign Minister Dr Badr Abdelatty as well as the foreign minister of Kuwait."
+  ],
+  "sources": [
+   {
+    "source": "Dawn",
+    "title": "Dar in Qatar for Doha Forum, meets Egypt and Kuwait foreign ministers on sidelines",
+    "link": "https://www.dawn.com/news/2049185/dar-in-qatar-for-doha-forum-meets-egypt-and-kuwait-foreign-ministers-on-sidelines",
+    "published": "2026-12-05T11:24:07Z",
+    "used_text": "Deputy Prime Minister and Foreign Minister Ishaq Dar on Saturday arrived in Doha to participate in the 24th Doha Forum and met with the foreign ministers of Egypt and Kuwait on the sidelines of the gathering. DPM Dar is attending the forum at the Qatari government’s invitation. The platform brings…"
+   },
+   {
+    "source": "Dawn",
+    "title": "Dar in Qatar for Doha Forum, meets Egypt FM on sidelines",
+    "link": "https://www.dawn.com/news/2049185/dar-in-qatar-for-doha-forum-meets-egypt-fm-on-sidelines",
+    "published": "2026-12-05T10:26:19Z",
+    "used_text": "Deputy Prime Minister and Foreign Minister Ishaq Dar on Saturday arrived in Doha to participate in the 24th Doha Forum and met with Egypt’s FM Dr Badr Abdelatty on the sidelines of the gathering. DPM Dar is attending the forum at the Qatari government’s invitation. The platform brings together…"
+   }
+  ],
+  "created": "2026-12-05T11:51:39Z",
+  "url": "a/2026-12-05-dpm-ishaq-dar-holds-high-level-diplomacy-at-doha-5749.html"
+ },
+ {
+  "id": "8d20f4a9c34849ea",
+  "region": "local",
+  "category": "news",
+  "title": "Deadly Traffic Accident Occurs Amid Karachi Rain",
+  "summary": "Two people lost their lives in a motorcycle crash in Karachi as the city witnessed rainfall.",
+  "paragraphs": [
+   "Rainfall in Karachi coincided with a fatal road accident in the city. Dawn reported that two people were killed as light rain fell across parts of the metropolitan area on Saturday. Gizri Police Station House Officer Sadruddin Mirani stated that a young man and his mother died after their motorcycle lost control and slipped inside an underpass at Punjab Chowrangi.",
+   "ARY News also covered the incident, stating that a couple lost their lives in a motorcycle accident at the same underpass. The weather agency had anticipated precipitation in the city, with Dawn and Dunya News reporting that the Pakistan Meteorological Department forecast partly cloudy weather alongside isolated drizzle."
+  ],
+  "sources": [
+   {
+    "source": "Dawn",
+    "title": "2 killed as Karachi witnesses first spell of winter rainfall",
+    "link": "https://www.dawn.com/news/2049190/2-killed-as-karachi-witnesses-first-spell-of-winter-rainfall",
+    "published": "2026-12-05T11:50:05Z",
+    "used_text": "KARACHI: Two people were killed as light rain was reported in parts of the metropolis on Saturday. Gizri Police Station House Officer (SHO) Sadruddin Mirani said that a young man and his mother were travelling on a motorcycle when it spun out of control and slipped at an underpass at Punjab…"
+   },
+   {
+    "source": "Dunya News",
+    "title": "Karachi may receive light drizzle as PMD forecasts partly cloudy weather",
+    "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQZVZfRFBzdWZBYlNpNENZQ0k4emFFN0otNFJDTUhHdWdveVRRSjVJTUNscms4SndIX29uWVpZQ3pjNzA3RkQwbHdJaUt0ell5eXAzd0ZXaDVQcHhNSE1UVVA4eVNEZi05Y1Q2MnJzZG9HOWZEZmFBLXNjSFg0WDhjNVh1ZlhfYzRleUNJM3BOMWVCZ21STzlNajh5S05PVGhuVlRHLXprMlFiQ1BYbWhrc3hjaGxKTEnSAVZBVV95cUxPSXRkUmFsYVUwNzZURkR5cHR4THY0b2pKcG9KQVpZYlJRYkxHelZ1OGFlcGlldDB3bnB1b3BmZzEyZXFSbmp4Mk02cHQ0Qk9GOVJwRGt3UQ?oc=5",
+    "published": "2026-12-05T10:02:13Z",
+    "used_text": ""
+   },
+   {
+    "source": "Dawn",
+    "title": "Karachi likely to receive isolated drizzle today as PMD forecasts partly cloudy weather",
+    "link": "https://www.dawn.com/news/2049190/karachi-likely-to-receive-isolated-drizzle-today-as-pmd-forecasts-partly-cloudy-weather",
+    "published": "2026-12-05T07:33:53Z",
+    "used_text": "The Pakistan Meteorological Department (PMD) has forecast partly cloudy weather with chances of isolated drizzle in Karachi on Saturday, with the maximum temperature expected to remain between 29 and 31°C over the next three days. According to the three-day weather outlook issued by the PMD on…"
+   },
+   {
+    "source": "ARY News",
+    "title": "Couple killed in motorcycle accident at Karachi’s Punjab Chowrangi underpass",
+    "link": "https://arynews.tv/couple-killed-in-motorcycle-accident-at-karachis-punjab-chowrangi-underpass",
+    "published": "2026-12-05T06:05:32Z",
+    "used_text": "Couple killed in motorcycle accident at Karachi’s Punjab Chowrangi underpass"
+   }
+  ],
+  "created": "2026-12-05T11:51:39Z",
+  "url": "a/2026-12-05-deadly-traffic-accident-occurs-amid-karachi-rain-8d20.html"
+ },
+ {
+  "id": "fdcbe6c0d0ba912e",
+  "region": "local",
+  "category": "news",
+  "title": "Diverging Bullion Figures Recorded Across Pakistan Gold Markets",
+  "summary": "Pakistani markets reported sharp, conflicting shifts in domestic gold prices.",
+  "paragraphs": [
+   "Local news outlets documented starkly different developments regarding the price of gold in Pakistan. Dunya News and Express Tribune both reported that the gold price surged by Rs14,500 per tola. Express Tribune noted that the domestic rise followed an international increase of $145 per ounce to reach $3,794.",
+   "Meanwhile, ARY News reported that gold prices jumped to Rs401,936 per tola amid a rally in international rates. In contrast to reports of a market increase, 92 News reported that the price of gold dropped by Rs1,900 per tola."
+  ],
+  "sources": [
+   {
+    "source": "Dunya News",
+    "title": "Gold price surges by Rs14,500 per tola in Pakistan",
+    "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQZXd5UmpubGVJMjJTV1VIQkliaVhodDYzb0tUWWFxQ0tuZVYweG9qQ2gtYjNvVEV5UWNHNnJCVlNQWGRkR1pnSzZMZEFQMW43UXZXd0FYUUdUSWUyZ01TV08zYjZiVkF4dDdBTXZMMmUxdmNvUUtyWnlFRWl4cjZCa1JVNmx3M3Nra2hyZTJvOHdLOXktRldUZmVxZ9IBVkFVX3lxTE1fQmJaU0pHRzVFa1cwckxmaXZvZmtxSEcxTHNVSkFIT2p3MFBVSUFZeFMtdVI5TWRLcmZmalg3Smk2N24wdE5vRWEwNUE2dk16alpQNmpn?oc=5",
+    "published": "2026-12-05T10:02:13Z",
+    "used_text": ""
+   },
+   {
+    "source": "ARY News",
+    "title": "Gold surges to Rs401,936 per tola as international prices rally",
+    "link": "https://arynews.tv/gold-surges-to-rs401936-per-tola-as-international-prices-rally",
+    "published": "2026-12-05T09:40:21Z",
+    "used_text": "Gold surges to Rs401,936 per tola as international prices rally"
+   },
+   {
+    "source": "92 News",
+    "title": "Gold price drops by Rs1,900 per tola",
+    "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE9XcDRpR0RaMlhXMlBUT29HWC0zVmxxQTZiaDlEYVNIYUN3YmRlVUM3OVVBU1RYSHNUSURTVndXcUJ3N2pyaHpaUnVISV81S0M5VmV1cVN2LUNIVEhUUHZsSmZ0cEFEM1dWLWtrMjJkWnNrQXBZNUE?oc=5",
+    "published": "2026-12-05T07:58:08Z",
+    "used_text": ""
+   },
+   {
+    "source": "Express Tribune",
+    "title": "Gold price jumps Rs14,500 per tola amid global market uncertainty",
+    "link": "https://tribune.com.pk/story/2644053/gold-price-jumps-rs14500-per-tola-amid-global-market-uncertainty",
+    "published": "2026-12-05T05:48:27Z",
+    "used_text": "In international bullion market, the price of gold rises by $145 per ounce to $3,794"
+   }
+  ],
+  "created": "2026-12-05T11:51:39Z",
+  "url": "a/2026-12-05-diverging-bullion-figures-recorded-across-pakistan-gold-markets-fdcb.html"
+ },
+ {
+  "id": "94d8582dd6e7257e",
+  "region": "local",
+  "category": "news",
+  "title": "Government Adjusts Fuel Prices Across Pakistan",
+  "summary": "The Pakistani government announced altered consumer prices for petrol and diesel.",
+  "paragraphs": [
+   "Official petroleum rates have seen a fresh revision, as reported by domestic news organizations. 92 News reported that petrol prices went up while diesel prices declined as the government revealed new rates.",
+   "Providing specific figures, Aaj News reported that the price of petrol rose by Rs2 per litre, while the cost of diesel was cut by Rs1 per litre."
+  ],
+  "sources": [
+   {
+    "source": "92 News",
+    "title": "Petrol up, diesel down as govt announces new prices",
+    "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxQd3ZMNjhGSTJzbnFCMkNrV3RwZmpjdDgyb1dmdEV2NFFEZ1NvLUp0X0VKRWVJVjdQckxRV2VIN3k4OExCMS00aFlfX09kcktWazRiYWE0WC01V0ZoUGhpdUljOUdoQXRMWURwNjhiOHRXWldVN093Z1FxZ1laNFRTQ1pkZE9LYlJkVWc?oc=5",
+    "published": "2026-12-05T06:44:42Z",
+    "used_text": ""
+   },
+   {
+    "source": "Aaj News",
+    "title": "Petrol Rises by Rs2, Diesel Falls by Rs1 Per Litre",
+    "link": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE5VNWotZHBBYmlvVXBmUVlkTW9KTk9RSTlTVUlQcHdPQ1NZY3VkWG1VY2NzZGs1RUpfVTU2UjFraEh1NFN1V1hGbk1LZDc?oc=5",
+    "published": "2026-12-05T06:32:03Z",
+    "used_text": ""
+   }
+  ],
+  "created": "2026-12-05T11:51:39Z",
+  "url": "a/2026-12-05-government-adjusts-fuel-prices-across-pakistan-94d8.html"
+ },
+ {
+  "id": "b34b94e8cd3ee4e2",
+  "region": "local",
+  "category": "news",
+  "title": "Pakistan Reaches Diplomatic Agreements With Russia and Belarus",
+  "summary": "Pakistani officials discussed strengthening bilateral ties in separate interactions with Belarus and Russia.",
+  "paragraphs": [
+   "Pakistan continued to pursue wider foreign partnerships with regional states through recent bilateral dialogues. Dunya News reported that Pakistan and Belarus agreed to strengthen bilateral cooperation, with Deputy Prime Minister Dar discussing the mutual relationship with the foreign minister of Belarus.",
+   "In addition, 92 News reported that Pakistan and Russia agreed to expand their economic relations and bolster counter-terrorism efforts. Federal Minister Attaullah Tarar stated that Russian President Vladimir Putin accepted an invitation to visit Pakistan, according to 92 News."
+  ],
+  "sources": [
+   {
+    "source": "Dunya News",
+    "title": "DPM Dar, FM Belarus discuss bilateral cooperation",
+    "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNeWhHVTJ6VUo4cUM0Z0k1MU94M1gwemlIT0hVMm5DSEc1cXhQSTVWSFlDdU1VNjFKVzRYeHU2aUM0LVRKTGU1QWQyX0NhS3BCcFhmbEd0ZlE5ck13aUJnNUZGTEJnSDhUOGR4bFFmRjhleXVUVzNnVE1HRG9TWTRUQWs2MEN2aW9xQS1XMUZXVGstU3VJRTUyUEtB0gFWQVVfeXFMTXpCcXBWNjZQY1VxRTF0V2VaS3JJQy00QkFQLVZfQ19oRDByZlZZcWJpMWxIR0FMU1o4WUlMZ3RLRXk4MDc2c0l6LUI2TDFtQ1ZqbTJNQXc?oc=5",
+    "published": "2026-12-05T10:02:13Z",
+    "used_text": ""
+   },
+   {
+    "source": "Dunya News",
+    "title": "Pakistan, Belarus agree to strengthen bilateral cooperation",
+    "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNb3N1czVOMHZDV2ZCUFVyTGJjTzkwYVA2d3YtbkUxODdnWk0tLVVSZGU4T01wRmpXdUtQWUw3V0RzanpWS3BFazFKNk8xQkhtamtKdnIxTjBibUpwdDBQRS0zYXRPZzlCNVNEVFludk5xT2YwNHZkQWpaSzF0SU9EYVlQZXJzX0h3VjNRRnpHekM1M2ZNVjRnZEpUWTJIWkXSAVZBVV95cUxQZFYwWU5vakZMRV9DVl9OdnpCaHN3eElEWjdsUFdIVWtwTm55dWxFeWpOUXoxTTNfanU3cURiMTZGbWk5QTZ2bUxCU1l6Rl9VYzV3VGoxZw?oc=5",
+    "published": "2026-12-05T06:37:04Z",
+    "used_text": ""
+   },
+   {
+    "source": "92 News",
+    "title": "Pakistan, Russia agree to expand economic relations, strengthen counter-terrorism",
+    "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQVlI2SjZNNGd1SFJtMFgyNXJNVHlTYTh2aXUzN3FoNVF1clkxY2ExVUZDdTkzU21fUmVWQ254YnpCNTd3VnUtOEVOV3g5Y1NkYmlfVWJORzBqdG5ya3dkZEFoRXpLcjFORWNiN2NNcjdrd2tycUNfUGhOQ0lzaVZwN3NGZnlZSWtrb2ZOQVJ2NGFvMUVwZ3hxdHNmY05wRmdpcmJHcTRKdl9BUlA5Rmk1Yg?oc=5",
+    "published": "2026-12-05T05:35:30Z",
+    "used_text": ""
+   },
+   {
+    "source": "92 News",
+    "title": "Putin accepts invitation to visit Pakistan, says Attaullah Tarar",
+    "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPOTZ2Sm82V3RkUEhsbFg0bWNibWNqemFNWmNHb21qdnQyMFBscDNMZmxPSDF3dm1HTjhSaUFDdHh6UExabElKMGxwdlRuZ1VOUGd0NmJZUm5PYTBhOEtSdm1TTTRDMS1wS2NrcjZ6RWJPNFFfUDMzTEVkZ1ZBOE1aUlI5REJYMW1BUm1KSGRHV3dZNWctUEVtLTRvdw?oc=5",
+    "published": "2026-12-05T05:35:28Z",
+    "used_text": ""
+   }
+  ],
+  "created": "2026-12-05T11:51:39Z",
+  "url": "a/2026-12-05-pakistan-reaches-diplomatic-agreements-with-russia-and-belarus-b34b.html"
+ },
+ {
+  "id": "cf0893bd540e7c15",
+  "region": "local",
+  "category": "sports",
+  "title": "Rain Disrupts Pakistan Under-19 Cricket Match Against England",
+  "summary": "Unfavourable weather interrupted Pakistan Under-19's solid batting performance against England.",
+  "paragraphs": [
+   "Adverse weather halted play during a youth cricket contest between Pakistan and England, according to Express Tribune.",
+   "The newspaper reported that the Pakistan Under-19 side had progressed to 239-4 when rain stopped their charge, with both Huzaifa and Husnain registering unbeaten fifties for the host team."
+  ],
+  "sources": [
+   {
+    "source": "Express Tribune",
+    "title": "Rain halts Pakistan Under-19 charge against England",
+    "link": "https://tribune.com.pk/story/2644039/Rain-halts-Pakistan-Under-19-charge-against-England",
+    "published": "2026-12-05T02:45:35Z",
+    "used_text": "Huzaifa, Husnain hit unbeaten fifties as hosts reach 239-4"
+   }
+  ],
+  "created": "2026-12-05T11:51:39Z",
+  "url": "a/2026-12-05-rain-disrupts-pakistan-under-19-cricket-match-against-england-cf08.html"
+ },
+ {
+  "id": "1ce01ddc05c590d6",
+  "region": "local",
+  "category": "sports",
+  "title": "PCB Reschedules Quaid-e-Azam Trophy Silver Final",
+  "summary": "The Pakistan Cricket Board shifted and rescheduled the Quaid-e-Azam Trophy Silver final away from Lahore.",
+  "paragraphs": [
+   "The Pakistan Cricket Board decided to change the venue of the domestic Quaid-e-Azam Trophy Silver final, moving it away from Lahore, according to ARY News.",
+   "Express Tribune reported that the Silver final was initially abandoned and then rescheduled. The publication stated that Islamabad and Rawalpindi will host the Silver and Gold finals from December 13 to 17."
+  ],
+  "sources": [
+   {
+    "source": "ARY News",
+    "title": "PCB shifts Quaid-e-Azam Trophy Silver final from Lahore",
+    "link": "https://arynews.tv/pcb-shifts-quaid-e-azam-trophy-silver-final-from-lahore",
+    "published": "2026-12-05T09:45:10Z",
+    "used_text": "PCB shifts Quaid-e-Azam Trophy Silver final from Lahore"
+   },
+   {
+    "source": "Express Tribune",
+    "title": "Quaid-e-Azam Trophy Silver final abandoned, rescheduled",
+    "link": "https://tribune.com.pk/story/2644034/Quaid-e-Azam-Trophy-Silver-final-abandoned,-rescheduled-",
+    "published": "2026-12-05T01:38:40Z",
+    "used_text": "Islamabad and Rawalpindi now to host Silver and Gold finals from December 13 to 17"
+   }
+  ],
+  "created": "2026-12-05T11:51:39Z",
+  "url": "a/2026-12-05-pcb-reschedules-quaid-e-azam-trophy-silver-final-1ce0.html"
+ },
+ {
+  "id": "b49caef265ef04fc",
+  "region": "international",
+  "category": "news",
+  "title": "US Fighter Jet Downed Near Strait of Hormuz as Pilot Is Rescued",
+  "summary": "A United States F-16 fighter jet crashed near the Strait of Hormuz, where the pilot safely ejected and was rescued.",
+  "paragraphs": [
+   "A United States F-16 fighter aircraft has gone down near the Strait of Hormuz, sparking immediate investigations into the cause. According to CNBC, Centcom confirmed the pilot was rescued after an emergency ejection off the coast of Oman. Fox News and Euronews reported that a Saronic Corsair drone boat was utilized to recover the pilot.",
+   "Conflicting narratives have surrounded the crash. Iran claimed the jet was struck by friendly fire from another F-16, according to Al Jazeera, though France 24 noted that Iran's Mehr news agency retracted an earlier claim of having downed the aircraft itself, citing an operational error. United States President Donald Trump confirmed that the pilot remains in great shape, while BBC News and DW stated that officials still do not know exactly what caused the crash."
+  ],
+  "sources": [
+   {
+    "source": "Al Jazeera",
+    "title": "US F-16 aircraft downed near Hormuz: What happened and how?",
+    "link": "https://www.aljazeera.com/news/2026/12/5/us-f-16-aircraft-downed-near-hormuz-what-happened-and-how?traffic_source=rss",
+    "published": "2026-12-05T11:29:30Z",
+    "used_text": "Conflicting reports emerge as US F-16 jet crashes near Iranian waters."
+   },
+   {
+    "source": "BBC News",
+    "title": "Pilot rescued after US fighter jet downed in Strait of Hormuz",
+    "link": "https://www.bbc.co.uk/news/articles/ck868y92xjy6o?at_medium=RSS&at_campaign=rss",
+    "published": "2026-12-05T08:40:39Z",
+    "used_text": "Donald Trump says the pilot \"is in great shape\" and \"nobody knows exactly what happened to the plane\"."
+   },
+   {
+    "source": "CNBC",
+    "title": "U.S. F-16 pilot in good condition after fighter downed near Iran, U.S. military says",
+    "link": "https://www.cnbc.com/2026/12/05/us-pilot-in-good-condition-after-jet-downed-near-iran-us-military.html",
+    "published": "2026-12-05T08:21:56Z",
+    "used_text": "Centcom said the F-16 pilot was rescued following an emergency ejection near the coast of Oman, adding that the incident was under investigation."
+   },
+   {
+    "source": "France 24",
+    "title": "Live: US fighter jet downed over the Strait of Hormuz",
+    "link": "https://www.france24.com/en/live/20261205-live-us-fighter-jet-downed-over-the-strait-of-hormuz",
+    "published": "2026-12-05T07:34:54Z",
+    "used_text": "Iran's Mehr news agency on Saturday retracted its claim that Iran had downed a US fighter jet over the Strait of Hormuz. An official said an earlier operational error had misidentified the incident. US President Donald Trump confirmed that the pilot was rescued near Oman and remains in good…"
+   },
+   {
+    "source": "Euronews",
+    "title": "Drone boat rescues pilot after F-16 goes down near Iran",
+    "link": "https://www.euronews.com/2026/12/05/drone-boat-rescues-pilot-after-f-16-goes-down-near-iran",
+    "published": "2026-12-05T06:35:29Z",
+    "used_text": "US President Donald Trump said that the pilot of an F-16 was recovered and is in 'great shape' after the warplane was lost near Iran. The reason for the crash is still unclear."
+   },
+   {
+    "source": "Al Jazeera",
+    "title": "Trump says US F-16 pilot rescued after crash near Strait of Hormuz",
+    "link": "https://www.aljazeera.com/video/newsfeed/2026/12/5/trump-says-us-f-16-pilot-rescued-after-crash-near-strait-of-hormuz?traffic_source=rss",
+    "published": "2026-12-05T04:16:28Z",
+    "used_text": "US President Trump confirmed an F-16 pilot was safely rescued after the fighter jet crashed off the coast of Oman."
+   },
+   {
+    "source": "Al Jazeera",
+    "title": "Trump says pilot of F-16 jet downed near Strait of Hormuz ‘in good shape’",
+    "link": "https://www.aljazeera.com/news/2026/12/5/us-f-16-jet-crashes-near-strait-of-hormuz-trump-says-pilot-in-good-shape?traffic_source=rss",
+    "published": "2026-12-05T02:14:48Z",
+    "used_text": "Iran says the US fighter jet was downed by friendly fire from another F-16."
+   },
+   {
+    "source": "Fox News",
+    "title": "US F-16 fighter jet goes down near the Strait of Hormuz; pilot rescued by drone boat",
+    "link": "https://www.foxnews.com/world/us-f16-fighter-jet-goes-strait-hormuz-pilot-rescued-drone-boat",
+    "published": "2026-12-05T01:18:40Z",
+    "used_text": "A U.S. F-16 pilot was rescued by a Saronic Corsair drone boat after crashing near the Strait of Hormuz, as officials say the cause remains unknown."
+   },
+   {
+    "source": "DW",
+    "title": "US F-16 fighter jet goes down near Strait of Hormuz",
+    "link": "https://www.dw.com/en/us-f-16-fighter-jet-goes-down-near-strait-of-hormuz/a-80147208?maca=en-rss-en-all-1573-rdf",
+    "published": "2026-12-05T00:33:00Z",
+    "used_text": "It remains unclear whether the plane was shot down or experienced mechanical problems as the war with Iran technically stretches into its 10th month."
+   },
+   {
+    "source": "Al Jazeera",
+    "title": "Iran war live: US Air Force F-16 crashes near Strait of Hormuz",
+    "link": "https://www.aljazeera.com/news/liveblog/2026/12/5/iran-war-live-yemens-houthis-target-riyadh-for-third-consecutive-night?traffic_source=rss",
+    "published": "2026-12-05T00:00:00Z",
+    "used_text": "A US F-16 war jet crashes near the Strait of Hormuz, with the pilot rescued and the cause currently under investigation."
+   }
+  ],
+  "created": "2026-12-05T11:51:39Z",
+  "url": "a/2026-12-05-us-fighter-jet-downed-near-strait-of-hormuz-as-b49c.html"
+ },
+ {
+  "id": "9861c4174eda4fb7",
+  "region": "international",
+  "category": "news",
+  "title": "Deadly Highway Tunnel Fire in China Kills 26 People",
+  "summary": "At least 26 people were killed in southeastern China after a truck caught fire inside a road tunnel.",
+  "paragraphs": [
+   "A catastrophic fire inside a highway tunnel in China has claimed the lives of 26 people. According to Sky News and BBC News, the blaze began after a lorry caught fire, trapping nearby vehicles in the passage located in southeastern China.",
+   "Al Jazeera reported that the incident occurred in Fujian province, where the truck driver was subsequently arrested as flames spread to surrounding vehicles. DW stated that most victims were aboard a bus that was blocked inside the tunnel. Euronews noted the disaster marks the world's deadliest road tunnel fire in years, recalling past major incidents in South Korea, northern China, and the Mont Blanc tunnel."
+  ],
+  "sources": [
+   {
+    "source": "Euronews",
+    "title": "China tunnel fire kills 26 in world's deadliest such blaze in years",
+    "link": "https://www.euronews.com/2026/12/05/china-tunnel-fire-kills-26-in-worlds-deadliest-such-blaze-in-years",
+    "published": "2026-12-05T11:33:51Z",
+    "used_text": "The blaze was the world's deadliest road tunnel fire in years. Previous major tunnel fires have occurred in South Korea, northern China and in the Mont Blanc tunnel between France and Italy."
+   },
+   {
+    "source": "Sky News",
+    "title": "Highway tunnel fire in China kills 26",
+    "link": "https://news.sky.com/story/highway-tunnel-fire-in-china-kills-26-13620181",
+    "published": "2026-12-05T08:34:00Z",
+    "used_text": "Twenty-six people have died after a truck caught fire and trapped vehicles in a tunnel in south-eastern China, state media has reported."
+   },
+   {
+    "source": "DW",
+    "title": "China: Dozens killed as truck catches fire inside tunnel",
+    "link": "https://www.dw.com/en/china-dozens-killed-as-truck-catches-fire-inside-tunnel/a-80147833?maca=en-rss-en-all-1573-rdf",
+    "published": "2026-12-05T07:46:00Z",
+    "used_text": "Most of the victims were on a bus that got blocked inside the tunnel after the truck caught fire, media reported."
+   },
+   {
+    "source": "BBC News",
+    "title": "Highway tunnel fire in China kills 26, state media reports",
+    "link": "https://www.bbc.co.uk/news/articles/cmg46g5657e6o?at_medium=RSS&at_campaign=rss",
+    "published": "2026-12-05T06:05:38Z",
+    "used_text": "A lorry caught fire inside a highway tunnel in a southern province of China, according to state media."
+   },
+   {
+    "source": "Al Jazeera",
+    "title": "Truck driver arrested in China after traffic tunnel fire kills 26 people",
+    "link": "https://www.aljazeera.com/news/2026/12/5/fire-breaks-out-in-chinese-traffic-tunnel-kills-26?traffic_source=rss",
+    "published": "2026-12-05T04:42:38Z",
+    "used_text": "Truck catches fire in Fujian province, and flames spread to other vehicles, according to state media."
+   }
+  ],
+  "created": "2026-12-05T11:51:39Z",
+  "url": "a/2026-12-05-deadly-highway-tunnel-fire-in-china-kills-26-people-9861.html"
+ },
+ {
+  "id": "15be6e6e39703e64",
+  "region": "international",
+  "category": "news",
+  "title": "Donald Trump Names Mike Waltz as Next White House Press Secretary",
+  "summary": "United States President Donald Trump has selected diplomat Mike Waltz to become the new White House press secretary.",
+  "paragraphs": [
+   "President Donald Trump has announced the appointment of Mike Waltz as the next White House press secretary, according to Sky News and CNBC. Waltz currently serves as the United States Ambassador to the United Nations, DW and France 24 reported.",
+   "According to BBC News and France 24, Waltz previously held the role of National Security Advisor before stepping down after mistakenly adding a journalist to a sensitive Signal chat group. Euronews and BBC News noted that Waltz will take over the podium in January, succeeding Katie Zacharia, who served a five-day tenure in October. Al Jazeera added that Waltz is set to start on January 1 as the third press secretary of Trump's second term."
+  ],
+  "sources": [
+   {
+    "source": "BBC News",
+    "title": "From 'Signalgate' to White House press secretary: Who is Trump's new spokesman Mike Waltz?",
+    "link": "https://www.bbc.co.uk/news/articles/cwvg2vqem094o?at_medium=RSS&at_campaign=rss",
+    "published": "2026-12-05T10:04:08Z",
+    "used_text": "Waltz is set to take over in January, after the role was left vacant following Katie Zacharia's five-day tenure in October."
+   },
+   {
+    "source": "Euronews",
+    "title": "Trump names Mike Waltz as new White House press secretary",
+    "link": "https://www.euronews.com/2026/12/05/trump-names-mike-waltz-as-new-white-house-press-secretary",
+    "published": "2026-12-05T09:49:54Z",
+    "used_text": "The appointment comes as Trump faces an incoming Democratic-controlled Congress preparing to launch investigations into his administration."
+   },
+   {
+    "source": "Sky News",
+    "title": "Trump names Mike Waltz as White House press secretary",
+    "link": "https://news.sky.com/story/donald-trump-names-mike-waltz-as-white-house-press-secretary-13620169",
+    "published": "2026-12-05T07:32:00Z",
+    "used_text": "President Donald Trump has announced that Mike Waltz will be the next White House press secretary."
+   },
+   {
+    "source": "Al Jazeera",
+    "title": "Trump names UN envoy Mike Waltz as White House press secretary",
+    "link": "https://www.aljazeera.com/news/2026/12/5/trump-names-un-ambassador-mike-waltz-as-white-house-press-secretary?traffic_source=rss",
+    "published": "2026-12-05T06:59:57Z",
+    "used_text": "Waltz is expected to start on January 1 as the third White House press secretary of Trump’s second term."
+   },
+   {
+    "source": "DW",
+    "title": "US: Trump appoints UN ambassador Mike Waltz as press secretary",
+    "link": "https://www.dw.com/en/us-trump-appoints-un-ambassador-mike-waltz-as-press-secretary/a-80147589?maca=en-rss-en-all-1573-rdf",
+    "published": "2026-12-05T06:25:00Z",
+    "used_text": "Mike Waltz, the former national security adviser, has been named as new White House spokesperson. The US president called it \"one of the most prestigious positions, anywhere in the World.\""
+   },
+   {
+    "source": "CNBC",
+    "title": "Trump names Michael Waltz as White House press secretary",
+    "link": "https://www.cnbc.com/2026/12/05/trump-names-michael-waltz-as-white-house-press-secretary.html",
+    "published": "2026-12-05T06:23:33Z",
+    "used_text": "Michael Waltz, the current U.S. Ambassador to the U.N., was named by President Donald Trump as the next White House press secretary."
+   },
+   {
+    "source": "France 24",
+    "title": "Trump appoints UN Ambassador Mike Waltz as White House press secretary",
+    "link": "https://www.france24.com/en/americas/20261205-trump-appoints-un-ambassador-mike-waltz-as-white-house-press-secretary",
+    "published": "2026-12-05T06:00:46Z",
+    "used_text": "US President Donald Trump has named UN Ambassador Mike Waltz as his next press secretary, returning the former national security adviser to the administration’s inner circle despite the security scandal that forced him from the role. Waltz will take office on January 1, filling a post that has…"
+   },
+   {
+    "source": "BBC News",
+    "title": "US Ambassador to UN Mike Waltz named as new White House press secretary",
+    "link": "https://www.bbc.co.uk/news/articles/c6894k714nelo?at_medium=RSS&at_campaign=rss",
+    "published": "2026-12-05T05:25:10Z",
+    "used_text": "Waltz previously served as National Security Advisor but left the role after he mistakenly added a journalist to a sensitive Signal chat."
+   }
+  ],
+  "created": "2026-12-05T11:51:39Z",
+  "url": "a/2026-12-05-donald-trump-names-mike-waltz-as-next-white-house-15be.html"
+ },
+ {
+  "id": "cb546ab0c5ae46f0",
+  "region": "international",
+  "category": "news",
+  "title": "Adama Barrow Seeks Third Term in Gambian Presidential Election",
+  "summary": "Voters in The Gambia have cast ballots using marbles as incumbent Adama Barrow targets a third presidential term.",
+  "paragraphs": [
+   "Voters in The Gambia headed to the polls to elect their head of state, with incumbent President Adama Barrow seeking a third term in office, according to DW. Polling indicates that Barrow leads the race despite public frustrations regarding inflation and unstable power supplies.",
+   "France 24 reported that citizens participated in the vote using the nation's unique marble-and-drum system, with final election outcomes expected on Sunday. Al Jazeera noted that Barrow has pledged to revive an initiative introducing presidential term limits if he secures a third mandate."
+  ],
+  "sources": [
+   {
+    "source": "DW",
+    "title": "Barrow seeking third term in Gambia's presidential election",
+    "link": "https://www.dw.com/en/barrow-seeking-third-term-in-gambia-s-presidential-election/a-80147951?maca=en-rss-en-all-1573-rdf",
+    "published": "2026-12-05T10:56:00Z",
+    "used_text": "Polls show incumbent Adama Barrow is on course for a third election victory, despite rising voter concern about inflation and the country's unstable electricity supply."
+   },
+   {
+    "source": "Al Jazeera",
+    "title": "The Gambia votes for new president with incumbent Barrow leading in polls",
+    "link": "https://www.aljazeera.com/news/2026/12/5/gambia-votes-for-new-president-as-incumbent-barrow-leads-in-polls?traffic_source=rss",
+    "published": "2026-12-05T08:01:58Z",
+    "used_text": "President Barrow says he plans to revive push to introduce term limits should he win a third mandate."
+   },
+   {
+    "source": "France 24",
+    "title": "Gambians to vote with marbles for the next president as Barrow seeks third term",
+    "link": "https://www.france24.com/en/africa/20261205-gambians-to-vote-with-marbles-as-barrow-seeks-third-term",
+    "published": "2026-12-05T06:34:09Z",
+    "used_text": "Incumbent President Adama Barrow is favoured to win another term as Gambians cast ballots on Saturday using the country’s distinctive marble-and-drum system. With final results expected on Sunday, frustrations over unemployment, migration and unfinished democratic reform are set to test the legacy…"
+   }
+  ],
+  "created": "2026-12-05T11:51:39Z",
+  "url": "a/2026-12-05-adama-barrow-seeks-third-term-in-gambian-presidential-election-cb54.html"
+ },
+ {
+  "id": "d8b1d0284b304a70",
+  "region": "international",
+  "category": "news",
+  "title": "Transcripts Detail Congressional Questioning of Nvidia CEO Jensen Huang",
+  "summary": "Transcripts reveal Nvidia chief executive Jensen Huang repeatedly claimed ignorance during closed-door congressional hearings.",
+  "paragraphs": [
+   "Transcripts released from closed-door congressional inquiries show Nvidia chief executive Jensen Huang repeatedly told lawmakers he could not remember or did not know specific information. According to Sky News, Huang stated that he did not recall or know more than 200 times before two United States committees.",
+   "BBC News reported that over nearly 12 hours of questioning, Huang said \"I don't recall\" 138 times and \"I do not know\" 122 times. Al Jazeera highlighted that the chair of the House Foreign Affairs Committee characterized Huang's frequent responses as demonstrating willful blindness. Concurrently, CNBC reported that Nvidia delayed its 10-Q filing with the SEC while investigating a former sales chief's customer ties."
+  ],
+  "sources": [
+   {
+    "source": "Sky News",
+    "title": "Jensen Huang said 'I don't know' more than 100 times in closed-door testimony",
+    "link": "https://news.sky.com/story/jensen-huang-said-i-dont-know-more-than-100-times-in-closed-door-us-government-interview-13620164",
+    "published": "2026-12-05T07:21:00Z",
+    "used_text": "Nvidia CEO Jensen Huang said he did not recall or know more than 200 times during a closed-door interview with two US congressional committees, a transcript has revealed."
+   },
+   {
+    "source": "Al Jazeera",
+    "title": "In closed-door testimony, Nvidia’s Hung said ‘I don’t know’ 122 times",
+    "link": "https://www.aljazeera.com/news/2026/12/5/nvidia-ceo-accused-of-willful-blindness-after-transcript-released?traffic_source=rss",
+    "published": "2026-12-05T03:48:59Z",
+    "used_text": "Transcript shows Jensen Huang had a 'wilful blindness', according to the chair of the House Foreign Affairs Committee."
+   },
+   {
+    "source": "BBC News",
+    "title": "Huang said 'I do not recall' and 'I don't know' more than 250 times in closed-door testimony",
+    "link": "https://www.bbc.co.uk/news/articles/c3zxv7r15wpno?at_medium=RSS&at_campaign=rss",
+    "published": "2026-12-05T03:44:06Z",
+    "used_text": "Newly released transcripts show that the Nvidia boss said \"I don't recall\" 138 times and \"I do not know\" 122 times during nearly 12 hours of testimony."
+   },
+   {
+    "source": "BBC News",
+    "title": "The biggest revelations of Jensen Huang's week in Washington",
+    "link": "https://www.bbc.co.uk/news/articles/cw1l0r63np6qo?at_medium=RSS&at_campaign=rss",
+    "published": "2026-12-05T02:08:26Z",
+    "used_text": "The Nvidia boss was questioned for many hours by lawmakers in public and private hearings."
+   },
+   {
+    "source": "CNBC",
+    "title": "Nvidia delays 10-Q report, investigates ex-sales chief for relationship with customer",
+    "link": "https://www.cnbc.com/2026/12/04/nvidia-says-quarterly-earnings-filing-will-be-delayed.html",
+    "published": "2026-12-05T00:09:30Z",
+    "used_text": "Nvidia said in a filing that it won’t be able to submit its quarterly earnings statement on time with the SEC."
+   }
+  ],
+  "created": "2026-12-05T11:51:39Z",
+  "url": "a/2026-12-05-transcripts-detail-congressional-questioning-of-nvidia-ceo-jensen-huang-d8b1.html"
+ },
+ {
+  "id": "3e74c902a9daaee0",
+  "region": "international",
+  "category": "news",
+  "title": "Scores Killed During Clashes Over Papua Independence in Indonesia",
+  "summary": "Violent unrest tied to the Papua independence movement has resulted in at least 62 deaths in Indonesia.",
+  "paragraphs": [
+   "Deadly riots connected to the Papua independence movement broke out in Indonesia this week, leaving dozens of casualties. According to France 24, police confirmed that at least 62 individuals lost their lives over two days of intense clashes.",
+   "The violence began after an attack targeting a dormitory that housed Papuan students on another island. France 24 reported that tensions swiftly escalated across the region following that fatal encounter."
+  ],
+  "sources": [
+   {
+    "source": "France 24",
+    "title": "At least 62 killed in riots over Papua independence movement in Indonesia",
+    "link": "https://www.france24.com/en/at-least-62-killed-in-riots-over-papua-independence-movement-in-indonesia",
+    "published": "2026-12-05T10:07:17Z",
+    "used_text": "Deadly clashes broke out this week in Indonesia, linked to an independence movement in the country's Papua region. Police said Friday that at least 62 people were killed over two days of violence. The unrest was triggered by a deadly attack on a dormitory housing Papuan students on another…"
+   }
+  ],
+  "created": "2026-12-05T11:51:39Z",
+  "url": "a/2026-12-05-scores-killed-during-clashes-over-papua-independence-in-indonesia-3e74.html"
+ },
+ {
+  "id": "65071b99b239bdee",
+  "region": "international",
+  "category": "news",
+  "title": "European Diplomats Move Against Russian Oil Shadow Fleet",
+  "summary": "France and the United Kingdom have agreed on joint measures to curb Russia's sanctions-evading shadow tanker fleet.",
+  "paragraphs": [
+   "Diplomats from France and the United Kingdom convened on Friday to establish tougher measures against Russia's maritime operations, according to France 24. The co-hosted talks brought together senior European officials to target Russia's so-called shadow fleet.",
+   "France 24 reported that Moscow relies on these vessels to circumvent oil sanctions and sustain transport operations. The allied European representatives formally agreed to step up enforcement and restrict the fleet's movements."
+  ],
+  "sources": [
+   {
+    "source": "France 24",
+    "title": "EU and UK double down their efforts to curb Russia's 'shadow fleet', used to dodge oil sanctions",
+    "link": "https://www.france24.com/en/eu-and-uk-double-down-their-efforts-to-curb-russia-s-shadow-fleet-used-to-dodge-oil-sanctions",
+    "published": "2026-12-05T10:17:34Z",
+    "used_text": "France and the UK co-hosted a meeting of top European diplomats Friday aimed at reigning in Russia's so-called \"shadow fleet\". They agreed to further clamp down on the ships that Moscow uses to dodge sanctions and continue transporting its oil. Details by Eliza Herbert."
+   }
+  ],
+  "created": "2026-12-05T11:51:39Z",
+  "url": "a/2026-12-05-european-diplomats-move-against-russian-oil-shadow-fleet-6507.html"
+ },
+ {
+  "id": "82a64246494b9851",
+  "region": "international",
+  "category": "news",
+  "title": "Supreme Court Clears Path for First US Military Firing Squad Since 1945",
+  "summary": "The United States Supreme Court will allow the execution by firing squad of the 2009 Fort Hood shooter to proceed.",
+  "paragraphs": [
+   "The United States Supreme Court has refused to halt the scheduled execution of Nidal Hasan, who was convicted of killing 13 unarmed soldiers at a Texas military base in 2009, BBC News reported. Hasan's execution had experienced several delays before being set for Saturday.",
+   "According to BBC News, Hasan's execution will be conducted by a military firing squad. The procedure marks the first time since 1945 that the United States military will carry out an execution using this method."
+  ],
+  "sources": [
+   {
+    "source": "BBC News",
+    "title": "'There's no way to prepare': The Americans who have witnessed firing squad executions",
+    "link": "https://www.bbc.co.uk/news/articles/crp3eze24w1po?at_medium=RSS&at_campaign=rss",
+    "published": "2026-12-05T08:54:40Z",
+    "used_text": "The Fort Hood attacker's death by firing squad, scheduled for Saturday, will be the first military firing squad execution since 1945."
+   },
+   {
+    "source": "BBC News",
+    "title": "US Supreme Court will not stop Fort Hood attacker's execution",
+    "link": "https://www.bbc.co.uk/news/articles/ckr5g7840j06o?at_medium=RSS&at_campaign=rss",
+    "published": "2026-12-05T01:26:01Z",
+    "used_text": "The execution of Nidal Hasan, who killed 13 unarmed soldiers at a Texas base in 2009, had been delayed a number of times. It is now scheduled for Saturday."
+   }
+  ],
+  "created": "2026-12-05T11:51:39Z",
+  "url": "a/2026-12-05-supreme-court-clears-path-for-first-us-military-firing-82a6.html"
+ },
+ {
+  "id": "04b990c6bda3df28",
+  "region": "international",
+  "category": "sports",
+  "title": "South Africa's Pretorious Reaches Record Milestone in All Cricket Formats",
+  "summary": "Lhuan-dre Pretorious of South Africa has become the youngest cricketer to score centuries across Tests, ODIs, and T20s.",
+  "paragraphs": [
+   "South African cricketer Lhuan-dre Pretorious has achieved a historic milestone in international cricket. According to Al Jazeera, Pretorious completed centuries in Test, One Day International, and T20 formats at 20 years of age.",
+   "With this accomplishment, Pretorious stands as the youngest player ever to sweep centuries across all three major formats of the sport, Al Jazeera reported."
+  ],
+  "sources": [
+   {
+    "source": "Al Jazeera",
+    "title": "South Africa’s Pretorius becomes youngest to sweep Test, T20, and ODI 100s",
+    "link": "https://www.aljazeera.com/sports/2026/12/5/lhuan-dre-pretorius-south-africa-youngest-player-century-all-formats?traffic_source=rss",
+    "published": "2026-12-05T10:44:10Z",
+    "used_text": "Lhuan-dre Pretorious of South Africa breaks record at 20 years of age to claim centuries in all cricket formats."
+   }
+  ],
+  "created": "2026-12-05T11:51:39Z",
+  "url": "a/2026-12-05-south-africa-s-pretorious-reaches-record-milestone-in-all-04b9.html"
+ },
+ {
+  "id": "3563dc238c10e1f0",
+  "region": "international",
+  "category": "sports",
+  "title": "Wu Yize Defeats Shaun Murphy to Reach UK Championship Semifinals",
+  "summary": "Wu Yize secured a 6-2 quarterfinal win against Shaun Murphy at the UK Championship following an honest foul call by Murphy.",
+  "paragraphs": [
+   "China's Wu Yize advanced to the semifinals of the UK Championship after sealing a 6-2 victory against Shaun Murphy, according to BBC News.",
+   "During the quarterfinal match, Murphy displayed notable sportsmanship by calling a foul against himself after an infringement appeared to go unnoticed by the referee. BBC News reported that Wu capitalized on the opportunity, winning the frame and ultimately finishing the match."
+  ],
+  "sources": [
+   {
+    "source": "BBC News",
+    "title": "Murphy calls foul on himself in classy display of sportsmanship",
+    "link": "https://www.bbc.co.uk/sport/snooker/videos/cw33gjemp461o?at_medium=RSS&at_campaign=rss",
+    "published": "2026-12-05T00:51:24Z",
+    "used_text": "Shaun Murphy shows his sportsmanship by calling a foul on himself during his UK Championship quarter-final against China's Wu Yize, despite the infringement appearing to go unnoticed by the referee. Yize went on to win the frame and complete a 6-2 victory to reach the semi-finals."
+   }
+  ],
+  "created": "2026-12-05T11:51:39Z",
+  "url": "a/2026-12-05-wu-yize-defeats-shaun-murphy-to-reach-uk-championship-3563.html"
+ },
+ {
   "id": "c7b69fedacca0cbc",
   "region": "local",
   "category": "news",
