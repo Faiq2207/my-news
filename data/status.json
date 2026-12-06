@@ -1,10 +1,10 @@
 {
- "updated": "2026-12-05T19:19:00Z",
+ "updated": "2026-12-06T01:43:42Z",
  "sources": [
   {
    "source": "BBC News",
    "region": "international",
-   "items": 65,
+   "items": 63,
    "via": "rss"
   },
   {
@@ -82,7 +82,7 @@
   {
    "source": "Samaa",
    "region": "local",
-   "items": 38,
+   "items": 36,
    "via": "google-news"
   },
   {
@@ -118,7 +118,7 @@
   {
    "source": "GNN",
    "region": "local",
-   "items": 21,
+   "items": 13,
    "via": "google-news"
   },
   {
