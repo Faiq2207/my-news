@@ -1,10 +1,10 @@
 {
- "updated": "2026-12-07T01:53:57Z",
+ "updated": "2026-12-07T11:38:57Z",
  "sources": [
   {
    "source": "BBC News",
    "region": "international",
-   "items": 77,
+   "items": 76,
    "via": "rss"
   },
   {
@@ -58,7 +58,7 @@
   {
    "source": "NHK World",
    "region": "international",
-   "items": 16,
+   "items": 18,
    "via": "google-news"
   },
   {
@@ -100,8 +100,8 @@
   {
    "source": "92 News",
    "region": "local",
-   "items": 14,
-   "via": "google-news"
+   "items": 0,
+   "via": "failed"
   },
   {
    "source": "Hum News",
@@ -124,13 +124,13 @@
   {
    "source": "PTV News",
    "region": "local",
-   "items": 0,
-   "via": "failed"
+   "items": 1,
+   "via": "google-news"
   },
   {
    "source": "Dawn",
    "region": "local",
-   "items": 59,
+   "items": 56,
    "via": "rss"
   }
  ]
