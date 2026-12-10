@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-09T12:50:48Z",
+ "updated": "2026-12-10T04:13:00Z",
  "sources": [
   {
    "source": "BBC News",
@@ -58,7 +58,7 @@
   {
    "source": "NHK World",
    "region": "international",
-   "items": 40,
+   "items": 38,
    "via": "google-news"
   },
   {
@@ -118,14 +118,14 @@
   {
    "source": "GNN",
    "region": "local",
-   "items": 6,
+   "items": 18,
    "via": "google-news"
   },
   {
    "source": "PTV News",
    "region": "local",
-   "items": 1,
-   "via": "google-news"
+   "items": 0,
+   "via": "failed"
   },
   {
    "source": "Dawn",
