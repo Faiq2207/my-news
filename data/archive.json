@@ -1,5 +1,539 @@
 [
  {
+  "id": "74c6f8fc746cf03c",
+  "region": "local",
+  "category": "news",
+  "title": "Pakistan Lowers Petrol and Diesel Prices for Three Days",
+  "summary": "The Pakistani government has revised petroleum prices downward, slashing petrol by Rs2 per litre and high-speed diesel by Rs4 per litre for the next three days.",
+  "paragraphs": [
+   "The Pakistani government has announced a reduction in the prices of petroleum products, effective for the next three days. Dawn and ARY News reported that petrol and diesel rates were revised, while Express Tribune detailed that the adjustment remains in place until Dec 14.",
+   "Under the revised rates, petrol has been reduced by Rs2 per litre, bringing the price to Rs313 per litre, according to Express Tribune. Meanwhile, the price of high-speed diesel dropped by Rs4 per litre, setting the new rate at Rs328 per litre."
+  ],
+  "sources": [
+   {
+    "source": "ARY News",
+    "title": "Petrol and diesel prices revised for next three days",
+    "link": "https://arynews.tv/petrol-and-diesel-prices-revised-for-next-three-days",
+    "published": "2026-12-11T17:45:05Z",
+    "used_text": "Petrol and diesel prices revised for next three days"
+   },
+   {
+    "source": "Dawn",
+    "title": "Govt lowers petrol rate by Rs2 per litre, diesel price by Rs4 per litre",
+    "link": "https://www.dawn.com/news/2050588/govt-lowers-petrol-rate-by-rs2-per-litre-diesel-price-by-rs4-per-litre",
+    "published": "2026-12-11T17:07:20Z",
+    "used_text": "& · ● ●"
+   },
+   {
+    "source": "Express Tribune",
+    "title": "Govt cuts petrol price by Rs2, HSD by Rs4 per litre till Dec14",
+    "link": "https://tribune.com.pk/story/2645109/govt-govt-cuts-petrol-price-by-rs2-hsd-by-rs4-per-litre-till-dec14",
+    "published": "2026-12-11T12:00:03Z",
+    "used_text": "Petrol will now cost Rs313 per litre, while high-speed diesel will be priced at Rs328 per litre for next three days"
+   }
+  ],
+  "created": "2026-12-11T19:25:39Z",
+  "url": "a/2026-12-11-pakistan-lowers-petrol-and-diesel-prices-for-three-days-74c6.html"
+ },
+ {
+  "id": "382cd41d42249375",
+  "region": "local",
+  "category": "news",
+  "title": "Pakistan to Keep Afghan Border Crossings Closed Over Security",
+  "summary": "Pakistan will keep its border crossings with Afghanistan closed until the security situation improves, Senate told by Parliamentary Affairs Minister Tariq Fazal Chaudhry.",
+  "paragraphs": [
+   "Pakistan will not reopen its border crossings with Afghanistan until there is an improvement in the security situation, according to reports by Dawn, Geo News, and 92 News.",
+   "Dawn reported that Parliamentary Affairs Minister Tariq Fazal Chaudhry informed the Senate on Friday regarding the decision. The minister acknowledged that the border closures have severely affected bilateral trade between the two countries, but ruled out reopening them until conditions on the security front get better."
+  ],
+  "sources": [
+   {
+    "source": "Dawn",
+    "title": "Pak-Afghan border crossings to remain closed until security improves, minister tells Senate",
+    "link": "https://www.dawn.com/news/2050553/pak-afghan-border-crossings-to-remain-closed-until-security-improves-minister-tells-senate",
+    "published": "2026-12-11T12:58:37Z",
+    "used_text": "ISLAMABAD: Parliamentary Affairs Minister Tariq Fazal Chaudhry on Friday ruled out the reopening of Pakistan-Afghanistan border crossings unless there was an improvement in the security situation, but acknowledged that the closures had badly affected bilateral trade. “Pakistan will not reopen its…"
+   },
+   {
+    "source": "Geo News",
+    "title": "Pak-Afghan border crossings to stay shut until security situation improves, Senate told",
+    "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxOQnkxWTk5MC1pUXh6c3QtYVY0VGxmenY2MlAwSUd6cVkyLUV5T1MwaFBRdUNUcWJaUi1oQS1KU3BwMTZmcDRKY3BNVDd2b3pfLWZZcW9ZNGpxOHE5RXo5czVma0xDbDJ3QlV3b0xlcjhiNlFXSFVobUtrMVRpZElGNTZUZGZENmFzbE9QNTJ6YUw0cUhxU21LQ01jUmx1NkcyLUYtTWRPT3hMdXdfZDhEVk4wZWd0Z1VjZzlN?oc=5",
+    "published": "2026-12-11T12:26:00Z",
+    "used_text": ""
+   },
+   {
+    "source": "92 News",
+    "title": "Pakistan to keep Afghanistan border crossings closed until security improves",
+    "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOeUFTSnpGeUlMNmhRcDU4anNhZ0UwU3BoYTRqc1BERDVnTjZjTnlxTWtBc0UxTVFzODVUdXFkVjFJbGpYNEJnTnR3ejU2dXcwa3FKMXFreU50akxJZldyWS0xcGQ0NlJOWjVnUlpvWEVCTW1YcmQtNkhCbnlaWGNyTmhDUV9zdjFRaDd1LXZRcmpHQU5VM2dDcURCVldCY2J3TGtTQWFwZFZJTExJ?oc=5",
+    "published": "2026-12-11T11:51:29Z",
+    "used_text": ""
+   }
+  ],
+  "created": "2026-12-11T19:25:39Z",
+  "url": "a/2026-12-11-pakistan-to-keep-afghan-border-crossings-closed-over-security-382c.html"
+ },
+ {
+  "id": "563e658c2670cf7b",
+  "region": "local",
+  "category": "news",
+  "title": "Bilawal Bhutto-Zardari Rejects Proposed Referendum on New Provinces",
+  "summary": "PPP Chairman Bilawal Bhutto-Zardari has strongly rejected calls for a referendum to create new provinces, terming the proposal tantamount to dictatorship.",
+  "paragraphs": [
+   "Pakistan Peoples Party Chairman Bilawal Bhutto-Zardari has strongly opposed the idea of holding a referendum on the creation of new provinces. According to Dawn, Geo News, and Express Tribune, he stated that going through a referendum would be equivalent to embracing or accepting a dictatorship.",
+   "In an interview on the YouTube channel 'Hamid Mir', Bilawal stressed that establishing new provinces requires agreement among all stakeholders, according to Dawn and Express Tribune. He urged political parties to instead include proposals for new provinces in their election manifestos."
+  ],
+  "sources": [
+   {
+    "source": "Geo News",
+    "title": "Bilawal reiterates PPP's stance against referendum on new provinces, says move tantamount to accepting dictatorship",
+    "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPQ2FJblNXTGV2b3duZUEyWG9JX2I5WjduUnp0bDZEdjVfWGpxU0pIY3VfbTd0STlNa1hKVm5HOGFURE52Y3VNUW5PY20xNERxZXRlUFI4Y3g5ZGFUbkZjTFcyYzY3WHFCU0xTamZYRTZoNE96alFyb2VZMFlFQWhVbEJSXzFiMGFsVEpWUjNCVWE1eWY5VkhPNVJlWHY1QUh3Ny1Yelln?oc=5",
+    "published": "2026-12-11T17:01:00Z",
+    "used_text": ""
+   },
+   {
+    "source": "Dawn",
+    "title": "Bilawal reiterates objection to referendum on new provinces, says move akin to 'embracing dictatorship'",
+    "link": "https://www.dawn.com/news/2050569/bilawal-reiterates-objection-to-referendum-on-new-provinces-says-move-akin-to-embracing-dictatorship",
+    "published": "2026-12-11T14:15:44Z",
+    "used_text": "PPP Chairman Bilawal Bhutto-Zardari on Friday reiterated his party’s opposition to holding a referendum on the creation of new provinces, saying it would amount to “accepting a full-fledged dictatorship”. He made the remarks in an interview with journalist Hamid Mir on the YouTube channel ‘Hamid…"
+   },
+   {
+    "source": "Express Tribune",
+    "title": "Bilawal rejects referendum, urges political parties to include new provinces in election manifestos",
+    "link": "https://tribune.com.pk/story/2645106/bilawal-rejects-referendum-urges-political-parties-to-include-new-provinces-in-election-manifestos",
+    "published": "2026-12-11T11:49:16Z",
+    "used_text": "PPP chief stresses that creating new provinces requires agreement among all stakeholders"
+   }
+  ],
+  "created": "2026-12-11T19:25:39Z",
+  "url": "a/2026-12-11-bilawal-bhutto-zardari-rejects-proposed-referendum-on-new-provinces-563e.html"
+ },
+ {
+  "id": "39787a112722bbe5",
+  "region": "local",
+  "category": "news",
+  "title": "Pakistan and UK Agree to Strengthen Counter-Terrorism Ties",
+  "summary": "Pakistan and the United Kingdom held their inaugural Political Bilateral Dialogue, pledging closer cooperation on counter-terrorism.",
+  "paragraphs": [
+   "Pakistan and the United Kingdom have agreed to bolster bilateral counter-terrorism cooperation, according to statements reported by Samaa, Geo News, and Dawn.",
+   "Dawn reported that the agreement was reached during the first round of the 'Political Bilateral Dialogue' held between the two nations. A joint statement issued by Pakistan's Foreign Office on Friday confirmed the mutual commitment to expanding counter-terrorism collaboration."
+  ],
+  "sources": [
+   {
+    "source": "Samaa",
+    "title": "Pakistan, UK agree to bolster counter-terrorism cooperation: FO",
+    "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPVkd1ZzRoZEdVTURsUE5iQzY2R0g5QjdxSW5nUXlHZk1ncW0xQnZHbXdPT0oyYk5iTHQ5bHV5aVNNWFotUGYzVXh2bDVSbVpJdVJYWjh1OVdUREVPeEoxRl9teTJmYno0Qk04T09pNUdOalZZNXlCODk4RjBZdnkxU2kxNEl0aUhhNFM0S2ZaWkJLbnBJWmJoRHNpbGMzV21hTHZuWElNQVIyNlE?oc=5",
+    "published": "2026-12-11T13:00:07Z",
+    "used_text": ""
+   },
+   {
+    "source": "Geo News",
+    "title": "Pakistan, UK pledge stronger counterterrorism cooperation at inaugural political dialogue",
+    "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPcExfZUhYTXpfN3dPMjgtTWxwRDRRQ0daWTBfb0lfUHhaUlFqUEl0MVNiZF9xMkZaNGxLdjlibkJHZTBQeVBERkpfMUdwWjl0RlJmazVCX2M0ajhRdFdXTUQ5b3BQbk5OQTFtR1ZNN29uWmhZeVFEWURjdDlJdnM3NTV3SEx1Y0NfM1FKa0I5VXF4WGtKWmMwUVJXdDVoX0RrWUFWMFV4cnBsdlRuZ3JPTUVDTHFHZmM?oc=5",
+    "published": "2026-12-11T12:43:00Z",
+    "used_text": ""
+   },
+   {
+    "source": "Dawn",
+    "title": "At inaugural political dialogue, Pakistan, UK agree to strengthen counter-terrorism cooperation: FO",
+    "link": "https://www.dawn.com/news/2050549/at-inaugural-political-dialogue-pakistan-uk-agree-to-strengthen-counter-terrorism-cooperation-fo",
+    "published": "2026-12-11T10:53:13Z",
+    "used_text": "Pakistan and the United Kingdom agreed to further strengthen bilateral counter-terrorism cooperation as the two countries held the first round of the ‘Political Bilateral Dialogue’ a day earlier, the Foreign Office (FO) said. In a joint statement issued on Friday, the FO said the two sides…"
+   }
+  ],
+  "created": "2026-12-11T19:25:39Z",
+  "url": "a/2026-12-11-pakistan-and-uk-agree-to-strengthen-counter-terrorism-ties-3978.html"
+ },
+ {
+  "id": "a448d075c8160942",
+  "region": "local",
+  "category": "news",
+  "title": "Interior Minister Naqvi Raises Afghan Terror Threat with US Diplomat",
+  "summary": "Interior Minister Mohsin Naqvi warned a US diplomat that 25 terrorist groups in Afghanistan pose an international threat.",
+  "paragraphs": [
+   "Pakistan and the United States held discussions regarding counter-terrorism, according to Aaj News and Dawn. During a meeting with an American diplomat on Friday, Interior Minister Mohsin Naqvi raised concerns over militant outfits operating from Afghan soil.",
+   "According to Dawn, Naqvi flagged that 25 terrorist organisations, including the banned Baloch Liberation Army and the Tehreek-i-Taliban Pakistan, are based in Afghanistan. He warned that the nexus of these groups could trigger a major catastrophe globally."
+  ],
+  "sources": [
+   {
+    "source": "Aaj News",
+    "title": "Pakistan, US discuss counterterrorism as Naqvi flags 25 terror groups in Afghanistan",
+    "link": "https://news.google.com/rss/articles/CBMiTkFVX3lxTFBtWlZ3OHRKclZDTHpYSjVLVU4xRnR5T2JHOHpCRDMzdm9oQmQ0ZmhBSzZLVUNpM2o1UV95YVV2akZXZS0zWXFYRUVpc0piZw?oc=5",
+    "published": "2026-12-11T16:13:53Z",
+    "used_text": ""
+   },
+   {
+    "source": "Dawn",
+    "title": "In meeting with US diplomat, Naqvi says terrorist outfits operating from Afghanistan pose global threat",
+    "link": "https://www.dawn.com/news/2050577/in-meeting-with-us-diplomat-naqvi-says-terrorist-outfits-operating-from-afghanistan-pose-global-threat",
+    "published": "2026-12-11T13:51:42Z",
+    "used_text": "ISLAMABAD: Interior Minister Mohsin Naqvi said on Friday that 25 terrorist organisations, including the banned Baloch Liberation Army and Tehreek-i-Taliban Pakistan, were operating from Afghanistan, warning that their nexus could lead to a major catastrophe for the world. He made the comments…"
+   }
+  ],
+  "created": "2026-12-11T19:25:39Z",
+  "url": "a/2026-12-11-interior-minister-naqvi-raises-afghan-terror-threat-with-us-a448.html"
+ },
+ {
+  "id": "9c7a30b136d96c7b",
+  "region": "local",
+  "category": "news",
+  "title": "SBCA Halts Karachi Construction Site Work After Crane Ground Collapse",
+  "summary": "The Sindh Building Control Authority suspended operations at a Karachi high-rise site after the ground gave way beneath heavy machinery.",
+  "paragraphs": [
+   "The Sindh Building Control Authority intervened against a high-rise builder after an incident involving heavy machinery at a construction site in Karachi, ARY News reported.",
+   "According to Dawn, the regulatory authority directed the immediate suspension of all construction activities on Friday. Video footage showed that a portion of the ground gave way during excavation work, collapsing under a crane."
+  ],
+  "sources": [
+   {
+    "source": "ARY News",
+    "title": "Karachi crane collapse prompts SBCA action against high-rise builder",
+    "link": "https://arynews.tv/karachi-crane-collapse-prompts-sbca-action-against-high-rise-builder",
+    "published": "2026-12-11T18:54:10Z",
+    "used_text": "Karachi crane collapse prompts SBCA action against high-rise builder"
+   },
+   {
+    "source": "Dawn",
+    "title": "SBCA directs immediate suspension of operations at Karachi building site after ground collapses under crane",
+    "link": "https://www.dawn.com/news/2050594/sbca-directs-immediate-suspension-of-operations-at-karachi-building-site-after-ground-collapses-under-crane",
+    "published": "2026-12-11T18:31:23Z",
+    "used_text": "The Sindh Building Control Authority (SBCA) on Friday directed the immediate suspension of all construction work after a portion of the ground collapsed under heavy machinery at a building site in Karachi. Footage of the incident showed the ground giving way during excavation work, resulting in a…"
+   }
+  ],
+  "created": "2026-12-11T19:25:39Z",
+  "url": "a/2026-12-11-sbca-halts-karachi-construction-site-work-after-crane-ground-9c7a.html"
+ },
+ {
+  "id": "1853b82244826e92",
+  "region": "local",
+  "category": "news",
+  "title": "IMF Executive Board Reviews Pakistan Loan Programmes",
+  "summary": "The IMF's Executive Board convenes on Friday to consider Pakistan's loan programmes following an agreement reached in October.",
+  "paragraphs": [
+   "The International Monetary Fund's Executive Board will evaluate Pakistan's loan programmes on Friday, according to Dawn. The review follows a staff-level agreement finalised between Pakistani authorities and the fund in October.",
+   "Dawn reported from Washington that Pakistan stood third on the Executive Board's official agenda for the scheduled session. Concurrently, 92 News noted that the Pakistan Stock Exchange fell 654 points as investors waited for the IMF's decision."
+  ],
+  "sources": [
+   {
+    "source": "Dawn",
+    "title": "IMF board to take up Pakistan's loan programmes",
+    "link": "https://www.dawn.com/news/2050589/imf-board-to-take-up-pakistans-loan-programmes",
+    "published": "2026-12-11T17:34:28Z",
+    "used_text": "WASHINGTON: The International Monetary Fund’s (IMF) Executive Board will review Pakistan’s loan programmes on Friday, following a staff-level agreement reached with the government in October in this regard. According to the IMF’s Executive Board calendar , Pakistan is third on the agenda for Dec…"
+   },
+   {
+    "source": "92 News",
+    "title": "PSX falls 654 points as investors await key IMF decision",
+    "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPRUM4eUVSWG5VRGFMZERyR1poM2JoWXYzU2pIWkdIalFkbXgwM200eC1WTmtmal9jVUM3RmoyTzhNVXZVbjB2c0pxZ0ExVlFzOUFXSmQ2QUpwWk9SRzNhZDJtMXFfNmRiaXI2OXdRWjBmQTdOS2ZCa25ubGRpbFFfVkxFVEwtcFRDN1F2RlJNakZ5UQ?oc=5",
+    "published": "2026-12-11T11:51:30Z",
+    "used_text": ""
+   }
+  ],
+  "created": "2026-12-11T19:25:39Z",
+  "url": "a/2026-12-11-imf-executive-board-reviews-pakistan-loan-programmes-1853.html"
+ },
+ {
+  "id": "4033b2d157c49bc9",
+  "region": "local",
+  "category": "news",
+  "title": "Earthquake Tremors Rattle Swat and Parts of Khyber Pakhtunkhwa",
+  "summary": "Earthquake tremors were felt across Swat and adjacent areas of Khyber Pakhtunkhwa.",
+  "paragraphs": [
+   "Earthquake tremors were reported in several parts of Khyber Pakhtunkhwa, according to 92 News.",
+   "Samaa reported that the seismic activity was specifically felt in Swat and its surrounding localities."
+  ],
+  "sources": [
+   {
+    "source": "92 News",
+    "title": "Earthquake tremors felt in KP areas",
+    "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE55UTRQSHVxeWhGVURYRlBpNHVZeTlJdjFMZy1xTkVnOGVOUUNDSkNIcnJUVFlia1JXcTVLNWQ1NTVqajRiSFlvNFBKdFh5SE13MWdPUHBnOEw0OE5uZE5PNEJ0d01kN2pPbWMyR0UzUUR6RUJkeEE?oc=5",
+    "published": "2026-12-11T18:13:26Z",
+    "used_text": ""
+   },
+   {
+    "source": "Samaa",
+    "title": "Earthquake tremors felt in Swat and surrounding areas",
+    "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOODRoOXpzYUlpTldPQ0NFRzEyenRhb2dlMnVwUHFZdWk3OHZ1c2FXcW5ndHNkXzNFeE1jUTlzWHRMOWNYbmZ1bERNaFNiMno0dlV4T2QxOFZ6cHkzOWo1c2J6WmNWSmIxOFF2T0M5ZGRLR1BCdFFEMG54TXlrY3FDU19SZ2g2ODM4M3RSV2lWRC1XWGtOSm9CSlhRaDRxWVRD?oc=5",
+    "published": "2026-12-11T14:39:57Z",
+    "used_text": ""
+   }
+  ],
+  "created": "2026-12-11T19:25:39Z",
+  "url": "a/2026-12-11-earthquake-tremors-rattle-swat-and-parts-of-khyber-pakhtunkhwa-4033.html"
+ },
+ {
+  "id": "74a039bf3eb8f586",
+  "region": "local",
+  "category": "sports",
+  "title": "Pakistan Unveils Nationwide Schools Hockey League Initiative",
+  "summary": "Pakistan has launched a nationwide Schools Hockey League in an effort to restore and develop the sport.",
+  "paragraphs": [
+   "Pakistan has introduced a nationwide Schools Hockey League, Express Tribune reported on Friday.",
+   "According to Express Tribune, the new sporting initiative is aimed at reviving the country's hockey fortunes and developing talent at the grassroots level across the country."
+  ],
+  "sources": [
+   {
+    "source": "Express Tribune",
+    "title": "Pakistan launches nationwide Schools Hockey League",
+    "link": "https://tribune.com.pk/story/2645098/Pakistan-launches-nationwide-Schools-Hockey-League",
+    "published": "2026-12-11T09:49:28Z",
+    "used_text": "Initiative aims to revive hockey fortunes"
+   }
+  ],
+  "created": "2026-12-11T19:25:39Z",
+  "url": "a/2026-12-11-pakistan-unveils-nationwide-schools-hockey-league-initiative-74a0.html"
+ },
+ {
+  "id": "65f27768c2660d80",
+  "region": "international",
+  "category": "news",
+  "title": "Gadi Eisenkot Takes Office as Israeli Prime Minister",
+  "summary": "Former military chief Gadi Eisenkot has taken over as Israel's prime minister following a parliamentary vote that removed Benjamin Netanyahu.",
+  "paragraphs": [
+   "Gadi Eisenkot has replaced Benjamin Netanyahu after securing a narrow Knesset vote, according to CNBC and Euronews. The leadership transition ended Benjamin Netanyahu's extended hold on power and led hundreds of liberal Israelis to celebrate in Tel Aviv, France 24 reported.",
+   "On his first full day in office, Gadi Eisenkot pledged to increase the size of the military and add to the ranks of reservists, France 24 reported. He also held a meeting with his predecessor, Benjamin Netanyahu, who has transitioned to the role of opposition leader. Separately, Al Jazeera reported that Israel's ambassador to the United States, Yechiel Leiter, submitted his resignation to the incoming prime minister."
+  ],
+  "sources": [
+   {
+    "source": "Al Jazeera",
+    "title": "Israel’s ambassador to the US to resign amid change of gov’t: Reports",
+    "link": "https://www.aljazeera.com/news/2026/12/11/israels-ambassador-to-the-us-to-resign-amid-change-of-govt-reports?traffic_source=rss",
+    "published": "2026-12-11T18:23:22Z",
+    "used_text": "Yechiel Leiter, a staunch Netanyahu supporter, reportedly submitted resignation letter to new Prime Minister Eisenkot."
+   },
+   {
+    "source": "France 24",
+    "title": "Israel's Eisenkot vows to boost military, meets Netanyahu on first day in office",
+    "link": "https://www.france24.com/en/middle-east/20261211-israel-s-new-pm-eisenkot-vows-to-boost-military-meets-netanyahu-on-first-day-in-office",
+    "published": "2026-12-11T18:02:58Z",
+    "used_text": "Israel's new Prime ​Minister Gadi Eisenkot vowed to boost the size of the military and expand reservist ranks on his first full day in office on Friday. Eisenkot also met his predecessor Benjamin Netanyahu, now head of the opposition."
+   },
+   {
+    "source": "France 24",
+    "title": "Eisenkot's coalition: United against Netanyahu, but divided on what comes next?",
+    "link": "https://www.france24.com/en/video/20261211-eisenkot-s-coalition-united-against-netanyahu-but-divided-on-what-comes-next",
+    "published": "2026-12-11T16:58:28Z",
+    "used_text": "Gadi Eisenkot's rise to power marks the end of Benjamin Netanyahu's long tenure as prime minister and the formation of a new Israeli government. But beyond their shared opposition to Netanyahu, what do the members of Eisenkot's coalition actually have in common? And will that be enough to govern…"
+   },
+   {
+    "source": "Al Jazeera",
+    "title": "Jerusalem Daily: Eisenkot Takes Power in Israel",
+    "link": "https://www.aljazeera.com/video/newsfeed/2026/12/11/aje-onl-nf_yt-dnrbltn-261211-takieddiner-jerusalem_daily-111226?traffic_source=rss",
+    "published": "2026-12-11T16:22:34Z",
+    "used_text": "Gadi Eisenkot becomes Israel’s new prime minister, ending Benjamin Netanyahu’s long grip on power."
+   },
+   {
+    "source": "Euronews",
+    "title": "Eisenkot pledges a ‘new chapter for Israel’ as world leaders welcome his rise to power",
+    "link": "https://www.euronews.com/2026/12/11/eisenkot-pledges-a-new-chapter-for-israel-as-world-leaders-welcome-his-rise-to-power",
+    "published": "2026-12-11T16:17:59Z",
+    "used_text": "Israel’s new Prime Minister Gadi Eisenkot has promised to lead the country in a new direction after narrowly defeating Benjamin Netanyahu in a parliamentary vote. However, the former army general acknowledged that Israel remains deeply divided and that political change may take time."
+   },
+   {
+    "source": "France 24",
+    "title": "'We can breathe': Tel Aviv party celebrates Netanyahu fall",
+    "link": "https://www.france24.com/en/video/20261211-we-can-breathe-tel-aviv-party-celebrates-netanyahu-fall",
+    "published": "2026-12-11T15:37:57Z",
+    "used_text": "Hundreds of liberal Israelis danced and cracked open bottles of champagne on Thursday in Tel Aviv as they rejoiced at the fall of their longtime nemesis, Benjamin Netanyahu, after he was ousted as prime minister. Netanyahu, who has been in and out of power for three decades, had governed since…"
+   },
+   {
+    "source": "CNBC",
+    "title": "Who is Gadi Eisenkot, Israel’s new prime minister?",
+    "link": "https://www.cnbc.com/2026/12/11/gadi-eisenkot-israel-prime-minister.html",
+    "published": "2026-12-11T14:28:19Z",
+    "used_text": "Former military chief Gadi Eisenkot is Israel’s new prime minister, replacing Benjamin Netanyahu after a narrow Knesset vote."
+   }
+  ],
+  "created": "2026-12-11T19:25:39Z",
+  "url": "a/2026-12-11-gadi-eisenkot-takes-office-as-israeli-prime-minister-65f2.html"
+ },
+ {
+  "id": "ea9cfe8357961d73",
+  "region": "international",
+  "category": "news",
+  "title": "European Union Reaches Agreement to Tax E-Cigarettes and Tobacco",
+  "summary": "The European Union has approved an overhaul of excise rules that introduces levies on vapes and raises duties on cigarettes.",
+  "paragraphs": [
+   "The European Union has concluded an agreement to expand its excise tax framework to encompass modern nicotine items, including vapes and heated tobacco, DW and Euronews reported. The revamp will more than double the existing minimum tax rate applied to traditional cigarettes across member nations, according to DW.",
+   "Under the updated arrangement, bloc-wide minimum excise taxes on novel nicotine goods will take effect starting in 2032, Euronews reported. Health advocates noted that the measure suffered from weakened terms, pointing to lengthy delays, lowered rates, and the elimination of automated adjustments for inflation."
+  ],
+  "sources": [
+   {
+    "source": "DW",
+    "title": "EU to raise minimum tobacco tax, extend levies to vapes",
+    "link": "https://www.dw.com/en/eu-to-raise-minimum-tobacco-tax-extend-levies-to-vapes/a-80203535?maca=en-rss-en-all-1573-rdf",
+    "published": "2026-12-11T18:15:00Z",
+    "used_text": "The overhaul will more than double the bloc's minimum tax on cigarettes and expand the excise framework to cover newer nicotine products, including vapes."
+   },
+   {
+    "source": "Euronews",
+    "title": "EU countries agree to tax vapes and heated tobacco for the first time, but critics say the impact may wear off",
+    "link": "https://www.euronews.com/2026/12/11/eu-countries-agree-to-tax-vapes-and-heated-tobacco-for-the-first-time-but-critics-say-the-",
+    "published": "2026-12-11T13:49:57Z",
+    "used_text": "Novel nicotine products will face EU-wide minimum excise duties from 2032 under a revamped tobacco taxation framework, but health campaigners say the deal has been weakened by delays, lower rates and the removal of automatic inflation adjustments."
+   }
+  ],
+  "created": "2026-12-11T19:25:39Z",
+  "url": "a/2026-12-11-european-union-reaches-agreement-to-tax-e-cigarettes-and-ea9c.html"
+ },
+ {
+  "id": "f13a01058df6543f",
+  "region": "international",
+  "category": "news",
+  "title": "Ebola Outbreak Cases in DR Congo Surpass 13,000",
+  "summary": "A worsening Ebola outbreak in the Democratic Republic of the Congo has officially reached over 13,000 cases amid conflict.",
+  "paragraphs": [
+   "The ongoing Ebola health crisis in the Democratic Republic of the Congo has exceeded 13,000 confirmed cases, according to reports by Al Jazeera and Euronews.",
+   "Response operations to halt the virus continue to struggle against significant obstacles. Al Jazeera and Euronews noted that regional violence and insecurity have severely impeded containment measures. Al Jazeera further noted that the crisis is compounded by the lack of an available vaccine to counter the Bundibugyo strain."
+  ],
+  "sources": [
+   {
+    "source": "Al Jazeera",
+    "title": "DR Congo Ebola cases top 13,000 as insecurity plagues affected areas",
+    "link": "https://www.aljazeera.com/news/2026/12/11/dr-congo-ebola-cases-top-13000-as-insecurity-plagues-affected-areas?traffic_source=rss",
+    "published": "2026-12-11T15:02:33Z",
+    "used_text": "Escalating violence and lack of vaccine for Bundibugyo strain are hampering efforts to control the spread."
+   },
+   {
+    "source": "Euronews",
+    "title": "Ebola outbreak in Congo worsens as cases top 13,000",
+    "link": "https://www.euronews.com/2026/12/11/ebola-outbreak-in-congo-worsens-as-cases-top-13000",
+    "published": "2026-12-11T12:50:08Z",
+    "used_text": "The Ebola outbreak in the Democratic Republic of Congo reaches 13,000 confirmed cases, as conflict and insecurity hamper efforts to contain the virus."
+   }
+  ],
+  "created": "2026-12-11T19:25:39Z",
+  "url": "a/2026-12-11-ebola-outbreak-cases-in-dr-congo-surpass-13-000-f13a.html"
+ },
+ {
+  "id": "25f955e9b3ff6ba0",
+  "region": "international",
+  "category": "news",
+  "title": "Beloved Japanese Zoo Monkey Punch Dies at Age 1",
+  "summary": "Punch, a macaque who captured global attention by carrying a stuffed orangutan plush toy, has died at a zoo in Japan.",
+  "paragraphs": [
+   "Punch, a famous 1-year-old monkey residing at Ichikawa Zoo near Tokyo, has died, according to Fox News, France 24, and NHK World. The young animal gained international fame after being seen clutching an orangutan stuffed animal.",
+   "Fox News stated that Punch passed away following a loss of appetite, leading the zoo to announce plans for a memorial. France 24 added that the macaque captured affection worldwide after it was abandoned by its mother and subsequently rejected by the other macaques living in the facility."
+  ],
+  "sources": [
+   {
+    "source": "Fox News",
+    "title": "Punch, viral Japanese zoo monkey known for hugging orangutan plush, dies at 1",
+    "link": "https://www.foxnews.com/world/punch-viral-japanese-zoo-monkey-known-hugging-orangutan-plush-dies-1",
+    "published": "2026-12-11T18:45:43Z",
+    "used_text": "Viral Japanese zoo monkey Punch, beloved for hugging a stuffed orangutan toy, died after losing his appetite, with the Ichikawa zoo announcing a memorial."
+   },
+   {
+    "source": "France 24",
+    "title": "Punch the adorable monkey has died",
+    "link": "https://www.france24.com/en/video/20261211-punch-the-adorable-monkey-has-died",
+    "published": "2026-12-11T16:54:32Z",
+    "used_text": "The little monkey had become a real star after being spotted at Ichikawa Zoo, near Tokyo, clutching a stuffed toy to his chest. His story melted hearts worldwide, after people learned that he was abandoned by his mother and was rejected by other macaques at the zoo."
+   },
+   {
+    "source": "NHK World",
+    "title": "Popular monkey Punch dies at zoo near Tokyo",
+    "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTFBPb0xzVmtsUllPamZvd3Q2cGdycXp3YjFkVVFXdVJzMFZqYTBLazc0LVBCTlVoTWk5QUs4NWRwU0l4bUdGZDc1Y3VvQmpRQUlTQk9rbG5HQ1dyR3pvb0NyQUlwZw?oc=5",
+    "published": "2026-12-11T13:29:10Z",
+    "used_text": ""
+   }
+  ],
+  "created": "2026-12-11T19:25:39Z",
+  "url": "a/2026-12-11-beloved-japanese-zoo-monkey-punch-dies-at-age-1-25f9.html"
+ },
+ {
+  "id": "024f0c4fc00bc24d",
+  "region": "international",
+  "category": "news",
+  "title": "Federal Regulations Impose New Bans on Hemp THC Products Across United States",
+  "summary": "Retail shelves across the United States are being cleared of hemp-derived THC products following new government restrictions.",
+  "paragraphs": [
+   "New nationwide limitations targeting hemp items have officially taken effect across the United States, according to reports from BBC News and CNBC. The policy changes directly affect products including gummies, drinks, and vapes, requiring them to be removed from retail store shelves, BBC News reported.",
+   "CNBC noted that shoppers engaged in a rush to buy and stock up on items ahead of the implementation. The measures now present major challenges to the broader hemp-based THC industry, which had experienced fast expansion in recent years, CNBC added."
+  ],
+  "sources": [
+   {
+    "source": "BBC News",
+    "title": "What to know about the new US ban on popular hemp products",
+    "link": "https://www.bbc.co.uk/news/articles/cm0qjyljzvx3o?at_medium=RSS&at_campaign=rss",
+    "published": "2026-12-11T16:54:17Z",
+    "used_text": "Gummies, drinks and vapes will be taken off shelves across the country as a new hemp ban comes into effect."
+   },
+   {
+    "source": "CNBC",
+    "title": "U.S. hemp THC restrictions take effect after shoppers rush to stock up",
+    "link": "https://www.cnbc.com/2026/12/11/federal-hemp-thc-limits-take-effect.html",
+    "published": "2026-12-11T16:07:17Z",
+    "used_text": "The restrictions threaten an industry for hemp-based THC products that grew rapidly in recent years."
+   }
+  ],
+  "created": "2026-12-11T19:25:39Z",
+  "url": "a/2026-12-11-federal-regulations-impose-new-bans-on-hemp-thc-products-024f.html"
+ },
+ {
+  "id": "b7339ef962316d71",
+  "region": "international",
+  "category": "sports",
+  "title": "Groups Finalized for 2027 FIFA Women's World Cup in Brazil",
+  "summary": "The draw for the 2027 FIFA Women's World Cup group stage has determined the opening matchups for top nations.",
+  "paragraphs": [
+   "The group stage fixtures for the 2027 FIFA Women’s World Cup tournament in Brazil have been established, according to France 24, DW, and BBC News. Under head coach Laurent Bonadei, France was placed in a group with Iceland, Jamaica, and Cameroon, France 24 reported.",
+   "DW reported that the United States will face a rematch with Sweden, defending champion Spain will go up against tournament debutants Malawi, and Germany will meet Norway. DW also reported that hosts Brazil will meet North Korea, while Al Jazeera noted an opening fixture against New Zealand. England was placed in a group alongside Denmark, Colombia, and Morocco, BBC News reported."
+  ],
+  "sources": [
+   {
+    "source": "France 24",
+    "title": "2027 Women's World Cup: Frace to face Iceland, Jamaica and Cameroon in group stage",
+    "link": "https://www.france24.com/en/sport/20261211-2027-women-s-world-cup-frace-to-face-iceland-jamaica-and-cameroon-in-group-stage",
+    "published": "2026-12-11T18:48:29Z",
+    "used_text": "France have learned their group-stage opponents for the 2027 FIFA Women’s World Cup in Brazil, following Friday’s draw. Coach Laurent Bonadei’s side will face Iceland, Jamaica and Cameroon in the tournament’s opening round."
+   },
+   {
+    "source": "DW",
+    "title": "FIFA Women's World Cup draw: USA face Sweden rematch",
+    "link": "https://www.dw.com/en/fifa-women-s-world-cup-draw-usa-face-sweden-rematch/a-80205098?maca=en-rss-en-all-1573-rdf",
+    "published": "2026-12-11T18:36:00Z",
+    "used_text": "The United States have a chance for revenge against Sweden while holders Spain will play debutants Malawi. Hosts Brazil face an intriguing tie against North Korea and Germany face a challenge against Norway."
+   },
+   {
+    "source": "BBC News",
+    "title": "England drawn with Colombia for 2027 Women's World Cup",
+    "link": "https://www.bbc.co.uk/sport/football/articles/cmedq4d9j9xyo?at_medium=RSS&at_campaign=rss",
+    "published": "2026-12-11T17:44:45Z",
+    "used_text": "England are drawn with Denmark, Colombia and Morocco in their group for the 2027 Women's World Cup."
+   },
+   {
+    "source": "Al Jazeera",
+    "title": "FIFA Women’s World Cup 2027 draw LIVE: Brazil face New Zealand in opener",
+    "link": "https://www.aljazeera.com/sports/liveblog/2026/12/11/live-fifa-womens-world-up-2027-draw?traffic_source=rss",
+    "published": "2026-12-11T13:57:45Z",
+    "used_text": "Follow updates and live build-up to the draw for the 2027 FIFA Women's World Cup in Brazil."
+   }
+  ],
+  "created": "2026-12-11T19:25:39Z",
+  "url": "a/2026-12-11-groups-finalized-for-2027-fifa-women-s-world-cup-b733.html"
+ },
+ {
+  "id": "472700c89eb67322",
+  "region": "international",
+  "category": "sports",
+  "title": "Netflix Wins US Broadcasting Rights for 2030 and 2034 World Cups",
+  "summary": "Netflix has acquired the United States media rights for the 2030 and 2034 World Cup tournaments for roughly $3.8 billion.",
+  "paragraphs": [
+   "Streaming company Netflix has secured the United States broadcasting rights for both the 2030 and 2034 editions of the World Cup, CNBC reported.",
+   "The company outbid competing proposals from Amazon along with the joint Fox-Univision effort. The winning submission was valued at approximately $3.8 billion to cover both global soccer tournaments, according to CNBC."
+  ],
+  "sources": [
+   {
+    "source": "CNBC",
+    "title": "Netflix outbids Amazon, Fox-Univision for U.S. rights to 2030, 2034 World Cups",
+    "link": "https://www.cnbc.com/2026/12/11/netflix-outbids-amazon-fox-univision-for-us-rights-to-2030-2034-world-cups.html",
+    "published": "2026-12-11T17:59:51Z",
+    "used_text": "Netflix wins U.S. broadcast rights to 2030, 2034 World Cup with a bid of about $3.8 billion for both."
+   }
+  ],
+  "created": "2026-12-11T19:25:39Z",
+  "url": "a/2026-12-11-netflix-wins-us-broadcasting-rights-for-2030-and-2034-4727.html"
+ },
+ {
   "id": "334eff4ec95581e2",
   "region": "local",
   "category": "news",
