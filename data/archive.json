@@ -1,5 +1,725 @@
 [
  {
+  "id": "5f117b135130e258",
+  "region": "local",
+  "category": "news",
+  "title": "Sindh Chief Minister Hits Back at Khawaja Asif Over Blackmail Claims",
+  "summary": "Sindh Chief Minister Murad Ali Shah rejected allegations from Defence Minister Khawaja Asif that the PPP has been blackmailing the federal government.",
+  "paragraphs": [
+   "Sindh Chief Minister Murad Ali Shah responded strongly to Defence Minister Khawaja Asif, dismissing claims that the Pakistan Peoples Party (PPP) is blackmailing the Pakistan Muslim League-Nawaz (PML-N) coalition in the federal administration, according to Dawn, Samaa, Aaj News, and Geo News. Dawn noted that Asif had leveled the blackmail accusations during a television interview.",
+   "Shah remarked that the defence minister was demonstrating personal weakness by making the accusation, reported Dawn and Dunya News. Concurrently, 92 News and ARY News reported that the Sindh Chief Minister rejected Sindhudesh and reiterated the slogan 'Pakistan Khappay', while also requesting the Muttahida Qaumi Movement-Pakistan (MQM-P) not to disrupt the anti-polio initiative."
+  ],
+  "sources": [
+   {
+    "source": "92 News",
+    "title": "Sindh CM reaffirms ‘Pakistan Khappay’, rejects Sindhudesh",
+    "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxOVFliVmdIY2lLVnVYdHgzdWZweG1OaTdkTTVkeFBnZmFqTVRma0lqWFptRXBOZ2U1Nm5UNTdJbi1UeUJmZ1MzeU1mSEFTUlEyVGNubE1vaXM2UWZPSEtpMWZ2cnBNNlV3WTFPRzdtWTAteDMybEFZSGcxMnB1ZVI3U0hnNE1TYlRReGV2enBlOA?oc=5",
+    "published": "2026-12-12T17:15:17Z",
+    "used_text": ""
+   },
+   {
+    "source": "Samaa",
+    "title": "Murad Ali Shah rejects Khawaja Asif’s ‘blackmailing’ allegations against PPP",
+    "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxPSmx4NjJDZXB0T3VxNWJ3bWhWRDZPbWExei1HS0w3UEx3WHdVb1dxbjlSY2tHRGVBMjJySDYxZDJ2UHhtWndtM2o5a0gwQVM5VVR4Vi0wRkFhVU1zTG1GN0ZWclNCUUxxNTRSb0tjWVdycVdOWmZpNTVlTVlYTG5hYTlGdHdkelZvaUJaaVlqSmxXWXNLbTBvemF1ck8yRTdlU1hxTWk5NS1LM210UmVfWV9nTHRGOUgtc1Z2Uw?oc=5",
+    "published": "2026-12-12T14:24:37Z",
+    "used_text": ""
+   },
+   {
+    "source": "Aaj News",
+    "title": "Sindh CM takes on Asif over 'blackmail' claim",
+    "link": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE53bVhSRXAtRE1oSEpPZWNUQXM4U2Y2Nk1OZkVlSWRDN0E3WDZoa05vWGt0LVQ0YVpQbllUWXNGaXJhUjNQSF96cFI0bmk0dw?oc=5",
+    "published": "2026-12-12T14:16:34Z",
+    "used_text": ""
+   },
+   {
+    "source": "Dawn",
+    "title": "Khawaja Asif expressed his 'weakness', says Murad on minister’s claim of PPP blackmailing govt",
+    "link": "https://www.dawn.com/news/2050753/khawaja-asif-expressed-his-weakness-says-murad-on-ministers-claim-of-ppp-blackmailing-govt",
+    "published": "2026-12-12T13:21:00Z",
+    "used_text": "Sindh Chief Minister Murad Ali Shah on Saturday hit back at Defence Minister Khawaja Asif, saying he should not have “expressed his weakness” by accusing the PPP of blackmailing the PML-N-led government in the Centre. In an interview with a television channel this week, Asif accused the PPP of…"
+   },
+   {
+    "source": "ARY News",
+    "title": "CM Murad appeals to MQM-P not to disrupt anti-polio drive, rejects Sindhudesh",
+    "link": "https://arynews.tv/cm-murad-appeals-to-mqm-p-not-to-disrupt-anti-polio-drive-rejects-sindhudesh",
+    "published": "2026-12-12T13:08:15Z",
+    "used_text": "CM Murad appeals to MQM-P not to disrupt anti-polio drive, rejects Sindhudesh"
+   },
+   {
+    "source": "Geo News",
+    "title": "Sindh CM Murad hits back at Khawaja Asif over PPP 'blackmail' remarks",
+    "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNYVpkRl9nd01mekRRRzNVakVXN19DbVBobnB6WFNEYTZqLXFRQm1aTU9OV2M5elpKVXZfdzFLS2VQOFRxdmRTVEtJSzNpWUNUN1FCeUVna1ZqOVNIb1Y5dWxoejVsc1g3V3J3bE1MRFZ1RTlVWW1HLVBLS0UtZElEU0FweTJpTWlRa2N4UjF3TTh1d3M3VV9RRHZiQVI?oc=5",
+    "published": "2026-12-12T12:54:00Z",
+    "used_text": ""
+   },
+   {
+    "source": "Dunya News",
+    "title": "CM Murad says Khawaja Asif exposed his 'weakness' with blackmail remarks",
+    "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNeHZQYXVHSHB4cVVqaWo3VlRDd214M0xvYWNrUnhFc1N5eHBHdWNDMkVPcWgxUU5DUldLVGtrMldBSnRKUk80OXlabEVxMm1ZYnRBQmNDaVFGZjR1UzRBMEI3ZVl2N2wwTHNBUS1YLWNUTnJ3THJSV1FTeWYtb3dpRm9ydXFoRDNnVjIzYTN3Tm5fNUpGXzFQTHZxZERsVGRLWjZqVkEwRUZJX29s0gFWQVVfeXFMUC1WcXV2ekptZ1VwRzJUTy1HOEVZNTNGek43N19JN2xQSE5RdjB1VUNVY3ozeXlLd1Rhc2ZuWFZSeC04TEc2dlQ2NjJmUU1hcFl1Ry03ZGc?oc=5",
+    "published": "2026-12-12T10:57:05Z",
+    "used_text": ""
+   }
+  ],
+  "created": "2026-12-12T18:02:36Z",
+  "url": "a/2026-12-12-sindh-chief-minister-hits-back-at-khawaja-asif-over-5f11.html"
+ },
+ {
+  "id": "06dce0e5a703a7eb",
+  "region": "local",
+  "category": "news",
+  "title": "Prime Minister Shehbaz Links Maritime Security to Economic Stability",
+  "summary": "Prime Minister Shehbaz Sharif addressed the 9th Maritime Security Workshop, highlighting the connection between maritime safety and Pakistan's economic resilience.",
+  "paragraphs": [
+   "Prime Minister Shehbaz Sharif stated that protecting maritime routes is vital for national sovereignty and economic prosperity, as reported by Dawn, Geo News, and 92 News. Addressing the 9th Maritime Security Workshop hosted at the Pakistan Navy War College, Sharif highlighted that safeguarding maritime interests remains indispensable for a resilient and secure country, according to Dawn.",
+   "The prime minister noted that unobstructed maritime trade is essential for global stability and peace, reported 92 News and Geo News. He reinforced the perspective that Pakistan's broader financial and territorial stability is inextricably tied to preserving security across its waters, Geo News added."
+  ],
+  "sources": [
+   {
+    "source": "92 News",
+    "title": "PM Shehbaz terms unhindered maritime trade essential for global peace, security",
+    "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNNVpiSFVBNDNGWjFIZ2lhQ29lazFxZkN5UUtZcHo4cm1xdXFnY2JXY0Y0THR5dXM0eE82dFBKTmx0MmtNd0J1aGtYbjhiWVVvV3lmYlBxZFdPWGtEWElBMVF5NG1fbUg2bDJld2xuTFpXR2NNSDEtQUZFZ2YyU1NSVC1WaFhlUjR5bzZjbWxqS0duTFNCOWpBaDRhdW9Ec2FqMGI3dFFDQThpVml1VWpEWlZhSDlTa3hBaHNB?oc=5",
+    "published": "2026-12-12T17:25:54Z",
+    "used_text": ""
+   },
+   {
+    "source": "Geo News",
+    "title": "Maritime security linked to economic development, sovereignty: PM Shehbaz",
+    "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNVUdWSnVwWThEc0w3NGdKY2M2OWlvLXZJU2N6ZUxQZXNvU1BRS2UxaDVISHUxNE01VEctY0pSZEF1LV94bXF5M3kxakxJMS01X1FtWFA5Wm0xZFRHaGdDU2wtZWtyeEJtMHZqVkN3aTRIZXFxYlh6YXdONllOSzRDdTRSNHE5TkVhZWdhajYzLUcwUUJ1TmQ5Z2p4a2VsSlRVTTM0QWtFOA?oc=5",
+    "published": "2026-12-12T14:06:00Z",
+    "used_text": ""
+   },
+   {
+    "source": "Dawn",
+    "title": "PM Shehbaz says maritime security linked to economic security",
+    "link": "https://www.dawn.com/news/2050766/pm-shehbaz-says-maritime-security-linked-to-economic-security",
+    "published": "2026-12-12T11:07:37Z",
+    "used_text": "Prime Minister Shehbaz Sharif on Saturday underscored that maritime security was linked to economic security and integral to a secure, prosperous and economically resilient Pakistan. The prime minister’s remarks came as he addressed the 9th Maritime Security Workshop at the Pakistan Navy War…"
+   }
+  ],
+  "created": "2026-12-12T18:02:36Z",
+  "url": "a/2026-12-12-prime-minister-shehbaz-links-maritime-security-to-economic-stability-06dc.html"
+ },
+ {
+  "id": "63b33cc747b29383",
+  "region": "local",
+  "category": "news",
+  "title": "Policeman Guarding Polio Team Killed in Bajaur District",
+  "summary": "Gunmen fatally shot a police officer and wounded a child on the first day of an anti-polio campaign in Khyber Pakhtunkhwa's Bajaur district.",
+  "paragraphs": [
+   "A police constable providing security for an anti-polio vaccination team was shot dead by unidentified gunmen in the Bajaur district of Khyber Pakhtunkhwa on Saturday, according to Dawn. A child was also wounded in the shooting, which occurred on the opening day of a four-day polio drive, Dawn reported.",
+   "Following the attack, Pakistan's President and Prime Minister expressed deep grief over the sacrifice of the martyred police officer, according to Aaj News."
+  ],
+  "sources": [
+   {
+    "source": "Aaj News",
+    "title": "Bajaur Incident: President and PM Express Grief Over Police Officer's Sacrifice",
+    "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxPcmlMaG8ybGZ6Z2E2aTk0NlZIQ183cmJQWFpJd3FlTVBtYW1IcGFVaGZzN0VVaUtaRTgxSDA2NWxhbnpjRlRrR3dZLXZpX0w2cHFYYmNsVEl1alZiM0JsOUVEbE5mS1BVd2E0NUNzMVVHaF96Wk1BNGxuZVctR1ozdmFPUFo4WGF4NmEwR0xrZWFQNV9vVDVGNFRYS3BfRWRHVDJ4RTRpZlFUNmt5TG9manFVSFA0WVRYN204UTVwdktFZw?oc=5",
+    "published": "2026-12-12T11:07:03Z",
+    "used_text": ""
+   },
+   {
+    "source": "Dawn",
+    "title": "Cop martyred, child injured as gunmen attack polio security team in KP's Bajaur",
+    "link": "https://www.dawn.com/news/2050754/cop-martyred-child-injured-as-gunmen-attack-polio-security-team-in-kps-bajaur",
+    "published": "2026-12-12T11:03:21Z",
+    "used_text": "BAJAUR: A police constable guarding a polio vaccination team was shot dead by unidentified gunmen in Khyber Pakhtunkhwa’s Bajaur district on Saturday, while a child was also wounded in the attack, police said. The incident came as Saturday marked the first day of a four-day anti-polio campaign in…"
+   }
+  ],
+  "created": "2026-12-12T18:02:36Z",
+  "url": "a/2026-12-12-policeman-guarding-polio-team-killed-in-bajaur-district-63b3.html"
+ },
+ {
+  "id": "66f68890eb1f547e",
+  "region": "local",
+  "category": "news",
+  "title": "Gold Prices Surge in Pakistan by Rs6,400 Per Tola",
+  "summary": "Gold prices across Pakistan jumped by Rs6,400 per tola alongside weakening dollar trends.",
+  "paragraphs": [
+   "Domestic gold markets witnessed a sharp price increase on Saturday, with the rate climbing by Rs6,400 per tola, according to reports from 92 News and Dunya News. ARY News reported that the surge in local prices coincided with a declining US dollar.",
+   "Dunya News noted that the jump of Rs6,400 followed an earlier steep drop in both international and local bullion markets. Samaa also reported sharp rises across both gold and silver prices in Pakistan on Dec 12, 2026."
+  ],
+  "sources": [
+   {
+    "source": "92 News",
+    "title": "Gold price rises by Rs6,400 per tola",
+    "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE5tVkFfa1dfQXpod292X0VqMmRtNkxxVkkwNDI4ZFZleGx4bS1xWC1GMVlobHdVY0dhUWowNmgwUnJ4ZkxaaEJSNjM5ZVlNRGp2RV91LTdaZ1BNZGt6VmFYUVFGbVBBY0RoRVpRNTdiY3YxaG1iRVE?oc=5",
+    "published": "2026-12-12T15:13:54Z",
+    "used_text": ""
+   },
+   {
+    "source": "ARY News",
+    "title": "Gold prices rise in Pakistan as dollar weakens",
+    "link": "https://arynews.tv/gold-prices-rise-in-pakistan-as-dollar-weakens",
+    "published": "2026-12-12T12:20:48Z",
+    "used_text": "Gold prices rise in Pakistan as dollar weakens"
+   },
+   {
+    "source": "Dunya News",
+    "title": "Gold gains Rs6,400 per tola after sharp decline in local, global markets",
+    "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOZ1RtOFF6TF81OG5McDdFODIybzhueHR6MnJyY2k5LWhPbC1MNktodGc2dEJEQnZkS0JMTDBBRlhRTmFMeEszWTM1amFnbjNKbW1QeUVybkJwdHZNenhmd19lZllYN05HbmRVV0hxNXhNb01WU0xwOFA2UUptTkFXUE1RaU5mWVVPRlVwZkc5emF5Szdwa2c5RzR3NklDd3lQY3k2U1BmUUpzd3hV0gFWQVVfeXFMUG03U2pxNUQ0dGlKalRycnRGQkhGcmZPX2NRLUxIN3JaTkI0MTlNcVpnWndEMUlTWmR3QkV2TVBZcEk0LWRyaEFLYWdtMkp0cXNtNy1yNmc?oc=5",
+    "published": "2026-12-12T11:09:46Z",
+    "used_text": ""
+   },
+   {
+    "source": "Samaa",
+    "title": "Gold and silver prices rise sharply in Pakistan - Dec 12, 2026",
+    "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPWnd3bzJaWUFoejAxakRfTGx3N2pGaHVPZFcyZW01SHlpLVZyemdsV3g2Z0E1SGhMaERqM2U0b0pkTmZaQmdPb0ZYSnp6eFBHR2s0MWtuLTJ4OUNBbks4NFVvZV9ocTdQS2dMMFBSZVppY29rMlRQSzZGeXdZU191RFlFd1RXV2hEUmU5TUFTdWlqYW9jZGc?oc=5",
+    "published": "2026-12-12T10:40:38Z",
+    "used_text": ""
+   }
+  ],
+  "created": "2026-12-12T18:02:36Z",
+  "url": "a/2026-12-12-gold-prices-surge-in-pakistan-by-rs6-400-per-66f6.html"
+ },
+ {
+  "id": "20e85730a886ccb4",
+  "region": "local",
+  "category": "news",
+  "title": "Pakistani Authorities Warn of Ad-Driven Spyware Threats",
+  "summary": "Cybersecurity officials in Pakistan cautioned citizens about rising spyware attacks delivered via online advertisements.",
+  "paragraphs": [
+   "Cybersecurity authorities have issued an alert warning that Pakistan could be targeted by spyware distributed through digital advertising, according to Dunya News and 92 News.",
+   "The alert cautioned users about deceptive online adverts designed to install malicious software, urging vigilance against web-based cyber risks, Dunya News and 92 News reported."
+  ],
+  "sources": [
+   {
+    "source": "Dunya News",
+    "title": "Pakistan warns of spyware attacks through online advertisements",
+    "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPRVE1NmgyYTVLakQtSVBSV29TUmJfcEMwM3g0YTB2MmNvSDJudWpVR3NVdDZYTkU3VElCY1JwMDljRlNzcUo4NWpUeXUtYUxDai1saDczeG1DaHhuaS1sWW1Fdnd4c3VpbUJXTkpkOG5kOUNHZWV6VTI1N2wyZjNwOFdmVElqcGVYS3Q5amthZDdNVERfVlIxLWlUMzZna3N5TVpTc0tnME_SAVZBVV95cUxNbGpDUW5RaEhUbVgweFM3YXRsSTFQRTlfd1Z6eWxjWjBYb05KM3hNM09UOHJIdEU5Qmp2RnVvZ3IwX2VNbF81R2pwUGlTd0VjSnFpTlBTUQ?oc=5",
+    "published": "2026-12-12T15:00:00Z",
+    "used_text": ""
+   },
+   {
+    "source": "92 News",
+    "title": "Cybersecurity authorities warn Pakistan could face spyware attacks through online advertisements",
+    "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxOdzZ1X0JwRndXX3lWVmwtRklHdDU4amwyQmRQTWpIYWNDWlZPeE5vS1lpWm1pX3M5M09NeTB4bElhWlpaOUtudGdrWnJITFFYeWs5SnlDbU5ITFMwVTdseTI3OXF1UnZqTVkzUTNDVGZ3Vm1LQWp5UThmNUpDdlg0MV9WNTJZdnA1TXRGTFdUcndDTFI0MzlrU2NxcEN6d0tHNnFUaG5KRkhIZy1oWS11NmRpVzZRQ2UwcVVCR0FNM3Z0eVNJbW9V?oc=5",
+    "published": "2026-12-12T12:00:00Z",
+    "used_text": ""
+   }
+  ],
+  "created": "2026-12-12T18:02:36Z",
+  "url": "a/2026-12-12-pakistani-authorities-warn-of-ad-driven-spyware-threats-20e8.html"
+ },
+ {
+  "id": "d73630add768aaf8",
+  "region": "local",
+  "category": "news",
+  "title": "Khyber Pakhtunkhwa Announces Winter Vacations for Schools",
+  "summary": "The provincial administration of Khyber Pakhtunkhwa revealed its winter vacation timetable for educational institutions.",
+  "paragraphs": [
+   "The government of Khyber Pakhtunkhwa announced its scheduled winter break for students across the province, according to Geo News and 92 News.",
+   "The educational authorities finalized the winter holiday arrangements across all schooling facilities in Khyber Pakhtunkhwa, 92 News added."
+  ],
+  "sources": [
+   {
+    "source": "92 News",
+    "title": "KP govt unveils plan of winter vacations for school students across province",
+    "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOamVGdDg3R1M2SDZNV29VWHNydlg5MFBVNGFVc0NOaGdTdXJhNGlXZ1B4a0lKSGdIN2JFQVBCMnduR1o1LVZhUjJtQ083cmhlSW92aHpuVG9wbUZZTXVyWUtEeEMyeWlUSGYwZDY4Q3BvMmcwNjdZQVU4azZoLWdYakFQZGZDZ21hazdvM2RsSHpsVXFySlg0c0NTQ05pOHcyUkpOTmJ6Yjl6ZUFo?oc=5",
+    "published": "2026-12-12T11:53:01Z",
+    "used_text": ""
+   },
+   {
+    "source": "Geo News",
+    "title": "KP announces winter vacation for educational institutions",
+    "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQR1hadXRjNHkxelh5RGtoRFRBbTN3VXB2N1BySm95akxJQzJDLWJSdzRXdXp5ZDI1X2szbHlYWW05MUJ2YmhZODh2bkg0bFpOWWp4bVRXbU52MDd1NU0yVGJtOXFkaXFyaDB6bWl5VEstWi11cU1UbnB3cVBDdzd0cFdfRnlySDNQYnZpTzJDVzNUdFJN?oc=5",
+    "published": "2026-12-12T10:28:00Z",
+    "used_text": ""
+   }
+  ],
+  "created": "2026-12-12T18:02:36Z",
+  "url": "a/2026-12-12-khyber-pakhtunkhwa-announces-winter-vacations-for-schools-d736.html"
+ },
+ {
+  "id": "485a5427e41005a9",
+  "region": "local",
+  "category": "news",
+  "title": "Overseas Passport and Nadra Desks Transitioning to Online Platforms",
+  "summary": "Interior Minister Mohsin Naqvi announced that routine services at overseas Nadra and passport desks will move online starting January 1, 2027.",
+  "paragraphs": [
+   "Interior Minister Mohsin Naqvi announced that starting Jan 1, 2027, overseas passport offices and National Database and Registration Authority (Nadra) desks will stop in-person handling of regular services, according to Dawn.",
+   "Writing in a post on X, Naqvi stated that these standard procedures would now be provided online to eliminate agent syndicates following numerous public complaints, Dawn reported."
+  ],
+  "sources": [
+   {
+    "source": "Dawn",
+    "title": "'No more agent mafia': Overseas Nadra, passport desks to shift routine services online from Jan 1",
+    "link": "https://www.dawn.com/news/2050758/no-more-agent-mafia-overseas-nadra-passport-desks-to-shift-routine-services-online-from-jan-1",
+    "published": "2026-12-12T12:14:24Z",
+    "used_text": "Interior Minister Mohsin Naqvi on Saturday announced that all National Database and Registration Authority (Nadra) and passport offices abroad would stop offering routine services from Jan 1, 2027, with the services made available online. In a post on X, Naqvi wrote that the authorities received…"
+   }
+  ],
+  "created": "2026-12-12T18:02:36Z",
+  "url": "a/2026-12-12-overseas-passport-and-nadra-desks-transitioning-to-online-platforms-485a.html"
+ },
+ {
+  "id": "d1be5171707de093",
+  "region": "local",
+  "category": "news",
+  "title": "Three Suspected TTP Militants Arrested in Karachi",
+  "summary": "Sindh's Counter-Terrorism Department detained three suspected Tehreek-i-Taliban Pakistan operatives planning attacks in Karachi.",
+  "paragraphs": [
+   "The Counter-Terrorism Department (CTD) arrested three suspected militants belonging to the banned Tehreek-i-Taliban Pakistan (TTP) in Karachi on Saturday, according to Dawn.",
+   "A CTD spokesperson reported that the suspects had been directed by a senior figure located in Afghanistan to target sensitive Pakistani installations within the metropolis, Dawn detailed."
+  ],
+  "sources": [
+   {
+    "source": "Dawn",
+    "title": "CTD claims 3 TTP terrorists planning to target sensitive institutions arrested in Karachi",
+    "link": "https://www.dawn.com/news/2050775/ctd-claims-3-ttp-terrorists-planning-to-target-sensitive-institutions-arrested-in-karachi",
+    "published": "2026-12-12T14:17:30Z",
+    "used_text": "KARACHI: The Counter-Terrorism Department (CTD) on Saturday claimed to have arrested three suspected terrorists linked with the outlawed Tehreek-i-Taliban Pakistan (TTP), who were allegedly sent by a senior figure based in Afghanistan to carry out an attack in Karachi. A CTD spokesperson said that…"
+   }
+  ],
+  "created": "2026-12-12T18:02:36Z",
+  "url": "a/2026-12-12-three-suspected-ttp-militants-arrested-in-karachi-d1be.html"
+ },
+ {
+  "id": "3b8a08adce21831c",
+  "region": "local",
+  "category": "sports",
+  "title": "Shadab Khan Signs With Melbourne Stars for Big Bash League",
+  "summary": "Pakistani cricketer Shadab Khan signed with the Melbourne Stars for the upcoming Big Bash League campaign.",
+  "paragraphs": [
+   "Pakistan cricketer Shadab Khan has secured a deal with the Melbourne Stars to compete in the Big Bash League, according to reports from 92 News and Samaa.",
+   "Samaa noted that the addition of Shadab Khan strengthens Pakistan's representation in the tournament, coming shortly after fellow national bowler Haris Rauf was also recruited by the franchise."
+  ],
+  "sources": [
+   {
+    "source": "92 News",
+    "title": "Shadab Khan signs with Melbourne Stars for Big Bash League",
+    "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNN2dXR3hQSjltVktKbDF2UUZfdk1fUHdSanlvQ0JVYzNIbTV2NHJPWHg4UmtQUW5DNkNkbzdXbW10VTRNWml5S2lfT1ViV01pQTk5TF83dW84ZmdWQ25aLTd3VFFhWXgxMER2ZlllX2g2V3RSRkRLUVVxQTdqRmN3emFjYms2NzA?oc=5",
+    "published": "2026-12-12T15:35:18Z",
+    "used_text": ""
+   },
+   {
+    "source": "Samaa",
+    "title": "BBL boosts Pakistan's presence with Shadab Khan signing after Haris Rauf",
+    "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOdUdDQ242MG05TDVhMVBTNEY2Ym5iNnBwbDJXVG5JaGE3aFI3RlZkZkh4eFFRWFE2aVg3ZldWb0FpejczaFlCMGpONHJVTk5zS2RfZF90ME53b2ktRm8zVEt5eDd6REs0dlpqRkxQQ3Y0MkVkb3pWb2prVGt3RGFaaXBZazNpTnk5OVEzTFRFRlJtTGhWcjZjcG83QTNHS0ZPb251NmszTQ?oc=5",
+    "published": "2026-12-12T11:42:46Z",
+    "used_text": ""
+   }
+  ],
+  "created": "2026-12-12T18:02:36Z",
+  "url": "a/2026-12-12-shadab-khan-signs-with-melbourne-stars-for-big-bash-3b8a.html"
+ },
+ {
+  "id": "d90ddf5cf8a87596",
+  "region": "local",
+  "category": "sports",
+  "title": "Quaid-e-Azam Trophy Gold and Silver Finals Set",
+  "summary": "Sialkot faces Peshawar in the Quaid-e-Azam Trophy Gold final, while Abbottabad takes on Peshawar Whites for the Silver decider.",
+  "paragraphs": [
+   "The final match of the Quaid-e-Azam Trophy Gold competition will feature Sialkot going against Peshawar, Express Tribune reported. ARY News confirmed that finals for both the Gold and Silver tournaments begin on Sunday.",
+   "In the Quaid-e-Azam Trophy Silver decider, Abbottabad is set to square off against Peshawar Whites, according to Express Tribune."
+  ],
+  "sources": [
+   {
+    "source": "ARY News",
+    "title": "QEAT Gold and Silver finals to begin from Sunday",
+    "link": "https://arynews.tv/qeat-gold-and-silver-finals-to-begin-from-sunday",
+    "published": "2026-12-12T13:06:29Z",
+    "used_text": "QEAT Gold and Silver finals to begin from Sunday"
+   },
+   {
+    "source": "Express Tribune",
+    "title": "Sialkot meet Peshawar in Quaid-e-Azam Trophy Gold final",
+    "link": "https://tribune.com.pk/story/2645237/sialkot-face-peshawar-in-qt-gold-final",
+    "published": "2026-12-12T08:50:32Z",
+    "used_text": "Abbottabad, Peshawar Whites clash in Silver decider"
+   }
+  ],
+  "created": "2026-12-12T18:02:36Z",
+  "url": "a/2026-12-12-quaid-e-azam-trophy-gold-and-silver-finals-set-d90d.html"
+ },
+ {
+  "id": "f6da92dd73970456",
+  "region": "international",
+  "category": "news",
+  "title": "Belgian Prime Minister Resigns Following Budget Breakdown",
+  "summary": "Belgium's government collapsed after Prime Minister Bart De Wever stepped down over stalled national budget talks.",
+  "paragraphs": [
+   "Belgian Prime Minister Bart De Wever tendered his resignation to King Philippe on Saturday after negotiations over the national budget reached an impasse, according to reports from France 24, DW, and BBC News. The King accepted the prime minister's decision.",
+   "The resignation brings an end to a five-party coalition that had struggled for weeks to resolve differences surrounding the financial plan. CNBC noted that De Wever took office in February 2025 with goals to address the nation's substantial debts. France 24 highlighted that Belgium ranks alongside France and Italy as one of the most heavily indebted members of the European Union.",
+   "DW reported that King Philippe instructed the coalition government to stay on and manage ongoing state business. Euronews added that De Wever had previously offered to quit over budget disputes, but the King had rejected the prior attempt, leaving the prime minister aiming for an agreement before the end of the year."
+  ],
+  "sources": [
+   {
+    "source": "France 24",
+    "title": "Belgian government collapses: King accepts PM's resignation after budget talks fail",
+    "link": "https://www.france24.com/en/belgian-government-collapses-king-accepts-pm-s-resignation-after-budget-talks-fail",
+    "published": "2026-12-12T17:38:00Z",
+    "used_text": "Belgium’s government has collapsed after Prime Minister Bart De Wever submitted his resignation to the King on Saturday, according to the Royal Palace. The move follows weeks of disagreements within the five-party coalition, particularly over the national budget, amid a prolonged political crisis.…"
+   },
+   {
+    "source": "BBC News",
+    "title": "Belgium's prime minister resigns after failed budget negotiations",
+    "link": "https://www.bbc.co.uk/news/articles/c9772g3v4ng6o?at_medium=RSS&at_campaign=rss",
+    "published": "2026-12-12T17:15:24Z",
+    "used_text": "Bart De Wever quits after months of failed negotiations over the country's budget."
+   },
+   {
+    "source": "DW",
+    "title": "Belgium: Prime Minister Bart de Wever resigns over budget impasse",
+    "link": "https://www.dw.com/en/belgium-prime-minister-bart-de-wever-resigns-over-budget-impasse/a-80209316?maca=en-rss-en-all-1573-rdf",
+    "published": "2026-12-12T16:41:00Z",
+    "used_text": "PM Bart de Wever has stepped down over a budget impasse, tendering his government's resignation to King Philippe on Saturday. The king accepted and instructed the coalition government to continue conducting business."
+   },
+   {
+    "source": "France 24",
+    "title": "Belgium government collapses, PM resigns after budget talks fail",
+    "link": "https://www.france24.com/en/europe/20261212-belgium-government-collapses-pm-resigns-after-budget-talks-fail",
+    "published": "2026-12-12T15:04:37Z",
+    "used_text": "⁠Belgian Prime Minister Bart De Wever has resigned, the Royal Palace announced Saturday, amid disagreements within his five-party coalition government over next year’s budget. Belgium is one of the most indebted countries in the European Union, along with France and Italy."
+   },
+   {
+    "source": "Euronews",
+    "title": "Belgian government collapses as king accepts PM Bart de Wever's resignation",
+    "link": "https://www.euronews.com/2026/12/12/belgian-government-collapses-as-king-accepts-pm-bart-de-wevers-resignation",
+    "published": "2026-12-12T14:56:00Z",
+    "used_text": "De Wever has previously offered to quit over the failure to thrash out a new budget with his coalition partners, but Belgium's King Philippe rejected that and the premier gave himself until the end of the year to strike a deal."
+   },
+   {
+    "source": "CNBC",
+    "title": "Belgium's prime minister resigns after failing to break budget deadlock",
+    "link": "https://www.cnbc.com/2026/12/12/belgium-prime-minister-resigns-budget.html",
+    "published": "2026-12-12T14:54:49Z",
+    "used_text": "Prime Minister Bart De Wever took office in February 2025, determined to tackle Belgium's heavily indebted budget problems."
+   },
+   {
+    "source": "Al Jazeera",
+    "title": "Belgian government collapses as king accepts prime minister’s resignation",
+    "link": "https://www.aljazeera.com/news/2026/12/12/belgian-prime-minister-to-resubmit-resignation-to-king?traffic_source=rss",
+    "published": "2026-12-12T12:57:33Z",
+    "used_text": "King Philippe faces renewed political crisis as Bart De Wever quits after government fails to break budget deadlock."
+   }
+  ],
+  "created": "2026-12-12T18:02:36Z",
+  "url": "a/2026-12-12-belgian-prime-minister-resigns-following-budget-breakdown-f6da.html"
+ },
+ {
+  "id": "aa9663ebe73fba7b",
+  "region": "international",
+  "category": "news",
+  "title": "Carles Puigdemont Returns to Spain Following Nearly a Decade in Exile",
+  "summary": "Former Catalan president Carles Puigdemont has returned to Barcelona after nine years living in Belgium.",
+  "paragraphs": [
+   "Former Catalan leader Carles Puigdemont returned to Barcelona on Saturday, December 12, 2026, ending nine years of self-imposed exile, Euronews and France 24 reported. Puigdemont had fled to Waterloo, Belgium, to escape arrest after the regional government held an unrecognized independence referendum and declaration in 2017, according to BBC News and Euronews.",
+   "His return followed a Spanish Supreme Court ruling in November that granted him amnesty, alongside the withdrawal of his long-standing extradition warrant, Euronews and France 24 stated. Speaking during an appearance at the Catalan regional parliament, the 63-year-old politician described his arrival as a form of victory and renewed his calls for Catalonia's independence, according to Euronews and France 24."
+  ],
+  "sources": [
+   {
+    "source": "Euronews",
+    "title": "Spain: Standing ovation for Puigdemont on his return to Catalan parliament",
+    "link": "https://www.euronews.com/video/2026/12/12/spain-standing-ovation-for-puigdemont-on-his-return-to-catalan-parliament",
+    "published": "2026-12-12T14:57:34Z",
+    "used_text": "Catalan independence leader Carles Puigdemont returned to Barcelona on Saturday 12 December 2026, nine years after fleeing the country following Catalonia's failed bid for independence. The former Catalan president renewed his call for independence during an address to the regional parliament."
+   },
+   {
+    "source": "BBC News",
+    "title": "Ex-Catalan president renews independence call after returning to Spain from exile",
+    "link": "https://www.bbc.co.uk/news/articles/cjr4g9q5k1eko?at_medium=RSS&at_campaign=rss",
+    "published": "2026-12-12T13:56:31Z",
+    "used_text": "Carles Puigdemont fled to Belgium to avoid arrest after his regional government organised an independence referendum in 2017."
+   },
+   {
+    "source": "Euronews",
+    "title": "Carles Puigdemont returns to Spain, says his return is 'a form of victory'",
+    "link": "https://www.euronews.com/2026/12/12/carles-puigdemont-returns-to-spain-says-his-return-is-a-form-of-victory",
+    "published": "2026-12-12T13:48:53Z",
+    "used_text": "Puigdemont, the 63-year-old former president of the northeastern Spanish region of Catalonia, had been a fugitive from Spanish justice until recently. He lived in Waterloo, Belgium, where he described himself as a political exile after Catalonia’s 2017 declaration of independence failed."
+   },
+   {
+    "source": "Al Jazeera",
+    "title": "Exiled Catalan separatist leader returns to Spain",
+    "link": "https://www.aljazeera.com/video/newsfeed/2026/12/12/exiled-catalan-separatist-leader-returns-to-spain?traffic_source=rss",
+    "published": "2026-12-12T12:09:36Z",
+    "used_text": "Former Catalan leader and separatist, Carles Puigdemont, has landed in Spain after nine years of self-exile in Belgium."
+   },
+   {
+    "source": "France 24",
+    "title": "Catalan separatist Puigdemont renews call for independence after return to Spain",
+    "link": "https://www.france24.com/en/europe/20261212-catalan-separatist-leader-puigdemont-arrives-in-spain-after-self-imposed-exile",
+    "published": "2026-12-12T09:48:44Z",
+    "used_text": "Carles Puigdemont, who led Catalonia's failed 2017 bid for independence, returned to Spain on Saturday after nine years of self-imposed exile. He avoids arrest following a Spanish Supreme Court ruling in November, granting him amnesty. With a change in parliamentary power in Madrid, he now seeks to…"
+   },
+   {
+    "source": "France 24",
+    "title": "Catalan separatist leader Carles Puigdemont returns to Spain after nearly a decade in exile",
+    "link": "https://www.france24.com/en/catalan-separatist-leader-carles-puigdemont-returns-to-spain-after-nearly-a-decade-in-exile",
+    "published": "2026-12-12T09:27:35Z",
+    "used_text": "Former Catalan leader Carles Puigdemont has returned to Barcelona, nearly a decade after fleeing Spain following the failed 2017 independence bid. He moved to Belgium to avoid arrest on rebellion charges, but an amnesty law has now paved the way for his return. Puigdemont is hoping to revive the…"
+   },
+   {
+    "source": "DW",
+    "title": "Catalan separatist Puigdemont lands in Spain as power shifts in Madrid",
+    "link": "https://www.dw.com/en/catalan-separatist-puigdemont-lands-in-spain-as-power-shifts-in-madrid/a-80207334?maca=en-rss-en-all-1573-rdf",
+    "published": "2026-12-12T09:13:00Z",
+    "used_text": "Former Catalan leader Carles Puigdemont has returned to Spain after nearly a decade in exile. Hours after landing, he is already seeking to revive Catalonia's independence movement."
+   },
+   {
+    "source": "Euronews",
+    "title": "Puigdemont returns to Barcelona a free man as Catalan independence movement loses momentum",
+    "link": "https://www.euronews.com/2026/12/12/puigdemont-returns-to-barcelona-a-free-man-as-catalan-independence-movement-loses-momentum",
+    "published": "2026-12-12T08:31:25Z",
+    "used_text": "His return became possible after the judge who had long sought his extradition withdrew the arrest warrant, and Spain's Supreme Court granted him amnesty in November."
+   }
+  ],
+  "created": "2026-12-12T18:02:36Z",
+  "url": "a/2026-12-12-carles-puigdemont-returns-to-spain-following-nearly-a-decade-aa96.html"
+ },
+ {
+  "id": "c46f41ccbbb10bdb",
+  "region": "international",
+  "category": "news",
+  "title": "Airline Data Breach Exposes Personal Information of Over 500,000 Customers",
+  "summary": "European budget carriers Ryanair and Jet2 experienced a data breach stemming from a payment processor.",
+  "paragraphs": [
+   "A cybersecurity incident at a payment processor affected customer data for European budget airlines Ryanair and Jet2, CNBC and BBC News reported. BBC News noted that approximately 575,000 passengers had their information caught up in the incident.",
+   "According to BBC News, Ryanair stated that around 500,000 passengers were impacted, while Jet2 reported that 75,000 customers had limited personal data exposed. CNBC reported that Ryanair confirmed the stolen records contained passenger names, contact information, and booking references, while confirming that payment details were not compromised."
+  ],
+  "sources": [
+   {
+    "source": "CNBC",
+    "title": "Data breaches hit European budget airlines including Ryanair and Jet2",
+    "link": "https://www.cnbc.com/2026/12/12/data-breaches-hit-european-budget-airlines-including-ryanair-wizz-air.html",
+    "published": "2026-12-12T17:06:47Z",
+    "used_text": "Ryanair said the data theft at a payment processor involved passenger names, contact details and booking references, but no payment information."
+   },
+   {
+    "source": "BBC News",
+    "title": "Ryanair and Jet2 hit by data breach on 575,000 passengers",
+    "link": "https://www.bbc.co.uk/news/articles/cwgkl47djn35o?at_medium=RSS&at_campaign=rss",
+    "published": "2026-12-12T11:14:55Z",
+    "used_text": "Ryanair said the data breach was on about 500,000 passengers while Jet2 said 75,000 customers had their \"limited personal data\" impacted"
+   }
+  ],
+  "created": "2026-12-12T18:02:36Z",
+  "url": "a/2026-12-12-airline-data-breach-exposes-personal-information-of-over-500-c46f.html"
+ },
+ {
+  "id": "a75a30552d67ef94",
+  "region": "international",
+  "category": "news",
+  "title": "Public Outpouring in Japan Follows Death of Beloved Zoo Macaque",
+  "summary": "Fans gathered near Tokyo to mourn Punch, a famed young macaque known for his plush toy companion.",
+  "paragraphs": [
+   "Crowds assembled at a zoo close to Tokyo to pay tribute following the death of Punch, a young monkey who gained widespread global fame, Al Jazeera and DW reported. France 24 noted that the animal resided at Tokyo's Ichikawa zoo and had built a following under the social media hashtag #HangInTherePunch.",
+   "Visitors brought floral arrangements and food offerings including apples and bananas to commemorate the macaque, according to France 24. DW reported that Punch had touched audiences worldwide due to his bond with an inseparable plush orangutan toy, with his passing prompting widespread grief across Japan and internationally, NHK World reported."
+  ],
+  "sources": [
+   {
+    "source": "Al Jazeera",
+    "title": "Fans mourn Punch, the lonely monkey who died at a Japan zoo",
+    "link": "https://www.aljazeera.com/video/newsfeed/2026/12/12/12-12-sv-punch-monkey-dies-japan-fans-mourn?traffic_source=rss",
+    "published": "2026-12-12T16:10:54Z",
+    "used_text": "Hundreds of mourners gathered at a zoo near Tokyo to pay tribute to Punch."
+   },
+   {
+    "source": "DW",
+    "title": "Japan: Fans of Punch gather at zoo to mourn his death",
+    "link": "https://www.dw.com/en/japan-fans-of-punch-gather-at-zoo-to-mourn-his-death/a-80208832?maca=en-rss-en-all-1573-rdf",
+    "published": "2026-12-12T15:49:00Z",
+    "used_text": "Hundreds gathered to pay tribute to the young macaque, who touched many around the world with his inseparable orangutan plushie. The news of his death prompted widespread grief in Japan and beyond."
+   },
+   {
+    "source": "NHK World",
+    "title": "Many visit zoo to mourn death of popular monkey Punch",
+    "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTFB5XzZ5S1ZJUk5SbUh2R0JiRlFrWmNFcFFWeXNDeWUtTDRFNjI2MFB4c1R5U2xMZXB5Q3k5UWtpcTFiSnVEeGhYb2pjcDRkZEpfZ3RtcG1DV3pSZFpwLUJWWmI1cw?oc=5",
+    "published": "2026-12-12T13:20:32Z",
+    "used_text": ""
+   },
+   {
+    "source": "France 24",
+    "title": "Rest in peace, Punch: Japan bids tearful adieu to beloved baby monkey",
+    "link": "https://www.france24.com/en/asia-pacific/20261212-rest-in-peace-punch-japan-bids-tearful-adieu-to-beloved-baby-monkey",
+    "published": "2026-12-12T07:45:29Z",
+    "used_text": "Punch, an orphaned baby monkey who survived the odds at Tokyo's Ichikawa zoo became a celebrity earlier this year with fans posting under the hashtag #HangInTherePunch. His sudden death sparked scenes of mourning on Saturday as Punch lovers laid flowers and offerings including apples and bananas on…"
+   }
+  ],
+  "created": "2026-12-12T18:02:36Z",
+  "url": "a/2026-12-12-public-outpouring-in-japan-follows-death-of-beloved-zoo-a75a.html"
+ },
+ {
+  "id": "487523cb8941f5a6",
+  "region": "international",
+  "category": "news",
+  "title": "Protests Erupt Across Germany After First AfD State Premier Election",
+  "summary": "Demonstrators took to the streets in dozens of German cities to protest against the far-right AfD.",
+  "paragraphs": [
+   "Mass demonstrations took place across Germany following the election of the country's first state premier from the far-right Alternative for Germany party in Saxony-Anhalt, Euronews and DW reported. DW noted that the premier was confirmed by a legislative majority in the eastern state.",
+   "Rallies in support of democracy and against right-wing extremism were organized across more than 40 German cities on Saturday, including Berlin, according to Euronews. In addition to the German demonstrations, Euronews reported that crowds also gathered in Rome to protest against Giorgia Meloni's Italian government."
+  ],
+  "sources": [
+   {
+    "source": "Euronews",
+    "title": "Protests across Germany call for constitutional review of AfD",
+    "link": "https://www.euronews.com/2026/12/12/protests-across-germany-call-for-constitutional-review-of-afd",
+    "published": "2026-12-12T16:10:31Z",
+    "used_text": "Following the election of Germany’s first AfD state premier, opposition is gathering momentum. Demonstrations against right-wing extremism and in support of democracy were scheduled to take place in more than 40 cities on Saturday."
+   },
+   {
+    "source": "Euronews",
+    "title": "Mass protests in Rome and Berlin over Italy's government and Germany's far right",
+    "link": "https://www.euronews.com/video/2026/12/12/mass-protests-in-rome-and-berlin-over-italys-government-and-germanys-far-right",
+    "published": "2026-12-12T16:09:08Z",
+    "used_text": "Thousands took to the streets of Rome and Berlin, protesting against Giorgia Meloni's government in Italy and the election of Germany's first far-right state premier since the second world war."
+   },
+   {
+    "source": "DW",
+    "title": "Germany news: Anti-AfD protests expected nationwide",
+    "link": "https://www.dw.com/en/germany-news-anti-afd-protests-expected-nationwide/live-80206830?maca=en-rss-en-all-1573-rdf",
+    "published": "2026-12-12T12:27:00Z",
+    "used_text": "Mass protests are expected nationwide after a far-right premier was elected by a legislative majority in the eastern state of Saxony-Anhalt. The number of mpox infections in Germany is on the rise again. DW has more."
+   }
+  ],
+  "created": "2026-12-12T18:02:36Z",
+  "url": "a/2026-12-12-protests-erupt-across-germany-after-first-afd-state-premier-4875.html"
+ },
+ {
+  "id": "b599226790d8ccfe",
+  "region": "international",
+  "category": "news",
+  "title": "Doctors Deliver Baby via C-Section Following Lethal Gaza Strike",
+  "summary": "Medical personnel in southern Gaza delivered a living infant from a pregnant woman killed in an Israeli strike.",
+  "paragraphs": [
+   "Medical staff at a hospital in southern Gaza successfully delivered a baby by emergency caesarean section after both the mother and father were killed in an Israeli strike, Al Jazeera and France 24 reported on Saturday.",
+   "France 24 reported that Israeli military airstrikes across Gaza resulted in at least 15 deaths. BBC News added that the fatal incidents have diminished a sense of cautious optimism that had emerged following the arrival of Gadi Eisenkot as Israel's new prime minister."
+  ],
+  "sources": [
+   {
+    "source": "Al Jazeera",
+    "title": "Gaza doctors deliver baby after Israeli strike kills pregnant mother",
+    "link": "https://www.aljazeera.com/video/newsfeed/2026/12/12/gaza-doctors-deliver-baby-after-israeli-strike-kills-pregnant-mother?traffic_source=rss",
+    "published": "2026-12-12T14:58:44Z",
+    "used_text": "A Palestinian baby was delivered by emergency caesarean section after his pregnant mother and his father were killed."
+   },
+   {
+    "source": "France 24",
+    "title": "Gaza doctors save baby from womb of mother killed in Israeli airstrike",
+    "link": "https://www.france24.com/en/middle-east/20261212-gaza-doctors-say-saved-baby-from-womb-of-mother-killed-in-israeli-strike",
+    "published": "2026-12-12T14:45:27Z",
+    "used_text": "A baby was delivered via an emergency C-section from the womb of his mother after both his parents were killed in an Israeli strike, doctors at a southern Gaza hospital said Saturday. The Israeli military launched a series of airstrikes across Gaza that killed at least 15 people during Gadi…"
+   },
+   {
+    "source": "BBC News",
+    "title": "Gaza doctors save baby delivered from mother killed in Israeli air strike",
+    "link": "https://www.bbc.co.uk/news/articles/c6y4jkvm2lkvo?at_medium=RSS&at_campaign=rss",
+    "published": "2026-12-12T12:44:39Z",
+    "used_text": "The latest attacks have shattered a sense of cautious optimism at the arrival of Israel's new prime minister Gadi Eisenkot."
+   }
+  ],
+  "created": "2026-12-12T18:02:36Z",
+  "url": "a/2026-12-12-doctors-deliver-baby-via-c-section-following-lethal-gaza-b599.html"
+ },
+ {
+  "id": "46449f5351e66f94",
+  "region": "international",
+  "category": "news",
+  "title": "Iran Shuts Public Facilities Amid Deepening Energy Shortages",
+  "summary": "Iranian authorities closed schools and government offices to manage mounting electricity and fuel shortfalls.",
+  "paragraphs": [
+   "Authorities across Iran shuttered government offices and schools as severe shortages of energy impacted the country, Al Jazeera reported. The closures marked the second time within a single week that such measures were enforced.",
+   "NHK World reported that Saturday was designated an official public holiday specifically to curb energy consumption. Meanwhile, tensions escalated abroad as Tehran accused Washington of taking pleasure in the fallout of its punitive economic sanctions, while Al Jazeera noted that the United States had taunted Iran regarding its domestic blackouts."
+  ],
+  "sources": [
+   {
+    "source": "Al Jazeera",
+    "title": "Iran shuts down schools, offices as energy shortage bites",
+    "link": "https://www.aljazeera.com/video/newsfeed/2026/12/12/iran-shuts-down-schools-offices-as-energy-shortage-bites?traffic_source=rss",
+    "published": "2026-12-12T17:02:40Z",
+    "used_text": "Authorities in Iran closed schools and government offices for the second time in a week."
+   },
+   {
+    "source": "Al Jazeera",
+    "title": "Tehran hits back after US taunts Iran over energy shortages and blackouts",
+    "link": "https://www.aljazeera.com/economy/2026/12/12/tehran-hits-back-after-us-taunts-iran-over-energy-shortages-and-blackouts?traffic_source=rss",
+    "published": "2026-12-12T13:23:02Z",
+    "used_text": "Iran’s government says Washington is relishing the ‘cruel’ impact of its all-out economic punishment on Iranians."
+   },
+   {
+    "source": "NHK World",
+    "title": "Iran declares Saturday a public holiday to save energy",
+    "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE0tM1E1UV9obGc3RFpZQ2dIVFF1MVlCTW8tSlZlMzlsbzl6SFYtc1kxTGhNU0FIalgyUEppWVJYYjhscGswN1RPNmVwX0pJQzlPbFpxcEVPc3Zxc2hHMGxuUDZ6UQ?oc=5",
+    "published": "2026-12-12T08:07:59Z",
+    "used_text": ""
+   }
+  ],
+  "created": "2026-12-12T18:02:36Z",
+  "url": "a/2026-12-12-iran-shuts-public-facilities-amid-deepening-energy-shortages-4644.html"
+ },
+ {
+  "id": "44c180d48f0ca6b9",
+  "region": "international",
+  "category": "sports",
+  "title": "Anthony Joshua Defeats Tyson Fury to Claim WBA Heavyweight Title",
+  "summary": "Anthony Joshua beat Tyson Fury to become a three-time heavyweight world champion.",
+  "paragraphs": [
+   "Anthony Joshua secured victory against longtime rival Tyson Fury in their heavyweight clash, Euronews and BBC News reported. Euronews noted that the victory earned the 37-year-old fighter the WBA super heavyweight title, a belt previously vacated by Oleksandr Usyk.",
+   "The highly anticipated meeting closed a notable chapter in British heavyweight boxing, according to BBC News analysis. Speaking after the bout, Joshua expressed emotion while honoring friends killed in a car accident and made clear that he is not currently preparing to retire from the sport, BBC News reported."
+  ],
+  "sources": [
+   {
+    "source": "Euronews",
+    "title": "Anthony Joshua beats rival Tyson Fury to become 3-time heavyweight champion in long-awaited fight",
+    "link": "https://www.euronews.com/2026/12/12/anthony-joshua-beats-rival-tyson-fury-in-lackluster-bout-to-become-3-time-heavyweight-cham",
+    "published": "2026-12-12T08:22:57Z",
+    "used_text": "The result earned the 37-year-old Briton the WBA \"super\" heavyweight title, left vacant by Oleksandr Usyk."
+   },
+   {
+    "source": "BBC News",
+    "title": "'That hurts a lot' - emotional Joshua reflects on beating Fury",
+    "link": "https://www.bbc.co.uk/sport/boxing/videos/ck0jxl914w7go?at_medium=RSS&at_campaign=rss",
+    "published": "2026-12-12T09:12:19Z",
+    "used_text": "Anthony Joshua reflects on beating Tyson Fury, paying tribute to the friends he lost in a car crash and saying that he's not ready to retire."
+   },
+   {
+    "source": "BBC News",
+    "title": "Fury and Joshua - the end of an era, but not the farewell boxing wanted",
+    "link": "https://www.bbc.co.uk/sport/boxing/articles/cwlyleql832lo?at_medium=RSS&at_campaign=rss",
+    "published": "2026-12-12T06:21:30Z",
+    "used_text": "Anthony Joshua and Tyson Fury brought the curtain down on a golden era of British heavyweight boxing but it was not the farewell boxing wanted, writes Kal Sajad."
+   }
+  ],
+  "created": "2026-12-12T18:02:36Z",
+  "url": "a/2026-12-12-anthony-joshua-defeats-tyson-fury-to-claim-wba-heavyweight-44c1.html"
+ },
+ {
+  "id": "e3465684f731e9a2",
+  "region": "international",
+  "category": "sports",
+  "title": "Chelsea Secure Dominant 5-1 Victory Over London City Lionesses",
+  "summary": "Chelsea defeated London City Lionesses 5-1 at Stamford Bridge to solidify their Women's Super League lead.",
+  "paragraphs": [
+   "Chelsea earned a convincing 5-1 victory against London City Lionesses at Stamford Bridge, BBC News reported, reinforcing their standing at the top of the Women's Super League table.",
+   "The win pushed Chelsea five points clear in the league standings, according to BBC News. Following the match, Chelsea player Lucy Bronze noted that opponents are motivated to defeat them, stressing that the squad must keep up its high standards as the campaign continues."
+  ],
+  "sources": [
+   {
+    "source": "BBC News",
+    "title": "Chelsea hammer rivals Lionesses as London remains royal blue",
+    "link": "https://www.bbc.co.uk/sport/football/articles/c6wy0rp0levvo?at_medium=RSS&at_campaign=rss",
+    "published": "2026-12-12T16:36:17Z",
+    "used_text": "Chelsea teach London City Lionesses a bruising lesson about the top of the Women's Super League to keep bragging rights in the capital."
+   },
+   {
+    "source": "BBC News",
+    "title": "'Every team wants to beat us' - Bronze praises Chelsea spirit",
+    "link": "https://www.bbc.co.uk/sport/football/videos/crwy8jl20zj1o?at_medium=RSS&at_campaign=rss",
+    "published": "2026-12-12T15:45:29Z",
+    "used_text": "Lucy Bronze says Chelsea must maintain high standards as a 5-1 win against London City Lionesses puts them five points clear in the Women's Super League."
+   },
+   {
+    "source": "BBC News",
+    "title": "Chelsea's five-star statement win against London City",
+    "link": "https://www.bbc.co.uk/sport/football/videos/ck3wg07le58do?at_medium=RSS&at_campaign=rss",
+    "published": "2026-12-12T15:28:40Z",
+    "used_text": "Chelsea tighten their grip on top spot in the Women's Super League with a statement victory over high-flying London City Lionesses at Stamford Bridge."
+   }
+  ],
+  "created": "2026-12-12T18:02:36Z",
+  "url": "a/2026-12-12-chelsea-secure-dominant-5-1-victory-over-london-city-e346.html"
+ },
+ {
   "id": "74c6f8fc746cf03c",
   "region": "local",
   "category": "news",

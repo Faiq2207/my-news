@@ -1,5 +1,725 @@
 [
  {
+  "id": "5f117b135130e258",
+  "region": "local",
+  "category": "news",
+  "title": "Sindh Chief Minister Hits Back at Khawaja Asif Over Blackmail Claims",
+  "summary": "Sindh Chief Minister Murad Ali Shah rejected allegations from Defence Minister Khawaja Asif that the PPP has been blackmailing the federal government.",
+  "paragraphs": [
+   "Sindh Chief Minister Murad Ali Shah responded strongly to Defence Minister Khawaja Asif, dismissing claims that the Pakistan Peoples Party (PPP) is blackmailing the Pakistan Muslim League-Nawaz (PML-N) coalition in the federal administration, according to Dawn, Samaa, Aaj News, and Geo News. Dawn noted that Asif had leveled the blackmail accusations during a television interview.",
+   "Shah remarked that the defence minister was demonstrating personal weakness by making the accusation, reported Dawn and Dunya News. Concurrently, 92 News and ARY News reported that the Sindh Chief Minister rejected Sindhudesh and reiterated the slogan 'Pakistan Khappay', while also requesting the Muttahida Qaumi Movement-Pakistan (MQM-P) not to disrupt the anti-polio initiative."
+  ],
+  "sources": [
+   {
+    "source": "92 News",
+    "title": "Sindh CM reaffirms ‘Pakistan Khappay’, rejects Sindhudesh",
+    "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxOVFliVmdIY2lLVnVYdHgzdWZweG1OaTdkTTVkeFBnZmFqTVRma0lqWFptRXBOZ2U1Nm5UNTdJbi1UeUJmZ1MzeU1mSEFTUlEyVGNubE1vaXM2UWZPSEtpMWZ2cnBNNlV3WTFPRzdtWTAteDMybEFZSGcxMnB1ZVI3U0hnNE1TYlRReGV2enBlOA?oc=5",
+    "published": "2026-12-12T17:15:17Z",
+    "used_text": ""
+   },
+   {
+    "source": "Samaa",
+    "title": "Murad Ali Shah rejects Khawaja Asif’s ‘blackmailing’ allegations against PPP",
+    "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxPSmx4NjJDZXB0T3VxNWJ3bWhWRDZPbWExei1HS0w3UEx3WHdVb1dxbjlSY2tHRGVBMjJySDYxZDJ2UHhtWndtM2o5a0gwQVM5VVR4Vi0wRkFhVU1zTG1GN0ZWclNCUUxxNTRSb0tjWVdycVdOWmZpNTVlTVlYTG5hYTlGdHdkelZvaUJaaVlqSmxXWXNLbTBvemF1ck8yRTdlU1hxTWk5NS1LM210UmVfWV9nTHRGOUgtc1Z2Uw?oc=5",
+    "published": "2026-12-12T14:24:37Z",
+    "used_text": ""
+   },
+   {
+    "source": "Aaj News",
+    "title": "Sindh CM takes on Asif over 'blackmail' claim",
+    "link": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE53bVhSRXAtRE1oSEpPZWNUQXM4U2Y2Nk1OZkVlSWRDN0E3WDZoa05vWGt0LVQ0YVpQbllUWXNGaXJhUjNQSF96cFI0bmk0dw?oc=5",
+    "published": "2026-12-12T14:16:34Z",
+    "used_text": ""
+   },
+   {
+    "source": "Dawn",
+    "title": "Khawaja Asif expressed his 'weakness', says Murad on minister’s claim of PPP blackmailing govt",
+    "link": "https://www.dawn.com/news/2050753/khawaja-asif-expressed-his-weakness-says-murad-on-ministers-claim-of-ppp-blackmailing-govt",
+    "published": "2026-12-12T13:21:00Z",
+    "used_text": "Sindh Chief Minister Murad Ali Shah on Saturday hit back at Defence Minister Khawaja Asif, saying he should not have “expressed his weakness” by accusing the PPP of blackmailing the PML-N-led government in the Centre. In an interview with a television channel this week, Asif accused the PPP of…"
+   },
+   {
+    "source": "ARY News",
+    "title": "CM Murad appeals to MQM-P not to disrupt anti-polio drive, rejects Sindhudesh",
+    "link": "https://arynews.tv/cm-murad-appeals-to-mqm-p-not-to-disrupt-anti-polio-drive-rejects-sindhudesh",
+    "published": "2026-12-12T13:08:15Z",
+    "used_text": "CM Murad appeals to MQM-P not to disrupt anti-polio drive, rejects Sindhudesh"
+   },
+   {
+    "source": "Geo News",
+    "title": "Sindh CM Murad hits back at Khawaja Asif over PPP 'blackmail' remarks",
+    "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNYVpkRl9nd01mekRRRzNVakVXN19DbVBobnB6WFNEYTZqLXFRQm1aTU9OV2M5elpKVXZfdzFLS2VQOFRxdmRTVEtJSzNpWUNUN1FCeUVna1ZqOVNIb1Y5dWxoejVsc1g3V3J3bE1MRFZ1RTlVWW1HLVBLS0UtZElEU0FweTJpTWlRa2N4UjF3TTh1d3M3VV9RRHZiQVI?oc=5",
+    "published": "2026-12-12T12:54:00Z",
+    "used_text": ""
+   },
+   {
+    "source": "Dunya News",
+    "title": "CM Murad says Khawaja Asif exposed his 'weakness' with blackmail remarks",
+    "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNeHZQYXVHSHB4cVVqaWo3VlRDd214M0xvYWNrUnhFc1N5eHBHdWNDMkVPcWgxUU5DUldLVGtrMldBSnRKUk80OXlabEVxMm1ZYnRBQmNDaVFGZjR1UzRBMEI3ZVl2N2wwTHNBUS1YLWNUTnJ3THJSV1FTeWYtb3dpRm9ydXFoRDNnVjIzYTN3Tm5fNUpGXzFQTHZxZERsVGRLWjZqVkEwRUZJX29s0gFWQVVfeXFMUC1WcXV2ekptZ1VwRzJUTy1HOEVZNTNGek43N19JN2xQSE5RdjB1VUNVY3ozeXlLd1Rhc2ZuWFZSeC04TEc2dlQ2NjJmUU1hcFl1Ry03ZGc?oc=5",
+    "published": "2026-12-12T10:57:05Z",
+    "used_text": ""
+   }
+  ],
+  "created": "2026-12-12T18:02:36Z",
+  "url": "a/2026-12-12-sindh-chief-minister-hits-back-at-khawaja-asif-over-5f11.html"
+ },
+ {
+  "id": "06dce0e5a703a7eb",
+  "region": "local",
+  "category": "news",
+  "title": "Prime Minister Shehbaz Links Maritime Security to Economic Stability",
+  "summary": "Prime Minister Shehbaz Sharif addressed the 9th Maritime Security Workshop, highlighting the connection between maritime safety and Pakistan's economic resilience.",
+  "paragraphs": [
+   "Prime Minister Shehbaz Sharif stated that protecting maritime routes is vital for national sovereignty and economic prosperity, as reported by Dawn, Geo News, and 92 News. Addressing the 9th Maritime Security Workshop hosted at the Pakistan Navy War College, Sharif highlighted that safeguarding maritime interests remains indispensable for a resilient and secure country, according to Dawn.",
+   "The prime minister noted that unobstructed maritime trade is essential for global stability and peace, reported 92 News and Geo News. He reinforced the perspective that Pakistan's broader financial and territorial stability is inextricably tied to preserving security across its waters, Geo News added."
+  ],
+  "sources": [
+   {
+    "source": "92 News",
+    "title": "PM Shehbaz terms unhindered maritime trade essential for global peace, security",
+    "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNNVpiSFVBNDNGWjFIZ2lhQ29lazFxZkN5UUtZcHo4cm1xdXFnY2JXY0Y0THR5dXM0eE82dFBKTmx0MmtNd0J1aGtYbjhiWVVvV3lmYlBxZFdPWGtEWElBMVF5NG1fbUg2bDJld2xuTFpXR2NNSDEtQUZFZ2YyU1NSVC1WaFhlUjR5bzZjbWxqS0duTFNCOWpBaDRhdW9Ec2FqMGI3dFFDQThpVml1VWpEWlZhSDlTa3hBaHNB?oc=5",
+    "published": "2026-12-12T17:25:54Z",
+    "used_text": ""
+   },
+   {
+    "source": "Geo News",
+    "title": "Maritime security linked to economic development, sovereignty: PM Shehbaz",
+    "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNVUdWSnVwWThEc0w3NGdKY2M2OWlvLXZJU2N6ZUxQZXNvU1BRS2UxaDVISHUxNE01VEctY0pSZEF1LV94bXF5M3kxakxJMS01X1FtWFA5Wm0xZFRHaGdDU2wtZWtyeEJtMHZqVkN3aTRIZXFxYlh6YXdONllOSzRDdTRSNHE5TkVhZWdhajYzLUcwUUJ1TmQ5Z2p4a2VsSlRVTTM0QWtFOA?oc=5",
+    "published": "2026-12-12T14:06:00Z",
+    "used_text": ""
+   },
+   {
+    "source": "Dawn",
+    "title": "PM Shehbaz says maritime security linked to economic security",
+    "link": "https://www.dawn.com/news/2050766/pm-shehbaz-says-maritime-security-linked-to-economic-security",
+    "published": "2026-12-12T11:07:37Z",
+    "used_text": "Prime Minister Shehbaz Sharif on Saturday underscored that maritime security was linked to economic security and integral to a secure, prosperous and economically resilient Pakistan. The prime minister’s remarks came as he addressed the 9th Maritime Security Workshop at the Pakistan Navy War…"
+   }
+  ],
+  "created": "2026-12-12T18:02:36Z",
+  "url": "a/2026-12-12-prime-minister-shehbaz-links-maritime-security-to-economic-stability-06dc.html"
+ },
+ {
+  "id": "63b33cc747b29383",
+  "region": "local",
+  "category": "news",
+  "title": "Policeman Guarding Polio Team Killed in Bajaur District",
+  "summary": "Gunmen fatally shot a police officer and wounded a child on the first day of an anti-polio campaign in Khyber Pakhtunkhwa's Bajaur district.",
+  "paragraphs": [
+   "A police constable providing security for an anti-polio vaccination team was shot dead by unidentified gunmen in the Bajaur district of Khyber Pakhtunkhwa on Saturday, according to Dawn. A child was also wounded in the shooting, which occurred on the opening day of a four-day polio drive, Dawn reported.",
+   "Following the attack, Pakistan's President and Prime Minister expressed deep grief over the sacrifice of the martyred police officer, according to Aaj News."
+  ],
+  "sources": [
+   {
+    "source": "Aaj News",
+    "title": "Bajaur Incident: President and PM Express Grief Over Police Officer's Sacrifice",
+    "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxPcmlMaG8ybGZ6Z2E2aTk0NlZIQ183cmJQWFpJd3FlTVBtYW1IcGFVaGZzN0VVaUtaRTgxSDA2NWxhbnpjRlRrR3dZLXZpX0w2cHFYYmNsVEl1alZiM0JsOUVEbE5mS1BVd2E0NUNzMVVHaF96Wk1BNGxuZVctR1ozdmFPUFo4WGF4NmEwR0xrZWFQNV9vVDVGNFRYS3BfRWRHVDJ4RTRpZlFUNmt5TG9manFVSFA0WVRYN204UTVwdktFZw?oc=5",
+    "published": "2026-12-12T11:07:03Z",
+    "used_text": ""
+   },
+   {
+    "source": "Dawn",
+    "title": "Cop martyred, child injured as gunmen attack polio security team in KP's Bajaur",
+    "link": "https://www.dawn.com/news/2050754/cop-martyred-child-injured-as-gunmen-attack-polio-security-team-in-kps-bajaur",
+    "published": "2026-12-12T11:03:21Z",
+    "used_text": "BAJAUR: A police constable guarding a polio vaccination team was shot dead by unidentified gunmen in Khyber Pakhtunkhwa’s Bajaur district on Saturday, while a child was also wounded in the attack, police said. The incident came as Saturday marked the first day of a four-day anti-polio campaign in…"
+   }
+  ],
+  "created": "2026-12-12T18:02:36Z",
+  "url": "a/2026-12-12-policeman-guarding-polio-team-killed-in-bajaur-district-63b3.html"
+ },
+ {
+  "id": "66f68890eb1f547e",
+  "region": "local",
+  "category": "news",
+  "title": "Gold Prices Surge in Pakistan by Rs6,400 Per Tola",
+  "summary": "Gold prices across Pakistan jumped by Rs6,400 per tola alongside weakening dollar trends.",
+  "paragraphs": [
+   "Domestic gold markets witnessed a sharp price increase on Saturday, with the rate climbing by Rs6,400 per tola, according to reports from 92 News and Dunya News. ARY News reported that the surge in local prices coincided with a declining US dollar.",
+   "Dunya News noted that the jump of Rs6,400 followed an earlier steep drop in both international and local bullion markets. Samaa also reported sharp rises across both gold and silver prices in Pakistan on Dec 12, 2026."
+  ],
+  "sources": [
+   {
+    "source": "92 News",
+    "title": "Gold price rises by Rs6,400 per tola",
+    "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE5tVkFfa1dfQXpod292X0VqMmRtNkxxVkkwNDI4ZFZleGx4bS1xWC1GMVlobHdVY0dhUWowNmgwUnJ4ZkxaaEJSNjM5ZVlNRGp2RV91LTdaZ1BNZGt6VmFYUVFGbVBBY0RoRVpRNTdiY3YxaG1iRVE?oc=5",
+    "published": "2026-12-12T15:13:54Z",
+    "used_text": ""
+   },
+   {
+    "source": "ARY News",
+    "title": "Gold prices rise in Pakistan as dollar weakens",
+    "link": "https://arynews.tv/gold-prices-rise-in-pakistan-as-dollar-weakens",
+    "published": "2026-12-12T12:20:48Z",
+    "used_text": "Gold prices rise in Pakistan as dollar weakens"
+   },
+   {
+    "source": "Dunya News",
+    "title": "Gold gains Rs6,400 per tola after sharp decline in local, global markets",
+    "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOZ1RtOFF6TF81OG5McDdFODIybzhueHR6MnJyY2k5LWhPbC1MNktodGc2dEJEQnZkS0JMTDBBRlhRTmFMeEszWTM1amFnbjNKbW1QeUVybkJwdHZNenhmd19lZllYN05HbmRVV0hxNXhNb01WU0xwOFA2UUptTkFXUE1RaU5mWVVPRlVwZkc5emF5Szdwa2c5RzR3NklDd3lQY3k2U1BmUUpzd3hV0gFWQVVfeXFMUG03U2pxNUQ0dGlKalRycnRGQkhGcmZPX2NRLUxIN3JaTkI0MTlNcVpnWndEMUlTWmR3QkV2TVBZcEk0LWRyaEFLYWdtMkp0cXNtNy1yNmc?oc=5",
+    "published": "2026-12-12T11:09:46Z",
+    "used_text": ""
+   },
+   {
+    "source": "Samaa",
+    "title": "Gold and silver prices rise sharply in Pakistan - Dec 12, 2026",
+    "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPWnd3bzJaWUFoejAxakRfTGx3N2pGaHVPZFcyZW01SHlpLVZyemdsV3g2Z0E1SGhMaERqM2U0b0pkTmZaQmdPb0ZYSnp6eFBHR2s0MWtuLTJ4OUNBbks4NFVvZV9ocTdQS2dMMFBSZVppY29rMlRQSzZGeXdZU191RFlFd1RXV2hEUmU5TUFTdWlqYW9jZGc?oc=5",
+    "published": "2026-12-12T10:40:38Z",
+    "used_text": ""
+   }
+  ],
+  "created": "2026-12-12T18:02:36Z",
+  "url": "a/2026-12-12-gold-prices-surge-in-pakistan-by-rs6-400-per-66f6.html"
+ },
+ {
+  "id": "20e85730a886ccb4",
+  "region": "local",
+  "category": "news",
+  "title": "Pakistani Authorities Warn of Ad-Driven Spyware Threats",
+  "summary": "Cybersecurity officials in Pakistan cautioned citizens about rising spyware attacks delivered via online advertisements.",
+  "paragraphs": [
+   "Cybersecurity authorities have issued an alert warning that Pakistan could be targeted by spyware distributed through digital advertising, according to Dunya News and 92 News.",
+   "The alert cautioned users about deceptive online adverts designed to install malicious software, urging vigilance against web-based cyber risks, Dunya News and 92 News reported."
+  ],
+  "sources": [
+   {
+    "source": "Dunya News",
+    "title": "Pakistan warns of spyware attacks through online advertisements",
+    "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPRVE1NmgyYTVLakQtSVBSV29TUmJfcEMwM3g0YTB2MmNvSDJudWpVR3NVdDZYTkU3VElCY1JwMDljRlNzcUo4NWpUeXUtYUxDai1saDczeG1DaHhuaS1sWW1Fdnd4c3VpbUJXTkpkOG5kOUNHZWV6VTI1N2wyZjNwOFdmVElqcGVYS3Q5amthZDdNVERfVlIxLWlUMzZna3N5TVpTc0tnME_SAVZBVV95cUxNbGpDUW5RaEhUbVgweFM3YXRsSTFQRTlfd1Z6eWxjWjBYb05KM3hNM09UOHJIdEU5Qmp2RnVvZ3IwX2VNbF81R2pwUGlTd0VjSnFpTlBTUQ?oc=5",
+    "published": "2026-12-12T15:00:00Z",
+    "used_text": ""
+   },
+   {
+    "source": "92 News",
+    "title": "Cybersecurity authorities warn Pakistan could face spyware attacks through online advertisements",
+    "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxOdzZ1X0JwRndXX3lWVmwtRklHdDU4amwyQmRQTWpIYWNDWlZPeE5vS1lpWm1pX3M5M09NeTB4bElhWlpaOUtudGdrWnJITFFYeWs5SnlDbU5ITFMwVTdseTI3OXF1UnZqTVkzUTNDVGZ3Vm1LQWp5UThmNUpDdlg0MV9WNTJZdnA1TXRGTFdUcndDTFI0MzlrU2NxcEN6d0tHNnFUaG5KRkhIZy1oWS11NmRpVzZRQ2UwcVVCR0FNM3Z0eVNJbW9V?oc=5",
+    "published": "2026-12-12T12:00:00Z",
+    "used_text": ""
+   }
+  ],
+  "created": "2026-12-12T18:02:36Z",
+  "url": "a/2026-12-12-pakistani-authorities-warn-of-ad-driven-spyware-threats-20e8.html"
+ },
+ {
+  "id": "d73630add768aaf8",
+  "region": "local",
+  "category": "news",
+  "title": "Khyber Pakhtunkhwa Announces Winter Vacations for Schools",
+  "summary": "The provincial administration of Khyber Pakhtunkhwa revealed its winter vacation timetable for educational institutions.",
+  "paragraphs": [
+   "The government of Khyber Pakhtunkhwa announced its scheduled winter break for students across the province, according to Geo News and 92 News.",
+   "The educational authorities finalized the winter holiday arrangements across all schooling facilities in Khyber Pakhtunkhwa, 92 News added."
+  ],
+  "sources": [
+   {
+    "source": "92 News",
+    "title": "KP govt unveils plan of winter vacations for school students across province",
+    "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOamVGdDg3R1M2SDZNV29VWHNydlg5MFBVNGFVc0NOaGdTdXJhNGlXZ1B4a0lKSGdIN2JFQVBCMnduR1o1LVZhUjJtQ083cmhlSW92aHpuVG9wbUZZTXVyWUtEeEMyeWlUSGYwZDY4Q3BvMmcwNjdZQVU4azZoLWdYakFQZGZDZ21hazdvM2RsSHpsVXFySlg0c0NTQ05pOHcyUkpOTmJ6Yjl6ZUFo?oc=5",
+    "published": "2026-12-12T11:53:01Z",
+    "used_text": ""
+   },
+   {
+    "source": "Geo News",
+    "title": "KP announces winter vacation for educational institutions",
+    "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQR1hadXRjNHkxelh5RGtoRFRBbTN3VXB2N1BySm95akxJQzJDLWJSdzRXdXp5ZDI1X2szbHlYWW05MUJ2YmhZODh2bkg0bFpOWWp4bVRXbU52MDd1NU0yVGJtOXFkaXFyaDB6bWl5VEstWi11cU1UbnB3cVBDdzd0cFdfRnlySDNQYnZpTzJDVzNUdFJN?oc=5",
+    "published": "2026-12-12T10:28:00Z",
+    "used_text": ""
+   }
+  ],
+  "created": "2026-12-12T18:02:36Z",
+  "url": "a/2026-12-12-khyber-pakhtunkhwa-announces-winter-vacations-for-schools-d736.html"
+ },
+ {
+  "id": "485a5427e41005a9",
+  "region": "local",
+  "category": "news",
+  "title": "Overseas Passport and Nadra Desks Transitioning to Online Platforms",
+  "summary": "Interior Minister Mohsin Naqvi announced that routine services at overseas Nadra and passport desks will move online starting January 1, 2027.",
+  "paragraphs": [
+   "Interior Minister Mohsin Naqvi announced that starting Jan 1, 2027, overseas passport offices and National Database and Registration Authority (Nadra) desks will stop in-person handling of regular services, according to Dawn.",
+   "Writing in a post on X, Naqvi stated that these standard procedures would now be provided online to eliminate agent syndicates following numerous public complaints, Dawn reported."
+  ],
+  "sources": [
+   {
+    "source": "Dawn",
+    "title": "'No more agent mafia': Overseas Nadra, passport desks to shift routine services online from Jan 1",
+    "link": "https://www.dawn.com/news/2050758/no-more-agent-mafia-overseas-nadra-passport-desks-to-shift-routine-services-online-from-jan-1",
+    "published": "2026-12-12T12:14:24Z",
+    "used_text": "Interior Minister Mohsin Naqvi on Saturday announced that all National Database and Registration Authority (Nadra) and passport offices abroad would stop offering routine services from Jan 1, 2027, with the services made available online. In a post on X, Naqvi wrote that the authorities received…"
+   }
+  ],
+  "created": "2026-12-12T18:02:36Z",
+  "url": "a/2026-12-12-overseas-passport-and-nadra-desks-transitioning-to-online-platforms-485a.html"
+ },
+ {
+  "id": "d1be5171707de093",
+  "region": "local",
+  "category": "news",
+  "title": "Three Suspected TTP Militants Arrested in Karachi",
+  "summary": "Sindh's Counter-Terrorism Department detained three suspected Tehreek-i-Taliban Pakistan operatives planning attacks in Karachi.",
+  "paragraphs": [
+   "The Counter-Terrorism Department (CTD) arrested three suspected militants belonging to the banned Tehreek-i-Taliban Pakistan (TTP) in Karachi on Saturday, according to Dawn.",
+   "A CTD spokesperson reported that the suspects had been directed by a senior figure located in Afghanistan to target sensitive Pakistani installations within the metropolis, Dawn detailed."
+  ],
+  "sources": [
+   {
+    "source": "Dawn",
+    "title": "CTD claims 3 TTP terrorists planning to target sensitive institutions arrested in Karachi",
+    "link": "https://www.dawn.com/news/2050775/ctd-claims-3-ttp-terrorists-planning-to-target-sensitive-institutions-arrested-in-karachi",
+    "published": "2026-12-12T14:17:30Z",
+    "used_text": "KARACHI: The Counter-Terrorism Department (CTD) on Saturday claimed to have arrested three suspected terrorists linked with the outlawed Tehreek-i-Taliban Pakistan (TTP), who were allegedly sent by a senior figure based in Afghanistan to carry out an attack in Karachi. A CTD spokesperson said that…"
+   }
+  ],
+  "created": "2026-12-12T18:02:36Z",
+  "url": "a/2026-12-12-three-suspected-ttp-militants-arrested-in-karachi-d1be.html"
+ },
+ {
+  "id": "3b8a08adce21831c",
+  "region": "local",
+  "category": "sports",
+  "title": "Shadab Khan Signs With Melbourne Stars for Big Bash League",
+  "summary": "Pakistani cricketer Shadab Khan signed with the Melbourne Stars for the upcoming Big Bash League campaign.",
+  "paragraphs": [
+   "Pakistan cricketer Shadab Khan has secured a deal with the Melbourne Stars to compete in the Big Bash League, according to reports from 92 News and Samaa.",
+   "Samaa noted that the addition of Shadab Khan strengthens Pakistan's representation in the tournament, coming shortly after fellow national bowler Haris Rauf was also recruited by the franchise."
+  ],
+  "sources": [
+   {
+    "source": "92 News",
+    "title": "Shadab Khan signs with Melbourne Stars for Big Bash League",
+    "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNN2dXR3hQSjltVktKbDF2UUZfdk1fUHdSanlvQ0JVYzNIbTV2NHJPWHg4UmtQUW5DNkNkbzdXbW10VTRNWml5S2lfT1ViV01pQTk5TF83dW84ZmdWQ25aLTd3VFFhWXgxMER2ZlllX2g2V3RSRkRLUVVxQTdqRmN3emFjYms2NzA?oc=5",
+    "published": "2026-12-12T15:35:18Z",
+    "used_text": ""
+   },
+   {
+    "source": "Samaa",
+    "title": "BBL boosts Pakistan's presence with Shadab Khan signing after Haris Rauf",
+    "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOdUdDQ242MG05TDVhMVBTNEY2Ym5iNnBwbDJXVG5JaGE3aFI3RlZkZkh4eFFRWFE2aVg3ZldWb0FpejczaFlCMGpONHJVTk5zS2RfZF90ME53b2ktRm8zVEt5eDd6REs0dlpqRkxQQ3Y0MkVkb3pWb2prVGt3RGFaaXBZazNpTnk5OVEzTFRFRlJtTGhWcjZjcG83QTNHS0ZPb251NmszTQ?oc=5",
+    "published": "2026-12-12T11:42:46Z",
+    "used_text": ""
+   }
+  ],
+  "created": "2026-12-12T18:02:36Z",
+  "url": "a/2026-12-12-shadab-khan-signs-with-melbourne-stars-for-big-bash-3b8a.html"
+ },
+ {
+  "id": "d90ddf5cf8a87596",
+  "region": "local",
+  "category": "sports",
+  "title": "Quaid-e-Azam Trophy Gold and Silver Finals Set",
+  "summary": "Sialkot faces Peshawar in the Quaid-e-Azam Trophy Gold final, while Abbottabad takes on Peshawar Whites for the Silver decider.",
+  "paragraphs": [
+   "The final match of the Quaid-e-Azam Trophy Gold competition will feature Sialkot going against Peshawar, Express Tribune reported. ARY News confirmed that finals for both the Gold and Silver tournaments begin on Sunday.",
+   "In the Quaid-e-Azam Trophy Silver decider, Abbottabad is set to square off against Peshawar Whites, according to Express Tribune."
+  ],
+  "sources": [
+   {
+    "source": "ARY News",
+    "title": "QEAT Gold and Silver finals to begin from Sunday",
+    "link": "https://arynews.tv/qeat-gold-and-silver-finals-to-begin-from-sunday",
+    "published": "2026-12-12T13:06:29Z",
+    "used_text": "QEAT Gold and Silver finals to begin from Sunday"
+   },
+   {
+    "source": "Express Tribune",
+    "title": "Sialkot meet Peshawar in Quaid-e-Azam Trophy Gold final",
+    "link": "https://tribune.com.pk/story/2645237/sialkot-face-peshawar-in-qt-gold-final",
+    "published": "2026-12-12T08:50:32Z",
+    "used_text": "Abbottabad, Peshawar Whites clash in Silver decider"
+   }
+  ],
+  "created": "2026-12-12T18:02:36Z",
+  "url": "a/2026-12-12-quaid-e-azam-trophy-gold-and-silver-finals-set-d90d.html"
+ },
+ {
+  "id": "f6da92dd73970456",
+  "region": "international",
+  "category": "news",
+  "title": "Belgian Prime Minister Resigns Following Budget Breakdown",
+  "summary": "Belgium's government collapsed after Prime Minister Bart De Wever stepped down over stalled national budget talks.",
+  "paragraphs": [
+   "Belgian Prime Minister Bart De Wever tendered his resignation to King Philippe on Saturday after negotiations over the national budget reached an impasse, according to reports from France 24, DW, and BBC News. The King accepted the prime minister's decision.",
+   "The resignation brings an end to a five-party coalition that had struggled for weeks to resolve differences surrounding the financial plan. CNBC noted that De Wever took office in February 2025 with goals to address the nation's substantial debts. France 24 highlighted that Belgium ranks alongside France and Italy as one of the most heavily indebted members of the European Union.",
+   "DW reported that King Philippe instructed the coalition government to stay on and manage ongoing state business. Euronews added that De Wever had previously offered to quit over budget disputes, but the King had rejected the prior attempt, leaving the prime minister aiming for an agreement before the end of the year."
+  ],
+  "sources": [
+   {
+    "source": "France 24",
+    "title": "Belgian government collapses: King accepts PM's resignation after budget talks fail",
+    "link": "https://www.france24.com/en/belgian-government-collapses-king-accepts-pm-s-resignation-after-budget-talks-fail",
+    "published": "2026-12-12T17:38:00Z",
+    "used_text": "Belgium’s government has collapsed after Prime Minister Bart De Wever submitted his resignation to the King on Saturday, according to the Royal Palace. The move follows weeks of disagreements within the five-party coalition, particularly over the national budget, amid a prolonged political crisis.…"
+   },
+   {
+    "source": "BBC News",
+    "title": "Belgium's prime minister resigns after failed budget negotiations",
+    "link": "https://www.bbc.co.uk/news/articles/c9772g3v4ng6o?at_medium=RSS&at_campaign=rss",
+    "published": "2026-12-12T17:15:24Z",
+    "used_text": "Bart De Wever quits after months of failed negotiations over the country's budget."
+   },
+   {
+    "source": "DW",
+    "title": "Belgium: Prime Minister Bart de Wever resigns over budget impasse",
+    "link": "https://www.dw.com/en/belgium-prime-minister-bart-de-wever-resigns-over-budget-impasse/a-80209316?maca=en-rss-en-all-1573-rdf",
+    "published": "2026-12-12T16:41:00Z",
+    "used_text": "PM Bart de Wever has stepped down over a budget impasse, tendering his government's resignation to King Philippe on Saturday. The king accepted and instructed the coalition government to continue conducting business."
+   },
+   {
+    "source": "France 24",
+    "title": "Belgium government collapses, PM resigns after budget talks fail",
+    "link": "https://www.france24.com/en/europe/20261212-belgium-government-collapses-pm-resigns-after-budget-talks-fail",
+    "published": "2026-12-12T15:04:37Z",
+    "used_text": "⁠Belgian Prime Minister Bart De Wever has resigned, the Royal Palace announced Saturday, amid disagreements within his five-party coalition government over next year’s budget. Belgium is one of the most indebted countries in the European Union, along with France and Italy."
+   },
+   {
+    "source": "Euronews",
+    "title": "Belgian government collapses as king accepts PM Bart de Wever's resignation",
+    "link": "https://www.euronews.com/2026/12/12/belgian-government-collapses-as-king-accepts-pm-bart-de-wevers-resignation",
+    "published": "2026-12-12T14:56:00Z",
+    "used_text": "De Wever has previously offered to quit over the failure to thrash out a new budget with his coalition partners, but Belgium's King Philippe rejected that and the premier gave himself until the end of the year to strike a deal."
+   },
+   {
+    "source": "CNBC",
+    "title": "Belgium's prime minister resigns after failing to break budget deadlock",
+    "link": "https://www.cnbc.com/2026/12/12/belgium-prime-minister-resigns-budget.html",
+    "published": "2026-12-12T14:54:49Z",
+    "used_text": "Prime Minister Bart De Wever took office in February 2025, determined to tackle Belgium's heavily indebted budget problems."
+   },
+   {
+    "source": "Al Jazeera",
+    "title": "Belgian government collapses as king accepts prime minister’s resignation",
+    "link": "https://www.aljazeera.com/news/2026/12/12/belgian-prime-minister-to-resubmit-resignation-to-king?traffic_source=rss",
+    "published": "2026-12-12T12:57:33Z",
+    "used_text": "King Philippe faces renewed political crisis as Bart De Wever quits after government fails to break budget deadlock."
+   }
+  ],
+  "created": "2026-12-12T18:02:36Z",
+  "url": "a/2026-12-12-belgian-prime-minister-resigns-following-budget-breakdown-f6da.html"
+ },
+ {
+  "id": "aa9663ebe73fba7b",
+  "region": "international",
+  "category": "news",
+  "title": "Carles Puigdemont Returns to Spain Following Nearly a Decade in Exile",
+  "summary": "Former Catalan president Carles Puigdemont has returned to Barcelona after nine years living in Belgium.",
+  "paragraphs": [
+   "Former Catalan leader Carles Puigdemont returned to Barcelona on Saturday, December 12, 2026, ending nine years of self-imposed exile, Euronews and France 24 reported. Puigdemont had fled to Waterloo, Belgium, to escape arrest after the regional government held an unrecognized independence referendum and declaration in 2017, according to BBC News and Euronews.",
+   "His return followed a Spanish Supreme Court ruling in November that granted him amnesty, alongside the withdrawal of his long-standing extradition warrant, Euronews and France 24 stated. Speaking during an appearance at the Catalan regional parliament, the 63-year-old politician described his arrival as a form of victory and renewed his calls for Catalonia's independence, according to Euronews and France 24."
+  ],
+  "sources": [
+   {
+    "source": "Euronews",
+    "title": "Spain: Standing ovation for Puigdemont on his return to Catalan parliament",
+    "link": "https://www.euronews.com/video/2026/12/12/spain-standing-ovation-for-puigdemont-on-his-return-to-catalan-parliament",
+    "published": "2026-12-12T14:57:34Z",
+    "used_text": "Catalan independence leader Carles Puigdemont returned to Barcelona on Saturday 12 December 2026, nine years after fleeing the country following Catalonia's failed bid for independence. The former Catalan president renewed his call for independence during an address to the regional parliament."
+   },
+   {
+    "source": "BBC News",
+    "title": "Ex-Catalan president renews independence call after returning to Spain from exile",
+    "link": "https://www.bbc.co.uk/news/articles/cjr4g9q5k1eko?at_medium=RSS&at_campaign=rss",
+    "published": "2026-12-12T13:56:31Z",
+    "used_text": "Carles Puigdemont fled to Belgium to avoid arrest after his regional government organised an independence referendum in 2017."
+   },
+   {
+    "source": "Euronews",
+    "title": "Carles Puigdemont returns to Spain, says his return is 'a form of victory'",
+    "link": "https://www.euronews.com/2026/12/12/carles-puigdemont-returns-to-spain-says-his-return-is-a-form-of-victory",
+    "published": "2026-12-12T13:48:53Z",
+    "used_text": "Puigdemont, the 63-year-old former president of the northeastern Spanish region of Catalonia, had been a fugitive from Spanish justice until recently. He lived in Waterloo, Belgium, where he described himself as a political exile after Catalonia’s 2017 declaration of independence failed."
+   },
+   {
+    "source": "Al Jazeera",
+    "title": "Exiled Catalan separatist leader returns to Spain",
+    "link": "https://www.aljazeera.com/video/newsfeed/2026/12/12/exiled-catalan-separatist-leader-returns-to-spain?traffic_source=rss",
+    "published": "2026-12-12T12:09:36Z",
+    "used_text": "Former Catalan leader and separatist, Carles Puigdemont, has landed in Spain after nine years of self-exile in Belgium."
+   },
+   {
+    "source": "France 24",
+    "title": "Catalan separatist Puigdemont renews call for independence after return to Spain",
+    "link": "https://www.france24.com/en/europe/20261212-catalan-separatist-leader-puigdemont-arrives-in-spain-after-self-imposed-exile",
+    "published": "2026-12-12T09:48:44Z",
+    "used_text": "Carles Puigdemont, who led Catalonia's failed 2017 bid for independence, returned to Spain on Saturday after nine years of self-imposed exile. He avoids arrest following a Spanish Supreme Court ruling in November, granting him amnesty. With a change in parliamentary power in Madrid, he now seeks to…"
+   },
+   {
+    "source": "France 24",
+    "title": "Catalan separatist leader Carles Puigdemont returns to Spain after nearly a decade in exile",
+    "link": "https://www.france24.com/en/catalan-separatist-leader-carles-puigdemont-returns-to-spain-after-nearly-a-decade-in-exile",
+    "published": "2026-12-12T09:27:35Z",
+    "used_text": "Former Catalan leader Carles Puigdemont has returned to Barcelona, nearly a decade after fleeing Spain following the failed 2017 independence bid. He moved to Belgium to avoid arrest on rebellion charges, but an amnesty law has now paved the way for his return. Puigdemont is hoping to revive the…"
+   },
+   {
+    "source": "DW",
+    "title": "Catalan separatist Puigdemont lands in Spain as power shifts in Madrid",
+    "link": "https://www.dw.com/en/catalan-separatist-puigdemont-lands-in-spain-as-power-shifts-in-madrid/a-80207334?maca=en-rss-en-all-1573-rdf",
+    "published": "2026-12-12T09:13:00Z",
+    "used_text": "Former Catalan leader Carles Puigdemont has returned to Spain after nearly a decade in exile. Hours after landing, he is already seeking to revive Catalonia's independence movement."
+   },
+   {
+    "source": "Euronews",
+    "title": "Puigdemont returns to Barcelona a free man as Catalan independence movement loses momentum",
+    "link": "https://www.euronews.com/2026/12/12/puigdemont-returns-to-barcelona-a-free-man-as-catalan-independence-movement-loses-momentum",
+    "published": "2026-12-12T08:31:25Z",
+    "used_text": "His return became possible after the judge who had long sought his extradition withdrew the arrest warrant, and Spain's Supreme Court granted him amnesty in November."
+   }
+  ],
+  "created": "2026-12-12T18:02:36Z",
+  "url": "a/2026-12-12-carles-puigdemont-returns-to-spain-following-nearly-a-decade-aa96.html"
+ },
+ {
+  "id": "c46f41ccbbb10bdb",
+  "region": "international",
+  "category": "news",
+  "title": "Airline Data Breach Exposes Personal Information of Over 500,000 Customers",
+  "summary": "European budget carriers Ryanair and Jet2 experienced a data breach stemming from a payment processor.",
+  "paragraphs": [
+   "A cybersecurity incident at a payment processor affected customer data for European budget airlines Ryanair and Jet2, CNBC and BBC News reported. BBC News noted that approximately 575,000 passengers had their information caught up in the incident.",
+   "According to BBC News, Ryanair stated that around 500,000 passengers were impacted, while Jet2 reported that 75,000 customers had limited personal data exposed. CNBC reported that Ryanair confirmed the stolen records contained passenger names, contact information, and booking references, while confirming that payment details were not compromised."
+  ],
+  "sources": [
+   {
+    "source": "CNBC",
+    "title": "Data breaches hit European budget airlines including Ryanair and Jet2",
+    "link": "https://www.cnbc.com/2026/12/12/data-breaches-hit-european-budget-airlines-including-ryanair-wizz-air.html",
+    "published": "2026-12-12T17:06:47Z",
+    "used_text": "Ryanair said the data theft at a payment processor involved passenger names, contact details and booking references, but no payment information."
+   },
+   {
+    "source": "BBC News",
+    "title": "Ryanair and Jet2 hit by data breach on 575,000 passengers",
+    "link": "https://www.bbc.co.uk/news/articles/cwgkl47djn35o?at_medium=RSS&at_campaign=rss",
+    "published": "2026-12-12T11:14:55Z",
+    "used_text": "Ryanair said the data breach was on about 500,000 passengers while Jet2 said 75,000 customers had their \"limited personal data\" impacted"
+   }
+  ],
+  "created": "2026-12-12T18:02:36Z",
+  "url": "a/2026-12-12-airline-data-breach-exposes-personal-information-of-over-500-c46f.html"
+ },
+ {
+  "id": "a75a30552d67ef94",
+  "region": "international",
+  "category": "news",
+  "title": "Public Outpouring in Japan Follows Death of Beloved Zoo Macaque",
+  "summary": "Fans gathered near Tokyo to mourn Punch, a famed young macaque known for his plush toy companion.",
+  "paragraphs": [
+   "Crowds assembled at a zoo close to Tokyo to pay tribute following the death of Punch, a young monkey who gained widespread global fame, Al Jazeera and DW reported. France 24 noted that the animal resided at Tokyo's Ichikawa zoo and had built a following under the social media hashtag #HangInTherePunch.",
+   "Visitors brought floral arrangements and food offerings including apples and bananas to commemorate the macaque, according to France 24. DW reported that Punch had touched audiences worldwide due to his bond with an inseparable plush orangutan toy, with his passing prompting widespread grief across Japan and internationally, NHK World reported."
+  ],
+  "sources": [
+   {
+    "source": "Al Jazeera",
+    "title": "Fans mourn Punch, the lonely monkey who died at a Japan zoo",
+    "link": "https://www.aljazeera.com/video/newsfeed/2026/12/12/12-12-sv-punch-monkey-dies-japan-fans-mourn?traffic_source=rss",
+    "published": "2026-12-12T16:10:54Z",
+    "used_text": "Hundreds of mourners gathered at a zoo near Tokyo to pay tribute to Punch."
+   },
+   {
+    "source": "DW",
+    "title": "Japan: Fans of Punch gather at zoo to mourn his death",
+    "link": "https://www.dw.com/en/japan-fans-of-punch-gather-at-zoo-to-mourn-his-death/a-80208832?maca=en-rss-en-all-1573-rdf",
+    "published": "2026-12-12T15:49:00Z",
+    "used_text": "Hundreds gathered to pay tribute to the young macaque, who touched many around the world with his inseparable orangutan plushie. The news of his death prompted widespread grief in Japan and beyond."
+   },
+   {
+    "source": "NHK World",
+    "title": "Many visit zoo to mourn death of popular monkey Punch",
+    "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTFB5XzZ5S1ZJUk5SbUh2R0JiRlFrWmNFcFFWeXNDeWUtTDRFNjI2MFB4c1R5U2xMZXB5Q3k5UWtpcTFiSnVEeGhYb2pjcDRkZEpfZ3RtcG1DV3pSZFpwLUJWWmI1cw?oc=5",
+    "published": "2026-12-12T13:20:32Z",
+    "used_text": ""
+   },
+   {
+    "source": "France 24",
+    "title": "Rest in peace, Punch: Japan bids tearful adieu to beloved baby monkey",
+    "link": "https://www.france24.com/en/asia-pacific/20261212-rest-in-peace-punch-japan-bids-tearful-adieu-to-beloved-baby-monkey",
+    "published": "2026-12-12T07:45:29Z",
+    "used_text": "Punch, an orphaned baby monkey who survived the odds at Tokyo's Ichikawa zoo became a celebrity earlier this year with fans posting under the hashtag #HangInTherePunch. His sudden death sparked scenes of mourning on Saturday as Punch lovers laid flowers and offerings including apples and bananas on…"
+   }
+  ],
+  "created": "2026-12-12T18:02:36Z",
+  "url": "a/2026-12-12-public-outpouring-in-japan-follows-death-of-beloved-zoo-a75a.html"
+ },
+ {
+  "id": "487523cb8941f5a6",
+  "region": "international",
+  "category": "news",
+  "title": "Protests Erupt Across Germany After First AfD State Premier Election",
+  "summary": "Demonstrators took to the streets in dozens of German cities to protest against the far-right AfD.",
+  "paragraphs": [
+   "Mass demonstrations took place across Germany following the election of the country's first state premier from the far-right Alternative for Germany party in Saxony-Anhalt, Euronews and DW reported. DW noted that the premier was confirmed by a legislative majority in the eastern state.",
+   "Rallies in support of democracy and against right-wing extremism were organized across more than 40 German cities on Saturday, including Berlin, according to Euronews. In addition to the German demonstrations, Euronews reported that crowds also gathered in Rome to protest against Giorgia Meloni's Italian government."
+  ],
+  "sources": [
+   {
+    "source": "Euronews",
+    "title": "Protests across Germany call for constitutional review of AfD",
+    "link": "https://www.euronews.com/2026/12/12/protests-across-germany-call-for-constitutional-review-of-afd",
+    "published": "2026-12-12T16:10:31Z",
+    "used_text": "Following the election of Germany’s first AfD state premier, opposition is gathering momentum. Demonstrations against right-wing extremism and in support of democracy were scheduled to take place in more than 40 cities on Saturday."
+   },
+   {
+    "source": "Euronews",
+    "title": "Mass protests in Rome and Berlin over Italy's government and Germany's far right",
+    "link": "https://www.euronews.com/video/2026/12/12/mass-protests-in-rome-and-berlin-over-italys-government-and-germanys-far-right",
+    "published": "2026-12-12T16:09:08Z",
+    "used_text": "Thousands took to the streets of Rome and Berlin, protesting against Giorgia Meloni's government in Italy and the election of Germany's first far-right state premier since the second world war."
+   },
+   {
+    "source": "DW",
+    "title": "Germany news: Anti-AfD protests expected nationwide",
+    "link": "https://www.dw.com/en/germany-news-anti-afd-protests-expected-nationwide/live-80206830?maca=en-rss-en-all-1573-rdf",
+    "published": "2026-12-12T12:27:00Z",
+    "used_text": "Mass protests are expected nationwide after a far-right premier was elected by a legislative majority in the eastern state of Saxony-Anhalt. The number of mpox infections in Germany is on the rise again. DW has more."
+   }
+  ],
+  "created": "2026-12-12T18:02:36Z",
+  "url": "a/2026-12-12-protests-erupt-across-germany-after-first-afd-state-premier-4875.html"
+ },
+ {
+  "id": "b599226790d8ccfe",
+  "region": "international",
+  "category": "news",
+  "title": "Doctors Deliver Baby via C-Section Following Lethal Gaza Strike",
+  "summary": "Medical personnel in southern Gaza delivered a living infant from a pregnant woman killed in an Israeli strike.",
+  "paragraphs": [
+   "Medical staff at a hospital in southern Gaza successfully delivered a baby by emergency caesarean section after both the mother and father were killed in an Israeli strike, Al Jazeera and France 24 reported on Saturday.",
+   "France 24 reported that Israeli military airstrikes across Gaza resulted in at least 15 deaths. BBC News added that the fatal incidents have diminished a sense of cautious optimism that had emerged following the arrival of Gadi Eisenkot as Israel's new prime minister."
+  ],
+  "sources": [
+   {
+    "source": "Al Jazeera",
+    "title": "Gaza doctors deliver baby after Israeli strike kills pregnant mother",
+    "link": "https://www.aljazeera.com/video/newsfeed/2026/12/12/gaza-doctors-deliver-baby-after-israeli-strike-kills-pregnant-mother?traffic_source=rss",
+    "published": "2026-12-12T14:58:44Z",
+    "used_text": "A Palestinian baby was delivered by emergency caesarean section after his pregnant mother and his father were killed."
+   },
+   {
+    "source": "France 24",
+    "title": "Gaza doctors save baby from womb of mother killed in Israeli airstrike",
+    "link": "https://www.france24.com/en/middle-east/20261212-gaza-doctors-say-saved-baby-from-womb-of-mother-killed-in-israeli-strike",
+    "published": "2026-12-12T14:45:27Z",
+    "used_text": "A baby was delivered via an emergency C-section from the womb of his mother after both his parents were killed in an Israeli strike, doctors at a southern Gaza hospital said Saturday. The Israeli military launched a series of airstrikes across Gaza that killed at least 15 people during Gadi…"
+   },
+   {
+    "source": "BBC News",
+    "title": "Gaza doctors save baby delivered from mother killed in Israeli air strike",
+    "link": "https://www.bbc.co.uk/news/articles/c6y4jkvm2lkvo?at_medium=RSS&at_campaign=rss",
+    "published": "2026-12-12T12:44:39Z",
+    "used_text": "The latest attacks have shattered a sense of cautious optimism at the arrival of Israel's new prime minister Gadi Eisenkot."
+   }
+  ],
+  "created": "2026-12-12T18:02:36Z",
+  "url": "a/2026-12-12-doctors-deliver-baby-via-c-section-following-lethal-gaza-b599.html"
+ },
+ {
+  "id": "46449f5351e66f94",
+  "region": "international",
+  "category": "news",
+  "title": "Iran Shuts Public Facilities Amid Deepening Energy Shortages",
+  "summary": "Iranian authorities closed schools and government offices to manage mounting electricity and fuel shortfalls.",
+  "paragraphs": [
+   "Authorities across Iran shuttered government offices and schools as severe shortages of energy impacted the country, Al Jazeera reported. The closures marked the second time within a single week that such measures were enforced.",
+   "NHK World reported that Saturday was designated an official public holiday specifically to curb energy consumption. Meanwhile, tensions escalated abroad as Tehran accused Washington of taking pleasure in the fallout of its punitive economic sanctions, while Al Jazeera noted that the United States had taunted Iran regarding its domestic blackouts."
+  ],
+  "sources": [
+   {
+    "source": "Al Jazeera",
+    "title": "Iran shuts down schools, offices as energy shortage bites",
+    "link": "https://www.aljazeera.com/video/newsfeed/2026/12/12/iran-shuts-down-schools-offices-as-energy-shortage-bites?traffic_source=rss",
+    "published": "2026-12-12T17:02:40Z",
+    "used_text": "Authorities in Iran closed schools and government offices for the second time in a week."
+   },
+   {
+    "source": "Al Jazeera",
+    "title": "Tehran hits back after US taunts Iran over energy shortages and blackouts",
+    "link": "https://www.aljazeera.com/economy/2026/12/12/tehran-hits-back-after-us-taunts-iran-over-energy-shortages-and-blackouts?traffic_source=rss",
+    "published": "2026-12-12T13:23:02Z",
+    "used_text": "Iran’s government says Washington is relishing the ‘cruel’ impact of its all-out economic punishment on Iranians."
+   },
+   {
+    "source": "NHK World",
+    "title": "Iran declares Saturday a public holiday to save energy",
+    "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE0tM1E1UV9obGc3RFpZQ2dIVFF1MVlCTW8tSlZlMzlsbzl6SFYtc1kxTGhNU0FIalgyUEppWVJYYjhscGswN1RPNmVwX0pJQzlPbFpxcEVPc3Zxc2hHMGxuUDZ6UQ?oc=5",
+    "published": "2026-12-12T08:07:59Z",
+    "used_text": ""
+   }
+  ],
+  "created": "2026-12-12T18:02:36Z",
+  "url": "a/2026-12-12-iran-shuts-public-facilities-amid-deepening-energy-shortages-4644.html"
+ },
+ {
+  "id": "44c180d48f0ca6b9",
+  "region": "international",
+  "category": "sports",
+  "title": "Anthony Joshua Defeats Tyson Fury to Claim WBA Heavyweight Title",
+  "summary": "Anthony Joshua beat Tyson Fury to become a three-time heavyweight world champion.",
+  "paragraphs": [
+   "Anthony Joshua secured victory against longtime rival Tyson Fury in their heavyweight clash, Euronews and BBC News reported. Euronews noted that the victory earned the 37-year-old fighter the WBA super heavyweight title, a belt previously vacated by Oleksandr Usyk.",
+   "The highly anticipated meeting closed a notable chapter in British heavyweight boxing, according to BBC News analysis. Speaking after the bout, Joshua expressed emotion while honoring friends killed in a car accident and made clear that he is not currently preparing to retire from the sport, BBC News reported."
+  ],
+  "sources": [
+   {
+    "source": "Euronews",
+    "title": "Anthony Joshua beats rival Tyson Fury to become 3-time heavyweight champion in long-awaited fight",
+    "link": "https://www.euronews.com/2026/12/12/anthony-joshua-beats-rival-tyson-fury-in-lackluster-bout-to-become-3-time-heavyweight-cham",
+    "published": "2026-12-12T08:22:57Z",
+    "used_text": "The result earned the 37-year-old Briton the WBA \"super\" heavyweight title, left vacant by Oleksandr Usyk."
+   },
+   {
+    "source": "BBC News",
+    "title": "'That hurts a lot' - emotional Joshua reflects on beating Fury",
+    "link": "https://www.bbc.co.uk/sport/boxing/videos/ck0jxl914w7go?at_medium=RSS&at_campaign=rss",
+    "published": "2026-12-12T09:12:19Z",
+    "used_text": "Anthony Joshua reflects on beating Tyson Fury, paying tribute to the friends he lost in a car crash and saying that he's not ready to retire."
+   },
+   {
+    "source": "BBC News",
+    "title": "Fury and Joshua - the end of an era, but not the farewell boxing wanted",
+    "link": "https://www.bbc.co.uk/sport/boxing/articles/cwlyleql832lo?at_medium=RSS&at_campaign=rss",
+    "published": "2026-12-12T06:21:30Z",
+    "used_text": "Anthony Joshua and Tyson Fury brought the curtain down on a golden era of British heavyweight boxing but it was not the farewell boxing wanted, writes Kal Sajad."
+   }
+  ],
+  "created": "2026-12-12T18:02:36Z",
+  "url": "a/2026-12-12-anthony-joshua-defeats-tyson-fury-to-claim-wba-heavyweight-44c1.html"
+ },
+ {
+  "id": "e3465684f731e9a2",
+  "region": "international",
+  "category": "sports",
+  "title": "Chelsea Secure Dominant 5-1 Victory Over London City Lionesses",
+  "summary": "Chelsea defeated London City Lionesses 5-1 at Stamford Bridge to solidify their Women's Super League lead.",
+  "paragraphs": [
+   "Chelsea earned a convincing 5-1 victory against London City Lionesses at Stamford Bridge, BBC News reported, reinforcing their standing at the top of the Women's Super League table.",
+   "The win pushed Chelsea five points clear in the league standings, according to BBC News. Following the match, Chelsea player Lucy Bronze noted that opponents are motivated to defeat them, stressing that the squad must keep up its high standards as the campaign continues."
+  ],
+  "sources": [
+   {
+    "source": "BBC News",
+    "title": "Chelsea hammer rivals Lionesses as London remains royal blue",
+    "link": "https://www.bbc.co.uk/sport/football/articles/c6wy0rp0levvo?at_medium=RSS&at_campaign=rss",
+    "published": "2026-12-12T16:36:17Z",
+    "used_text": "Chelsea teach London City Lionesses a bruising lesson about the top of the Women's Super League to keep bragging rights in the capital."
+   },
+   {
+    "source": "BBC News",
+    "title": "'Every team wants to beat us' - Bronze praises Chelsea spirit",
+    "link": "https://www.bbc.co.uk/sport/football/videos/crwy8jl20zj1o?at_medium=RSS&at_campaign=rss",
+    "published": "2026-12-12T15:45:29Z",
+    "used_text": "Lucy Bronze says Chelsea must maintain high standards as a 5-1 win against London City Lionesses puts them five points clear in the Women's Super League."
+   },
+   {
+    "source": "BBC News",
+    "title": "Chelsea's five-star statement win against London City",
+    "link": "https://www.bbc.co.uk/sport/football/videos/ck3wg07le58do?at_medium=RSS&at_campaign=rss",
+    "published": "2026-12-12T15:28:40Z",
+    "used_text": "Chelsea tighten their grip on top spot in the Women's Super League with a statement victory over high-flying London City Lionesses at Stamford Bridge."
+   }
+  ],
+  "created": "2026-12-12T18:02:36Z",
+  "url": "a/2026-12-12-chelsea-secure-dominant-5-1-victory-over-london-city-e346.html"
+ },
+ {
   "id": "74c6f8fc746cf03c",
   "region": "local",
   "category": "news",
@@ -1165,1351 +1885,5 @@
   ],
   "created": "2026-12-10T18:02:22Z",
   "url": "a/2026-12-10-katie-taylor-to-receive-lifetime-achievement-award-at-bbc-f200.html"
- },
- {
-  "id": "9a61f0111e4e30dd",
-  "region": "local",
-  "category": "news",
-  "title": "Prime Minister Shehbaz Sharif Emphasises US Counter-Terrorism Cooperation",
-  "summary": "Prime Minister Shehbaz Sharif met with a US official to discuss strengthening counter-terrorism cooperation between Pakistan and the United States.",
-  "paragraphs": [
-   "Prime Minister Shehbaz Sharif stressed the necessity of close collaboration between Pakistan and the United States to counter terrorism effectively. According to Dawn, the premier highlighted these remarks during a meeting with the US Under Secretary of State for Political Affairs."
-  ],
-  "sources": [
-   {
-    "source": "Dawn",
-    "title": "PM Shehbaz emphasises cooperation between Pakistan, US in countering terrorism",
-    "link": "https://www.dawn.com/news/2050110/pm-shehbaz-emphasises-cooperation-between-pakistan-us-in-countering-terrorism",
-    "published": "2026-12-09T16:28:20Z",
-    "used_text": "Prime Minister Shehbaz Sharif on Wednesday emphasised the need for “close cooperation” between Pakistan and the United States in countering terrorism. According to the Prime Minister’s Office (PMO), the premier made the remarks in a meeting with US Under Secretary of State for Political Affairs…"
-   }
-  ],
-  "created": "2026-12-09T16:31:50Z",
-  "url": "a/2026-12-09-prime-minister-shehbaz-sharif-emphasises-us-counter-terrorism-cooperation-9a61.html"
- },
- {
-  "id": "bb6a12ac9a3ab196",
-  "region": "local",
-  "category": "news",
-  "title": "Supreme Court Criticises Sindh Police Financial Dependence",
-  "summary": "The Supreme Court of Pakistan noted that the Sindh police lack financial autonomy and are subject to government whims.",
-  "paragraphs": [
-   "The Supreme Court took notice of the Sindh police force's lack of financial autonomy. According to Dawn, the court observed that the police remain bound to the whims of the government and function more as a tool for rulers than a protective shield for citizens."
-  ],
-  "sources": [
-   {
-    "source": "Dawn",
-    "title": "SC takes note of lack of financial autonomy for Sindh police, observes force bound to ‘whims’ of govt",
-    "link": "https://www.dawn.com/news/2050117/sc-takes-note-of-lack-of-financial-autonomy-for-sindh-police-observes-force-bound-to-whims-of-govt",
-    "published": "2026-12-09T15:50:02Z",
-    "used_text": "ISLAMABAD: The Supreme Court on Wednesday took note of the Sindh police’s lack of financial autonomy, observing that the force remained bound to the “whims” of the government and no longer served as a shield for the citizens, but rather as a “sword” for the ruler. To that effect, the court tasked…"
-   }
-  ],
-  "created": "2026-12-09T16:31:50Z",
-  "url": "a/2026-12-09-supreme-court-criticises-sindh-police-financial-dependence-bb6a.html"
- },
- {
-  "id": "f73b14db32f1da94",
-  "region": "local",
-  "category": "news",
-  "title": "Pakistan and ADB Sign $500 Million Climate Resilience Loan Agreement",
-  "summary": "Pakistan and the Asian Development Bank signed $500 million in programme loan agreements to improve climate and disaster resilience.",
-  "paragraphs": [
-   "Pakistan and the Asian Development Bank signed two programme loan agreements totaling $500 million under the Climate and Disaster Resilience Enhancement Programme, according to Dawn and Express Tribune reports. The funds consist of a $250 million loan under ordinary capital resources and an equivalent amount designed to help the government access rapid financial support during a catastrophe, as noted by ADB Country Director Emma Fan."
-  ],
-  "sources": [
-   {
-    "source": "Dawn",
-    "title": "$500m loan agreements signed with ADB to enhance climate, disaster resilience",
-    "link": "https://www.dawn.com/news/2050107/500m-loan-agreements-signed-with-adb-to-enhance-climate-disaster-resilience",
-    "published": "2026-12-09T13:31:42Z",
-    "used_text": "ISLAMABAD: Pakistan and the Asian Development Bank (ADB) on Wednesday signed two programme loan agreements worth $500 million under the Climate and Disaster Resilience Enhancement Programme. The $ loans are a combination of a $250m loan under ordinary capital resources (OCR) and an equivalent…"
-   },
-   {
-    "source": "ARY News",
-    "title": "Pakistan, ADB sign $500 million climate resilience loan deal",
-    "link": "https://arynews.tv/pakistan-adb-sign-500-million-climate-resilience-loan-deal",
-    "published": "2026-12-09T12:47:30Z",
-    "used_text": "Pakistan, ADB sign $500 million climate resilience loan deal"
-   },
-   {
-    "source": "Express Tribune",
-    "title": "Pakistan, ADB sign $500m loan agreement to strengthen climate, disaster resilience",
-    "link": "https://tribune.com.pk/story/2644752/pakistan-adb-sign-500m-loan-agreement-to-strengthen-climate-disaster-resilience",
-    "published": "2026-12-09T09:30:59Z",
-    "used_text": "ADB Country Director Emma Fan says the loan would enable the govt to access funds rapidly in event of a catastrophe"
-   }
-  ],
-  "created": "2026-12-09T16:31:50Z",
-  "url": "a/2026-12-09-pakistan-and-adb-sign-500-million-climate-resilience-loan-f73b.html"
- },
- {
-  "id": "71f14e7fa93dca9d",
-  "region": "local",
-  "category": "news",
-  "title": "Balochistan Authorities Reject Afghan Taliban Airstrike Claims",
-  "summary": "Balochistan authorities dismissed Afghan Taliban claims of cross-border airstrikes and stated a drone was neutralised.",
-  "paragraphs": [
-   "Balochistan authorities rejected claims by the Afghan Taliban regarding cross-border airstrikes and damage to military installations. State broadcaster Radio Pakistan and Geo News reported that the Balochistan government’s fact-check account on X and local authorities confirmed a drone was successfully neutralised in Noshki."
-  ],
-  "sources": [
-   {
-    "source": "Dawn",
-    "title": "Balochistan authorities dismiss Afghan Taliban's claim of cross-border airstrikes, say drone downed in Noshki",
-    "link": "https://www.dawn.com/news/2050097/balochistan-authorities-dismiss-afghan-talibans-claim-of-cross-border-airstrikes-say-drone-downed-in-noshki",
-    "published": "2026-12-09T12:35:42Z",
-    "used_text": "Balochistan authorities on Wednesday rejected the Afghan Taliban’s claims of carrying out airstrikes in the province and damaging military installations, state broadcaster Radio Pakistan reported . It quoted the Balochistan government’s fact-check account on X as stating that the Afghan Taliban’s…"
-   },
-   {
-    "source": "Geo News",
-    "title": "Pakistan rebuffs Taliban regime's airstrike claims, says drone 'neutralised successfully'",
-    "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxOYVJsMm1JZGFUbjY0aW1rNE5ONWlqd0h2V2pEQ3g3aWttamUyM3JVbkRKN2VmREszaGQ4Y0NSSFlwbU43bUl2dTVDdlNJaFBPaFZxNXpGR1o2bTh0OHQwdks3VDdwRlNnc0NSNTlNTUtHbWJLT3o1djBudkpMbDRld0c2TXdrTHU4LUtySzRiRTh6SUp1c3FRaDVrQ0VKNlIyWGx6dHBNZ1RQbUdRUXZEY2E0dGJtSjdWUTU0?oc=5",
-    "published": "2026-12-09T11:43:00Z",
-    "used_text": ""
-   }
-  ],
-  "created": "2026-12-09T16:31:50Z",
-  "url": "a/2026-12-09-balochistan-authorities-reject-afghan-taliban-airstrike-claims-71f1.html"
- },
- {
-  "id": "4ae24230d273f8fb",
-  "region": "local",
-  "category": "news",
-  "title": "Islamabad High Court Orders Medical Re-Examination for Bushra Bibi",
-  "summary": "The Islamabad High Court directed that Bushra Bibi undergo a fresh medical examination at Adiala Jail with additional specialists.",
-  "paragraphs": [
-   "The Islamabad High Court ordered a comprehensive medical re-examination for former prime minister Imran Khan’s wife, Bushra Bibi, while she is held at Adiala jail. According to Dawn and 92 News, the court directed the inclusion of five additional medical specialists, covering ophthalmology, neurology, and gynaecology, in the medical board."
-  ],
-  "sources": [
-   {
-    "source": "Dawn",
-    "title": "IHC orders Bushra Bibi's medical re-examination, directs inclusion of five more doctors in medical board",
-    "link": "https://www.dawn.com/news/2050089/ihc-orders-bushra-bibis-medical-re-examination-directs-inclusion-of-five-more-doctors-in-medical-board",
-    "published": "2026-12-09T12:03:04Z",
-    "used_text": "ISLAMABAD: The Islamabad High Court (IHC) on Wednesday ordered a comprehensive medical re-examination of former prime minister Imran Khan’s wife, Bushra Bibi, at Adiala jail and directed that five additional doctors, including specialists in ophthalmology, neurology and gynaecology, be added to the…"
-   },
-   {
-    "source": "92 News",
-    "title": "IHC orders fresh medical examination of Bushra Bibi at Adiala Jail",
-    "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPYTVSV3N6ZDJsRUo1d2hzeFU5eThQZEVuem8xOU4ybzlKSTYwZ0Z6SFl6eXhLMjVDcmViblREZ21XY1h2VVZQeUprWi1kdFdhM0xHaHI1OV9UX2ZLWkUtbVJmNHdKX1l4QnlfNDF5QVZxd05WV1c4cGFVOXRLczJyaEpZMVhVOFZBMXptRW8ya0VaaDY1QndRbktjYmwtUXM?oc=5",
-    "published": "2026-12-09T11:49:43Z",
-    "used_text": ""
-   },
-   {
-    "source": "Aaj News",
-    "title": "IHC orders fresh medical examination of Bushra Bibi at Adiala Jail",
-    "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQRHE2NTU4U2R2TzZSMV9wellCM1FicHg0bEZlTndzTkZpWUZiRDdQazhWVlNRaThBdFczcVRVc3F2RjZBOWI3ekFyUThYdGpONktManF0blpxVG1wMTJHSWhVbGxQMy1xOVRrclc1R3RBRXlWUUZTQ3BJUWJnalhlTmpzZkR4R2NTUVloTXExMHdXR0Rtb0JlY3E4Vld4SHJSN283eUNEVQ?oc=5",
-    "published": "2026-12-09T10:57:56Z",
-    "used_text": ""
-   }
-  ],
-  "created": "2026-12-09T16:31:50Z",
-  "url": "a/2026-12-09-islamabad-high-court-orders-medical-re-examination-for-bushra-4ae2.html"
- },
- {
-  "id": "d5f0f01c740ce1ad",
-  "region": "local",
-  "category": "news",
-  "title": "NEPRA Notifies Additional Flat Fuel Cost for Electricity Bills",
-  "summary": "NEPRA approved a flat fuel cost increase of Rs2.86 per unit for electricity bills covering December to February.",
-  "paragraphs": [
-   "The National Electric Power Regulatory Authority notified an additional flat fuel cost of Rs2.86 per unit for the December-to-February billing months. According to Dawn and Aaj News, the adjustment allows power companies to recover approximately Rs102 billion across distribution companies."
-  ],
-  "sources": [
-   {
-    "source": "Aaj News",
-    "title": "NEPRA approves Rs2.86 per unit hike in electricity prices",
-    "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE1sWGZ1YmozbXFGdnUxYTFtbUxXVU9aU1JKanVFRVBFWGx6MTVmREdKeWVKMjlVUnlPVFAyeEhnLXZGeDVWbGQxaE9fZ19jWDdMZUVj?oc=5",
-    "published": "2026-12-09T09:59:40Z",
-    "used_text": ""
-   },
-   {
-    "source": "92 News",
-    "title": "NEPRA approves Rs2.86 per unit electricity tariff hike",
-    "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPdml1bGtxcUJvQVhGbC1YRlFMYVVTWHo5UTZsSndIaE03aWlXNW5GRzktM1JOV2NXMG8wcVZPdGJEdlJFcUpIOEpSb0NfajdzLXVxMk5UMjRFejJKX01pQkxJNmZQZEl0bDVMS3BlTURIQjh5eHNMWVBZYmd2TlVrT1NXMm5KcnB1bUhRR2lMNA?oc=5",
-    "published": "2026-12-09T09:57:29Z",
-    "used_text": ""
-   },
-   {
-    "source": "Dawn",
-    "title": "Nepra notifies Rs2.86 per unit additional fuel cost for December-February bills",
-    "link": "https://www.dawn.com/news/2050084/nepra-notifies-rs286-per-unit-additional-fuel-cost-for-december-february-bills",
-    "published": "2026-12-09T09:46:56Z",
-    "used_text": "ISLAMABAD: The National Electric Power Regulatory Authority (Nepra) on Wednesday notified an additional flat fuel cost of Rs2.86 per unit for the December-to-February billing months, allowing power companies to recover around Rs102 billion. The flat rate would be applicable to all distribution…"
-   }
-  ],
-  "created": "2026-12-09T16:31:50Z",
-  "url": "a/2026-12-09-nepra-notifies-additional-flat-fuel-cost-for-electricity-bills-d5f0.html"
- },
- {
-  "id": "613c4ecc003eae0c",
-  "region": "local",
-  "category": "news",
-  "title": "Gold Prices Register Decline Across Pakistan",
-  "summary": "Gold prices in Pakistan dropped by Rs2,100 per tola according to market reports.",
-  "paragraphs": [
-   "Gold prices in Pakistan experienced a significant decrease. According to Aaj News, Dunya News, and ARY News, the price of gold dropped by Rs2,100 per tola."
-  ],
-  "sources": [
-   {
-    "source": "Aaj News",
-    "title": "Gold price drops by Rs2,100 per tola in Pakistan",
-    "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE1WV0JtbXIyQnBpQl9DaTktblUzeDBia09hV0YwSVk3cU5QYWI2Z0Z4VGlUSUdhMWZSTDZxb25KZTZLaDJFS2ZqYU1BSzV3SG05U1g0?oc=5",
-    "published": "2026-12-09T09:45:04Z",
-    "used_text": ""
-   },
-   {
-    "source": "Dunya News",
-    "title": "Gold prices drop by Rs2,100 per tola in Pakistan",
-    "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPRG0wWXhqMTNER2d4ODRiampNUXJIWHo4YXBReVo1VWVwSnl2ck5mR3dtTzAtc0JLaEF6X3NVMDJPd0dhTVBvNWQ3X2FRVWZJWGZYcGlIcTNPb3I4eWMxU2FiVzhqaDlGYmg1YUw4Rm5ENjlDaGVZSzBjYjBUQVl5Vngwb2RuMWVPNlZxRUFtM3fSAVZBVV95cUxNRUpNaDNkSGcxSUM1QUJvUnNLTUJ0Y1ByU09VTTdWdkozVVlGVFhLT3VRMTA0S2RNV2ZabEo0RHBmMFhBdXRtVXkyeFdST0FmMzBnOHJMZw?oc=5",
-    "published": "2026-12-09T09:04:31Z",
-    "used_text": ""
-   },
-   {
-    "source": "ARY News",
-    "title": "Gold prices decline by Rs2,100/tola in Pakistan",
-    "link": "https://arynews.tv/gold-prices-decline-by-rs2100-tola-in-pakistan",
-    "published": "2026-12-09T08:59:45Z",
-    "used_text": "Gold prices decline by Rs2,100/tola in Pakistan"
-   }
-  ],
-  "created": "2026-12-09T16:31:50Z",
-  "url": "a/2026-12-09-gold-prices-register-decline-across-pakistan-613c.html"
- },
- {
-  "id": "c112fc36d0553745",
-  "region": "local",
-  "category": "news",
-  "title": "FIA Reports Record Number of Interpol Red Notices Issued in 2026",
-  "summary": "The Federal Investigation Agency stated that Interpol Pakistan issued 546 red notices in 2026 for proclaimed offenders.",
-  "paragraphs": [
-   "Interpol’s National Central Bureau in Pakistan issued a record 546 red notices throughout the year for the arrest of proclaimed offenders wanted in serious crimes. According to Dawn, the Federal Investigation Agency also reported that five blue notices and two yellow notices were issued."
-  ],
-  "sources": [
-   {
-    "source": "Dawn",
-    "title": "Interpol Pakistan issues record 546 red notices in 2026: FIA",
-    "link": "https://www.dawn.com/news/2050074/interpol-pakistan-issues-record-546-red-notices-in-2026-fia",
-    "published": "2026-12-09T09:04:13Z",
-    "used_text": "ISLAMABAD: Interpol’s National Central Bureau (NCB) in Pakistan issued a record 546 red notices this year for the arrest of proclaimed offenders wanted in serious crimes, while 5 blue notices and 2 yellow notices were issued, the Federal Investigation Agency (FIA) said on Wednesday. A red notice is…"
-   }
-  ],
-  "created": "2026-12-09T16:31:50Z",
-  "url": "a/2026-12-09-fia-reports-record-number-of-interpol-red-notices-issued-c112.html"
- },
- {
-  "id": "7b90a1ce7c4fa03b",
-  "region": "local",
-  "category": "sports",
-  "title": "FIA Arrests Suspects Posing as Hockey Players to Travel to US",
-  "summary": "The FIA arrested individuals attempting to travel to the United States by falsely posing as hockey players heading for a tournament.",
-  "paragraphs": [
-   "The Federal Investigation Agency’s Anti-Human Trafficking Circle claimed to have arrested multiple suspects attempting to leave Pakistan and settle in the United States by pretending to be hockey players. According to Dawn, Aaj News, and ARY News reports, the arrests followed flags raised by the US Consulate regarding fake players attempting to travel as a 16-member team."
-  ],
-  "sources": [
-   {
-    "source": "Dawn",
-    "title": "Stick-y situation: FIA says 6 arrested for posing as hockey players headed to US for tournament",
-    "link": "https://www.dawn.com/news/2050124/stick-y-situation-fia-says-6-arrested-for-posing-as-hockey-players-headed-to-us-for-tournament",
-    "published": "2026-12-09T16:25:42Z",
-    "used_text": "KARACHI: The Federal Investigation Agency’s (FIA) Anti-Human Trafficking Circle (AHTC) on Wednesday claimed to have arrested six suspects attempting to leave the country and settle in the United States by pretending to be hockey players headed for a tournament. According to the AHTC’s deputy…"
-   },
-   {
-    "source": "Aaj News",
-    "title": "16-member hockey team held after US Consulate flags fake players",
-    "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPR3Z4RjZyVDk1RnJYU0gwOGdQaEtBRUJyWV9oNF9pYkdDOUFpTWROOWdxVlZNM2tXS2NLbnZiSHNIcENKN09sRU1ocXpKV0s5V3ZOdFVNNllDb1Fybzk5QjMxMnRCRkVtSkZVMDF2VEo4U1RlNW9XMEJKQllTZFV2U0h2THZROWRlTDF4UElXQ0k1T2hnLXRER0xvUHFpSWtjeTNfdg?oc=5",
-    "published": "2026-12-09T06:21:00Z",
-    "used_text": ""
-   },
-   {
-    "source": "ARY News",
-    "title": "16 Pakistani hockey players arrested in Karachi over attempt to travel to US",
-    "link": "https://arynews.tv/16-pakistani-hockey-players-arrested-in-karachi-over-attempt-to-travel-to-us",
-    "published": "2026-12-09T05:09:17Z",
-    "used_text": "16 Pakistani hockey players arrested in Karachi over attempt to travel to US"
-   }
-  ],
-  "created": "2026-12-09T16:31:50Z",
-  "url": "a/2026-12-09-fia-arrests-suspects-posing-as-hockey-players-to-travel-7b90.html"
- },
- {
-  "id": "df6148c81769dc3d",
-  "region": "local",
-  "category": "sports",
-  "title": "Pakistan U19 Secures Series Victory Over England With Convincing Win",
-  "summary": "Pakistan U19 defeated England U19 by 119 runs to take an unassailable series lead, driven by Mohammad Sayyam and Hammad Asif.",
-  "paragraphs": [
-   "Pakistan U19 achieved a commanding 119-run victory over England U19 in the third one-day match held at the Rawalpindi Cricket Stadium. According to Dawn and Geo News, Mohammad Sayyam took a five-wicket haul and debutant Hammad Asif scored a fluent half-century, giving Pakistan a 2-0 unassailable lead in the series."
-  ],
-  "sources": [
-   {
-    "source": "Dawn",
-    "title": "Sayyam’s five-for, Hammad’s half-century power Pakistan U19 to series win over England",
-    "link": "https://www.dawn.com/news/2050106/sayyams-five-for-hammads-half-century-power-pakistan-u19-to-series-win-over-england",
-    "published": "2026-12-09T12:52:06Z",
-    "used_text": "Mohammad Sayyam’s five-wicket haul and a fluent half-century by debutant Hammad Asif guided Pakistan U-19 to a commanding 119-run victory over England U-19 in the third one-day match at the Rawalpindi Cricket Stadium on Wednesday. The victory gave Pakistan a 2-0 unassailable lead in the series,…"
-   },
-   {
-    "source": "Geo News",
-    "title": "Pakistan U19 thrash England to seal 2-0 win in ODI series",
-    "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNTUF1YXYzRDdMaDJOdTUxa2NLQTBKRTlrN2pNNTB6RHAyaHlIN1huNDREZ0lGSl8waXZIN09FVnVqanFIZWhoUll5QzR5WEltbzFpQWNYR2NXbFY4T2wtbXgzQTFrWUpMdzFmWU9PdXpKV0hFdEFOWGU1eTNYVDZ3QWdqdmEzZXluRlMyTXlwcy15X3Jw?oc=5",
-    "published": "2026-12-09T11:08:00Z",
-    "used_text": ""
-   }
-  ],
-  "created": "2026-12-09T16:31:50Z",
-  "url": "a/2026-12-09-pakistan-u19-secures-series-victory-over-england-with-convincing-df61.html"
- },
- {
-  "id": "5b58c098488011a6",
-  "region": "international",
-  "category": "news",
-  "title": "UK Police Charge Andrew Tate",
-  "summary": "UK prosecutors have charged influencer Andrew Tate with four new counts involving a 15-year-old girl.",
-  "paragraphs": [
-   "According to France 24, UK police on Wednesday charged self-described misogynist influencer Andrew Tate with four counts of committing sexual acts with a 15-year-old girl.",
-   "The report noted that these four new charges are in addition to 42 existing counts he faces in the UK, which include allegations of rape, prostitution, and extreme pornography."
-  ],
-  "sources": [
-   {
-    "source": "France 24",
-    "title": "UK police charge misogynist influencer Andrew Tate with four new counts of sexual activity",
-    "link": "https://www.france24.com/en/europe/20261209-uk-police-charge-misogynist-influencer-andrew-tate-with-four-new-counts-of-sexual-activity",
-    "published": "2026-12-09T16:21:21Z",
-    "used_text": "UK prosecutors on Wednesday charged self-described misogynist influencer Andrew Tate with four counts of committing sexual acts with a 15-year-old girl. In addition to the four new charges, Tate faces 42 counts in the UK including for rape, prostitution and extreme pornography."
-   }
-  ],
-  "created": "2026-12-09T16:31:50Z",
-  "url": "a/2026-12-09-uk-police-charge-andrew-tate-5b58.html"
- },
- {
-  "id": "248309944d3e920d",
-  "region": "international",
-  "category": "news",
-  "title": "Israel's Eisenkot Seals Coalition Deal",
-  "summary": "Gadi Eisenkot has secured a coalition agreement with an ultra-Orthodox party ahead of a parliamentary vote.",
-  "paragraphs": [
-   "According to Sky News and France 24, Israel's Gadi Eisenkot has sealed a coalition deal with the United Torah Judaism party for the alliance to join his emerging government.",
-   "The opposition leader requires a simple majority in a confidence vote scheduled for Thursday to succeed Prime Minister Benjamin Netanyahu, according to BBC News and France 24 reports."
-  ],
-  "sources": [
-   {
-    "source": "BBC News",
-    "title": "Israel's Eisenkot expands coalition ahead of vote as deal agreed with ultra-Orthodox party",
-    "link": "https://www.bbc.co.uk/news/articles/c54gn4yvp32jo?at_medium=RSS&at_campaign=rss",
-    "published": "2026-12-09T15:39:22Z",
-    "used_text": "The opposition leader needs a simple majority in a confidence vote currently scheduled for Thursday to succeed Prime Minister Benjamin Netanyahu."
-   },
-   {
-    "source": "France 24",
-    "title": "Israel's Eisenkot set to oust Netanyahu after sealing deal with ultra-Orthodox party",
-    "link": "https://www.france24.com/en/video/20261209-israel-s-eisenkot-set-to-oust-netanyahu-after-sealing-deal-with-ultra-orthodox-party",
-    "published": "2026-12-09T14:59:13Z",
-    "used_text": "Israel's ​ex-military chief Gadi Eisenkot appeared set to oust Prime Minister Benjamin Netanyahu in a key vote in parliament this week after clinching a coalition deal on Wednesday with an ultra-Orthodox Jewish party to join his emerging government. France 24's Noga Tarnopolsky has the latest."
-   },
-   {
-    "source": "Sky News",
-    "title": "Israel's Eisenkot seals coalition deal in major step towards ousting Netanyahu, his party says",
-    "link": "https://news.sky.com/story/israels-gadi-eisenkot-seals-coalition-deal-in-major-step-towards-ousting-benjamin-netanyahu-his-party-says-13621894",
-    "published": "2026-12-09T12:57:00Z",
-    "used_text": "Israel's Gadi Eisenkot has sealed a coalition deal with United Torah Judaism (UTJ) for the alliance to join his emerging government, his Yashar party has said."
-   }
-  ],
-  "created": "2026-12-09T16:31:50Z",
-  "url": "a/2026-12-09-israel-s-eisenkot-seals-coalition-deal-2483.html"
- },
- {
-  "id": "2a465a7e67ac01d1",
-  "region": "international",
-  "category": "news",
-  "title": "Iran Shuts Down Amid Energy Crisis",
-  "summary": "Iran ordered a nationwide shutdown for a public holiday and to conserve fuel during energy shortages.",
-  "paragraphs": [
-   "According to France 24 and Euronews, Iran declared a public holiday and ordered a nationwide government shutdown on Wednesday to cope with severe energy shortages and a flu surge.",
-   "While local authorities attributed the closures to winter fuel disruptions and soaring flu infections, US officials championed the shutdown as evidence that economic sanctions and blockades against Tehran are working, reports Al Jazeera and Euronews state."
-  ],
-  "sources": [
-   {
-    "source": "France 24",
-    "title": "'Economic asphyxiation': Iran shuts govt amid energy shortages",
-    "link": "https://www.france24.com/en/video/20261209-economic-asphyxiation-iran-shuts-govt-amid-energy-shortages",
-    "published": "2026-12-09T15:49:48Z",
-    "used_text": "Businesses have shut down in Iran on Wednesday, after the government declared a public holiday to cope with energy shortages. While this is not an uncommon occurence in the country, the US has championed it as a sign their sanctions and blockade against Iran are working."
-   },
-   {
-    "source": "Euronews",
-    "title": "Tehran residents react as Iran shuts schools and banks to save fuel",
-    "link": "https://www.euronews.com/video/2026/12/09/tehran-residents-react-as-iran-shuts-schools-and-banks-to-save-fuel",
-    "published": "2026-12-09T15:45:51Z",
-    "used_text": "Iran has shut schools, government offices and public facilities for a day as authorities seek to conserve fuel amid worsening energy shortages."
-   },
-   {
-    "source": "CNBC",
-    "title": "Iran orders nationwide shutdown amid flu surge and fuel shortages",
-    "link": "https://www.cnbc.com/2026/12/09/iran-shutdown-flu-fuel-shortage.html",
-    "published": "2026-12-09T14:06:17Z",
-    "used_text": "Iran ordered a nationwide shutdown to contain a flu surge and conserve fuel as war damage strained gas supplies ahead of peak winter demand."
-   },
-   {
-    "source": "France 24",
-    "title": "Iran declares public holiday, govt shutdown amid energy shortages",
-    "link": "https://www.france24.com/en/video/20261209-iran-declares-public-holiday-govt-shutdown-amid-energy-shortages",
-    "published": "2026-12-09T12:58:40Z",
-    "used_text": "Iran declared a one-day government shutdown and a public holiday on Wednesday to conserve fuel as the Middle East war strains energy supplies, prompting US officials to claim Tehran had been brought \"to the brink\" by American economic pressure. France 24’s correspondent in Iran Reza Sayah has the…"
-   },
-   {
-    "source": "Al Jazeera",
-    "title": "Iran orders one-day shutdown to curb flu surge and fuel shortages",
-    "link": "https://www.aljazeera.com/economy/2026/12/9/iran-orders-one-day-shutdown-to-curb-flu-surge-and-fuel-shortages?traffic_source=rss",
-    "published": "2026-12-09T12:22:26Z",
-    "used_text": "Iran shuts offices for the day as soaring flu infections and winter fuel disruptions test the strained economy."
-   }
-  ],
-  "created": "2026-12-09T16:31:50Z",
-  "url": "a/2026-12-09-iran-shuts-down-amid-energy-crisis-2a46.html"
- },
- {
-  "id": "0739d6be1b69b55b",
-  "region": "international",
-  "category": "news",
-  "title": "French Government Forces Budget Through Parliament",
-  "summary": "The French government used a constitutional power to force a partial budget through parliament, risking no-confidence votes.",
-  "paragraphs": [
-   "According to France 24, the French government on Tuesday used a constitutional power to force part of its budget for next year through parliament, exposing the administration to potential no-confidence votes.",
-   "Prime Minister Sébastien Lecornu is expected to invoke article 49-3 of the constitution several times this week. Critics like Renaud Foucart warned that the budget will make the country's overall financial situation even worse."
-  ],
-  "sources": [
-   {
-    "source": "France 24",
-    "title": "Article 49.3: Lecornu's 'very bad budget will make France's overall financial situation even worse'",
-    "link": "https://www.france24.com/en/article-49-3-lecornu-s-very-bad-budget-will-make-france-s-overall-financial-situation-even-worse",
-    "published": "2026-12-09T14:35:30Z",
-    "used_text": "Genie Godula is pleased to welcome Renaud Foucart, Senior Lecturer at Lancaster University. France's budget crisis is raising difficult questions about the country's political direction and the stark choices awaiting the next president in 2027. Foucart examines the government's inability to pass a…"
-   },
-   {
-    "source": "France 24",
-    "title": "French govt forces through partial budget, triggers no-confidence motions",
-    "link": "https://www.france24.com/en/video/20261209-french-govt-forces-through-partial-budget-triggers-no-confidence-motions",
-    "published": "2026-12-09T13:01:54Z",
-    "used_text": "The French government on Tuesday used a constitutional power to force part of its budget for next year through parliament, exposing itself to a no-confidence vote. Prime minister Sébastien Lecornu is expected to invoke article 49-3 of the constitution several times this week in an effort to get…"
-   }
-  ],
-  "created": "2026-12-09T16:31:50Z",
-  "url": "a/2026-12-09-french-government-forces-budget-through-parliament-0739.html"
- },
- {
-  "id": "abeab50984f25ba5",
-  "region": "international",
-  "category": "news",
-  "title": "German Far-Right Takes Control in Saxony-Anhalt",
-  "summary": "The far-right AfD has taken charge of Saxony-Anhalt, drawing sharp criticism and mass protests across Germany.",
-  "paragraphs": [
-   "According to BBC News and France 24, the far-right AfD won a vote to take control of the eastern German state of Saxony-Anhalt, marking the first time a far-right government has come to power in a German state since World War Two.",
-   "Opponents heavily criticised Friedrich Merz, accusing him of a failure of leadership, while thousands of people rallied across Germany in response to the political shift, reports BBC News and France 24."
-  ],
-  "sources": [
-   {
-    "source": "BBC News",
-    "title": "Germany's Merz heavily criticised as far-right AfD takes charge in eastern state",
-    "link": "https://www.bbc.co.uk/news/articles/cw5y177rm3rlo?at_medium=RSS&at_campaign=rss",
-    "published": "2026-12-09T15:45:58Z",
-    "used_text": "Opponents have accused Merz of a failure of leadership after the AfD won a vote to take control of Saxony-Anhalt."
-   },
-   {
-    "source": "DW",
-    "title": "Germany: Merz vows to protect rights of everyone, including minorities",
-    "link": "https://www.dw.com/en/germany-merz-vows-to-protect-rights-of-everyone-including-minorities/live-80174550?maca=en-rss-en-all-1573-rdf",
-    "published": "2026-12-09T13:29:00Z",
-    "used_text": "Chancellor Friedrich Merz promised to protect the rights of everyone in Germany after the AfD's Ulrich Siegmund settled into his seat as premier of Saxony-Anhalt. Follow DW for more."
-   },
-   {
-    "source": "France 24",
-    "title": "Thousands rally across Germany after far right takes power in Saxony-Anhalt",
-    "link": "https://www.france24.com/en/video/20261209-thousands-rally-across-germany-after-far-right-takes-power-in-saxony-anhalt",
-    "published": "2026-12-09T13:00:33Z",
-    "used_text": "In Germany, for the first time since World War Two, a far-right government has come to power in the state of Saxony-Anhalt. The AfD says it is not associated with Neo-Nazism, although some eastern branches have been designated as extremist by Germany's domestic intelligence agency. Following the…"
-   }
-  ],
-  "created": "2026-12-09T16:31:50Z",
-  "url": "a/2026-12-09-german-far-right-takes-control-in-saxony-anhalt-abea.html"
- },
- {
-  "id": "af4bb9ddc6ed618c",
-  "region": "international",
-  "category": "news",
-  "title": "Dani Alves Rape Conviction Reversal Confirmed",
-  "summary": "Spain's Supreme Court has confirmed the reversal of the former footballer's rape conviction.",
-  "paragraphs": [
-   "According to Al Jazeera and Euronews, Spain's Supreme Court confirmed the reversal of the decision regarding former Barcelona and Brazil footballer Dani Alves.",
-   "Al Jazeera reported that the top court ruled on the basis of sufficient evidence to convict the player, while Euronews noted the high court clarified that insufficient evidence does not mean the complainant lied."
-  ],
-  "sources": [
-   {
-    "source": "Al Jazeera",
-    "title": "Dani Alves’s rape conviction reversal confirmed by Spanish Supreme Court",
-    "link": "https://www.aljazeera.com/sports/2026/12/9/dani-alvess-rape-conviction-reversal-confirmed-by-spanish-supreme-court?traffic_source=rss",
-    "published": "2026-12-09T15:08:01Z",
-    "used_text": "Spain's top court reversed the decision on the basis of 'sufficient evidence to convict' the Brazilian footballer."
-   },
-   {
-    "source": "Euronews",
-    "title": "Spanish Supreme Court confirms Dani Alves acquittal over sexual assault charge",
-    "link": "https://www.euronews.com/2026/12/09/spanish-supreme-court-confirms-dani-alves-acquittal-over-sexual-assault-charge",
-    "published": "2026-12-09T14:22:02Z",
-    "used_text": "The high court rejects appeals from the public prosecutor and the complainant, clarifying that insufficient evidence to convict the ex-Barcelona player does not mean the complainant lied."
-   }
-  ],
-  "created": "2026-12-09T16:31:50Z",
-  "url": "a/2026-12-09-dani-alves-rape-conviction-reversal-confirmed-af4b.html"
- },
- {
-  "id": "5a63e3aa865578bc",
-  "region": "international",
-  "category": "news",
-  "title": "Israel Repeals Judicial Reform Laws",
-  "summary": "The Israeli parliament has repealed a signature legislative measure regarding the country's judiciary.",
-  "paragraphs": [
-   "According to France 24 and Al Jazeera, Israel's parliament has repealed a key legislative move introduced by Prime Minister Benjamin Netanyahu involving judicial reforms and appointments.",
-   "The repeal marked a major legislative win for Gadi Eisenkot ahead of a parliamentary vote to oust Netanyahu, according to Al Jazeera and France 24 reports."
-  ],
-  "sources": [
-   {
-    "source": "France 24",
-    "title": "Israel parliament repeals key parts of Netanyahu's judicial overhaul",
-    "link": "https://www.france24.com/en/video/20261209-israel-parliament-repeals-key-parts-of-netanyahu-s-judicial-overhaul",
-    "published": "2026-12-09T14:57:23Z",
-    "used_text": "Israel's parliament has repealed one of Benjamin Netanyahu's signature, and highly divisive, legislative moves - a reform to the judiciary. This comes before a key vote in the Knesset to oust Netanyahu from office. Solange Mougin has more."
-   },
-   {
-    "source": "Al Jazeera",
-    "title": "Israel’s Knesset repeals Netanyahu-backed law on judicial appointments",
-    "link": "https://www.aljazeera.com/video/newsfeed/2026/12/9/9-12-clip-israel-knesset-repeals-netanyahu-judicial-selection-law?traffic_source=rss",
-    "published": "2026-12-09T13:51:15Z",
-    "used_text": "Israel’s parliament has passed a bill that reverses a key measure introduced by Prime Minister Benjamin Netanyahu."
-   },
-   {
-    "source": "Al Jazeera",
-    "title": "Israel’s Knesset overturns Netanyahu’s judicial reforms",
-    "link": "https://www.aljazeera.com/news/2026/12/9/israels-knesset-overturns-netanyahus-judicial-reforms?traffic_source=rss",
-    "published": "2026-12-09T11:49:56Z",
-    "used_text": "Eisenkot's first major legislative win repeals the controversial 2025 law that sparked protests across Israel"
-   }
-  ],
-  "created": "2026-12-09T16:31:50Z",
-  "url": "a/2026-12-09-israel-repeals-judicial-reform-laws-5a63.html"
- },
- {
-  "id": "10276d38009b305b",
-  "region": "international",
-  "category": "news",
-  "title": "European Union Proposes Caged Farming Ban",
-  "summary": "The European Commission has unveiled a bill to phase out caged poultry farming and the killing of male chicks.",
-  "paragraphs": [
-   "According to Euronews, the European Commission unveiled a bill on Wednesday proposing to phase out caged poultry farming within 12 years and to end the systematic killing of male chicks within five years.",
-   "Animal welfare groups welcomed the proposed bans but stated that the transition periods allowed for the agricultural sector are far too long, Euronews reported."
-  ],
-  "sources": [
-   {
-    "source": "Euronews",
-    "title": "EU proposes ban on caged poultry farming but gives farmers 12 years to comply",
-    "link": "https://www.euronews.com/2026/12/09/eu-proposes-ban-on-caged-poultry-farming-but-gives-farmers-12-years-to-comply",
-    "published": "2026-12-09T15:54:42Z",
-    "used_text": "The European Commission has proposed phasing out caged poultry farming within 12 years and ending the systematic killing of male chicks within five, in a bill unveiled on Wednesday. Animal welfare groups welcomed the bans but say the transition periods are too long."
-   }
-  ],
-  "created": "2026-12-09T16:31:50Z",
-  "url": "a/2026-12-09-european-union-proposes-caged-farming-ban-1027.html"
- },
- {
-  "id": "f1df79dce801d61d",
-  "region": "international",
-  "category": "sports",
-  "title": "Christian Eriksen Retires from Football",
-  "summary": "Denmark midfielder Christian Eriksen has announced his retirement from professional football at age 34.",
-  "paragraphs": [
-   "According to Al Jazeera and BBC News, Denmark midfielder Christian Eriksen has announced his retirement from professional football at the age of 34.",
-   "Al Jazeera and BBC reports noted that Eriksen decided to quit months after collapsing on the pitch for the second time in five years, stating that it is time to move on."
-  ],
-  "sources": [
-   {
-    "source": "Al Jazeera",
-    "title": "Denmark’s Christian Eriksen retires from professional football at 34",
-    "link": "https://www.aljazeera.com/video/newsfeed/2026/12/9/9-12-sv-christian-eriksen-retires-professional-football?traffic_source=rss",
-    "published": "2026-12-09T15:27:16Z",
-    "used_text": "Denmark midfielder Christian Eriksen announces his retirement from professional football."
-   },
-   {
-    "source": "Al Jazeera",
-    "title": "Denmark’s Eriksen, who collapsed on the pitch twice, retires from football",
-    "link": "https://www.aljazeera.com/sports/2026/12/9/denmarks-eriksen-who-collapsed-on-pitch-twice-retires-from-football?traffic_source=rss",
-    "published": "2026-12-09T13:35:08Z",
-    "used_text": "Christian Eriksen quits months after collapsing for the second time in five years, saying it is 'time to move on'."
-   },
-   {
-    "source": "BBC News",
-    "title": "Denmark midfielder Eriksen retires aged 34",
-    "link": "https://www.bbc.co.uk/sport/football/articles/ck79244559y1o?at_medium=RSS&at_campaign=rss",
-    "published": "2026-12-09T12:31:18Z",
-    "used_text": "Former Tottenham, Brentford and Manchester United midfielder Christian Eriksen retires from professional football at the age of 34."
-   }
-  ],
-  "created": "2026-12-09T16:31:50Z",
-  "url": "a/2026-12-09-christian-eriksen-retires-from-football-f1df.html"
- },
- {
-  "id": "3c3c7b3bc68f3764",
-  "region": "international",
-  "category": "sports",
-  "title": "Crowds Boo Australia Captain Cummins",
-  "summary": "Australia captain Pat Cummins was booed by sections of the crowd during the first Test against New Zealand.",
-  "paragraphs": [
-   "According to Al Jazeera and BBC News, Australia captain Pat Cummins was booed by parts of the crowd during the first Test against New Zealand at Perth.",
-   "The hostile reception came during his first appearance since the sandpapergate scandal reignited, coinciding with a century scored on debut by teammate Jack Clayton, reports Al Jazeera and BBC News."
-  ],
-  "sources": [
-   {
-    "source": "BBC News",
-    "title": "Boos for Australia captain Cummins as Clayton makes century on debut",
-    "link": "https://www.bbc.co.uk/sport/cricket/articles/cvwy02kz20jko?at_medium=RSS&at_campaign=rss",
-    "published": "2026-12-09T10:38:24Z",
-    "used_text": "Captain Pat Cummins is booed by parts of the Australian crowd in the first Test against New Zealand on his first appearance since the sandpapergate scandal reignited."
-   }
-  ],
-  "created": "2026-12-09T16:31:50Z",
-  "url": "a/2026-12-09-crowds-boo-australia-captain-cummins-3c3c.html"
- },
- {
-  "id": "720097697cdcef61",
-  "region": "local",
-  "category": "news",
-  "title": "Parliament Approves Two-Month Extension of Governor's Rule in KP",
-  "summary": "Pakistan's parliament has approved a resolution extending governor's rule in Khyber Pakhtunkhwa for two months despite strong opposition.",
-  "paragraphs": [
-   "A joint sitting of Parliament passed a resolution extending governor's rule in Khyber Pakhtunkhwa by two months amid protests from the opposition, Dawn and 92 News reported. According to Dawn, the federal government originally imposed governor's rule along with an emergency on Oct 11 for an initial two months.",
-   "ARY News reported that Tariq Fazal announced the two-month extension, noting that the Pakistan Peoples Party never opposed the decision. Geo News reported that Raja Nasir criticized the PPP for backing the move, while ARY News confirmed that Bilawal Bhutto supported extending the measure."
-  ],
-  "sources": [
-   {
-    "source": "Geo News",
-    "title": "Raja Nasir blasts PPP over support for KP governor's rule extension",
-    "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQV3JCV05DbjFOYTgwaF9faDJfc0tPQzlqREwxTFdXR2RPR0lzWTlQdjJ2dkRwVWgtQVZ3RDAwc01yMnhiYXo3d1lWT0w4SjB2a0d1bmkweGswZy1pdXF6WDBqUjdXODlwS0lZdXBiME90SHJqeldJUWVtYWNpc3dwelQwUVd5dlZxdGlLcWZtWTcwTVcyUVFSMWVlMnlwQV9D?oc=5",
-    "published": "2026-12-09T00:38:58Z",
-    "used_text": ""
-   },
-   {
-    "source": "ARY News",
-    "title": "Governor’s rule in KP extended by two months, Says Tariq Fazal",
-    "link": "https://arynews.tv/governors-rule-in-kp-extended-by-two-months-says-tariq-fazal",
-    "published": "2026-12-08T19:29:15Z",
-    "used_text": "Governor’s rule in KP extended by two months, Says Tariq Fazal"
-   },
-   {
-    "source": "Dawn",
-    "title": "Joint sitting of Parliament approves resolution for extension of governor's rule in KP amid opposition outcry",
-    "link": "https://www.dawn.com/news/2049855/joint-sitting-of-parliament-approves-resolution-for-extension-of-governors-rule-in-kp-amid-opposition-outcry",
-    "published": "2026-12-08T15:11:51Z",
-    "used_text": "ISLAMABAD: A joint sitting of Parliament on Tuesday approved a resolution extending governor’s rule in Khyber Pakhtunkhwa amid an outcry from the opposition. The Centre had imposed governor’s rule in the province on Oct 11 for an initial period of two months, along with emergency, citing the…"
-   },
-   {
-    "source": "ARY News",
-    "title": "PPP never opposed extension of governor’s rule in KP, says Tariq Fazal Chaudhry",
-    "link": "https://arynews.tv/ppp-never-opposed-extension-of-governors-rule-in-kp-says-tariq-fazal-chaudhry",
-    "published": "2026-12-08T15:00:48Z",
-    "used_text": "PPP never opposed extension of governor’s rule in KP, says Tariq Fazal Chaudhry"
-   },
-   {
-    "source": "ARY News",
-    "title": "Bilawal Bhutto backs extension of governor’s rule in KP",
-    "link": "https://arynews.tv/bilawal-bhutto-backs-extension-of-governors-rule-in-kp",
-    "published": "2026-12-08T14:05:20Z",
-    "used_text": "Bilawal Bhutto backs extension of governor’s rule in KP"
-   },
-   {
-    "source": "92 News",
-    "title": "Parliament approves two-month extension of governor’s rule in KP",
-    "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOazl4REJsN24zOHVaMVhXRWQzN1hhVXluWERkMWplUGh2NE43bmVxTVdOaVRQZnRDbzNRU21OVmZnUk1aOW5BTGthQnRzZG4waFFhc3UwUzBCblk3U2c2R2I0SzNqaXFrY1J6NHNHZVhqdHk0TnlVa0NpZEJLdXRRTnhBMERheHpoeDV0WWFDUVZyMG9yUWVOaFNiRQ?oc=5",
-    "published": "2026-12-08T13:27:13Z",
-    "used_text": ""
-   }
-  ],
-  "created": "2026-12-09T01:17:45Z",
-  "url": "a/2026-12-09-parliament-approves-two-month-extension-of-governor-s-rule-7200.html"
- },
- {
-  "id": "3bbb29ff24933594",
-  "region": "local",
-  "category": "news",
-  "title": "Pakistan Pledges Justice Following Fatal Reko Diq Attack",
-  "summary": "Pakistani authorities have pledged to pursue justice after an attack on the Reko Diq copper-gold project.",
-  "paragraphs": [
-   "ARY News reported that Pakistan has vowed to bring the individuals responsible for the assault on the Reko Diq project to justice. In the aftermath of the incident, officials Mohsin Naqvi and Sarfraz Bugti visited the project site.",
-   "According to Dawn, the deadly weekend assault by terrorists targeted Barrick Mining's Reko Diq copper-gold development. The brother of Juan Enslin, a 38-year-old South African supply chain manager who was killed in the attack, stated that terrorists had sent a hostage video after Enslin hid during the assault."
-  ],
-  "sources": [
-   {
-    "source": "ARY News",
-    "title": "Pakistan vows to bring Reko Diq attack perpetrators to justice",
-    "link": "https://arynews.tv/pakistan-vows-to-bring-reko-diq-attack-perpetrators-to-justice-pm-says",
-    "published": "2026-12-08T19:47:02Z",
-    "used_text": "Pakistan vows to bring Reko Diq attack perpetrators to justice"
-   },
-   {
-    "source": "Dawn",
-    "title": "Brother of South African killed in Reko Diq attack says terrorists sent hostage video",
-    "link": "https://www.dawn.com/news/2049904/brother-of-south-african-killed-in-reko-diq-attack-says-terrorists-sent-hostage-video",
-    "published": "2026-12-08T18:02:13Z",
-    "used_text": "Juan Enslin was sending messages to his family in South Africa as gunfire and explosions ripped through Barrick Mining’s Reko Diq copper-gold project, where terrorists launched a deadly attack over the weekend. The 38-year-old supply chain manager had been hiding during the assault but was able to…"
-   },
-   {
-    "source": "ARY News",
-    "title": "Mohsin Naqvi, Sarfraz Bugti visit Reko Diq project",
-    "link": "https://arynews.tv/mohsin-naqvi-sarfraz-bugti-visit-reko-diq-project",
-    "published": "2026-12-08T14:26:06Z",
-    "used_text": "Mohsin Naqvi, Sarfraz Bugti visit Reko Diq project"
-   }
-  ],
-  "created": "2026-12-09T01:17:45Z",
-  "url": "a/2026-12-09-pakistan-pledges-justice-following-fatal-reko-diq-attack-3bbb.html"
- },
- {
-  "id": "0e1717a853b9bc24",
-  "region": "local",
-  "category": "news",
-  "title": "Government Decreases Diesel Price While Leaving Petrol Rates Unchanged",
-  "summary": "Fuel consumers will see a reduction in diesel prices as petrol charges remain steady across Pakistan.",
-  "paragraphs": [
-   "The federal government has reduced the price of diesel while keeping petrol rates unchanged, according to reports from Aaj News and ARY News. ARY News reported that the Oil and Gas Regulatory Authority cut diesel prices while holding petrol steady.",
-   "Providing further specifics, Dawn reported that the government slashed the price of diesel by Rs4 per litre, maintaining petrol at its existing level."
-  ],
-  "sources": [
-   {
-    "source": "ARY News",
-    "title": "Petrol price unchanged as OGRA cuts diesel price",
-    "link": "https://arynews.tv/petrol-price-unchanged-as-ogra-cuts-diesel-price",
-    "published": "2026-12-08T17:51:02Z",
-    "used_text": "Petrol price unchanged as OGRA cuts diesel price"
-   },
-   {
-    "source": "Aaj News",
-    "title": "Government cuts diesel price, keeps petrol unchanged",
-    "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQZHd5Y0NDWVpqWWsyZWRucTNrd3lwQlNvcThLQmIxang1RV82ektzV1JaUUdEamJHdllnNGRKcUNkbkN6d2NhbHhvbVlldXZlWC1Sa2habVNETjg5TTFiZDllUzZqWXpPSTRyODRVN2ZLcTJYRlQwSHJEa0M3RHZ5VmVkaEFaUDRGM1dlcUI2UmV5WlU?oc=5",
-    "published": "2026-12-08T17:32:02Z",
-    "used_text": ""
-   },
-   {
-    "source": "Dawn",
-    "title": "Govt cuts diesel price by Rs4 per litre, keeps petrol price unchanged",
-    "link": "https://www.dawn.com/news/2049896/govt-cuts-diesel-price-by-rs4-per-litre-keeps-petrol-price-unchanged",
-    "published": "2026-12-08T17:31:37Z",
-    "used_text": "& · ● ●"
-   }
-  ],
-  "created": "2026-12-09T01:17:45Z",
-  "url": "a/2026-12-09-government-decreases-diesel-price-while-leaving-petrol-rates-unchanged-0e17.html"
- },
- {
-  "id": "b4d2f8ed8b0b97f4",
-  "region": "local",
-  "category": "news",
-  "title": "Four Soldiers Martyred and 11 Terrorists Killed Along Border in Kurram",
-  "summary": "A border clash in Kurram resulted in the deaths of four Pakistani soldiers and 11 terrorists.",
-  "paragraphs": [
-   "According to the Inter-Services Public Relations reported by Geo News, four Pakistani soldiers were martyred during a confrontation along the border with Afghanistan in Kurram.",
-   "The military's media wing also stated that security forces killed 11 terrorists during the operation along the Pak-Afghan border area."
-  ],
-  "sources": [
-   {
-    "source": "Geo News",
-    "title": "Four soldiers martyred, 11 terrorists killed along Pak-Afghan border in Kurram: ISPR",
-    "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxOUXV3TGk5RWdsd3piS3BlWDJ1MmQyaHp6eng5cFAzLWJvcjBYRHpaUEd0YjRXVmdSUjhSVkRGZGVSeUU0em5ON3F0VnlpbTFyM1hybktWRkg2NUdzaHM2elBiMG15U0U2akxvLTY2d0ZSQjFZRzI4UGR3ZE1nZlFGbXp2Tl8wd3dPb1hkMzl6UmFUd0xXd2c?oc=5",
-    "published": "2026-12-08T13:28:00Z",
-    "used_text": ""
-   }
-  ],
-  "created": "2026-12-09T01:17:45Z",
-  "url": "a/2026-12-09-four-soldiers-martyred-and-11-terrorists-killed-along-border-b4d2.html"
- },
- {
-  "id": "ef2d9b82c5f93722",
-  "region": "local",
-  "category": "news",
-  "title": "Pakistan Railways Increases Economy Class Berth Rates Threefold",
-  "summary": "Pakistan Railways has implemented a steep increase in Economy Class berth reservations.",
-  "paragraphs": [
-   "Passengers traveling on Pakistan's rail network face higher costs after Pakistan Railways decided to triple its berth fees for Economy Class travelers, ARY News reported.",
-   "Samaa similarly reported that Pakistan Railways increased its Economy Class berth charges to three times the previous amount."
-  ],
-  "sources": [
-   {
-    "source": "Samaa",
-    "title": "Pakistan Railways triples Economy Class berth charges",
-    "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxONmFHWXpORGIybTRXbnF2Nm9tQldfT1hCeTNaQ0oyc0EzaHQ4MWhzMUNGaXhrWlFRM3dQWG0xclZNckNrZ2J1dXh6ZWpCNl91dHlvbkwzcVp3REZqcGw2d01Edk5jeE9WenFtWTRNUlZobk9rOHJSYW85Qm9QNTFqSkZiT0lubDlnT3pGcldn?oc=5",
-    "published": "2026-12-08T17:27:12Z",
-    "used_text": ""
-   },
-   {
-    "source": "ARY News",
-    "title": "Pakistan Railways triples economy berth fee",
-    "link": "https://arynews.tv/pakistan-railways-triples-economy-berth-fee",
-    "published": "2026-12-08T15:59:25Z",
-    "used_text": "Pakistan Railways triples economy berth fee"
-   }
-  ],
-  "created": "2026-12-09T01:17:45Z",
-  "url": "a/2026-12-09-pakistan-railways-increases-economy-class-berth-rates-threefold-ef2d.html"
- },
- {
-  "id": "d7f9599fde5fb57a",
-  "region": "local",
-  "category": "news",
-  "title": "PTM Former Lawmaker Ali Wazir Sentenced to Five Years in Prison",
-  "summary": "Former parliamentarian Ali Wazir has been handed a five-year prison sentence by a Jamshoro trial court.",
-  "paragraphs": [
-   "Dawn reported that a Jamshoro trial court has sentenced Ali Wazir, a former Member of the National Assembly associated with the outlawed Pashtun Tahaffuz Movement, to five years behind bars.",
-   "The ruling stems from a March case accusing Wazir of abetting and instigating workers against law enforcement agencies. The written judgement in the case was dated Dec 7."
-  ],
-  "sources": [
-   {
-    "source": "Dawn",
-    "title": "Ali Wazir sentenced to 5 years in jail in case pertaining to 'instigating’ PTM workers",
-    "link": "https://www.dawn.com/news/2049901/ali-wazir-sentenced-to-5-years-in-jail-in-case-pertaining-to-instigating-ptm-workers",
-    "published": "2026-12-08T17:40:25Z",
-    "used_text": "HYDERABAD: A Jamshoro trial court has sentenced former MNA Ali Wazir of the outlawed Pashtun Tahaffuz Movement (PTM) to five years in a March case accusing him of “abetting and instigating” workers against law enforcement agencies, it emerged on Tuesday. In the judgement, dated Dec 7, a copy of…"
-   }
-  ],
-  "created": "2026-12-09T01:17:45Z",
-  "url": "a/2026-12-09-ptm-former-lawmaker-ali-wazir-sentenced-to-five-years-d7f9.html"
- },
- {
-  "id": "ad24383e766027e9",
-  "region": "local",
-  "category": "news",
-  "title": "Senate Secretariat Confirms Release of Detained JUI-F Senator Maulana Abdul Wasey",
-  "summary": "The Senate Secretariat announced that JUI-F Senator Maulana Abdul Wasey was released following detention under the MPO.",
-  "paragraphs": [
-   "A statement released by the Senate Secretariat confirmed that Senator Maulana Abdul Wasey of Jamiat Ulema-i-Islam-Fazl has been released, Dawn reported on Tuesday.",
-   "Maulana Abdul Wasey was previously detained under the Maintenance of Public Order Ordinance. According to the Senate Secretariat, his release occurred on Dec 7 after discussions regarding his custody."
-  ],
-  "sources": [
-   {
-    "source": "Dawn",
-    "title": "Senate Secretariat says JUI-F senator detained under MPO has been released",
-    "link": "https://www.dawn.com/news/2049892/senate-secretariat-says-jui-f-senator-detained-under-mpo-has-been-released",
-    "published": "2026-12-08T15:31:24Z",
-    "used_text": "ISLAMABAD/QUETTA: A statement issued by the Senate Secretariat on Tuesday said that Jamiat Ulema-i-Islam-Fazl’s (JUI-F) Senator Maulana Abdul Wasey, who was detained under the Maintenance of Public Order (MPO) Ordinance, was released on Dec 7. “Following deliberations on the detention of Senator…"
-   }
-  ],
-  "created": "2026-12-09T01:17:45Z",
-  "url": "a/2026-12-09-senate-secretariat-confirms-release-of-detained-jui-f-senator-ad24.html"
- },
- {
-  "id": "53cd9926db8f3521",
-  "region": "local",
-  "category": "news",
-  "title": "Nine People Killed in Karakoram Highway Traffic Crash in Lower Kohistan",
-  "summary": "A fatal road accident along the Karakoram Highway in Lower Kohistan has left nine people dead.",
-  "paragraphs": [
-   "A deadly traffic incident occurred in the Lower Kohistan district along the Karakoram Highway, Aaj News reported.",
-   "The broadcaster reported that the fatal crash on the highway resulted in 9 fatalities."
-  ],
-  "sources": [
-   {
-    "source": "Aaj News",
-    "title": "Lower Kohistan | Karakoram Highway Accident | 9 Fatalities",
-    "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPRDhfOE5GMktXX2ZUTEVHa0VCRV9GbnpDRTVnQkI2ZlV3aFNXUW1KVk5XNWc0ZW1LaDFZVFhRcllVeVZvcUNGOFNYSHF1XzlzOC0yLVAyVVN5LTlQUmlHYkhxcUdDTWJmMzFEbTMyc1Z2WkV6NmZ2YzhtalcwTzBtT09KVWhTQTV1Y09VWTk1R2lCeEx4MGdpSlFEOUhNQnlvZjFj?oc=5",
-    "published": "2026-12-08T17:52:04Z",
-    "used_text": ""
-   }
-  ],
-  "created": "2026-12-09T01:17:45Z",
-  "url": "a/2026-12-09-nine-people-killed-in-karakoram-highway-traffic-crash-in-53cd.html"
- },
- {
-  "id": "1ead27248a2eb3fa",
-  "region": "local",
-  "category": "sports",
-  "title": "PCB Launches Trade Window and Permits Additional Signing for PSL 12",
-  "summary": "The Pakistan Cricket Board has initiated player movement mechanisms for the twelfth edition of the Pakistan Super League.",
-  "paragraphs": [
-   "The Pakistan Cricket Board has officially opened the trade window for franchises ahead of the upcoming PSL 12 tournament, ARY News reported.",
-   "In a related administrative decision, 92 News reported that the PCB has permitted teams competing in PSL 12 to make one additional direct signing to bolster their rosters."
-  ],
-  "sources": [
-   {
-    "source": "ARY News",
-    "title": "PCB opens trade window for PSL 12",
-    "link": "https://arynews.tv/pcb-opens-trade-window-for-psl-12",
-    "published": "2026-12-08T14:01:56Z",
-    "used_text": "PCB opens trade window for PSL 12"
-   },
-   {
-    "source": "92 News",
-    "title": "PSL 12: PCB allows franchises one additional direct signing",
-    "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNNHhYQWQzb0d4SklEcWFtX0JySFdKZ3RZbEhnRmF0SVRTLWRzT0pmMFRpb19PYVhrMlo1TEJwTVd1REZoRThfamlHTHd3NzM4VEdOa3VUWFprSXQ3cmJMV2xqWkRuR1Z6aEJMNldjSTdMWE9OOEhnaW9CWDg5X3JRbkhjekJ4enVqa21GZ1d5eVp5a255?oc=5",
-    "published": "2026-12-08T13:27:13Z",
-    "used_text": ""
-   }
-  ],
-  "created": "2026-12-09T01:17:45Z",
-  "url": "a/2026-12-09-pcb-launches-trade-window-and-permits-additional-signing-for-1ead.html"
- },
- {
-  "id": "2ad0090cd55da648",
-  "region": "local",
-  "category": "sports",
-  "title": "Pakistan Clinches Gold at Special Olympics Asia-Pacific Basketball Tournament",
-  "summary": "Pakistan secured first place in the Special Olympics Asia-Pacific 3x3 Basketball Championship.",
-  "paragraphs": [
-   "The Pakistani basketball squad achieved top honors at the Special Olympics Asia-Pacific 3x3 Basketball Championship, ARY News reported.",
-   "The national side earned the gold medal after completing a successful campaign in the regional competition."
-  ],
-  "sources": [
-   {
-    "source": "ARY News",
-    "title": "Pakistan wins gold at Special Olympics Asia-Pacific 3×3 Basketball Championship",
-    "link": "https://arynews.tv/pakistan-wins-gold-at-special-olympics-asia-pacific-3x3-basketball-championship",
-    "published": "2026-12-08T20:22:12Z",
-    "used_text": "Pakistan wins gold at Special Olympics Asia-Pacific 3×3 Basketball Championship"
-   }
-  ],
-  "created": "2026-12-09T01:17:45Z",
-  "url": "a/2026-12-09-pakistan-clinches-gold-at-special-olympics-asia-pacific-basketball-2ad0.html"
- },
- {
-  "id": "61de6b0209caccfc",
-  "region": "international",
-  "category": "news",
-  "title": "AfD Takes Power in Saxony-Anhalt in Historic German Election",
-  "summary": "Germany's far-right AfD party has taken power in a federal state for the first time since World War II.",
-  "paragraphs": [
-   "Lawmakers voted on Tuesday to elect Ulrich Siegmund, a 36-year-old rising star from the Alternative for Germany (AfD), as the premier of the eastern state of Saxony-Anhalt. According to France 24, Euronews, and Al Jazeera, this marks the first time since World War II that a far-right party has taken power in a German state.",
-   "German Chancellor Friedrich Merz called the election result a profound turning point for the nation, while maintaining that the country's democratic institutions remain strong, Euronews and France 24 reported. Protesters gathered in the state capital of Magdeburg to demonstrate against the AfD taking power, while Al Jazeera noted that the president of the Jewish Students' Union of Germany disrupted the parliamentary vote."
-  ],
-  "sources": [
-   {
-    "source": "France 24",
-    "title": "'A test of the health and of the resilience of German democracy'",
-    "link": "https://www.france24.com/en/tv-shows/a-propos/20261208-a-test-of-the-health-and-of-the-resilience-of-german-democracy",
-    "published": "2026-12-08T21:53:19Z",
-    "used_text": "Germany's anti-immigration AfD won a vote Tuesday to make its rising star Ulrich Siegmund premier of a small eastern state, the first time since World War II the far right has taken power in Germany. FRANCE 24's Sharon Gaffney speaks with Grégoire Roos, Director of the Europe and Russia and Eurasia…"
-   },
-   {
-    "source": "Al Jazeera",
-    "title": "Jewish student disrupts AfD vote in German state parliament",
-    "link": "https://www.aljazeera.com/video/newsfeed/2026/12/8/jewish-student-disrupts-afd-vote-in-german-state-parliament?traffic_source=rss",
-    "published": "2026-12-08T20:20:39Z",
-    "used_text": "The president of the Jewish Students' Union of Germany, disrupted the vote to elect the state premier of Saxony-Anhalt."
-   },
-   {
-    "source": "France 24",
-    "title": "Protests in Magdeburg as AfD's Siegmund wins Saxony-Anhalt state premiership",
-    "link": "https://www.france24.com/en/protests-in-magdeburg-as-afd-s-siegmund-wins-saxony-anhalt-state-premiership",
-    "published": "2026-12-08T19:55:40Z",
-    "used_text": "German anti-AfD protesters joined marches in Magdeburg, the state capital of Saxony-Anhalt, to express their dismay after the far-right party took power there, while its supporters celebrated a historic victory. On Tuesday, lawmakers voted to install Ulrich Siegmund, a telegenic 36-year-old, as…"
-   },
-   {
-    "source": "France 24",
-    "title": "AfD forms Germany's first far-right state govt since World War II",
-    "link": "https://www.france24.com/en/afd-forms-germany-s-first-far-right-state-govt-since-world-war-ii",
-    "published": "2026-12-08T19:37:33Z",
-    "used_text": "Germany's anti-immigration AfD won a vote Tuesday to make its rising star Ulrich Siegmund premier of a small eastern state, the first time since World War II the far right has taken power in Germany. The victory for the pro-Trump and Moscow-friendly Alternative for Germany in Saxony-Anhalt, in the…"
-   },
-   {
-    "source": "Al Jazeera",
-    "title": "Germany’s far-right AfD takes power in a state, a first since WWII",
-    "link": "https://www.aljazeera.com/video/newsfeed/2026/12/8/germanys-far-right-afd-takes-power-in-a-state-a-first-since-wwii?traffic_source=rss",
-    "published": "2026-12-08T18:21:33Z",
-    "used_text": "For the first time since the fall of Nazi Germany, a far-right party has taken power in a German state."
-   },
-   {
-    "source": "France 24",
-    "title": "'Extremist' AfD to lead Germany's first far-right state government since World War II",
-    "link": "https://www.france24.com/en/video/20261208-extremist-afd-to-lead-germany-s-first-far-right-state-government-since-world-war-ii",
-    "published": "2026-12-08T16:39:56Z",
-    "used_text": "Germany's far-right AfD party took power in one of Germany's 16 federal states ​on Tuesday for the first time since the end of World War Two, in what Chancellor Friedrich Merz described as a \"profound turning point\" for the country. The anti-immigration AfD has been designated as a \"confirmed…"
-   },
-   {
-    "source": "Euronews",
-    "title": "Merz calls AfD's win in Saxony-Anhalt a 'profound turning point' for Germany",
-    "link": "https://www.euronews.com/video/2026/12/08/merz-calls-afds-win-in-saxony-anhalt-a-profound-turning-point-for-germany",
-    "published": "2026-12-08T15:54:12Z",
-    "used_text": "German Chancellor Friedrich Merz addresses the nation after the far-right AfD takes power in Saxony-Anhalt, calling the result a ‘profound turning point’ while insisting that Germany’s democratic institutions remain strong."
-   }
-  ],
-  "created": "2026-12-09T01:17:45Z",
-  "url": "a/2026-12-09-afd-takes-power-in-saxony-anhalt-in-historic-german-61de.html"
- },
- {
-  "id": "618b6fc2a800458d",
-  "region": "international",
-  "category": "news",
-  "title": "US Charges Executive Over Alleged Diversion of Nvidia Chips to China",
-  "summary": "Federal prosecutors have charged an executive with conspiring to illegally route advanced Nvidia AI hardware to China.",
-  "paragraphs": [
-   "A criminal case filed in the Southern District of New York has charged an executive with conspiring to divert Nvidia artificial intelligence chips to China, according to CNBC and Al Jazeera. The Department of Justice accused businessmen of attempting to evade United States export restrictions on advanced processors.",
-   "France 24 reported that Chinese tech executive Shuzei 'Sam' Shao was indicted for illegally shipping Nvidia's advanced AI chips to China. The indictment links the operation to Megaspeed, a Singaporean data company formerly led by Alice Huang, according to reports from France 24, BBC News, and Euronews."
-  ],
-  "sources": [
-   {
-    "source": "CNBC",
-    "title": "Chinese CEO charged with conspiracy to divert Nvidia tech to China",
-    "link": "https://www.cnbc.com/2026/12/08/nvidia-china-chips-ceo-doj.html",
-    "published": "2026-12-09T00:23:14Z",
-    "used_text": "The criminal case in the Southern District of New York is the first known prosecution related to the diversion of Nvidia's GPUs to China."
-   },
-   {
-    "source": "Al Jazeera",
-    "title": "Who’s the CEO allegedly working to divert Nvidia AI chips to China?",
-    "link": "https://www.aljazeera.com/news/2026/12/8/whos-the-ceo-allegedly-working-to-divert-nvidia-ai-chips-to-china?traffic_source=rss",
-    "published": "2026-12-08T22:18:21Z",
-    "used_text": "The indictment alleges that Megaspeed, a company formerly led by Alice Huang, helped divert Nvidia technology to China."
-   },
-   {
-    "source": "France 24",
-    "title": "US indicts Chinese man for diverting Nvidia chips to China on behalf of Megaspeed",
-    "link": "https://www.france24.com/en/tv-shows/business/20261208-us-indicts-chinese-man-for-diverting-nvidia-chips-to-china-on-behalf-of-megaspeed",
-    "published": "2026-12-08T21:59:17Z",
-    "used_text": "US authorities have indicted a Chinese tech executive for illegally shipping Nvidia's advanced AI chips to China on behalf of Megaspeed, a Singaporian data firm previously run by Alice Huang, a suspected Chinese spy with whom Nvidia CEO Jensen Huang had an affair. Shuzei \"Sam\" Shao is charged with…"
-   },
-   {
-    "source": "BBC News",
-    "title": "Executive linked to Megaspeed charged with diverting Nvidia chips worth billions to China",
-    "link": "https://www.bbc.co.uk/news/articles/cm3wg2131z7yo?at_medium=RSS&at_campaign=rss",
-    "published": "2026-12-08T18:58:15Z",
-    "used_text": "Megaspeed is a Singaporean firm at the heart of the ongoing scandal surrounding Nvidia."
-   },
-   {
-    "source": "Euronews",
-    "title": "CEO linked to Megaspeed charged with conspiring to divert Nvidia chips to China",
-    "link": "https://www.euronews.com/2026/12/08/ceo-linked-to-megaspeed-charged-with-conspiring-to-divert-nvidia-chips-to-china",
-    "published": "2026-12-08T18:38:53Z",
-    "used_text": "Megaspeed has been at the centre of an ongoing scandal involving Nvidia CEO Jensen Huang, who had an affair with a Megaspeed executive suspected of spying for Beijing."
-   },
-   {
-    "source": "Al Jazeera",
-    "title": "US government accuses executive of diverting Nvidia AI chips to China",
-    "link": "https://www.aljazeera.com/news/2026/12/8/us-government-accuses-executive-of-diverting-nvidia-ai-chips-to-china?traffic_source=rss",
-    "published": "2026-12-08T18:20:45Z",
-    "used_text": "Department of Justice accuses several businessmen of seeking to circumvent US export controls to send chips to China."
-   }
-  ],
-  "created": "2026-12-09T01:17:45Z",
-  "url": "a/2026-12-09-us-charges-executive-over-alleged-diversion-of-nvidia-chips-618b.html"
- },
- {
-  "id": "9220f8b509648d59",
-  "region": "international",
-  "category": "news",
-  "title": "Hezbollah Protests Spark Unrest in Beirut as Lebanese Government Pursues Explosives Case",
-  "summary": "Supporters of Hezbollah have taken to the streets in Lebanon over a judicial investigation into seized explosives.",
-  "paragraphs": [
-   "Hezbollah supporters clashed with police in Beirut on Tuesday night and blocked major transit routes in protest of a judicial probe into a seizure of explosives, according to France 24. DW reported that demonstrations have continued for more than a week, featuring blocked roads, burning tires, and injuries to security officers.",
-   "Following the unrest, Hezbollah issued a call for a nationwide general strike across Lebanon on Wednesday, France 24 and Al Jazeera reported. Lebanese President Joseph Aoun insisted that authorities would press ahead with the criminal case, declaring that there is no turning back on the court's decision."
-  ],
-  "sources": [
-   {
-    "source": "France 24",
-    "title": "Live: Hezbollah supporters clash with police in Beirut over explosives case",
-    "link": "https://www.france24.com/en/middle-east/20261208-live-hezbollah-supporters-clash-with-police-in-beirut-over-explosives-case",
-    "published": "2026-12-08T23:41:50Z",
-    "used_text": "Hezbollah supporters clashed with police in Beirut on Tuesday night and blocked major roads, as the Iran-backed group mobilised against a judicial investigation into a seizure of explosives. President Joseph Aoun vowed to press ahead with the case, saying the state would not tolerate the movement's…"
-   },
-   {
-    "source": "Al Jazeera",
-    "title": "Hezbollah urges nationwide strike in Lebanon over explosives case",
-    "link": "https://www.aljazeera.com/news/2026/12/8/hezbollah-urges-nationwide-strike-in-lebanon-over-explosives-case?traffic_source=rss",
-    "published": "2026-12-08T20:29:18Z",
-    "used_text": "The group calls for protests on Wednesday after President Joseph Aoun says there is ‘no going back’ on court decision."
-   },
-   {
-    "source": "France 24",
-    "title": "Hezbollah calls for nationwide strike as President Aoun vows to pursue explosives case",
-    "link": "https://www.france24.com/en/middle-east/20261208-hezbollah-calls-for-nationwide-strike-as-president-aoun-vows-to-pursue-explosives-case",
-    "published": "2026-12-08T19:35:20Z",
-    "used_text": "Hezbollah called for a general strike across Lebanon on Wednesday following days of street protests by the militant group and its supporters who claim a government crackdown is threatening its existence. The demonstrations flared in response to a criminal court case involving seized explosives…"
-   },
-   {
-    "source": "DW",
-    "title": "Chaotic Hezbollah protests in Beirut: Another Lebanese civil war?",
-    "link": "https://www.dw.com/en/chaotic-hezbollah-protests-in-beirut-another-lebanese-civil-war/a-80170157?maca=en-rss-en-all-1573-rdf",
-    "published": "2026-12-08T16:20:00Z",
-    "used_text": "The Lebanese group Hezbollah has been protesting for over a week now, blocking roads, burning tires and injuring security officers. How likely is it that protests could escalate into a wider, more dangerous conflict?"
-   }
-  ],
-  "created": "2026-12-09T01:17:45Z",
-  "url": "a/2026-12-09-hezbollah-protests-spark-unrest-in-beirut-as-lebanese-government-9220.html"
- },
- {
-  "id": "f00b536dfd8d520c",
-  "region": "international",
-  "category": "news",
-  "title": "Syrians Mark Two Years Since the Fall of the Assad Government",
-  "summary": "Syria has marked the second anniversary of the overthrow of Bashar al-Assad amid celebrations and ongoing reconstruction challenges.",
-  "paragraphs": [
-   "Thousands of Syrians gathered across cities in winter cold on Tuesday to celebrate two years since the ouster of Bashar al-Assad, France 24 reported. Rebel forces entered Damascus on December 8, 2024, in an offensive led by Ahmad al-Sharaa, formerly known as Abu Mohammed al-Golani, who now serves as the country's interim president.",
-   "Despite public celebrations and security parades organized by the Interior Ministry, citizens continue to face economic hardship, according to France 24 and Euronews. In Homs, minority residents told Euronews that shootings and identity-driven attacks persist, with a rights monitor documenting 500 such killings in the province over 18 months."
-  ],
-  "sources": [
-   {
-    "source": "Euronews",
-    "title": "Celebrations and uncertainty: Syria two years after Assad's fall",
-    "link": "https://www.euronews.com/2026/12/08/celebrations-and-uncertainty-syria-two-years-after-assads-fall",
-    "published": "2026-12-08T21:08:18Z",
-    "used_text": "While some Syrians believe the fall of the regime opened the door to a new era, others feel that political change has yet to be reflected in their daily lives."
-   },
-   {
-    "source": "France 24",
-    "title": "How to rebuild Syria? Still all to do two years after the fall of Assad",
-    "link": "https://www.france24.com/en/tv-shows/the-debate/20261208-how-to-rebuild-syria-still-all-to-do-two-years-after-the-fall-of-assad",
-    "published": "2026-12-08T19:46:25Z",
-    "used_text": "For Syria, now comes the hard part. On the second anniversary of the fall of the Assads, celebrations but the path to reconstruction and reconciliation remains fraught with perils."
-   },
-   {
-    "source": "Al Jazeera",
-    "title": "Syrians celebrate two years since ouster of Assad dynasty",
-    "link": "https://www.aljazeera.com/news/2026/12/8/syrians-celebrate-two-years-since-ouster-of-assad-dynasty?traffic_source=rss",
-    "published": "2026-12-08T19:08:48Z",
-    "used_text": "Syrians face poverty as international promises of investment remain unfulfilled."
-   },
-   {
-    "source": "Euronews",
-    "title": "Two years after al-Assad's fall, Syrian minorities in Homs say attacks continue",
-    "link": "https://www.euronews.com/2026/12/08/two-years-after-al-assads-fall-syrian-minorities-in-homs-say-attacks-continue",
-    "published": "2026-12-08T18:42:07Z",
-    "used_text": "Two years after Bashar al-Assad's fall, Homs has shown signs of revival, but residents told Euronews of shootings, online incitement and institutional change. A rights monitor has documented 500 killings in the province in 18 months that it said were identity-driven."
-   },
-   {
-    "source": "France 24",
-    "title": "Syrians brave winter cold to celebrate two years since Assad's fall",
-    "link": "https://www.france24.com/en/video/20261208-syrians-brave-winter-cold-to-celebrate-two-years-since-assad-s-fall",
-    "published": "2026-12-08T16:44:27Z",
-    "used_text": "Thousands of Syrians braved winter cold on Tuesday to celebrate the second anniversary of the overthrow of Bashar al-Assad, taking to the streets of cities still scarred by war and ​struggling with the ‌hardships of a fragile transition. The Interior Ministry staged security parades across the…"
-   },
-   {
-    "source": "France 24",
-    "title": "Two years after Assad's fall: Inside Syria's political transition",
-    "link": "https://www.france24.com/en/video/20261208-two-years-after-assad-s-fall-inside-syria-s-political-transition",
-    "published": "2026-12-08T16:43:11Z",
-    "used_text": "On December 8, 2024, insurgents entered Damascus after a lightning offensive launched from northwestern Syria. The advance was led by Ahmad al-Sharaa, then a rebel commander known as Abu Mohammed al-Golani, who is now the country's interim president. As the Syrian army collapsed, President Bashar…"
-   }
-  ],
-  "created": "2026-12-09T01:17:45Z",
-  "url": "a/2026-12-09-syrians-mark-two-years-since-the-fall-of-the-f00b.html"
- },
- {
-  "id": "e67cae8bbfe8bfa9",
-  "region": "international",
-  "category": "news",
-  "title": "US Intensifies Sanctions and Rhetoric Against Iran Amid Regional Clashes",
-  "summary": "The United States has imposed fresh sanctions targeting Iranian oil networks as regional hostilities flare.",
-  "paragraphs": [
-   "The United States has rolled out new sanctions against an Iranian oil network linked to Viktor Baranskyi that utilized front companies across Moldova, Hong Kong, and the UK to move oil for the IRGC, Fox News and Euronews reported. US Treasury official Bessent warned of a devastating response if Tehran targets American forces, adding that Iran is in an economic depression, according to CNBC and Euronews.",
-   "Regional hostilities have continued alongside the diplomatic measures. Al Jazeera reported that Houthi forces launched ballistic and cruise missiles at Saudi Arabia, striking a tower in Riyadh, while Euronews and Al Jazeera noted that Iran attacked a Qatari liquefied natural gas carrier in the Persian Gulf region."
-  ],
-  "sources": [
-   {
-    "source": "Al Jazeera",
-    "title": "Iran war live: US tightens sanctions; Houthi missile hits tower in Riyadh",
-    "link": "https://www.aljazeera.com/news/liveblog/2026/12/9/iran-war-live-us-tightens-sanctions-houthi-missile-hits-tower-in-riyadh?traffic_source=rss",
-    "published": "2026-12-09T00:00:00Z",
-    "used_text": "US slaps new sanctions on Iran as Houthis fire ballistic and cruise missiles at Saudi Arabia, hitting a tower in Riyadh."
-   },
-   {
-    "source": "Fox News",
-    "title": "US targets Iranian oil network tied to Zelenskyy foe who accused Kyiv of serving 'Uncle Sam'",
-    "link": "https://www.foxnews.com/world/us-targets-iran-oil-network-tied-zelenskyy-foe-accused-kyiv-serving-uncle-sam",
-    "published": "2026-12-08T23:38:07Z",
-    "used_text": "Treasury says Viktor Baranskyi's oil network used front companies to move Iranian oil for the IRGC as new sanctions hit Moldova, Hong Kong and the UK."
-   },
-   {
-    "source": "Euronews",
-    "title": "Iran strikes Qatari tanker as Gulf states project new regional security reality",
-    "link": "https://www.euronews.com/2026/12/08/iran-strikes-qatari-tanker-as-gulf-states-project-new-regional-security-reality",
-    "published": "2026-12-08T20:43:45Z",
-    "used_text": "A new Iranian attack on a Qatari ship signals Tehran’s military determination to continue its grip on the Strait of Hormuz, against the US blockade, just as the Gulf nations seek to build their response to the fundamental reshape of the region, living side by side with Iran \"for eternity\"."
-   },
-   {
-    "source": "Al Jazeera",
-    "title": "Can Qatar still mediate after Iran’s attack on its LNG carrier?",
-    "link": "https://www.aljazeera.com/video/newsfeed/2026/12/8/can-qatar-still-mediate-after-irans-attack-on-its-lng-carrier?traffic_source=rss",
-    "published": "2026-12-08T20:32:03Z",
-    "used_text": "After Iran's attack on Qatar’s LNG carrier, analyst Abdulla Al-Otaibi warns hardliners are gaining."
-   },
-   {
-    "source": "CNBC",
-    "title": "Bessent says 'Iran is in a depression' as U.S. ratchets up economic pressure",
-    "link": "https://www.cnbc.com/2026/12/08/bessent-iran-depression-economy-war.html",
-    "published": "2026-12-08T16:58:06Z",
-    "used_text": "Bessent warned that Iran will face a \"devastating response\" if it chooses to lash out at U.S. forces as its economic pressure rises amid the ongoing war."
-   },
-   {
-    "source": "Euronews",
-    "title": "US threatens Iran with 'devastating response' as it targets oil network",
-    "link": "https://www.euronews.com/2026/12/08/bessent-threatens-iran-with-devastating-response-as-us-targets-oil-network",
-    "published": "2026-12-08T15:45:44Z",
-    "used_text": "The US Treasury chief predicts economic collapse will force Tehran into concessions, while Iranian officials mock the treasury secretary for living in a \"hideout\"."
-   }
-  ],
-  "created": "2026-12-09T01:17:45Z",
-  "url": "a/2026-12-09-us-intensifies-sanctions-and-rhetoric-against-iran-amid-regional-e67c.html"
- },
- {
-  "id": "29339a1356778eb0",
-  "region": "international",
-  "category": "news",
-  "title": "French Prime Minister Forces Social Security Bill Through Lower House Without Vote",
-  "summary": "French Prime Minister Sebastien Lecornu used constitutional powers to bypass parliament on a key budget measure.",
-  "paragraphs": [
-   "French Prime Minister Sebastien Lecornu invoked article 49.3 of the French Constitution on Tuesday to pass the 2027 social security bill without a parliamentary vote, France 24 reported. The maneuver served as the first formal step toward enacting the national budget within a deeply divided lower house.",
-   "The decision to bypass lawmakers has escalated domestic political tensions. Al Jazeera reported that the French government now faces a no-confidence vote over the budget provision, marking the first of several anticipated showdowns as the prime minister attempts to enact fiscal plans before the year ends."
-  ],
-  "sources": [
-   {
-    "source": "Al Jazeera",
-    "title": "French government faces no-confidence vote over budget provision",
-    "link": "https://www.aljazeera.com/news/2026/12/8/french-government-faces-no-confidence-vote-over-budget-provision?traffic_source=rss",
-    "published": "2026-12-08T21:03:36Z",
-    "used_text": "The move was the first of a number expected by Prime Minister Lecornu to force through budgets before the year ends."
-   },
-   {
-    "source": "France 24",
-    "title": "French PM forces social security bill through parliament",
-    "link": "https://www.france24.com/en/video/20261208-french-pm-forces-social-security-bill-through-parliament",
-    "published": "2026-12-08T16:37:09Z",
-    "used_text": "France's Prime ​Minister Sebastien Lecornu ​used a special constitutional power on Tuesday to ​force the ‌2027 ⁠social security bill through ‌the deeply divided lower house ⁠of parliament without a vote, a ​first step in ‌passing the budget. Lecornu invoked article 49.3 of ‌the Constitution to get…"
-   }
-  ],
-  "created": "2026-12-09T01:17:45Z",
-  "url": "a/2026-12-09-french-prime-minister-forces-social-security-bill-through-lower-2933.html"
- },
- {
-  "id": "1a5c3315a9afa357",
-  "region": "international",
-  "category": "news",
-  "title": "Alexandria Ocasio-Cortez Declares 2028 US Senate Candidacy",
-  "summary": "Representative Alexandria Ocasio-Cortez has announced she will seek a seat in the US Senate in 2028.",
-  "paragraphs": [
-   "Representative Alexandria Ocasio-Cortez has officially entered the 2028 race for the United States Senate, according to reports from BBC News and France 24. The progressive Democratic lawmaker intends to run for the seat currently occupied by Senate Minority Leader Chuck Schumer, who recently revealed his retirement plans.",
-   "France 24 noted that the announcement settles questions regarding her political future. While her entry into the Senate contest confirms her immediate ambitions, it also ends speculation among left-wing supporters who had hoped the high-profile lawmaker would launch a campaign for the presidency."
-  ],
-  "sources": [
-   {
-    "source": "BBC News",
-    "title": "Alexandria Ocasio-Cortez to run for Senate in 2028",
-    "link": "https://www.bbc.co.uk/news/articles/c6rmgpnrznwmo?at_medium=RSS&at_campaign=rss",
-    "published": "2026-12-08T19:31:06Z",
-    "used_text": "She is seeking to replace Senate Minority Leader Chuck Schumer, who recently announced he will retire."
-   },
-   {
-    "source": "France 24",
-    "title": "Alexandria Ocasio-Cortez announces run for US Senate",
-    "link": "https://www.france24.com/en/video/20261208-alexandria-ocasio-cortez-announces-run-for-us-senate",
-    "published": "2026-12-08T16:45:29Z",
-    "used_text": "Alexandria Ocasio-Cortez, the popular, progressive Democrat known as AOC, has announced she will run for the US Senate in 2028, seeking to succeed Senate Democratic leader Chuck Schumer. It will disappoint many left-wing Democrats who had hoped Ocasio-Cortez would launch a presidential bid."
-   }
-  ],
-  "created": "2026-12-09T01:17:45Z",
-  "url": "a/2026-12-09-alexandria-ocasio-cortez-declares-2028-us-senate-candidacy-1a5c.html"
- },
- {
-  "id": "933517217c830b3b",
-  "region": "international",
-  "category": "news",
-  "title": "Comic Book Creator and Director Frank Miller Passes Away at 69",
-  "summary": "Renowned graphic novel creator and filmmaker Frank Miller has died at the age of 69.",
-  "paragraphs": [
-   "Influential comic book artist, author, and filmmaker Frank Miller has passed away at the age of 69, according to statements released by his family and reported by BBC News and France 24. A statement issued by his family confirmed that his death was caused by a cardiovascular-related condition.",
-   "Miller developed a celebrated career across both DC Comics and Marvel, creating acclaimed graphic novel series including Sin City and 300, BBC News noted. France 24 added that his decades of work included hundreds of illustration credits spanning major titles such as Daredevil, Wolverine, The Amazing Spider-Man, and Ronin."
-  ],
-  "sources": [
-   {
-    "source": "BBC News",
-    "title": "Batman and Daredevil comic book author Frank Miller dies at 69",
-    "link": "https://www.bbc.co.uk/news/articles/crgj3p5z121eo?at_medium=RSS&at_campaign=rss",
-    "published": "2026-12-08T19:15:56Z",
-    "used_text": "Best known for his acclaimed comic book series, including Sin City and 300, Miller died from a cardiovascular-related condition, his family said in a statement."
-   },
-   {
-    "source": "France 24",
-    "title": "Prolific comic book artist and filmmaker Frank Miller dies at 69",
-    "link": "https://www.france24.com/en/culture/20261208-prolific-comic-book-artist-and-filmmaker-frank-miller-dies-age-69",
-    "published": "2026-12-08T18:54:39Z",
-    "used_text": "Comic book artist and filmmaker Frank Miller has died at the age of 69, his brother said in a statement on Tuesday. Miller was a lifelong comics fan with hundreds of illustrations credits with Marvel and DC Comics including for “Wolverine,” “The Amazing Spider-Man,” “Daredevil” and “Ronin\"."
-   }
-  ],
-  "created": "2026-12-09T01:17:45Z",
-  "url": "a/2026-12-09-comic-book-creator-and-director-frank-miller-passes-away-9335.html"
- },
- {
-  "id": "991bd8cb470c879e",
-  "region": "international",
-  "category": "sports",
-  "title": "Barcelona Defeats Manchester City 2-1 in Champions League",
-  "summary": "Barcelona secured a 2-1 Champions League victory over Manchester City behind a winning strike from Raphinha.",
-  "paragraphs": [
-   "Barcelona claimed a 2-1 victory over Manchester City in the league phase of the UEFA Champions League, as reported by Al Jazeera and France 24. Brazilian forward Raphinha scored the decisive goal to secure the win for the Spanish side.",
-   "According to BBC News, the defeat underscores how Manchester City have fallen behind the elite clubs in Europe. The loss adds to pressure on the club, which is preparing to appeal against charges alleging breaches of more than 100 Premier League financial rules."
-  ],
-  "sources": [
-   {
-    "source": "France 24",
-    "title": "PSG tied with Aston Villa as Barca beat Man City in Champions League",
-    "link": "https://www.france24.com/en/sport/20261209-psg-tied-with-aston-villa-as-barca-beat-man-city-in-champions-league",
-    "published": "2026-12-09T01:11:26Z",
-    "used_text": "Bayern Munich suffered a shock 5-3 home defeat to Slavia Prague on Tuesday, ending a 40-match unbeaten Champions League run, while Manchester City lost to Barcelona and Paris Saint-Germain were held by Aston Villa. The results left several European heavyweights facing a fight to secure automatic…"
-   },
-   {
-    "source": "BBC News",
-    "title": "Loss to Barca shows how Man City have fallen behind - and they could fall further",
-    "link": "https://www.bbc.co.uk/sport/football/articles/c6j9mpvgwd9eo?at_medium=RSS&at_campaign=rss",
-    "published": "2026-12-09T00:07:34Z",
-    "used_text": "Manchester City's Champions League defeat at Barcelona highlights how they have fallen behind Europe's elite and that gap could widen depending on the outcome of their financial breaches appeal."
-   },
-   {
-    "source": "Al Jazeera",
-    "title": "Raphinha hands Barcelona 2-1 Champions League win over Manchester City",
-    "link": "https://www.aljazeera.com/sports/2026/12/8/raphinha-hands-barcelona-champions-league-win-over-man-city?traffic_source=rss",
-    "published": "2026-12-08T22:58:28Z",
-    "used_text": "Barcelona beat Manchester City 2-1 in the league phase of the Champions League as Raphinha nets winner."
-   },
-   {
-    "source": "BBC News",
-    "title": "Manchester City say their defence is irrefutable - this is their argument",
-    "link": "https://www.bbc.co.uk/sport/football/articles/c3ly7pge0e7go?at_medium=RSS&at_campaign=rss",
-    "published": "2026-12-08T16:11:05Z",
-    "used_text": "BBC Sport looks at Manchester City's arguments as the club prepare to appeal against the Premier League's decision to charge them with breaking more than 100 financial rules."
-   }
-  ],
-  "created": "2026-12-09T01:17:45Z",
-  "url": "a/2026-12-09-barcelona-defeats-manchester-city-2-1-in-champions-league-991b.html"
- },
- {
-  "id": "dbc86e48cea2fdad",
-  "region": "international",
-  "category": "sports",
-  "title": "Slavia Prague Stuns Bayern Munich in 5-3 Champions League Thriller",
-  "summary": "Czech club Slavia Prague claimed a shock 5-3 away victory against Bayern Munich in the Champions League.",
-  "paragraphs": [
-   "Czech side Slavia Prague pulled off a major upset on Tuesday by defeating German champions Bayern Munich 5-3 in a Champions League match held in Germany, according to reports from France 24 and Al Jazeera.",
-   "The unexpected home loss brought an end to Bayern Munich's 40-match unbeaten streak in the Champions League, France 24 reported. Al Jazeera noted that the result marked Bayern's first defeat on home soil during a league or group stage fixture in the tournament since 2013."
-  ],
-  "sources": [
-   {
-    "source": "France 24",
-    "title": "PSG tied with Aston Villa as Barca beat Man City in Champions League",
-    "link": "https://www.france24.com/en/sport/20261209-psg-tied-with-aston-villa-as-barca-beat-man-city-in-champions-league",
-    "published": "2026-12-09T01:11:26Z",
-    "used_text": "Bayern Munich suffered a shock 5-3 home defeat to Slavia Prague on Tuesday, ending a 40-match unbeaten Champions League run, while Manchester City lost to Barcelona and Paris Saint-Germain were held by Aston Villa. The results left several European heavyweights facing a fight to secure automatic…"
-   },
-   {
-    "source": "Al Jazeera",
-    "title": "Slavia Prague stun Bayern Munich in 5-3 Champions League win in Germany",
-    "link": "https://www.aljazeera.com/sports/2026/12/8/slavia-prague-stun-bayern-munich-in-5-3-champions-league-win-in-germany?traffic_source=rss",
-    "published": "2026-12-08T23:57:03Z",
-    "used_text": "Slavia inflicted a first league or group stage defeat on the Bavarian giants' home soil since 2013."
-   }
-  ],
-  "created": "2026-12-09T01:17:45Z",
-  "url": "a/2026-12-09-slavia-prague-stuns-bayern-munich-in-5-3-champions-dbc8.html"
  }
 ]
