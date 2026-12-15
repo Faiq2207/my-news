@@ -1,5 +1,738 @@
 [
  {
+  "id": "cf0a8c40db027a60",
+  "region": "local",
+  "category": "news",
+  "title": "Security Forces Kill Six Militants in Pasni Operation as Civilians Martyred",
+  "summary": "A military clearance operation in Pasni, Balochistan, resulted in the deaths of six militants, while 10 civilians and one soldier were martyred.",
+  "paragraphs": [
+   "A clearance operation launched by security forces in Pasni, Balochistan, led to the killing of six terrorists, while 10 civilians were martyred, according to Dawn and ARY News citing the military's media affairs wing, Inter-Services Public Relations (ISPR). ARY News described the deceased militants as Indian-backed, and Dawn noted ISPR attributed them to India-sponsored terrorists of Fitna al Hindustan.",
+   "Express Tribune additionally reported that one soldier was martyred during the operation. The outlet added that an attack on the Coastal Highway left three civilians injured and caused damage to a bank as well as several vehicles."
+  ],
+  "sources": [
+   {
+    "source": "ARY News",
+    "title": "Security forces kill six Indian-backed militants in Pasni, 10 civilians martyred",
+    "link": "https://arynews.tv/security-forces-kill-six-indian-backed-militants-in-pasni-10-civilians-martyred",
+    "published": "2026-12-15T19:26:31Z",
+    "used_text": "Security forces kill six Indian-backed militants in Pasni, 10 civilians martyred"
+   },
+   {
+    "source": "Dawn",
+    "title": "10 civilians martyred, 6 terrorists killed as clearance operation launched in Balochistan's Pasni: ISPR",
+    "link": "https://www.dawn.com/news/2051451/10-civilians-martyred-6-terrorists-killed-as-clearance-operation-launched-in-balochistans-pasni-ispr",
+    "published": "2026-12-15T19:04:13Z",
+    "used_text": "The military’s media affairs wing said on Tuesday that 10 civilians were martyred while six terrorists were killed as security forces launched a clearance operation in Balochistan’s Pasni. According to Inter-Services Public Relations (ISPR), India-sponsored terrorists of Fitna al Hindustan…"
+   },
+   {
+    "source": "Express Tribune",
+    "title": "Soldier and 10 civilians martyred as 6 terrorists killed in Pasni clearance operation: ISPR",
+    "link": "https://tribune.com.pk/story/2645739/soldier-and-10-civilians-martyred-6-terrorists-killed-in-pasni-clearance-operation-ispr",
+    "published": "2026-12-15T13:29:48Z",
+    "used_text": "Attack on Coastal Highway also injured three civilians and damaged a bank and several vehicles"
+   }
+  ],
+  "created": "2026-12-15T22:58:04Z",
+  "url": "a/2026-12-15-security-forces-kill-six-militants-in-pasni-operation-as-cf0a.html"
+ },
+ {
+  "id": "2df20e2e729937ff",
+  "region": "local",
+  "category": "news",
+  "title": "Government Reduces Diesel Price by Rs4 per Litre While Petrol Remains Unchanged",
+  "summary": "Pakistani authorities have decreased the diesel rate by Rs4 per litre, keeping petrol prices stable.",
+  "paragraphs": [
+   "The Pakistani government has revised petroleum prices, reducing the rate of diesel by Rs4 per litre while keeping the petrol price unchanged, according to reports by Dawn and 92 News.",
+   "ARY News reported that the Oil and Gas Regulatory Authority (OGRA) announced revised prices for petrol and diesel for the next 24 hours."
+  ],
+  "sources": [
+   {
+    "source": "92 News",
+    "title": "Diesel down Rs4 per litre, petrol remains unchanged",
+    "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxOUjdUbHBpVC1jajNLNVJObVZYTWVqMGtpUFRxaFBPZlpZVW4wU1k3LXgxdmlKQ3BONXY5elo0T0dzbWM4eVJIZ3FOZ2pSTThPSC1PNVVzVjktazB2eGdrQkdTMVkxTDc5ck1DNWNvaWE0VENFN25OVkJ0S2pYWUtkUV9qTHNPc21Ed1E?oc=5",
+    "published": "2026-12-15T18:27:26Z",
+    "used_text": ""
+   },
+   {
+    "source": "ARY News",
+    "title": "OGRA announces revised petrol, diesel prices for next 24 hours",
+    "link": "https://arynews.tv/ogra-announces-revised-petrol-diesel-prices-for-next-24-hours",
+    "published": "2026-12-15T17:41:36Z",
+    "used_text": "OGRA announces revised petrol, diesel prices for next 24 hours"
+   },
+   {
+    "source": "Dawn",
+    "title": "Govt cuts diesel rate by Rs4 per litre, petrol price unchanged",
+    "link": "https://www.dawn.com/news/2051441/govt-cuts-diesel-rate-by-rs4-per-litre-petrol-price-unchanged",
+    "published": "2026-12-15T17:01:29Z",
+    "used_text": "& · ● ●"
+   }
+  ],
+  "created": "2026-12-15T22:58:04Z",
+  "url": "a/2026-12-15-government-reduces-diesel-price-by-rs4-per-litre-while-2df2.html"
+ },
+ {
+  "id": "98f736b9f05b0c91",
+  "region": "local",
+  "category": "news",
+  "title": "Pakistan Army Concludes First-Ever Drone Warfare Competition",
+  "summary": "The Pakistan Army has finished its inaugural drone competition focused on modern combat readiness.",
+  "paragraphs": [
+   "The inaugural Pakistan Army drone competition has concluded, representing a notable development toward tactical proficiency in modern drone combat, according to Dawn citing Inter-Services Public Relations (ISPR). The military's media wing stated the event was held from Dec 1-15 to test, refine, and showcase capabilities.",
+   "Reporting by ARY News and 92 News stated that the army conducted the event to step up preparations and test readiness for modern warfare. Aaj News added that Army Chief Asim Munir awarded the winners following the conclusion of the event."
+  ],
+  "sources": [
+   {
+    "source": "92 News",
+    "title": "Army steps up preparations for modern warfare with inaugural drone competition",
+    "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOX3BmQjRrS3VScXloNlRncFRfUzlZLTlPOFRmNWJRbkdOc0lvZVJ5bnpuUjF1eElUNFlneElvQ1dBNVUyc3dXNVQxcVgxaEN5dHNuT2NpMVVtMzctbUphRTVNT2JhX3ZpcGhCTFl2WkFCaUJmcXo2a1ZyRFhhRWRMd1pieUg1SGFaZmFxVmhzNGpDNGctaXdiS3BIelZuQ0poTmhqMWpPbzBtSFZ3ZzNZ?oc=5",
+    "published": "2026-12-15T18:13:43Z",
+    "used_text": ""
+   },
+   {
+    "source": "Aaj News",
+    "title": "Pakistan Army | First Drone Competition Concludes | Asim Munir Awards Winners",
+    "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxOaHE0cEFvV0QwUElqSUhxeGo3eUJzR1MyNGJxOFlDamNzUDNTQ3J2emRUM1NYbUNqU0JRZElaOUhUNWYyZEJwYWtRVmZJRzNnel9od0xrUE9qWktCdVF6UHlGTnFOZHhDZGlrS3l2enlzcDl3U1A4MjM3UzhWMmszNWtPT1VPY0pDY2ZsVlRid2pVVU9neVVrNkxjRGFlNHV5M2xCTjVSb1owbmNpaTg4OElIVXhvU0p3WlRIaw?oc=5",
+    "published": "2026-12-15T17:57:08Z",
+    "used_text": ""
+   },
+   {
+    "source": "Dawn",
+    "title": "Inaugural army drone competition held, marking step toward tactical proficiency in modern warfare: ISPR",
+    "link": "https://www.dawn.com/news/2051440/inaugural-army-drone-competition-held-marking-step-toward-tactical-proficiency-in-modern-warfare-ispr",
+    "published": "2026-12-15T16:53:17Z",
+    "used_text": "The first Pakistan Army drone competition concluded on Tuesday, marking a “significant step” toward tactical proficiency in modern drone warfare, the military’s media wing said. According to Inter-Services Public Relations (ISPR), the event was held from Dec 1-15 to test, refine and showcase…"
+   },
+   {
+    "source": "ARY News",
+    "title": "Pakistan Army holds first-ever drone competition to test combat readiness",
+    "link": "https://arynews.tv/pakistan-army-holds-first-ever-drone-competition-to-test-combat-readiness",
+    "published": "2026-12-15T16:51:15Z",
+    "used_text": "Pakistan Army holds first-ever drone competition to test combat readiness"
+   }
+  ],
+  "created": "2026-12-15T22:58:04Z",
+  "url": "a/2026-12-15-pakistan-army-concludes-first-ever-drone-warfare-competition-98f7.html"
+ },
+ {
+  "id": "f10f3478d7dd3439",
+  "region": "local",
+  "category": "news",
+  "title": "PM Shehbaz Announces 25,000 Chromebooks and Scholarships for AJK Youth",
+  "summary": "Prime Minister Shehbaz Sharif revealed a distribution scheme of 25,000 Chromebooks and educational scholarships for students in Azad Jammu and Kashmir.",
+  "paragraphs": [
+   "During a ceremony held in Muzaffarabad, Prime Minister Shehbaz Sharif announced the provision of 25,000 Chromebooks and educational scholarships to students in Azad Jammu and Kashmir (AJK), according to Dawn and ARY News. Dawn reported that the prime minister highlighted the federal government's dedication to supporting merit and education.",
+   "Aaj News similarly reported the premier's announcement of 25,000 Chromebooks and scholarships for youth and students across the region."
+  ],
+  "sources": [
+   {
+    "source": "ARY News",
+    "title": "PM announces 25,000 chromebooks, education scholarships for AJK youth",
+    "link": "https://arynews.tv/pm-announces-25000-chromebooks-education-scholarships-for-ajk-youth",
+    "published": "2026-12-15T19:14:58Z",
+    "used_text": "PM announces 25,000 chromebooks, education scholarships for AJK youth"
+   },
+   {
+    "source": "Dawn",
+    "title": "PM Shehbaz announces 25,000 Chromebooks, scholarships for AJK's youth",
+    "link": "https://www.dawn.com/news/2051425/pm-shehbaz-announces-25000-chromebooks-scholarships-for-ajks-youth",
+    "published": "2026-12-15T16:17:53Z",
+    "used_text": "Prime Minister Shehbaz Sharif on Tuesday announced the distribution of 25,000 Chromebooks among students in Azad Jammu and Kashmir (AJK). Addressing the Chromebook distribution ceremony in Muzaffarabad, the premier reaffirmed the federal government’s commitment to promoting education, merit and…"
+   },
+   {
+    "source": "Aaj News",
+    "title": "Shehbaz announces 25,000 Chromebooks, scholarships for AJ&K students",
+    "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNellGQ3NlVGo2aUZjQUc5dFN6dldCRWdBMGg0RmhPMGJYWlVVSkE1SnQ1dkJ1bUhpTFE4LXNHWlJFb2dGVTE5QnZJVXNzdFA0dlV1Tlh5RVd4RkdOV3ZGQkhXOVVDNnpMNGxOU2ktamVKazF4cHQ3d1o2YTFLTDFJVXJzb2tyUXFSQm5Cb2dDb0lWZDh5RmR0WHg4dFdFVzJTOFItd1N4QllxZw?oc=5",
+    "published": "2026-12-15T14:03:46Z",
+    "used_text": ""
+   },
+   {
+    "source": "Aaj News",
+    "title": "Shehbaz Sharif | 25,000 Chromebooks Announced for Azad Kashmir",
+    "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPTGY5TGZVNVdhM1ZXWXlqNXRvczJ2X0RLbVFJT1pXQ2NHMTc2dlIxQ2pPcHlSenlobHp1RVkzWEtWeXBHY3RtaDhLb1JGRHFIQU80Sk5zVHdQWjBFU1pZSkZINW9scDZURno2bmxpTHZzeXNucDdrTF9MLW4xTG1IeTQxR3hpTmtBSzF4N2ZxSG0tNFhHZEw4eTJqREUtZC1pNXJ0LVd4XzY4Zw?oc=5",
+    "published": "2026-12-15T14:02:10Z",
+    "used_text": ""
+   }
+  ],
+  "created": "2026-12-15T22:58:04Z",
+  "url": "a/2026-12-15-pm-shehbaz-announces-25-000-chromebooks-and-scholarships-for-f10f.html"
+ },
+ {
+  "id": "735f3c3b59e3294a",
+  "region": "local",
+  "category": "news",
+  "title": "Balochistan Assembly Passes Unanimous Resolution Condemning Reko Diq Attack",
+  "summary": "Lawmakers in the Balochistan Assembly unanimously voted to condemn the recent terrorist assault on the Reko Diq mining project.",
+  "paragraphs": [
+   "The Balochistan Assembly has unanimously passed a joint resolution denouncing the terrorist attack carried out against the Reko Diq mining project, according to Dawn and Geo News.",
+   "Dawn reported that the attack earlier this month resulted in the deaths of eight individuals, including three foreign nationals, when terrorists targeted the camp of the copper-and-gold mining site."
+  ],
+  "sources": [
+   {
+    "source": "Dawn",
+    "title": "Balochistan Assembly unanimously adopts resolution condemning Reko Diq attack",
+    "link": "https://www.dawn.com/news/2051427/balochistan-assembly-unanimously-adopts-resolution-condemning-reko-diq-attack",
+    "published": "2026-12-15T16:03:16Z",
+    "used_text": "QUETTA: The Balochistan Assembly on Tuesday unanimously adopted a joint resolution condemning the terrorist attack on the Reko Diq mining project . Earlier this month, eight people, including three foreigners, were killed on Saturday after terrorists attacked the copper-and-gold mining project camp…"
+   },
+   {
+    "source": "Geo News",
+    "title": "Balochistan Assembly unanimously adopts resolution condemning Reko Diq attack",
+    "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPMFU2dUQ5RVNRNGx5ZUE1c1pOYjI5bXNuWjJpS1E1bnFkMGY4SUVFcW10bFhyYXpEbWpfaEFwSmRoT0ZSV1dLMXQtXzc2eVFFZEtCRVdZMzhoNkw4bTN5eTVsUDJiLXhKNlBOa3Y0MWlmWEtxc0xKOTdZWHZLV3NJWjQ5bEp2c0t6RE9pOExpa0RZdDJaMUNxMFdvZWI0WVN4QWlZNVpfZW1MQnNUNlFr?oc=5",
+    "published": "2026-12-15T14:34:00Z",
+    "used_text": ""
+   }
+  ],
+  "created": "2026-12-15T22:58:04Z",
+  "url": "a/2026-12-15-balochistan-assembly-passes-unanimous-resolution-condemning-reko-diq-attack-735f.html"
+ },
+ {
+  "id": "e7f5bd6e01e2a112",
+  "region": "local",
+  "category": "news",
+  "title": "Debate Intensifies in Pakistan Over Creation of New Provinces",
+  "summary": "Political debate has escalated regarding proposals to form new provinces and whether a public referendum is required.",
+  "paragraphs": [
+   "Discussions regarding the creation of new administrative units have stirred varied positions across Pakistan's political spectrum. Geo News and ARY News reported comments from Atta Tarar emphasizing that public opinion and a referendum must decide the creation of new provinces because the matter had not been placed before voters during general elections. Samaa reported that Sanaullah stated Parliament would make the decision regarding a referendum.",
+   "Meanwhile, Dunya News reported that Khawaja Asif called for consensus among federating units on the issue. Samaa and ARY News noted that Bilawal is set to meet Prime Minister Shehbaz Sharif to discuss questions over the proposed new provinces, while ARY News cited Nabil Gabol asserting that no new province will be created."
+  ],
+  "sources": [
+   {
+    "source": "Samaa",
+    "title": "Parliament to decide on referendum over new provinces: Sanaullah",
+    "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOYnhfa1lXTFVPeVdhdUcxbVpnOGF5NGZZZ3pfckNURVZ5ZFhoWVNOY0w1OHRXRTVxZG5lYzVfSEhFUHJpT0Q2V2NXRzJqSXRNeUh0Q2M4RGRBRkxDQ0FiTzRaTlFLMEd1NWhjQzEtX2VOQTlLazZ6OS1oSWdvN0N5bl9xdVBfZXBya3NqeUJRTVdwQzBVU2JvMU9qR0gySThRWi1LSS1fYThQejU5anc?oc=5",
+    "published": "2026-12-15T18:52:49Z",
+    "used_text": ""
+   },
+   {
+    "source": "ARY News",
+    "title": "‘Write it down, no new province will be created,’ says Nabil Gabol",
+    "link": "https://arynews.tv/write-it-down-no-new-province-will-be-created-says-nabil-gabol",
+    "published": "2026-12-15T17:32:12Z",
+    "used_text": "‘Write it down, no new province will be created,’ says Nabil Gabol"
+   },
+   {
+    "source": "Samaa",
+    "title": "Bilawal to meet PM Shehbaz tomorrow over proposed new provinces",
+    "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPNDluNTdVREtQTjY4a2VSemNYUVhlYXZ0bFFWLTRFdzE5enI1eHNTckdXTWhTaVhJZ0QwYk5VcGluREFHb3A3a05RbVVxb2JIZC1tWTg3TkY5S1FSQWRXbHJMLTI5dnFtcnBTNnVSRkkzaTRPTU8wZGNpU09haFppX2o5Zjh5Zi0zRVNKLVhaMFc4OW1rUnhoSG9Wa0ItOFVXR2FPUlA1ODJKWEVy?oc=5",
+    "published": "2026-12-15T17:07:09Z",
+    "used_text": ""
+   },
+   {
+    "source": "ARY News",
+    "title": "Bilawal decides to confront PM with unanswered questions over new provinces",
+    "link": "https://arynews.tv/bilawal-decides-to-confront-pm-with-unanswered-questions-over-new-provinces",
+    "published": "2026-12-15T15:25:30Z",
+    "used_text": "Bilawal decides to confront PM with unanswered questions over new provinces"
+   },
+   {
+    "source": "Geo News",
+    "title": "Referendum must on new provinces as issue not put before voters in elections: Tarar",
+    "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxOWVI2b2pYWmhSelFldzliRFp1THU3RmtQYTNtdnBaOWdPcUNUdTkwTzFXcXVHNGJYR0Q0U3VCMkFJeDJJWTZyX0hqM3I0ay10LW5VcU5yejN5T1piSUxvc3FnZjU2eUN5Y2FtX29tcWFWeU1kWjlMU1pfME00UjFrLXFETDFpU1ctUlBDMEFLQ25JTHQzcGhGNmJjSVBRcjBHdmlERUlKNmFkRTk0NTFPSTRsa0NXQnRPRy1BeXMySmc?oc=5",
+    "published": "2026-12-15T14:11:00Z",
+    "used_text": ""
+   },
+   {
+    "source": "ARY News",
+    "title": "Atta Tarar says public opinion, not political leadership, should decide new provinces",
+    "link": "https://arynews.tv/atta-tarar-says-public-opinion-not-political-leadership-should-decide-new-provinces",
+    "published": "2026-12-15T13:10:19Z",
+    "used_text": "Atta Tarar says public opinion, not political leadership, should decide new provinces"
+   },
+   {
+    "source": "Dunya News",
+    "title": "Khawaja Asif calls for consensus among federating units on creation of new provinces",
+    "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPaVpxUXIzamx1Szl1V3BEeE9vMFk1dWNkV1dUSW44SG9tVk9VdjR3Ylg3cUpGNmdUWFFnMlkxZVZMdWtkWENQRXEyQ2tFanN0R3EyRnF3STB3RmppWnM4LW84eTRVakQ0M1lsMml4MDFncG1NODVmUUVJdEFHMnV1VUtVT3lNMWFHZXFqNFFXWkdmTDQxRWJwTUh0eTZvXzF1bEo1cnZzaVF4RU5raGlv0gFWQVVfeXFMT2ZSSFh1cGlwREx0LXZCSFRKUHk2Sm1saThLclBMWldWMElKa3lOMEUzYTBBcjRydm4tOW9mV2lpM21pNTBweFFIV29SbllLcWNmRkdjZlE?oc=5",
+    "published": "2026-12-15T12:09:20Z",
+    "used_text": ""
+   }
+  ],
+  "created": "2026-12-15T22:58:04Z",
+  "url": "a/2026-12-15-debate-intensifies-in-pakistan-over-creation-of-new-provinces-e7f5.html"
+ },
+ {
+  "id": "9ede6b92da7282bc",
+  "region": "local",
+  "category": "news",
+  "title": "Senate Approves Criminal Penalties and Prison Terms for Unpaid Petroleum Levies",
+  "summary": "Pakistan's Senate has approved legislation making the non-payment of petroleum and climate levies punishable by up to three years in prison.",
+  "paragraphs": [
+   "The upper house of Pakistan's Parliament passed a bill making the non-payment of petroleum and climate support levies a criminal offence, according to Dawn.",
+   "Under the new law, offenders face up to three years in prison. The legislation also establishes a direct link between the settlement of these levies and holding an Oil and Gas licence, Dawn reported."
+  ],
+  "sources": [
+   {
+    "source": "Dawn",
+    "title": "Senate passes bill making non-payment of petroleum levy criminal offence punishable by 3 years in prison",
+    "link": "https://www.dawn.com/news/2051444/senate-passes-bill-making-non-payment-of-petroleum-levy-criminal-offence-punishable-by-3-years-in-prison",
+    "published": "2026-12-15T17:27:37Z",
+    "used_text": "ISLAMABAD: The upper House of Parliament on Tuesday made the non-payment of the petroleum and climate support levies a criminal offence punishable by up to three years in prison. In addition to the prison sentence, the new law linked the payment of the levies to the holding of an Oil and Gas…"
+   }
+  ],
+  "created": "2026-12-15T22:58:04Z",
+  "url": "a/2026-12-15-senate-approves-criminal-penalties-and-prison-terms-for-unpaid-9ede.html"
+ },
+ {
+  "id": "b464bc99d521f163",
+  "region": "local",
+  "category": "news",
+  "title": "Fuel Subsidy Scheme Provided Direct Relief to 20 Million Citizens, PM Briefed",
+  "summary": "A review meeting was informed that Pakistan's fuel subsidy scheme has provided direct economic assistance to over 20 million people.",
+  "paragraphs": [
+   "A meeting led by Prime Minister Shehbaz Sharif was informed that more than 20 million citizens received direct relief through the country's fuel subsidy initiative, according to reports by Dawn and Aaj News.",
+   "Dawn reported that the program was initiated in September following renewed hostilities in the Middle East that disturbed primary oil supply channels. ARY News also reported the prime minister's remarks that the subsidy scheme had benefited millions of people."
+  ],
+  "sources": [
+   {
+    "source": "Aaj News",
+    "title": "Fuel subsidy scheme directly benefited 20m people: PM",
+    "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPaGkySExjOVhGZGtsajZITkRuTnhKYU84T1NvYm5YWjZrX21FNHN6WmxfUjBCWmRrb0lBSk5XN3czQ1RrZzJzM3hwOTU3eXZuVlFJaEpxd3BTV0wzVldfMTIwbEFub0hMMWl3Qmh0blpvdWR6RGQ1MGI0a1pTX3RQa1FvbDlyMkk1bVlwb25GQ1JWa0Vk?oc=5",
+    "published": "2026-12-15T16:05:28Z",
+    "used_text": ""
+   },
+   {
+    "source": "Dawn",
+    "title": "Fuel subsidy scheme provided direct relief to 20m people, PM told",
+    "link": "https://www.dawn.com/news/2051434/fuel-subsidy-scheme-provided-direct-relief-to-20m-people-pm-told",
+    "published": "2026-12-15T15:53:04Z",
+    "used_text": "A meeting chaired by Prime Minister Shehbaz Sharif was told on Tuesday that the fuel subsidy scheme had provided direct relief to more than 20 million people. The fuel subsidy scheme was launched in September amid renewed hostilities in the Middle East, which disrupted major oil supply routes. A…"
+   },
+   {
+    "source": "ARY News",
+    "title": "Pakistan’s petrol subsidy scheme benefited millions, says PM",
+    "link": "https://arynews.tv/pakistans-petrol-subsidy-scheme-benefited-millions-says-pm",
+    "published": "2026-12-15T15:20:36Z",
+    "used_text": "Pakistan’s petrol subsidy scheme benefited millions, says PM"
+   }
+  ],
+  "created": "2026-12-15T22:58:04Z",
+  "url": "a/2026-12-15-fuel-subsidy-scheme-provided-direct-relief-to-20-million-b464.html"
+ },
+ {
+  "id": "1d22eb12998334f3",
+  "region": "local",
+  "category": "sports",
+  "title": "Overseas Cricketers Sign for Pakistan Super League Amid Rising Competition with IPL",
+  "summary": "International stars have signed deals with PSL teams as the tournament intensifies its rivalry with the Indian Premier League.",
+  "paragraphs": [
+   "New Zealand cricketers Daryl Mitchell and Michael Bracewell have signed with Pakistan Super League (PSL) teams, joining Lahore Qalandars and Peshawar Zalmi respectively, according to Dawn and ARY News. Dawn reported that Sri Lanka's Pathum Nissanka has also joined the league, noting that the signings occur as the PSL mounts an intensifying challenge against the Indian Premier League (IPL). Samaa reported that Mitchell secured a $1m deal with Lahore Qalandars.",
+   "Dawn noted that 10 IPL franchises plan to spend $32.5 million at an upcoming mini-auction, but some players are choosing the PSL instead. England Test coach Stephen Fleming remarked that the foundations of cricket have been rocked by large sums offered by the PSL, according to Dawn, while 92 News reported Liam Livingstone is set to skip IPL 2027 to play in the PSL."
+  ],
+  "sources": [
+   {
+    "source": "ARY News",
+    "title": "New Zealand duo Mitchell, Bracewell join PSL amid IPL rivalry",
+    "link": "https://arynews.tv/new-zealand-duo-mitchell-bracewell-join-psl-amid-ipl-rivalry",
+    "published": "2026-12-15T20:10:23Z",
+    "used_text": "New Zealand duo Mitchell, Bracewell join PSL amid IPL rivalry"
+   },
+   {
+    "source": "92 News",
+    "title": "Liam Livingstone set to skip IPL 2027 in favour of PSL",
+    "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPLUVrWGtTTVk1Q3FnbFdoVjJWS29McWd1WGY5eDRmV1l0cVhTd043VHNnUHlISkFiS2w0Y3ZnUnRoc3YwX1c3UzhjdE9PRnhIbEZwUm1LOWJwalUza0ZDbkFGTDM3TU5YQ0VLVGtFNVRxR1hrREdwc2lzOGRaNjBNZHJmWnYySW9xRG11d2EwOA?oc=5",
+    "published": "2026-12-15T17:46:30Z",
+    "used_text": ""
+   },
+   {
+    "source": "Dawn",
+    "title": "PSL attracts more overseas stars as Mitchell, Bracewell and Nissanka join franchises",
+    "link": "https://www.dawn.com/news/2051443/psl-attracts-more-overseas-stars-as-mitchell-bracewell-and-nissanka-join-franchises",
+    "published": "2026-12-15T17:20:45Z",
+    "used_text": "New Zealand all-rounders Daryl Mitchell and Michael Bracewell have joined Lahore Qalandars and Peshawar Zalmi respectively, adding to a growing list of high-profile overseas players signing up for the Pakistan Super League (PSL). The signings, announced on Tuesday, come amid intensifying…"
+   },
+   {
+    "source": "Geo News",
+    "title": "More big names snub IPL to join Pakistan Super League",
+    "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxOQUR6aGI2VjBvcm5ydDFUZkFXMmRJamhmaHJPZHRTeGpuZXVHLUpFZW9HaXRkUzAxMVZsVDFOcm9SalFtZGpYdE14MjBocGtjTEx2RU55cUUwRU1nNDJ5dENXRzNkN3RjLUV2czRDV25neGRvTFNjOUlDTXlWZktTOEFheFpzOXVIZHZfdmE2OA?oc=5",
+    "published": "2026-12-15T16:32:00Z",
+    "used_text": ""
+   },
+   {
+    "source": "Dawn",
+    "title": "PSL offers have 'rocked foundations', says England Test coach Fleming",
+    "link": "https://www.dawn.com/news/2051432/psl-offers-have-rocked-foundations-says-england-test-coach-fleming",
+    "published": "2026-12-15T15:28:16Z",
+    "used_text": "England Test coach Stephen Fleming said that the “foundations have been rocked” by the dizzying sums being offered to players to compete in the Pakistan Super League (PSL). The PSL is challenging the Indian Premier League’s (IPL’s) supremacy and it is understood that England’s white-ball captain…"
+   },
+   {
+    "source": "Samaa",
+    "title": "Daryl Mitchell snubs IPL for $1m deal with Lahore Qalandars",
+    "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQWjVvYnpfWXV3S3FnVDA3cGp5VVpROEZad0t2enZ3dUowYXBHUjdTZHlKNFRSckpyN2FZTEI3RkFWMERjN0w4dzNuWnlyTjczSEh1YUV6c0EwN1ZQX2N4VVhzOGtDa1ZNMGlUWlZzSEZtR0sxNXpTTEdIamVVaWVXU0I2WU9PeGZOVGdFNXNoeVBfQmRuQlBXSTEtMGJBV2NLNTMzZ0FnSQ?oc=5",
+    "published": "2026-12-15T12:34:22Z",
+    "used_text": ""
+   },
+   {
+    "source": "Dawn",
+    "title": "IPL feels the heat as Pakistan Super League lures away overseas players",
+    "link": "https://www.dawn.com/news/2051409/ipl-feels-the-heat-as-pakistan-super-league-lures-away-overseas-players",
+    "published": "2026-12-15T12:15:49Z",
+    "used_text": "The 10 Indian Premier League (IPL) franchises will spend a combined $32.5 million at Wednesday’s mini-auction, but some big names will be missing as the Pakistan Super League (PSL) mounts its first head-on challenge to the world’s richest Twenty20 competition. The PSL’s Hyderabad Kingsmen have…"
+   }
+  ],
+  "created": "2026-12-15T22:58:04Z",
+  "url": "a/2026-12-15-overseas-cricketers-sign-for-pakistan-super-league-amid-rising-1d22.html"
+ },
+ {
+  "id": "5702dbe3587ccc8c",
+  "region": "local",
+  "category": "sports",
+  "title": "Pakistan Advances to ACC Women's Under-19 Asia Cup Semi-Finals",
+  "summary": "Pakistan's women's under-19 cricket team earned a semi-final spot after securing a 54-run win over Indonesia.",
+  "paragraphs": [
+   "Pakistan secured qualification for the semi-finals of the ACC Women's Under-19 Asia Cup by completing a 54-run victory against Indonesia, according to Dawn.",
+   "Dawn reported that the match took place at the ICC Cricket Academy as the final Group A fixture for the squad. Pakistan compiled 131 for seven, anchored by captain Ravail Farhan, who scored 49 runs."
+  ],
+  "sources": [
+   {
+    "source": "Dawn",
+    "title": "Pakistan women cruise into U-19 Asia Cup semi-finals",
+    "link": "https://www.dawn.com/news/2051442/pakistan-women-cruise-into-u-19-asia-cup-semi-finals",
+    "published": "2026-12-15T17:09:39Z",
+    "used_text": "Pakistan stormed into the semi-finals of the ACC Women’s Under-19 Asia Cup after registering a convincing 54-run victory over Indonesia in their final Group A match at the ICC Cricket Academy on Tuesday. Captain Ravail Farhan led from the front with a composed 49 to help Pakistan post 131 for seven…"
+   }
+  ],
+  "created": "2026-12-15T22:58:04Z",
+  "url": "a/2026-12-15-pakistan-advances-to-acc-women-s-under-19-asia-5702.html"
+ },
+ {
+  "id": "518e14611030e730",
+  "region": "international",
+  "category": "news",
+  "title": "Russia and Ukraine Exchange 1,000 Prisoners of War in Landmark Swap",
+  "summary": "Russia and Ukraine have carried out a major swap freeing hundreds of prisoners of war through international mediation.",
+  "paragraphs": [
+   "Russia and Ukraine conducted a large-scale prisoner exchange on Tuesday, with each country releasing 500 captured soldiers. According to Euronews and BBC News, the handover took place in Belarus after terms were agreed during discussions in Abu Dhabi last month.",
+   "Al Jazeera reported that the release of the 1,000 prisoners of war was mediated by both the United States and the United Arab Emirates. France 24 added that US President Donald Trump stated around 1,702 prisoners would be exchanged by each side during the operation."
+  ],
+  "sources": [
+   {
+    "source": "BBC News",
+    "title": "Russia and Ukraine begin largest prisoner exchange of the war",
+    "link": "https://www.bbc.co.uk/news/articles/cm4gn138dl9wo?at_medium=RSS&at_campaign=rss",
+    "published": "2026-12-15T21:32:38Z",
+    "used_text": "The first part of the exchange has taken place in Belarus on Tuesday, after the swap was agreed during talks in Abu Dhabi last month."
+   },
+   {
+    "source": "Euronews",
+    "title": "Ukraine: Emotional scenes as 500 soldiers return from Russian captivity",
+    "link": "https://www.euronews.com/video/2026/12/15/ukraine-emotional-scenes-as-500-soldiers-return-from-russian-captivity",
+    "published": "2026-12-15T21:05:06Z",
+    "used_text": "Scenes of jubilation and anxious anticipation marked the return of 500 Ukrainian servicemen from Russian captivity on Tuesday. The exchange, which also saw Kyiv release 500 Russian prisoners of war, marked the first phase of a landmark agreement between the two countries."
+   },
+   {
+    "source": "Al Jazeera",
+    "title": "Russia and Ukraine free 1,000 prisoners of war",
+    "link": "https://www.aljazeera.com/video/newsfeed/2026/12/15/russia-and-ukraine-free-1000-prisoners-of-war?traffic_source=rss",
+    "published": "2026-12-15T19:58:29Z",
+    "used_text": "Russia and Ukraine released 1,000 prisoners of war in Belarus following mediation by the US and the UAE."
+   },
+   {
+    "source": "BBC News",
+    "title": "Watch: Crowds cross border in major Ukraine-Russia prisoner swap",
+    "link": "https://www.bbc.co.uk/news/videos/ckx27dqq15gjo?at_medium=RSS&at_campaign=rss",
+    "published": "2026-12-15T17:42:03Z",
+    "used_text": "Around 1,000 prisoners were exchanged on Tuesday, with more expected in coming days."
+   },
+   {
+    "source": "Al Jazeera",
+    "title": "Russia and Ukraine conduct largest prisoner swap of war",
+    "link": "https://www.aljazeera.com/news/2026/12/15/russia-and-ukraine-conduct-largest-prisoner-swap-of-war?traffic_source=rss",
+    "published": "2026-12-15T16:18:17Z",
+    "used_text": "The exchange of 500 prisoners from each side was mediated by the US and the United Arab Emirates."
+   },
+   {
+    "source": "Euronews",
+    "title": "Ukraine and Russia swap 500 POWs each in large-scale exchange, Zelenskyy says",
+    "link": "https://www.euronews.com/2026/12/15/ukraine-and-russia-swap-500-pows-each-in-large-scale-exchange-zelenskyy-says",
+    "published": "2026-12-15T15:39:40Z",
+    "used_text": "Since the start of the war in 2022, exchanges of prisoners and the remains of fallen fighters have been one of the few areas of cooperation between Russia and Ukraine."
+   },
+   {
+    "source": "France 24",
+    "title": "Russia, Ukraine exchange 500 prisoners of war each in first leg of major swap",
+    "link": "https://www.france24.com/en/europe/20261215-russia-and-ukraine-begin-largest-prisoner-swap-of-war-russian-state-media-says",
+    "published": "2026-12-15T14:38:06Z",
+    "used_text": "Ukraine and Russia on Tuesday both confirmed they had exchanged 500 prisoners of war each in the largest ever prisoner swap since the start of the almost five-year ⁠war. US President Donald Trump, who brokered the deal, said on Friday that around 1,702 prisoners would be swapped by each side ‌this…"
+   }
+  ],
+  "created": "2026-12-15T22:58:04Z",
+  "url": "a/2026-12-15-russia-and-ukraine-exchange-1-000-prisoners-of-war-518e.html"
+ },
+ {
+  "id": "ae9e061d1fe8f86c",
+  "region": "international",
+  "category": "news",
+  "title": "Tesla Assisted Driving System Approved Across European Union",
+  "summary": "European Union authorities have approved Tesla's assisted driving system for deployment across member countries.",
+  "paragraphs": [
+   "Tesla has secured EU-wide approval for its automated driving software after a qualified majority of member states voted in favor of the technology. According to France 24, Tesla adjusted the branding from 'Full Self-Driving' to 'Assisted Driving' to prevent drivers from becoming overly complacent.",
+   "DW and Euronews reported that the approved technology allows the software to take over most driving tasks, including speed and steering, but requires drivers to remain attentive and ready to take control. Euronews noted that the modified software operates across all 27 EU nations and can exceed the speed limit by up to 10%."
+  ],
+  "sources": [
+   {
+    "source": "France 24",
+    "title": "Tesla's self-driving system wins EU-wide approval",
+    "link": "https://www.france24.com/en/tv-shows/business/20261215-tesla-s-self-driving-system-wins-eu-wide-approval",
+    "published": "2026-12-15T22:18:38Z",
+    "used_text": "A qualified majority of EU member states voted to approve Tesla's self-driving system, paving the way for the automaker to expand its deployment across Europe. Tesla had changed the name of the software from \"Full Self-Driving\" to \"Assisted Driving\" to avoid making drivers overly complacent. Also…"
+   },
+   {
+    "source": "France 24",
+    "title": "Tesla surges forward in EV battle as its assisted driving system wins EU approval",
+    "link": "https://www.france24.com/en/europe/20261215-tesla-surges-forward-in-ev-battle-as-its-assisted-driving-system-wins-eu-approval",
+    "published": "2026-12-15T15:59:43Z",
+    "used_text": "Tesla's assisted driving software, which controls steering and speed on roads while requiring the driver to pay attention, won approval from European Union member states on Tuesday, clearing a major hurdle in the company's push to roll out the technology across the bloc and regain market share from…"
+   },
+   {
+    "source": "DW",
+    "title": "EU greenlights assisted driving software for Musk's Tesla",
+    "link": "https://www.dw.com/en/eu-greenlights-assisted-driving-software-for-musk-s-tesla/a-80229749?maca=en-rss-en-all-1573-rdf",
+    "published": "2026-12-15T13:30:00Z",
+    "used_text": "The technology takes over most driving functions but still requires a person to be behind the wheel. The EU decision comes despite repeated criticism from Tesla founder Elon Musk."
+   },
+   {
+    "source": "Euronews",
+    "title": "Tesla gets green light for assisted driving in all 27 EU countries",
+    "link": "https://www.euronews.com/2026/12/15/tesla-gets-green-light-for-assisted-driving-in-all-27-eu-countries",
+    "published": "2026-12-15T13:25:35Z",
+    "used_text": "The modified version of the EV maker's self-driving system can exceed the speed limit by up to 10% and requires drivers to be ready to take over at all times."
+   }
+  ],
+  "created": "2026-12-15T22:58:04Z",
+  "url": "a/2026-12-15-tesla-assisted-driving-system-approved-across-european-union-ae9e.html"
+ },
+ {
+  "id": "21e030f946cc4601",
+  "region": "international",
+  "category": "news",
+  "title": "Trump Pledges Quick Delivery of F-35 Fighter Jets to Turkiye",
+  "summary": "President Donald Trump announced at the G20 summit that the United States will proceed with jet sales to Turkiye.",
+  "paragraphs": [
+   "During the G20 summit, US President Donald Trump stated that Ankara will receive American F-35 and F-16 fighter aircraft. According to Al Jazeera, Trump affirmed that the long-delayed purchase is 'all set to go' and indicated the jets will be delivered quickly.",
+   "Al Jazeera noted that this statement marks a reversal of a policy decision made during Trump's first presidential term regarding sales to Turkish President Recep Tayyip Erdogan's government."
+  ],
+  "sources": [
+   {
+    "source": "Al Jazeera",
+    "title": "Trump says Erdogan’s Turkiye to finally get F-35s. What changed at G20?",
+    "link": "https://www.aljazeera.com/news/2026/12/15/trump-says-erdogans-turkiye-to-finally-get-f-35s-what-changed-at-g20?traffic_source=rss",
+    "published": "2026-12-15T22:23:41Z",
+    "used_text": "Reversing a decision from his first term, Trump says at the G20 that Ankara will get F-35s and F-16s 'quickly'."
+   },
+   {
+    "source": "Al Jazeera",
+    "title": "Trump says Turkiye’s purchase of F-35s ‘all set to go’",
+    "link": "https://www.aljazeera.com/video/newsfeed/2026/12/15/trump-says-turkiyes-purchase-of-f-35s-all-set-to?traffic_source=rss",
+    "published": "2026-12-15T18:28:23Z",
+    "used_text": "US President Donald Trump says a long-delayed deal to sell Turkiye F-35 and F-16 fighter jets is ‘all set to go’."
+   },
+   {
+    "source": "Al Jazeera",
+    "title": "Trump says Turkiye’s purchase of F-35s ‘all set to go’",
+    "link": "https://www.aljazeera.com/news/2026/12/15/trump-says-turkiyes-purchase-of-f-35s-all-set-to-go?traffic_source=rss",
+    "published": "2026-12-15T17:08:03Z",
+    "used_text": "The fighter jets will be 'delivered quickly', says US President Trump."
+   }
+  ],
+  "created": "2026-12-15T22:58:04Z",
+  "url": "a/2026-12-15-trump-pledges-quick-delivery-of-f-35-fighter-jets-21e0.html"
+ },
+ {
+  "id": "0351eae03971f987",
+  "region": "international",
+  "category": "news",
+  "title": "US Immigration Agent Charged Over Fatal Minneapolis Shooting",
+  "summary": "A federal immigration officer faces a murder charge following the deadly shooting of a nurse in Minneapolis.",
+  "paragraphs": [
+   "A 44-year-old US immigration officer, identified as Jesus Ochoa, has been charged with second-degree murder after a fatal shooting in Minneapolis. According to Al Jazeera, Ochoa is accused of discharging eight shots at Alex Pretti, a nurse who was observing immigration personnel.",
+   "Minneapolis Mayor Jacob Frey stated that Pretti dedicated his life to caring for others and died attempting to protect his neighbors, Euronews reported."
+  ],
+  "sources": [
+   {
+    "source": "Al Jazeera",
+    "title": "US immigration agent who shot Alex Pretti charged with second-degree murder",
+    "link": "https://www.aljazeera.com/news/2026/12/15/us-immigration-agent-who-shot-alex-pretti-charged-with-second-degree-murder?traffic_source=rss",
+    "published": "2026-12-15T22:03:24Z",
+    "used_text": "Jesus Ochoa, 44, is accused of firing eight times at Pretti, a nurse who was observing immigration agents."
+   },
+   {
+    "source": "Euronews",
+    "title": "US immigration officer charged over fatal shooting of nurse Alex Pretti",
+    "link": "https://www.euronews.com/2026/12/15/us-immigration-officer-charged-over-fatal-shooting-of-nurse-alex-pretti",
+    "published": "2026-12-15T21:05:12Z",
+    "used_text": "In a statement, Minneapolis Mayor Jacob Frey said Pretti had \"dedicated his life to caring for others and died trying to protect his Minneapolis neighbors.\""
+   }
+  ],
+  "created": "2026-12-15T22:58:04Z",
+  "url": "a/2026-12-15-us-immigration-agent-charged-over-fatal-minneapolis-shooting-0351.html"
+ },
+ {
+  "id": "5284d0dcc3a6f3d6",
+  "region": "international",
+  "category": "news",
+  "title": "Far-Right German Premier Pushes Hardline 'Remigration' Plan",
+  "summary": "Saxony-Anhalt's new state premier has announced policies focused on migrant expulsions.",
+  "paragraphs": [
+   "Ulrich Siegmund, the newly appointed far-right premier of the German state of Saxony-Anhalt, used his inaugural address to unveil an aggressive immigration policy. BBC News and France 24 reported that Siegmund plans to establish an office to coordinate 'remigration' from the eastern region.",
+   "According to Euronews, the Alternative for Germany leader's platform also includes expanding the use of pre-deportation detention facilities and ending the ability of churches to provide sanctuary to irregular migrants."
+  ],
+  "sources": [
+   {
+    "source": "DW",
+    "title": "Germany: Success of AfD puts democracy to the test",
+    "link": "https://www.dw.com/en/germany-success-of-afd-puts-democracy-to-the-test/a-80229498?maca=en-rss-en-all-1573-rdf",
+    "published": "2026-12-15T22:06:00Z",
+    "used_text": "Questions on identity, migration and democratic values have turned into major talking points in Germany, as the stellar rise of the Alternative for Germany (AfD) party upends values previously thought to be unshakable."
+   },
+   {
+    "source": "BBC News",
+    "title": "AfD premier plans office to organise 'remigration' from eastern German state",
+    "link": "https://www.bbc.co.uk/news/articles/c64gn10x8v3go?at_medium=RSS&at_campaign=rss",
+    "published": "2026-12-15T17:02:38Z",
+    "used_text": "Ulrich Siegmund announces a string of policies including the highly contentious migrant plan in first speech as Saxony-Anhalt leader."
+   },
+   {
+    "source": "Euronews",
+    "title": "German far-right state leader Ulrich Siegmund fires first salvo in 'remigration offensive'",
+    "link": "https://www.euronews.com/2026/12/15/german-far-right-state-leader-ulrich-siegmund-fires-first-salvo-in-remigration-offensive",
+    "published": "2026-12-15T13:50:19Z",
+    "used_text": "Other policies the AfD is promising as part of its \"remigration offensive\" include expanded use of pre-deportation detention and seeking to stop churches offering refuge to irregular migrants."
+   },
+   {
+    "source": "France 24",
+    "title": "Germany's first far-right premier since Nazi era to set up 'remigration' office",
+    "link": "https://www.france24.com/en/europe/20261215-germany-s-first-far-right-premier-since-nazi-era-to-set-up-remigration-office",
+    "published": "2026-12-15T12:26:31Z",
+    "used_text": "Germany's ​new far-right state ​premier, Ulrich Siegmund, pledged to press ahead with a ​hardline ‌immigration ⁠agenda in his first ‌parliamentary address in Saxony-Anhalt on ⁠Tuesday."
+   }
+  ],
+  "created": "2026-12-15T22:58:04Z",
+  "url": "a/2026-12-15-far-right-german-premier-pushes-hardline-remigration-plan-5284.html"
+ },
+ {
+  "id": "3e6b076c67dc7289",
+  "region": "international",
+  "category": "news",
+  "title": "Trump Agrees to Deposition in BBC Defamation Legal Battle",
+  "summary": "US President Donald Trump will face sworn questioning in January regarding a $10 billion lawsuit against the BBC.",
+  "paragraphs": [
+   "US President Donald Trump is scheduled to give sworn testimony beginning January 19 in an ongoing defamation lawsuit against the BBC. BBC News reported that legal teams reached an agreement on Tuesday regarding the deposition timetable.",
+   "According to Al Jazeera, Trump is demanding $10bn in damages concerning a BBC documentary that examined the January 6, 2021 assault on the US Capitol."
+  ],
+  "sources": [
+   {
+    "source": "Al Jazeera",
+    "title": "Trump to sit for deposition in BBC defamation lawsuit starting January 19",
+    "link": "https://www.aljazeera.com/news/2026/12/15/trump-to-sit-for-deposition-in-bbc-defamation-lawsuit-starting-january-19?traffic_source=rss",
+    "published": "2026-12-15T19:10:18Z",
+    "used_text": "The US president is seeking $10bn in damages over a documentary about the January 6, 2021 attack on the US Capitol."
+   },
+   {
+    "source": "BBC News",
+    "title": "Trump agrees to answer questions under oath in BBC defamation lawsuit",
+    "link": "https://www.bbc.co.uk/news/articles/cqze74l94p3ko?at_medium=RSS&at_campaign=rss",
+    "published": "2026-12-15T18:22:58Z",
+    "used_text": "The US president is expected to sit for his deposition from 19 January after lawyers reached an agreement on Tuesday."
+   }
+  ],
+  "created": "2026-12-15T22:58:04Z",
+  "url": "a/2026-12-15-trump-agrees-to-deposition-in-bbc-defamation-legal-battle-3e6b.html"
+ },
+ {
+  "id": "ff712d8d48269fd4",
+  "region": "international",
+  "category": "news",
+  "title": "UN Condemns High Civilian Toll from Anti-Gang Operations in Haiti",
+  "summary": "United Nations officials have raised serious concerns after security operations in Haiti left nearly 300 dead.",
+  "paragraphs": [
+   "The United Nations human rights chief has raised alarm over recent anti-gang incursions in Haiti that resulted in nearly 300 fatalities. BBC News reported that the UN official called for an immediate inquiry into the methods employed by armed forces while simultaneously condemning criminal gangs.",
+   "France 24 noted that joint actions between Haitian and Salvadoran troops began on December 2 to target gangs in Carrefour near Port-au-Prince. Al Jazeera added that anti-gang personnel, including the Salvadoran contingent, may have breached international human rights laws during the campaign."
+  ],
+  "sources": [
+   {
+    "source": "BBC News",
+    "title": "UN decries Haiti raids that killed nearly 300 people",
+    "link": "https://www.bbc.co.uk/news/articles/cqly40gg0jglo?at_medium=RSS&at_campaign=rss",
+    "published": "2026-12-15T17:32:27Z",
+    "used_text": "The UN's human rights chief condemns the country's powerful gangs but calls for an investigation into the tactics used to combat them."
+   },
+   {
+    "source": "France 24",
+    "title": "Haiti’s population 'held hostage' by gangs, despite armed intervention",
+    "link": "https://www.france24.com/en/americas/20261215-haiti-population-still-hostage-gangs-armed-intervention",
+    "published": "2026-12-15T17:30:11Z",
+    "used_text": "The Haitian and Salvadoran armed forces began a joint operation on December 2, targeting the gangs controlling Carrefour, a neighbourhood just outside the Haitian capital, Port-au-Prince. Under pressure from this offensive, the armed groups have tightened their control over the local population."
+   },
+   {
+    "source": "Al Jazeera",
+    "title": "UN rights chief decries death toll of nearly 300 in Haiti anti-gang drive",
+    "link": "https://www.aljazeera.com/news/2026/12/15/un-rights-chief-decries-death-toll-of-nearly-300-in-haiti-anti-gang-drive?traffic_source=rss",
+    "published": "2026-12-15T16:54:51Z",
+    "used_text": "Anti-gang forces, including Salvadoran troops, may be failing to respect international human rights law: UN official."
+   }
+  ],
+  "created": "2026-12-15T22:58:04Z",
+  "url": "a/2026-12-15-un-condemns-high-civilian-toll-from-anti-gang-operations-ff71.html"
+ },
+ {
+  "id": "ba6f9bb4ec48a064",
+  "region": "international",
+  "category": "news",
+  "title": "Two Airplanes Clip Tails on Ramp at JFK International Airport",
+  "summary": "Three individuals suffered minor injuries following a collision between two aircraft at New York's JFK Airport.",
+  "paragraphs": [
+   "A ground collision occurred overnight at John F. Kennedy International Airport when the tail sections of two airplanes came into contact on a ramp outside a terminal. Euronews reported that three people sustained injuries during the mishap.",
+   "BBC News noted that the injuries were minor. Airport management confirmed that operations continued normally following the accident."
+  ],
+  "sources": [
+   {
+    "source": "Euronews",
+    "title": "Three injured after two planes collide at JFK International Airport",
+    "link": "https://www.euronews.com/2026/12/15/three-injured-after-two-planes-collide-at-jfk-international-airport",
+    "published": "2026-12-15T17:53:02Z",
+    "used_text": "JFK said the airport was \"operating normally following an incident overnight in which two aircraft tails made contact on the ramp outside a terminal.\""
+   },
+   {
+    "source": "BBC News",
+    "title": "Three people injured after planes clip tails at JFK airport in New York",
+    "link": "https://www.bbc.co.uk/news/articles/cqvg20m52zm1o?at_medium=RSS&at_campaign=rss",
+    "published": "2026-12-15T12:51:18Z",
+    "used_text": "Authorities say three people received minor injuries and that the airport is running as normal."
+   }
+  ],
+  "created": "2026-12-15T22:58:04Z",
+  "url": "a/2026-12-15-two-airplanes-clip-tails-on-ramp-at-jfk-international-ba6f.html"
+ },
+ {
+  "id": "cf98eaa9a0887428",
+  "region": "international",
+  "category": "sports",
+  "title": "Wayne Rooney Condemns Senior Manchester United Squad Members",
+  "summary": "Former Manchester United star Wayne Rooney has publicly criticized several senior players at the club.",
+  "paragraphs": [
+   "Wayne Rooney has voiced strong frustration with current Manchester United players, describing the squad as 'an absolute embarrassment,' according to Al Jazeera. The former striker questioned the continued presence of several prominent names at Old Trafford.",
+   "BBC News reported that Rooney specifically singled out captain Bruno Fernandes as a 'liability' and argued that Fernandes, Marcus Rashford, Luke Shaw, and Harry Maguire should no longer be with the club."
+  ],
+  "sources": [
+   {
+    "source": "Al Jazeera",
+    "title": "Fernandes, Rashford ‘not good enough’ to be at Man United, says Rooney",
+    "link": "https://www.aljazeera.com/sports/2026/12/15/fernandes-rashford-not-good-enough-to-be-at-man-united-says-rooney?traffic_source=rss",
+    "published": "2026-12-15T17:29:35Z",
+    "used_text": "Former Manchester United forward Wayne Rooney brands the current football squad 'an absolute embarrassment'."
+   },
+   {
+    "source": "BBC News",
+    "title": "'Liability' Fernandes among those who should not be at Man Utd - Rooney",
+    "link": "https://www.bbc.co.uk/sport/football/articles/cmn90r30nj5wo?at_medium=RSS&at_campaign=rss",
+    "published": "2026-12-15T12:55:52Z",
+    "used_text": "Former Manchester United forward Wayne Rooney says captain Bruno Fernandes, Marcus Rashford, Luke Shaw and Harry Maguire should not still be at the club."
+   }
+  ],
+  "created": "2026-12-15T22:58:04Z",
+  "url": "a/2026-12-15-wayne-rooney-condemns-senior-manchester-united-squad-members-cf98.html"
+ },
+ {
   "id": "ce800c29899bb51b",
   "region": "local",
   "category": "news",
