@@ -1,5 +1,302 @@
 [
  {
+  "id": "19e0fcc74457fceb",
+  "region": "international",
+  "category": "news",
+  "title": "US and China Reach Tentative Chip Understandings as G20 Concludes",
+  "summary": "Presidents Trump and Xi discussed technology and trade during the G20 summit, where officials reported willingness to increase chip exports.",
+  "paragraphs": [
+   "According to reports from CNBC and NHK World, US President Donald Trump and Chinese President Xi Jinping discussed bilateral issues including Taiwan and chip exports during their meetings. Xinhua reported that Trump told Xi the United States is willing to export more chips to China.",
+   "The discussions took place alongside the G20 summit, which concluded with a declaration prioritizing economic growth and energy security while omitting references to the conflict in Ukraine and climate change, as detailed by CNBC."
+  ],
+  "sources": [
+   {
+    "source": "CNBC",
+    "title": "Trump’s AI terminology makes it into the G20 declaration, which omits the Ukraine war and climate change",
+    "link": "https://www.cnbc.com/2026/12/16/g20-communique-trump-ai-ukraine-war-climate.html",
+    "published": "2026-12-16T10:21:11Z",
+    "used_text": "The G20’s Doral Declaration prioritizes growth and energy security, uses Trump’s term for AI and omits climate change and the war in Ukraine."
+   },
+   {
+    "source": "CNBC",
+    "title": "Trump tells Xi U.S. is willing to export more chips to China, Xinhua says",
+    "link": "https://www.cnbc.com/2026/12/16/us-export-more-chips-china.html",
+    "published": "2026-12-16T07:58:06Z",
+    "used_text": "Trump and Xi agreed to cooperate on chips, without specifying which products or whether U.S. export rules would change, according to Xinhua."
+   }
+  ],
+  "created": "2026-12-16T14:16:38Z",
+  "url": "a/2026-12-16-us-and-china-reach-tentative-chip-understandings-as-g20-19e0.html"
+ },
+ {
+  "id": "0fd88f4b0e0919b0",
+  "region": "international",
+  "category": "news",
+  "title": "Deadly Missile Strikes in Kyiv Coincide with Major Prisoner Swap",
+  "summary": "Russian strikes hit Kyiv as authorities oversee a massive multi-day prisoner exchange between Moscow and Kyiv.",
+  "paragraphs": [
+   "According to France 24 and Euronews, Russian missile strikes on Kyiv killed at least 7 people and injured 10, knocking out heating in parts of the Ukrainian capital as temperatures dropped below zero degrees. Ukrainian President Volodymyr Zelensky subsequently traveled to Paris to discuss a Europe-backed air defence project, France 24 reported.",
+   "Concurrently, a massive prisoner exchange operation between Russia and Ukraine got underway with US envoys observing in Belarus. DW and Euronews reported that the two-day operation aims to secure the release of 3,404 servicemen from both sides."
+  ],
+  "sources": [
+   {
+    "source": "France 24",
+    "title": "Russian strikes Kyiv as Zelensky seeks air defence deal in Paris",
+    "link": "https://www.france24.com/en/video/20261216-russian-strikes-kyiv-as-zelensky-seeks-air-defence-deal-in-paris",
+    "published": "2026-12-16T12:01:03Z",
+    "used_text": "Russian forces struck the Ukrainian capital Kyiv with missiles on Tuesday evening, killing at least 7 people and injuring 10. It comes as Ukrainian President Volodymyr Zelensky is set to discuss a Europe-backed air defence project in Paris on Wednesday."
+   },
+   {
+    "source": "Euronews",
+    "title": "Russia-Ukraine prisoner exchange continues with 3,404 releases planned",
+    "link": "https://www.euronews.com/video/2026/12/16/russia-ukraine-prisoner-exchange-continues-with-3404-releases-planned",
+    "published": "2026-12-16T11:18:54Z",
+    "used_text": "Freed Russian soldiers celebrated their return to Moscow as Ukrainian prisoners of war arrived in Belarus. The operation is expected to secure the release of 3,404 servicemen from both sides."
+   },
+   {
+    "source": "France 24",
+    "title": "Russian strikes on Kyiv kill seven, largest prisoner exchange of war underway",
+    "link": "https://www.france24.com/en/video/20261216-russian-strikes-on-kyiv-kill-seven-largest-prisoner-exchange-of-war-underway",
+    "published": "2026-12-16T10:02:26Z",
+    "used_text": "Russian missile strikes killed at least seven people in Ukraine's capital on Tuesday night and knocked out some of Kyiv's heating, the city's mayor said, as temperatures dropped below zero degrees. It came as on the first day of the largest prisoner swap between the countries during five years of…"
+   },
+   {
+    "source": "Euronews",
+    "title": "At least seven killed as Russia strikes Kyiv despite start of two-day prisoner swap",
+    "link": "https://www.euronews.com/2026/12/16/at-least-seven-killed-as-russia-strikes-kyiv-despite-start-of-two-day-prisoner-swap",
+    "published": "2026-12-16T08:14:05Z",
+    "used_text": "Since Russia invaded Ukraine in February 2022, the exchange of prisoners and the remains of fighters killed in action have been one of the few areas of cooperation between the warring sides."
+   }
+  ],
+  "created": "2026-12-16T14:16:38Z",
+  "url": "a/2026-12-16-deadly-missile-strikes-in-kyiv-coincide-with-major-prisoner-0fd8.html"
+ },
+ {
+  "id": "3a836adee55857f6",
+  "region": "international",
+  "category": "news",
+  "title": "Anthrax-Infected Hippo Meat Outbreak Kills Five in Kenya",
+  "summary": "Consuming meat from a dead hippo infected with anthrax bacteria has resulted in multiple deaths and hospitalizations in Kenya.",
+  "paragraphs": [
+   "According to Deutsche Welle and Euronews, at least 5 people have died and 23 others were hospitalized in Kenya after eating contaminated meat from a hippopotamus found dead on a river bank. Officials stated that the animal was infected with anthrax bacteria.",
+   "Euronews noted that anthrax spreads through bacteria in soil and commonly infects grazing livestock and wild animals, but can also prove fatal to humans, with symptoms including skin lesions, blisters, and swollen lymph nodes."
+  ],
+  "sources": [
+   {
+    "source": "DW",
+    "title": "Kenya: Anthrax-infected hippo meat kills 5, infects dozens",
+    "link": "https://www.dw.com/en/kenya-anthrax-infected-hippo-meat-kills-5-infects-dozens/a-80238714?maca=en-rss-en-all-1573-rdf",
+    "published": "2026-12-16T11:11:00Z",
+    "used_text": "At least five people have been killed and 23 hospitalized after eating contaminated meat from the carcass of a hippo found dead on a river bank. Officials in Kenya say the animal was infected with anthrax bacteria."
+   },
+   {
+    "source": "Euronews",
+    "title": "Anthrax-infected hippo meat kills five people and sends 23 to hospital in Kenya",
+    "link": "https://www.euronews.com/2026/12/16/anthrax-infected-hippo-meat-kills-five-people-and-sends-23-to-hospital-in-kenya",
+    "published": "2026-12-16T09:26:46Z",
+    "used_text": "Anthrax, which spreads through bacteria in soil, commonly infects grazing livestock and wild animals but can kill humans with symptoms including skin lesions, blisters and swollen lymph nodes."
+   }
+  ],
+  "created": "2026-12-16T14:16:38Z",
+  "url": "a/2026-12-16-anthrax-infected-hippo-meat-outbreak-kills-five-in-kenya-3a83.html"
+ },
+ {
+  "id": "95db8f41bed8f13e",
+  "region": "international",
+  "category": "news",
+  "title": "India and EU Set to Sign Major Free Trade Agreement",
+  "summary": "Indian Prime Minister Narendra Modi traveled to Brussels to sign a sweeping free trade agreement with the European Union.",
+  "paragraphs": [
+   "According to France 24 and Euronews, Indian Prime Minister Narendra Modi arrived in Brussels to sign a landmark free trade agreement that was reached last January. Euronews noted that the bloc represents India's largest trading partner, accounting for 120 billion euros worth of trade in goods in 2024.",
+   "European and Indian officials hailed the pact as a strategic victory and a win-win situation for both sides, though Euronews reported that it could still take years before the comprehensive deal officially comes into force."
+  ],
+  "sources": [
+   {
+    "source": "France 24",
+    "title": "India's Modi set to sign massive EU trade deal",
+    "link": "https://www.france24.com/en/video/20261216-india-s-modi-set-to-sign-massive-eu-trade-deal",
+    "published": "2026-12-16T13:17:54Z",
+    "used_text": "Indian Prime Minister Narendra Modi is in Brussels today to sign a free trade agreement reached with the EU last January. The European Union is India's largest trading partner, accounting for 120 billion euros worth of trade in goods in 2024. But it could take years before the deal comes into force."
+   },
+   {
+    "source": "Euronews",
+    "title": "Former Indian FM: EU-India trade deal a ‘win-win’ for both sides",
+    "link": "https://www.euronews.com/video/2026/12/16/former-indian-fm-eu-india-trade-deal-a-win-win-for-both-sides",
+    "published": "2026-12-16T11:59:43Z",
+    "used_text": "Indian Prime Minister Narendra Modi is arriving in Brussels today to sign a landmark free trade agreement with the EU. The deal represents a \"win-win situation\" for both sides, Indian lawmaker Harsh Vardhan Shringla tells Euronews."
+   },
+   {
+    "source": "Euronews",
+    "title": "Bernd Lange: EU-India trade deal a 'strategic victory for Europe'",
+    "link": "https://www.euronews.com/video/2026/12/16/bernd-lange-eu-india-trade-deal-a-strategic-victory-for-europe",
+    "published": "2026-12-16T10:21:37Z",
+    "used_text": "India and the 27 countries of the European Union are set today to sign the largest trade deal in the bloc's history."
+   }
+  ],
+  "created": "2026-12-16T14:16:38Z",
+  "url": "a/2026-12-16-india-and-eu-set-to-sign-major-free-trade-95db.html"
+ },
+ {
+  "id": "1a2909fae24a074c",
+  "region": "international",
+  "category": "news",
+  "title": "Supermarket Giant Woolworths Faces Extended Online Outage Following Cyberattack",
+  "summary": "Australian retailer Woolworths announced that online shopping will remain offline until next year following a major security breach.",
+  "paragraphs": [
+   "According to Euronews and France 24, Australian supermarket giant Woolworths suffered a cyberattack in early December that exposed a database containing 14 million customer records. The security breach severely disrupted fresh produce deliveries and forced the retailer to switch to manual systems.",
+   "France 24 reported that the company stated its online shopping services will not resume until 2027 as empty shelves persist across various locations due to the ongoing supply disruptions."
+  ],
+  "sources": [
+   {
+    "source": "Euronews",
+    "title": "Empty shelves at Australia's Woolworths after cyberattack",
+    "link": "https://www.euronews.com/video/2026/12/16/empty-shelves-at-australias-woolworths-after-cyberattack",
+    "published": "2026-12-16T13:11:56Z",
+    "used_text": "Australian supermarket giant Woolworths is facing supply disruptions after a cyberattack forced it to shut down its online shopping service. A week later, the company is struggling to process fresh produce deliveries as it switches to manual systems, leaving some shelves empty."
+   },
+   {
+    "source": "France 24",
+    "title": "Australian Woolworths says cyberattack-hit online shopping won’t be fixed until 2027",
+    "link": "https://www.france24.com/en/asia-pacific/20261216-australian-woolworths-says-cyberattack-hit-online-shopping-won-t-be-fixed-until-2027",
+    "published": "2026-12-16T07:52:41Z",
+    "used_text": "Australia's ​Woolworths on Wednesday said its online shopping services would ​not resume until the new year after the retail giant suffered a cyberattack early December that exposed its database containing 14 million customer records. The hack has disrupted supplies of fresh produce ahead of the…"
+   }
+  ],
+  "created": "2026-12-16T14:16:38Z",
+  "url": "a/2026-12-16-supermarket-giant-woolworths-faces-extended-online-outage-following-cyberattack-1a29.html"
+ },
+ {
+  "id": "dda3a170e53ccb75",
+  "region": "international",
+  "category": "news",
+  "title": "Nvidia CEO Jensen Huang Admits to Additional Relationships in Closed Hearing",
+  "summary": "Reports indicate Nvidia founder Jensen Huang acknowledged past relationships with foreign nationals during a congressional inquiry.",
+  "paragraphs": [
+   "According to France 24 and Al Jazeera, Nvidia CEO Jensen Huang admitted during a closed-door congressional hearing to having sexual relationships with a woman in Taiwan and at least one other foreign woman.",
+   "France 24 reported via the New York Times press review that these admissions, which contrast with previous testimony, could potentially put the executive at risk of perjury."
+  ],
+  "sources": [
+   {
+    "source": "France 24",
+    "title": "NYT: Jensen Huang admits to sex with more foreign nationals, risks perjury",
+    "link": "https://www.france24.com/en/tv-shows/press-review/20261216-nyt-jensen-huang-admits-to-sex-with-more-foreign-nationals-risks-perjury",
+    "published": "2026-12-16T11:29:06Z",
+    "used_text": "PRESS REVIEW – Wednesday, December 16: The New York Times reveals that Nvidia founder Jensen Huang has admitted to affairs with other foreign nationals, which he denied in previous hearings, putting him at risk of perjury. We also look at reactions in Germany after the far-right government of…"
+   },
+   {
+    "source": "Al Jazeera",
+    "title": "Jensen Huang admits to yet more affairs: Are Nvidia’s troubles mounting?",
+    "link": "https://www.aljazeera.com/news/2026/12/16/jensen-huang-admits-to-yet-more-affairs-are-nvidias-troubles-mounting?traffic_source=rss",
+    "published": "2026-12-16T10:50:06Z",
+    "used_text": "The Nvidia CEO has admitted to having a sexual relationship with a woman in Taiwan and at least one other foreign woman."
+   },
+   {
+    "source": "France 24",
+    "title": "Nvidia boss Huang admits to more affairs at closed-door hearing",
+    "link": "https://www.france24.com/en/americas/20261216-nvidia-ceo-jensen-huang-acknowledges-more-affairs-nyt",
+    "published": "2026-12-16T06:51:27Z",
+    "used_text": "At a closed-door congressional hearing last week, Nvidia CEO Jensen Huang admitted to having sex with more foreign nationals than he had previously acknowledged, US media reported Tuesday. Huang acknowledged having a sexual relationship with a woman in Taiwan and at least one other foreign woman in…"
+   }
+  ],
+  "created": "2026-12-16T14:16:38Z",
+  "url": "a/2026-12-16-nvidia-ceo-jensen-huang-admits-to-additional-relationships-in-dda3.html"
+ },
+ {
+  "id": "901fe7bcf68ae3e6",
+  "region": "international",
+  "category": "news",
+  "title": "Chile's Museum of Fashion Acquires Iconic Princess Diana Dress for Record Sum",
+  "summary": "Santiago's Museum of Fashion purchased the famous dress worn by Princess Diana for millions at auction.",
+  "paragraphs": [
+   "According to Euronews, Chile's Museum of Fashion has purchased the famous 'revenge' dress worn by Princess Diana on the night Prince Charles publicly admitted his infidelity.",
+   "The museum paid €6.68 million for the garment, setting a record that makes it the most expensive dress ever sold at auction, Euronews reported."
+  ],
+  "sources": [
+   {
+    "source": "Euronews",
+    "title": "Chile's Museum of Fashion buys Diana's 'revenge dress' in record $7.2m auction",
+    "link": "https://www.euronews.com/2026/12/16/chiles-museum-of-fashion-buys-dianas-revenge-dress-in-record-72m-auction",
+    "published": "2026-12-16T12:30:14Z",
+    "used_text": "Santiago's Museum of Fashion has paid €6.68 million for the 'revenge' dress Princess Diana wore the night Charles publicly admitted his infidelity, making it the most expensive dress ever auctioned."
+   }
+  ],
+  "created": "2026-12-16T14:16:38Z",
+  "url": "a/2026-12-16-chile-s-museum-of-fashion-acquires-iconic-princess-diana-901f.html"
+ },
+ {
+  "id": "f326e29c7cbc6932",
+  "region": "international",
+  "category": "news",
+  "title": "Deadly Explosion at Serbian Factory Leaves Communities Devastated",
+  "summary": "Villagers near Belgrade returned to destroyed homes following a massive blast at an explosives facility.",
+  "paragraphs": [
+   "According to Euronews, residents near Belgrade are returning to find their homes shattered after a massive explosion at an explosives factory on December 12.",
+   "The blast resulted in at least 14 deaths, left 1,800 people injured, and caused severe structural damage to thousands of buildings in the surrounding area, Euronews reported."
+  ],
+  "sources": [
+   {
+    "source": "Euronews",
+    "title": "'Everything is destroyed': Serbian villagers return to homes devastated by deadly factory blast",
+    "link": "https://www.euronews.com/video/2026/12/16/everything-is-destroyed-serbian-villagers-return-to-homes-devastated-by-deadly-factory-bla",
+    "published": "2026-12-16T12:25:49Z",
+    "used_text": "Residents of villages near Belgrade are returning to find their homes shattered after a massive explosion at an explosives factory on 12 December. The blast killed at least 14 people, injured 1,800 and damaged thousands of buildings."
+   }
+  ],
+  "created": "2026-12-16T14:16:38Z",
+  "url": "a/2026-12-16-deadly-explosion-at-serbian-factory-leaves-communities-devastated-f326.html"
+ },
+ {
+  "id": "9cfaa6b4d3ce4890",
+  "region": "international",
+  "category": "sports",
+  "title": "Olympic Champion Imane Khelif Wins Professional Boxing Debut in Paris",
+  "summary": "Algerian boxer Imane Khelif secured a technical knockout victory in her first professional bout in Paris.",
+  "paragraphs": [
+   "According to France 24 and Al Jazeera, Algerian Olympic boxing champion Imane Khelif successfully transitioned to the professional ranks by defeating France's Elsa Hemat in Paris. Khelif secured the victory via a technical knockout in the sixth and final two-minute round.",
+   "The match marked Khelif's first return to the ring in the French capital since claiming the welterweight Olympic gold medal two years prior amid a gender eligibility dispute, according to France 24 and BBC News reports."
+  ],
+  "sources": [
+   {
+    "source": "Euronews",
+    "title": "London’s iconic BT Tower is set to reopen as a hotel with a revolving observation deck",
+    "link": "https://www.euronews.com/2026/12/16/londons-iconic-bt-tower-is-set-to-reopen-as-a-hotel-with-a-revolving-observation-deck",
+    "published": "2026-12-16T13:30:20Z",
+    "used_text": "Hotel rooms will be found between the seventh and 23rd floors, while the observation deck will offer views over the city from the 34th floor."
+   },
+   {
+    "source": "Al Jazeera",
+    "title": "Algeria’s Olympic champion Imane Khelif wins first professional boxing bout",
+    "link": "https://www.aljazeera.com/sports/2026/12/16/algerias-olympic-champion-imane-khelif-wins-first-professional-boxing-bout?traffic_source=rss",
+    "published": "2026-12-16T03:24:06Z",
+    "used_text": "Imane Khelif defeats Elsa Hemat by technical knockout in the sixth and final two-minute round in Paris."
+   }
+  ],
+  "created": "2026-12-16T14:16:38Z",
+  "url": "a/2026-12-16-olympic-champion-imane-khelif-wins-professional-boxing-debut-in-9cfa.html"
+ },
+ {
+  "id": "de8bf8763d2c9440",
+  "region": "international",
+  "category": "sports",
+  "title": "Rory McIlroy to Help Design 2031 Ryder Cup Venue",
+  "summary": "Golfer Rory McIlroy has joined a design team tasked with creating the course for the 2031 Ryder Cup.",
+  "paragraphs": [
+   "According to BBC News, golfer Rory McIlroy will co-design the official course for the 2031 Ryder Cup.",
+   "He will collaborate with course architect Gil Hanse and his partner Jim Wagner at the Camiral venue to shape the layout for the tournament."
+  ],
+  "sources": [
+   {
+    "source": "BBC News",
+    "title": "McIlroy to co-design course to host 2031 Ryder Cup",
+    "link": "https://www.bbc.co.uk/sport/golf/articles/c699ezdydz7jo?at_medium=RSS&at_campaign=rss",
+    "published": "2026-12-16T13:46:17Z",
+    "used_text": "Rory McIlroy will help design the 2031 Ryder Cup course at Camiral alongside architect Gil Hanse and his partner Jim Wagner."
+   }
+  ],
+  "created": "2026-12-16T14:16:38Z",
+  "url": "a/2026-12-16-rory-mcilroy-to-help-design-2031-ryder-cup-venue-de8b.html"
+ },
+ {
   "id": "cf0a8c40db027a60",
   "region": "local",
   "category": "news",
