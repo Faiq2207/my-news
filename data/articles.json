@@ -1,5 +1,752 @@
 [
  {
+  "id": "f75ae7d3afaef2b7",
+  "region": "local",
+  "category": "news",
+  "title": "Pakistan Lowers Petrol and Diesel Rates",
+  "summary": "The Pakistani government has announced price cuts for petrol and high-speed diesel, with updated notifications issued for consumers.",
+  "paragraphs": [
+   "The government has announced a reduction in petroleum product prices across Pakistan. Petrol has been cut by Rs5 per litre, while high-speed diesel has decreased by Re1 per litre, according to reports from Aaj News and Dawn.",
+   "Express Tribune reported that the new prices take effect on Dec 18, bringing petrol down to Rs301 per litre and high-speed diesel to Rs314 per litre. ARY News noted that the Oil and Gas Regulatory Authority (OGRA) issued a fresh notification confirming that petrol and diesel have become cheaper."
+  ],
+  "sources": [
+   {
+    "source": "Aaj News",
+    "title": "Govt cuts petrol price by Rs5, diesel by Re1 per litre",
+    "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxOLUU5TkptaXJUM2xpT0V2aFVkdE96Ym5UNXJNb1g2Und0VTJOMVRBNGFJd3ZMdUVCOHBHTzlqNUVnNkZNMHZRV1RfeHhIY0NpLUtUTmJTT2YweHo5bVdMQV91dUpkOFAtS250VjFiZmt6YkV6eHd1TE4tNnBWRnlUeTlmaXhPaEktU0xENnB4NzdCMkpGelE?oc=5",
+    "published": "2026-12-17T17:17:21Z",
+    "used_text": ""
+   },
+   {
+    "source": "ARY News",
+    "title": "Petrol and diesel become cheaper as OGRA issues fresh notification",
+    "link": "https://arynews.tv/petrol-and-diesel-become-cheaper-as-ogra-issues-fresh-notification",
+    "published": "2026-12-17T17:10:03Z",
+    "used_text": "Petrol and diesel become cheaper as OGRA issues fresh notification"
+   },
+   {
+    "source": "Dawn",
+    "title": "Govt cuts petrol price by Rs5 per litre, diesel by Re1 per litre",
+    "link": "https://www.dawn.com/news/2051900/govt-cuts-petrol-price-by-rs5-per-litre-diesel-by-re1-per-litre",
+    "published": "2026-12-17T16:54:24Z",
+    "used_text": "& · ● ●"
+   },
+   {
+    "source": "Express Tribune",
+    "title": "Petrol price cut by Rs5, HSD by Re1 per litre for Dec 18",
+    "link": "https://tribune.com.pk/story/2646071/petrol-price-cut-by-rs5-hsd-by-re1-per-litre-for-dec-19",
+    "published": "2026-12-17T11:48:43Z",
+    "used_text": "Fresh price cuts bring petrol down to Rs301 per litre and high-speed diesel to Rs314"
+   }
+  ],
+  "created": "2026-12-17T19:42:44Z",
+  "url": "a/2026-12-17-pakistan-lowers-petrol-and-diesel-rates-f75a.html"
+ },
+ {
+  "id": "9a60a42272cd8d28",
+  "region": "local",
+  "category": "news",
+  "title": "Prime Minister Shehbaz Sharif and Bilawal Bhutto-Zardari Hold Political Talks",
+  "summary": "Prime Minister Shehbaz Sharif discussed unity, national legislation, and administrative units in talks with PPP Chairman Bilawal Bhutto-Zardari.",
+  "paragraphs": [
+   "Prime Minister Shehbaz Sharif confirmed details regarding his discussions with Pakistan Peoples Party Chairman Bilawal Bhutto-Zardari. According to Dawn, the prime minister stated that both sides agreed that mutual understanding between the coalition partners in the Centre was the need of the hour.",
+   "Aaj News reported that the meetings covered political consultation, unity, and key legislative matters ahead of National Assembly bills scheduled for January. Dawn further noted that a day after conferring with the prime minister on new administrative units, Bilawal met Senate Opposition Leader Allama Raja Nasir Abbas to promote multi-party engagement and build consensus."
+  ],
+  "sources": [
+   {
+    "source": "Aaj News",
+    "title": "Trends - Bilawal meets PM Shehbaz",
+    "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTFBOTEFqQ0tpT05KMjBENEx4eUdxcEppLS1BZklib1EwNUxRWmt2emtYQklkZllKUlBFV0pQNWZVbTRqSzRaS3lkMHlTeV8yeTVQY1R4VHVHWjBSOENHUHFsU1ZLcF8?oc=5",
+    "published": "2026-12-17T16:19:12Z",
+    "used_text": ""
+   },
+   {
+    "source": "ARY News",
+    "title": "PM Shehbaz shares details of meeting with PPP chairman",
+    "link": "https://arynews.tv/pm-shehbaz-shares-details-of-meeting-with-ppp-chairman",
+    "published": "2026-12-17T15:16:52Z",
+    "used_text": "PM Shehbaz shares details of meeting with PPP chairman"
+   },
+   {
+    "source": "Aaj News",
+    "title": "Shehbaz Sharif on Bilawal Bhutto Meeting | Political Consultation & Unity",
+    "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE5jQ3dLQ1B3MGRzLTJvUVlBcXFWWnc2MUNCdFladkVTcm42dkpiTUxDbnJPUno2ZnlSc2VCSUxEZmlVWEs2SjdBbEk5SUVaWmhZb1A4?oc=5",
+    "published": "2026-12-17T14:32:05Z",
+    "used_text": ""
+   },
+   {
+    "source": "Aaj News",
+    "title": "Government, PPP Discuss Key Legislation as NA Bills Set for January",
+    "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTFBxcm9KLUZkNGE1MGhzYVZndzhROHFhSzd1bVhiNFROZ2R5VjBNMDlaZEdJa0RuX3ZHX3pQVk9TTFViRFNfenBDZGJVUnBEemduZEw0?oc=5",
+    "published": "2026-12-17T14:32:05Z",
+    "used_text": ""
+   },
+   {
+    "source": "Dawn",
+    "title": "PPP, PML-N agreed mutual understanding ‘need of the hour’, PM says after meeting with Bilawal",
+    "link": "https://www.dawn.com/news/2051883/ppp-pml-n-agreed-mutual-understanding-need-of-the-hour-pm-says-after-meeting-with-bilawal",
+    "published": "2026-12-17T13:53:23Z",
+    "used_text": "Prime Minister Shehbaz Sharif on Thursday spoke of his meeting with PPP Chairman Bilawal Bhutto-Zardari a day earlier, saying that the two sides agreed that mutual understanding between the PPP and the PML-N, allies in the Centre, was the “need of the hour”. He made the remarks while addressing an…"
+   },
+   {
+    "source": "Dawn",
+    "title": "Bilawal knocks on opposition's door day after meeting with PM Shehbaz on new provinces",
+    "link": "https://www.dawn.com/news/2051883/bilawal-knocks-on-oppositions-door-day-after-meeting-with-pm-shehbaz-on-new-provinces",
+    "published": "2026-12-17T12:54:29Z",
+    "used_text": "A day after meeting with Prime Minister Shehbaz Sharif on new administrative units in the country, PPP Chairman Bilawal Bhutto-Zardari met with Senate Opposition Leader Allama Raja Nasir Abbas, with the two agreeing to promote engagement between all parties to build consensus. The opposition leader…"
+   }
+  ],
+  "created": "2026-12-17T19:42:44Z",
+  "url": "a/2026-12-17-prime-minister-shehbaz-sharif-and-bilawal-bhutto-zardari-hold-9a60.html"
+ },
+ {
+  "id": "e2daa537f49b7f6e",
+  "region": "local",
+  "category": "news",
+  "title": "Government Rolls Out Digital Passport Services Nationwide",
+  "summary": "Pakistan has launched digital passport facilities across NADRA centres, enabling home delivery and broader public access.",
+  "paragraphs": [
+   "Prime Minister Shehbaz Sharif has officially launched Digital Passport Services to extend administrative reach across the country, according to ARY News. Dunya News reported that the prime minister also announced a home delivery option alongside the inaugurations.",
+   "ARY News noted that passport facilities are now operational at National Database and Registration Authority (NADRA) offices throughout Pakistan. Dawn reported that Interior Minister Mohsin Naqvi, while speaking at Parliament House in Islamabad, outlined wider plans to shift Nadra and passport services online for citizens within Pakistan, mirroring facilities offered to overseas nationals."
+  ],
+  "sources": [
+   {
+    "source": "ARY News",
+    "title": "PM Shehbaz launches ‘Digital Passport Services’ to expand nationwide access",
+    "link": "https://arynews.tv/pm-shehbaz-launches-digital-passport-services-to-expand-nationwide-access",
+    "published": "2026-12-17T16:08:07Z",
+    "used_text": "PM Shehbaz launches ‘Digital Passport Services’ to expand nationwide access"
+   },
+   {
+    "source": "Dawn",
+    "title": "Interior minister envisions shifting Nadra services in Pakistan online",
+    "link": "https://www.dawn.com/news/2051893/interior-minister-envisions-shifting-nadra-services-in-pakistan-online",
+    "published": "2026-12-17T15:25:09Z",
+    "used_text": "Interior Minister Mohsin Naqvi on Thursday indicated that authorities planned to shift National Database and Registration Authority (Nadra) and passport services online within Pakistan, similar to those available to overseas Pakistanis. Addressing a ceremony at Parliament House in Islamabad to mark…"
+   },
+   {
+    "source": "ARY News",
+    "title": "Passport facility now available at NADRA offices across Pakistan",
+    "link": "https://arynews.tv/passport-facility-now-available-at-nadra-offices-across-pakistan",
+    "published": "2026-12-17T14:19:47Z",
+    "used_text": "Passport facility now available at NADRA offices across Pakistan"
+   },
+   {
+    "source": "Dunya News",
+    "title": "PM Shehbaz inaugurates digital passport services, announces home delivery facility",
+    "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPZzJUS0RmdmstVFYxNFFrZ3BsVmMtRjNVVWRKR214eGtpTzRkLUs4T3hOdXlMaW9mbGhHLWxYVi1MNXVJaVdfNS1xVlhQSU9jWjF6M2xwQ2xmNGdYa3EzYmZ6MjZsRU9sQTBFVFplQjdFTGY2YVBabTVheml4NXc4cXJySEZzVjl5eFZsRzk5WnBHUVZoWlByUVIwaVpmMFJmZXFzd0NHYV9fRDVhZHfSAVZBVV95cUxOaTgwbmNndS03a2VIc0c0cldrc0g1Mi02YlBIam5kdEpEY3FVM1U5Z1FUZk1nUXh0bFd1bkVoZWhoX2VtbklfOHU3dmRmMjNWTkswb3Jwdw?oc=5",
+    "published": "2026-12-17T13:24:34Z",
+    "used_text": ""
+   }
+  ],
+  "created": "2026-12-17T19:42:44Z",
+  "url": "a/2026-12-17-government-rolls-out-digital-passport-services-nationwide-e2da.html"
+ },
+ {
+  "id": "2f788233acc89713",
+  "region": "local",
+  "category": "news",
+  "title": "UN General Assembly Passes Pakistan-Sponsored Resolution on Self-Determination",
+  "summary": "The United Nations General Assembly has adopted a Pakistan-backed resolution on the right to self-determination.",
+  "paragraphs": [
+   "The United Nations General Assembly (UNGA) has adopted a resolution led and sponsored by Pakistan, according to Geo News. The measure reaffirms the rights of people living under occupation.",
+   "Dawn reported that the Pakistan Foreign Office confirmed the resolution was adopted by consensus. The document reaffirms the inalienable right to self-determination, specifically for individuals and communities subjected to colonial, foreign, and alien occupation."
+  ],
+  "sources": [
+   {
+    "source": "Geo News",
+    "title": "UNGA adopts Pakistan-led resolution reaffirming right to self-determination of peoples under occupation",
+    "link": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxOaGtGa1M5dVA3ckNRVXkyYk43UnZaRFlFeE5hM01RanNRX0lEWHB0RWV6YVo3cEhKWVE0b1c2Y0JmTDVSV3J4aEpLMTFKMklBYzNQWFRsSFJxZnJybTk2RFVmNjdJMFNXR21HeFJueFZBTF9XZWh5ZUlGZ08wUndBcEJNOW5RLXdWeWJQRkQ4UHJxOEZYWHF3X1UzUWxSOVBFVEhiVms5TldtZVl2U1RUT08ycU0xRE1nbWZtczBEaUZRWXp6MTM4R0VhQTNiWTJWbUE?oc=5",
+    "published": "2026-12-17T14:19:00Z",
+    "used_text": ""
+   },
+   {
+    "source": "Dawn",
+    "title": "UNGA adopts Pakistan-led resolution on peoples’ right to self-determination, including those under foreign occupation",
+    "link": "https://www.dawn.com/news/2051877/unga-adopts-pakistan-led-resolution-on-peoples-right-to-self-determination-including-those-under-foreign-occupation",
+    "published": "2026-12-17T11:59:25Z",
+    "used_text": "The United Nations General Assembly (UNGA) has adopted by consensus a Pakistan-sponsored resolution reaffirming the “inalienable” right to self-determination, including for people subjected to colonial, foreign and alien occupation, the Foreign Office (FO) said on Thursday. In a statement, the FO…"
+   }
+  ],
+  "created": "2026-12-17T19:42:44Z",
+  "url": "a/2026-12-17-un-general-assembly-passes-pakistan-sponsored-resolution-on-self-2f78.html"
+ },
+ {
+  "id": "a4c97b6a19c448db",
+  "region": "local",
+  "category": "news",
+  "title": "PM's Aide Huzaifa Rehman Steps Down",
+  "summary": "Huzaifa Rehman has resigned as an aide to Prime Minister Shehbaz Sharif following scrutiny over assets.",
+  "paragraphs": [
+   "Huzaifa Rehman, an aide to Prime Minister Shehbaz Sharif, has submitted his resignation from his post, as reported by ARY News and Samaa.",
+   "Express Tribune reported that Rehman offered to step down amid criticism concerning wealth claims. He left the ultimate decision regarding his resignation to Prime Minister Shehbaz Sharif, affirming that no official post takes precedence over party loyalty."
+  ],
+  "sources": [
+   {
+    "source": "Samaa",
+    "title": "PM’s aide Huzaifa Rehman announces resignation",
+    "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxOT05GOGgwb3NRaWNnSnYzZ0R5MVVLTlJmM1pRTC1xZ21INDczN2x0MGNJdXFPUUpRc0llbG1SZC1sWTVaTTctQldaejlQOWZnakdObWJoYXJlLTVPMEx5Zi1zdi1NZVIyWC11ZXpOVnRad2Q0dGhLdERpS0RRdDF5b3pFa3g4ejFaRUVhX21aZktyQmpMRlM0?oc=5",
+    "published": "2026-12-17T17:19:11Z",
+    "used_text": ""
+   },
+   {
+    "source": "ARY News",
+    "title": "Huzaifa Rehman submits resignation to PM Shehbaz Sharif",
+    "link": "https://arynews.tv/huzaifa-rehman-submits-resignation-to-pm-shehbaz-sharif",
+    "published": "2026-12-17T16:59:51Z",
+    "used_text": "Huzaifa Rehman submits resignation to PM Shehbaz Sharif"
+   },
+   {
+    "source": "Express Tribune",
+    "title": "PM's aide Huzaifa Rehman offers to resign amid criticism over wealth claims",
+    "link": "https://tribune.com.pk/story/2646073/pms-aide-huzaifa-rehman-offers-to-resign-amid-criticism-over-wealth-claims",
+    "published": "2026-12-17T12:15:01Z",
+    "used_text": "Leaves decision on his resignation to PM Shehbaz, saying no position is above party loyalty"
+   }
+  ],
+  "created": "2026-12-17T19:42:44Z",
+  "url": "a/2026-12-17-pm-s-aide-huzaifa-rehman-steps-down-a4c9.html"
+ },
+ {
+  "id": "5b702cb7b682ef62",
+  "region": "local",
+  "category": "news",
+  "title": "Over 1,000 Foreign Nationals Arrested in Cybercrime Cases, Minister Tells NA",
+  "summary": "Minister of State for Interior Tallal Chaudhry revealed in the National Assembly that more than 1,000 foreign citizens have been held over cybercrimes.",
+  "paragraphs": [
+   "More than 1,000 foreign nationals have been taken into custody in connection with cybercrime investigations, according to Minister of State for Interior Tallal Chaudhry. Dawn reported that he shared these figures during the question hour session in the National Assembly on Thursday.",
+   "The minister voiced concern over the situation, criticising cyber fraud activities involving Pakistanis and noting how such offenses harm the nation's reputation, as reported by Dawn."
+  ],
+  "sources": [
+   {
+    "source": "Dawn",
+    "title": "Over 1,000 foreign nationals arrested in cybercrime cases, Tallal Chaudry tells NA",
+    "link": "https://www.dawn.com/news/2051918/over-1000-foreign-nationals-arrested-in-cybercrime-cases-tallal-chaudry-tells-na",
+    "published": "2026-12-17T17:47:33Z",
+    "used_text": "ISLAMABAD: Over 1,000 foreign nationals had been arrested in cybercrime cases, Minister of State for Interior Tallal Chaudhry told in the National Assembly on Thursday. Responding to queries during the question hour, the minister criticised that cyber fraud cases by Pakistanis ruined the country’s…"
+   }
+  ],
+  "created": "2026-12-17T19:42:44Z",
+  "url": "a/2026-12-17-over-1-000-foreign-nationals-arrested-in-cybercrime-cases-5b70.html"
+ },
+ {
+  "id": "aa8b6ae2300417f1",
+  "region": "local",
+  "category": "news",
+  "title": "Met Office Predicts Rain and Snowfall Across Pakistan",
+  "summary": "The Pakistan Meteorological Department has forecast widespread rain and snow across upper and central areas starting December 19.",
+  "paragraphs": [
+   "The Pakistan Meteorological Department has forecast rain and snowfall in upper and central regions of the country from Dec 19 to Dec 21, Dawn reported. Samaa and Aaj News also reported anticipated precipitation, with Aaj News noting the spell could extend through December 22.",
+   "Dawn detailed that a western disturbance is expected to reach western parts of Balochistan on Saturday, Dec 19, before spreading into central and upper areas of Pakistan."
+  ],
+  "sources": [
+   {
+    "source": "Aaj News",
+    "title": "Rain, snowfall forecast across country from December 19 to 22",
+    "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOQTNQUkhCNHlnbV8wVHUzMUMxd3oxdDdVMlNXZ0ZWZG9GeVhUXzJMR0FNRENyWGp5TGl6Yk1MZWFKNk5oZ242eGlDQ0ZqaGRoU2lRT1BkWDhoRzMzNnZvUUZwSklGRmNVTnctUlFNYXFUdENDU0wzdlVZemJnR2JnelRaZXpVVUdSSTFXaE42cktWT3VkLVNMSU1MbWpsNHM?oc=5",
+    "published": "2026-12-17T16:32:51Z",
+    "used_text": ""
+   },
+   {
+    "source": "Samaa",
+    "title": "Rain, snowfall expected across Pakistan from Dec 19",
+    "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxQTVZ3V2M0aG9sT0hfcGdrQnROZEp5V1N2eFhEMUlFa21hU1ZKRFN4UlZxaHpwS2Z3Z3FmalprR3FjbUd0eWJSWHczTWg2NXJ4aTg0bVU2cDhUd3owX2ZneV9XcGFiVG1YR1VPci1FQWRYTmF0bThGU1pQU3MzZmg2QkY4T1VlWkw2NEE?oc=5",
+    "published": "2026-12-17T13:14:12Z",
+    "used_text": ""
+   },
+   {
+    "source": "Dawn",
+    "title": "Met Office predicts rain, snowfall in country's upper and central parts from Dec 19 to 21",
+    "link": "https://www.dawn.com/news/2051884/met-office-predicts-rain-snowfall-in-countrys-upper-and-central-parts-from-dec-19-to-21",
+    "published": "2026-12-17T13:12:27Z",
+    "used_text": "The Pakistan Meteorological Department (PMD) on Thursday predicted rain and snowfall in the upper and central parts of the country from Dec 19 to Dec 21. “A western disturbance is likely to enter western parts of Balochistan on Dec 19 (Saturday) and likely to grip upper and central parts of the…"
+   }
+  ],
+  "created": "2026-12-17T19:42:44Z",
+  "url": "a/2026-12-17-met-office-predicts-rain-and-snowfall-across-pakistan-aa8b.html"
+ },
+ {
+  "id": "058c13b09bcb3ee5",
+  "region": "local",
+  "category": "news",
+  "title": "OGRA Announces Price Reduction for Imported Regasified LNG",
+  "summary": "Pakistan's energy regulator has notified an 8 percent decrease in RLNG rates for Sui gas distribution companies for December.",
+  "paragraphs": [
+   "The Oil and Gas Regulatory Authority (Ogra) announced a reduction in the price of regasified liquefied natural gas (RLNG) for December. Dunya News reported that imported LNG prices were reduced by up to 7.97%.",
+   "According to Dawn, Ogra issued an official notification declaring a cut of approximately eight per cent for sales by the two Sui gas firms. The authority noted that the tariff reduction was primarily driven by declining international crude oil rates."
+  ],
+  "sources": [
+   {
+    "source": "Dunya News",
+    "title": "OGRA cuts imported LNG prices by up to 7.97% for December",
+    "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQTW9vdkZ1VkhiZXk1TkxiRGVKQllMbk1zYUxXUHRZdXNqYXByVXBQX21oQjBlcGxCTTZ4R0xQWXMtU0haYW1PZWJWcGtNYkNLODJ6Z0dKS3JIaWhmWFlnaUNQVWhrRl9GdXF1TVpFWGlyekZtNEhDLTFrQmw3SFZyRW5HbGFBNjBKT0ZLVEtDdi1ueVpQWG9zbnRMUdIBVkFVX3lxTE0zbkRiR3UwcWFlOU1Td0tlZ2JmTUs4SF93dENtc1U1MVNVbEowUGxQUlRlM2lNTVUtOGd1Rnlsa3YwQTZSSE8yYkZBQ0pQQnJRSk53eG93?oc=5",
+    "published": "2026-12-17T15:08:41Z",
+    "used_text": ""
+   },
+   {
+    "source": "Dawn",
+    "title": "Ogra notifies 8pc cut in RLNG rate due to easing oil prices",
+    "link": "https://www.dawn.com/news/2051897/ogra-notifies-8pc-cut-in-rlng-rate-due-to-easing-oil-prices",
+    "published": "2026-12-17T14:17:29Z",
+    "used_text": "ISLAMABAD: The Oil and Gas Regulatory Authority (Ogra) on Thursday notified a cut of around eight per cent in the price of regasified liquefied natural gas (RLNG) for sale by the two Sui gas companies for December, mainly because of easing international crude prices. The reduction comes after a…"
+   }
+  ],
+  "created": "2026-12-17T19:42:44Z",
+  "url": "a/2026-12-17-ogra-announces-price-reduction-for-imported-regasified-lng-058c.html"
+ },
+ {
+  "id": "3cbfe0eb62e6cc75",
+  "region": "local",
+  "category": "sports",
+  "title": "Pakistan Defeats Brazil at World Team Squash Championship",
+  "summary": "Pakistan secured a victory against Brazil at the World Team Squash Championship with wins by Noor Zaman and Abdullah Nawaz.",
+  "paragraphs": [
+   "Pakistan earned a victory over Brazil during the World Team Squash Championship, Express Tribune reported.",
+   "The victory was secured following individual match triumphs by Pakistani players Noor Zaman and Abdullah Nawaz, who each won their respective contests according to Express Tribune."
+  ],
+  "sources": [
+   {
+    "source": "Express Tribune",
+    "title": "Pakistan beat Brazil at World Team Squash Championship",
+    "link": "https://tribune.com.pk/story/2646053/pakistan-beat-brazil-at-world-team-squash-championship",
+    "published": "2026-12-17T08:03:10Z",
+    "used_text": "Noor Zaman and Abdullah Nawaz win their respective matches"
+   }
+  ],
+  "created": "2026-12-17T19:42:44Z",
+  "url": "a/2026-12-17-pakistan-defeats-brazil-at-world-team-squash-championship-3cbf.html"
+ },
+ {
+  "id": "78250306d5e01b9b",
+  "region": "international",
+  "category": "news",
+  "title": "US Congress Overrides Trump Veto on Jeffrey Epstein Records Bill",
+  "summary": "Both chambers of the United States Congress have voted to override President Donald Trump's veto of legislation requiring the release of Jeffrey Epstein files.",
+  "paragraphs": [
+   "The United States Congress has successfully overridden President Donald Trump's veto of legislation aimed at making additional Jeffrey Epstein records public. DW reported that a vote in the Senate completed a bipartisan congressional rebuke after the House of Representatives had already moved to override the measure. DW described the outcome as a clear sign of Trump's diminished influence in Washington.",
+   "According to Al Jazeera, the Republican-led House voted 415-5 to override the veto of the Epstein Files Transparency Act. President Trump had issued a last-minute veto just before the legislation was scheduled to become law on Thursday, France 24 reported. Trump vowed he would reject the bill again and again, though DW and France 24 noted that such repeated vetoes are not permitted under the US Constitution. BBC News added that the decision sparked fresh Republican anger as political backlash erupted over the files."
+  ],
+  "sources": [
+   {
+    "source": "DW",
+    "title": "US Congress overrides Trump's veto of Epstein files bill",
+    "link": "https://www.dw.com/en/us-congress-overrides-trump-s-veto-of-epstein-files-bill/a-80257955?maca=en-rss-en-all-1573-rdf",
+    "published": "2026-12-17T19:15:00Z",
+    "used_text": "The vote in the Senate completes the bipartisan congressional rebuke of Donald Trump, after the House had overridden his veto. The votes are a clear sign of Trump's diminished influence in Washington."
+   },
+   {
+    "source": "BBC News",
+    "title": "Analysis: Trump faces fresh Republican fury as Epstein backlash erupts again",
+    "link": "https://www.bbc.co.uk/news/articles/c6n4kkwwvyl3o?at_medium=RSS&at_campaign=rss",
+    "published": "2026-12-17T18:26:09Z",
+    "used_text": "The president may want to be done with the Epstein files, but the Epstein files aren't done with him, writes the BBC's Anthony Zurcher."
+   },
+   {
+    "source": "Al Jazeera",
+    "title": "Why did Donald Trump veto the Epstein files transparency bill?",
+    "link": "https://www.aljazeera.com/video/newsfeed/2026/12/17/aje-onl-nf_why-did-donald-trump-veto-the-epstein-files-bill-171226?traffic_source=rss",
+    "published": "2026-12-17T18:09:44Z",
+    "used_text": "Donald Trump has vetoed a bill that would have forced his administration to release more Jeffrey Epstein files."
+   },
+   {
+    "source": "DW",
+    "title": "US House overrides Trump veto of Epstein bill",
+    "link": "https://www.dw.com/en/us-house-overrides-trump-veto-of-epstein-bill/a-80257955?maca=en-rss-en-all-1573-rdf",
+    "published": "2026-12-17T16:43:00Z",
+    "used_text": "The move by the Republican-controlled House is an extraordinary rebuke of Donald Trump. The US president has vowed to veto the legislation \"again and again,\" even though that is not possible under the US Constitution."
+   },
+   {
+    "source": "Al Jazeera",
+    "title": "Democrats vow to override Trump’s veto of Epstein files bill",
+    "link": "https://www.aljazeera.com/video/newsfeed/2026/12/17/aje-onl-nf_democrats-vow-to-override-trumps-epstein-bill-veto-171226?traffic_source=rss",
+    "published": "2026-12-17T16:27:32Z",
+    "used_text": "US Democratic lawmakers condemned President Trump's veto of the Epstein Files Transparency Act vowed to override it."
+   },
+   {
+    "source": "France 24",
+    "title": "Trump claims will veto Epstein bill 'again and again'",
+    "link": "https://www.france24.com/en/video/20261217-trump-claims-will-veto-epstein-bill-again-and-again",
+    "published": "2026-12-17T15:54:53Z",
+    "used_text": "US President Donald Trump claimed he would veto a bill forcing the release of more Jeffrey Epstein files \"again and again\" if Congress overrides his veto Thursday, despite not having the constitutional power to do so. Lawmakers have said they will vote on overriding Trump's announcement minutes…"
+   },
+   {
+    "source": "France 24",
+    "title": "🔴US House has enough votes to override Trump veto of Epstein bill",
+    "link": "https://www.france24.com/en/americas/20261217-us-house-has-enough-votes-to-override-trump-veto-of-epstein-bill",
+    "published": "2026-12-17T15:47:17Z",
+    "used_text": ""
+   },
+   {
+    "source": "France 24",
+    "title": "‘Sickening’: Trump vetoes release of more Epstein files",
+    "link": "https://www.france24.com/en/video/20261217-sickening-trump-vetoes-release-of-more-epstein-filessot",
+    "published": "2026-12-17T15:10:22Z",
+    "used_text": "Donald Trump on Wednesday issued a last-minute veto of a bill that would have forced the release of more files on sex offender Jeffrey Epstein. The move exposes Trump to a possible showdown with Congress and has already sparked a bipartisan backlash with lawmakers vowing to overturn the veto. For…"
+   },
+   {
+    "source": "Al Jazeera",
+    "title": "LIVE: US House overwhelmingly votes to override Trump veto of Epstein bill",
+    "link": "https://www.aljazeera.com/news/liveblog/2026/12/17/live-trump-vows-repeated-vetoes-against-epstein-files-transparency-bills?traffic_source=rss",
+    "published": "2026-12-17T14:00:16Z",
+    "used_text": "The House voted 415-5 to override Trump's veto of bill seeking to force the release of more records on Jeffrey Epstein."
+   },
+   {
+    "source": "France 24",
+    "title": "Trump vetoes Epstein files transparency bill minutes before deadline",
+    "link": "https://www.france24.com/en/video/20261217-trump-vetoes-epstein-files-transparency-bill-minutes-before-deadline",
+    "published": "2026-12-17T13:42:41Z",
+    "used_text": "US President Donald Trump vetoed a bill that would have forced the release of more files on Jeffrey Epstein minutes before it was due to become law on Thursday, sparking fury among lawmakers who said they would vote on overriding his decision. His decision immediately drew criticism from across the…"
+   }
+  ],
+  "created": "2026-12-17T19:42:44Z",
+  "url": "a/2026-12-17-us-congress-overrides-trump-veto-on-jeffrey-epstein-records-7825.html"
+ },
+ {
+  "id": "afe252551398ceab",
+  "region": "international",
+  "category": "news",
+  "title": "European Union Fines TikTok Record 1.91 Billion Euros Over Addictive Features",
+  "summary": "Regulators in the European Union have hit TikTok with a record fine of 1.91 billion euros over concerns regarding its platform design and impact on users.",
+  "paragraphs": [
+   "The European Commission has levied a record fine of 1.91 billion euros, approximately 2.1 billion dollars, against video platform TikTok, according to reports from DW, Euronews, and Al Jazeera. Officials penalized the social media service over what they identified as addictive design features.",
+   "Regulators are seeking changes that require TikTok to deactivate mechanics that promote compulsive usage and interrupt sleep patterns for children, DW noted. Al Jazeera reported that the European Union described the decision as a landmark penalty intended to send a strong signal across online platforms."
+  ],
+  "sources": [
+   {
+    "source": "Euronews",
+    "title": "Europe Tonight: Kyiv clears crucial EU accession hurdle as Brussels hits TikTok with record €1.91bn fine",
+    "link": "https://www.euronews.com/2026/12/17/europe-tonight-kyiv-clears-crucial-eu-accession-hurdle-as-brussels-hits-tiktok-with-record",
+    "published": "2026-12-17T17:01:31Z",
+    "used_text": "Zelenskyy is in Brussels for talks on €45bn in EU aid and air defences as Hungary and Slovakia lift their vetoes on Ukraine's accession talks. Plus, Maria Tadeo grills India's trade minister on Russia ties, and the EU hits TikTok with a record €1.91bn fine."
+   },
+   {
+    "source": "Al Jazeera",
+    "title": "EU fines TikTok $2 billion over ‘harmful impact’ on users",
+    "link": "https://www.aljazeera.com/video/newsfeed/2026/12/17/eu-fines-tiktok-2-billion-over-harmful-impact-on-users?traffic_source=rss",
+    "published": "2026-12-17T14:57:21Z",
+    "used_text": "TikTok has been fined a record 1.9 billion euros ($2.1bn) by the European Commission over its “addictive” features."
+   },
+   {
+    "source": "DW",
+    "title": "EU hits TikTok with record fine over addictive design",
+    "link": "https://www.dw.com/en/eu-hits-tiktok-with-record-fine-over-addictive-design/a-80254730?maca=en-rss-en-all-1573-rdf",
+    "published": "2026-12-17T13:38:00Z",
+    "used_text": "The EU has imposed a record €1.91 billion fine on TikTok over its addictive design. Regulators want the video-sharing platform to disable features that encourage compulsive use and disrupt children's sleep."
+   },
+   {
+    "source": "Al Jazeera",
+    "title": "EU announces record $2bn fine against TikTok for ‘addictive design’",
+    "link": "https://www.aljazeera.com/news/2026/12/17/eu-announces-record-2bn-fine-against-tiktok-for-addictive-design?traffic_source=rss",
+    "published": "2026-12-17T13:20:28Z",
+    "used_text": "European Union says the 'landmark decision' sends a 'very, very strong signal to all online platforms'."
+   }
+  ],
+  "created": "2026-12-17T19:42:44Z",
+  "url": "a/2026-12-17-european-union-fines-tiktok-record-1-91-billion-euros-afe2.html"
+ },
+ {
+  "id": "47efe93b90c1dba0",
+  "region": "international",
+  "category": "news",
+  "title": "US Commerce Secretary Faces Scrutiny in Hearing on Smuggled Nvidia Chips",
+  "summary": "Commerce Secretary Howard Lutnick defended his record before senators during a tense hearing regarding illicit shipments of Nvidia chips to China.",
+  "paragraphs": [
+   "United States Commerce Secretary Howard Lutnick faced intense questions from lawmakers during an appearance before the Senate Banking Committee, according to CNBC and BBC News. The hearing centered on how billions of dollars worth of advanced Nvidia artificial intelligence chips were smuggled into China.",
+   "BBC News reported that Lutnick rejected blame, appeared agitated at times, and accused senators of citing fake news. He opened his remarks by declaring that national security was personal to him, according to Euronews. During the session, Lutnick announced that the US Justice Department would very soon indict Chinese businesswoman Alice Huang, France 24 and Al Jazeera reported. Al Jazeera added that Kang Wei also faces potential indictment over the illicit chip transfers."
+  ],
+  "sources": [
+   {
+    "source": "BBC News",
+    "title": "Lutnick faces calls to quit as he rejects blame for Nvidia chip smuggling in fiery hearing",
+    "link": "https://www.bbc.co.uk/news/articles/c5dj11rl8jz9o?at_medium=RSS&at_campaign=rss",
+    "published": "2026-12-17T19:29:17Z",
+    "used_text": "Lutnick often appeared agitated during the committee hearing, accusing senators of quoting \"fake news\"."
+   },
+   {
+    "source": "CNBC",
+    "title": "Nvidia options did something interesting during Lutnick's testimony",
+    "link": "https://www.cnbc.com/2026/12/17/nvidia-options-did-something-interesting-during-lutnicks-testimony-.html",
+    "published": "2026-12-17T19:19:18Z",
+    "used_text": "Traders' response to Commerce Secretary Howard Lutnick's testimony to congress could not be more different than during Nvidia CEO Jensen Huang's two weeks ago, judging by options flows around Nvidia"
+   },
+   {
+    "source": "Euronews",
+    "title": "US commerce chief Lutnick says Alice Huang will be indicted 'very soon'",
+    "link": "https://www.euronews.com/2026/12/17/us-commerce-chief-lutnick-says-alice-huang-will-be-indicted-very-soon",
+    "published": "2026-12-17T16:32:18Z",
+    "used_text": "Lutnick, a close ally of US President Donald Trump, opened his remarks to the Senate Banking Committee with a fiery defence, saying “national security is personal for me.”"
+   },
+   {
+    "source": "France 24",
+    "title": "Nvidia scandal: US to indict suspected Chinese spy Alice Huang, top US official says",
+    "link": "https://www.france24.com/en/americas/20261217-us-to-indict-alice-huang-chinese-businesswoman-in-nvidia-scandal-commerce-secretary-says",
+    "published": "2026-12-17T15:53:04Z",
+    "used_text": "The US Justice Department will \"very soon\" indict Alice Huang, the Chinese businesswoman at the heart of the Nvidia scandal, Commerce Secretary Howard Lutnick told the Senate Banking Committee on Thursday. Beijing has denied claims that Alice Huang, who had an affair with Nvidia CEO Jensen Huang,…"
+   },
+   {
+    "source": "France 24",
+    "title": "REPLAY: US Commerce secretary faces Senate grilling amid Nvidia scandal",
+    "link": "https://www.france24.com/en/video/20261217-replay-us-commerce-secretary-faces-senate-grilling-amid-nvidia-scandal",
+    "published": "2026-12-17T15:48:53Z",
+    "used_text": "US Commerce Secretary Howard Lutnick took a combative tone Thursday as he testified before lawmakers on the Nvidia scandal, pushing back on accusations that he was soft on national security. Lutnick, the former head of investment bank Cantor Fitzgerald and a close associate of US President Donald…"
+   },
+   {
+    "source": "Al Jazeera",
+    "title": "Lutnick says indictment of Alice Huang ‘very soon’ amid Nvidia chip scandal",
+    "link": "https://www.aljazeera.com/economy/2026/12/17/lutnick-says-indictment-of-alice-huang-very-soon-amid-nvidia-chip-scandal?traffic_source=rss",
+    "published": "2026-12-17T15:30:49Z",
+    "used_text": "Alice Huang and Kang Wei face potential indictment over billions of dollars worth of Nvidia AI chips smuggled to China."
+   },
+   {
+    "source": "CNBC",
+    "title": "Lutnick testimony live updates: Commerce secretary faces grilling on Nvidia chip sales",
+    "link": "https://www.cnbc.com/2026/12/17/howard-lutnick-testimony-live-updates.html",
+    "published": "2026-12-17T13:08:06Z",
+    "used_text": "Follow Howard Lutnick’s Senate Banking testimony on Nvidia AI chips, U.S. export controls and what lawmakers want to know about shipments to China."
+   }
+  ],
+  "created": "2026-12-17T19:42:44Z",
+  "url": "a/2026-12-17-us-commerce-secretary-faces-scrutiny-in-hearing-on-smuggled-47ef.html"
+ },
+ {
+  "id": "8bcdb7a1430e3d7d",
+  "region": "international",
+  "category": "news",
+  "title": "British Prime Minister Andy Burnham Unveils Plan to Abolish House of Lords",
+  "summary": "Prime Minister Andy Burnham has proposed replacing the House of Lords with an elected Senate as part of a ten-year reform agenda for the United Kingdom.",
+  "paragraphs": [
+   "United Kingdom Prime Minister Andy Burnham has unveiled his Hope for Britain strategy, which includes replacing the unelected House of Lords with an elected chamber, according to Euronews, DW, and Fox News. Burnham plans to establish a Senate designed to represent the nations and regions of the United Kingdom.",
+   "The wider ten-year policy blueprint also contains proposals for capped train fares, free bus travel for teenagers, and a goal to define a preferred model for closer European Union relations ahead of the next general election, according to Fox News and Euronews. Al Jazeera noted that Buckingham Palace made a rare intervention with a statement that seemed to raise concerns regarding the proposed parliamentary changes."
+  ],
+  "sources": [
+   {
+    "source": "Fox News",
+    "title": "UK prime minister proposes abolishing centuries-old chamber of parliament",
+    "link": "https://www.foxnews.com/world/uk-prime-minister-proposes-abolishing-centuries-old-chamber-parliament",
+    "published": "2026-12-17T16:10:37Z",
+    "used_text": "Andy Burnham's \"Hope for Britain\" plan would replace the unelected Lords with a senate chosen by voters, plus free buses for teens and capped train fares."
+   },
+   {
+    "source": "Euronews",
+    "title": "Burnham puts rejoining the EU on the table in 10-year plan for Britain",
+    "link": "https://www.euronews.com/2026/12/17/burnham-puts-rejoining-the-eu-on-the-table-in-10-year-plan-for-britain",
+    "published": "2026-12-17T15:34:42Z",
+    "used_text": "The British prime minister's 10-year blueprint rejects the post-Brexit status quo, pledging to set out a preferred model for closer EU ties before the next general election, while proposing sweeping reforms of the British state."
+   },
+   {
+    "source": "Euronews",
+    "title": "UK PM Andy Burnham plans to abolish House of Lords for elected Senate",
+    "link": "https://www.euronews.com/video/2026/12/17/uk-pm-andy-burnham-plans-to-abolish-house-of-lords-for-elected-senate",
+    "published": "2026-12-17T14:47:53Z",
+    "used_text": "Prime Minister Andy Burnham has announced plans to replace the unelected House of Lords with a Senate representing the UK's nations and regions."
+   },
+   {
+    "source": "Al Jazeera",
+    "title": "UK’s Burnham announces plan to replace House of Lords with elected senate",
+    "link": "https://www.aljazeera.com/news/2026/12/17/uks-burnham-announces-plan-to-replace-house-of-lords-with-elected-senate?traffic_source=rss",
+    "published": "2026-12-17T14:26:48Z",
+    "used_text": "In a rare intervention, Buckingham Palace issued a statement that appeared to raise concerns over the plan."
+   },
+   {
+    "source": "DW",
+    "title": "UK PM Andy Burnham vows to abolish the House of Lords",
+    "link": "https://www.dw.com/en/uk-pm-andy-burnham-vows-to-abolish-the-house-of-lords/a-80247438?maca=en-rss-en-all-1573-rdf",
+    "published": "2026-12-17T13:09:00Z",
+    "used_text": "British Prime Minister Andy Burnham unveiled plans to replace the House of Lords with an elected Senate. He has said he also wants to undo 40 years of damage he blames on deregulation and privatization."
+   }
+  ],
+  "created": "2026-12-17T19:42:44Z",
+  "url": "a/2026-12-17-british-prime-minister-andy-burnham-unveils-plan-to-abolish-8bcd.html"
+ },
+ {
+  "id": "98c203d597861678",
+  "region": "international",
+  "category": "news",
+  "title": "European Central Bank Imposes Third Interest Rate Increase of 2026",
+  "summary": "The European Central Bank raised interest rates for the third time this year to combat inflation linked to energy disruptions.",
+  "paragraphs": [
+   "The European Central Bank has raised its benchmark interest rates for the third time during 2026, bringing the deposit rate up to 2.75%, Euronews reported. Outgoing ECB President Christine Lagarde led the move at her final meeting before Pablo Hernández de Cos is scheduled to succeed her in February.",
+   "The central bank attributed the monetary tightening to an ongoing energy shock stemming from conflict between the United States and Iran, DW reported. Euronews added that Lagarde warned of a cloud of uncertainty, as the eurozone grapples with persistent inflation and a weakened euro currency."
+  ],
+  "sources": [
+   {
+    "source": "Euronews",
+    "title": "Lagarde defends ECB rate hike but warns of 'cloud of uncertainty'",
+    "link": "https://www.euronews.com/2026/12/17/lagarde-defends-ecb-rate-hike-but-warns-of-cloud-of-uncertainty",
+    "published": "2026-12-17T15:27:21Z",
+    "used_text": "The European Central Bank raises borrowing costs for the third time this year at Christine Lagarde's final meeting as president. She leaves her successor an energy shock that refuses to fade, a weaker euro, and stubborn inflation rates."
+   },
+   {
+    "source": "DW",
+    "title": "ECB raises interest rates again amid Iran war energy inflation",
+    "link": "https://www.dw.com/en/ecb-raises-interest-rates-again-amid-iran-war-energy-inflation/a-80254905?maca=en-rss-en-all-1573-rdf",
+    "published": "2026-12-17T14:54:00Z",
+    "used_text": "The European Central Bank has raised its benchmark interest rates for the eurozone for the third time in 2026. It cited the \"energy shock that started in March\" amid the outbreak of conflict between Iran and the US."
+   },
+   {
+    "source": "Euronews",
+    "title": "ECB raises interest rates for third time in 2026 as energy shock keeps inflation high",
+    "link": "https://www.euronews.com/2026/12/17/ecb-raises-interest-rates-for-third-time-in-2026-as-energy-shock-keeps-inflation-high",
+    "published": "2026-12-17T13:30:49Z",
+    "used_text": "The European Central Bank raised interest rates for the third time this year, taking its deposit rate to 2.75%, as the Iran war's energy shock keeps inflation high. The move caps a year marked by a weak euro as Pablo Hernández de Cos is set to take over from Christine Lagarde in February."
+   }
+  ],
+  "created": "2026-12-17T19:42:44Z",
+  "url": "a/2026-12-17-european-central-bank-imposes-third-interest-rate-increase-of-98c2.html"
+ },
+ {
+  "id": "91d4b8fdd25a1710",
+  "region": "international",
+  "category": "news",
+  "title": "US Congress Approves Bipartisan Legislation Banning Chinese Automobiles",
+  "summary": "A measure banning Chinese vehicles in the United States on national security grounds has passed Congress and heads to Donald Trump.",
+  "paragraphs": [
+   "Both the House of Representatives and the Senate have passed the Connected Vehicle Security Act of 2026, sending legislation to President Donald Trump that prohibits Chinese cars in the United States, CNBC reported. Al Jazeera confirmed that the House voted to approve the measure.",
+   "According to Al Jazeera, the bill grants the United States authority to extend the ban on Chinese automobiles indefinitely based on national security reasons. CNBC characterized the bipartisan legislation as a major protectionist step for the domestic American automotive sector."
+  ],
+  "sources": [
+   {
+    "source": "Al Jazeera",
+    "title": "US House votes to approve Chinese car ban, sends to Trump",
+    "link": "https://www.aljazeera.com/economy/2026/12/17/us-house-votes-to-approve-chinese-car-ban-sends-to-trump?traffic_source=rss",
+    "published": "2026-12-17T19:16:08Z",
+    "used_text": "The legislation allows the US to extend the ban on Chinese cars indefinitely on national security grounds."
+   },
+   {
+    "source": "CNBC",
+    "title": "Congress passes bill banning Chinese vehicles in U.S., sends to Trump",
+    "link": "https://www.cnbc.com/2026/12/17/connected-vehicle-security-act-china-us-car-restrictions.html",
+    "published": "2026-12-17T18:03:06Z",
+    "used_text": "The bipartisan bill, known as the Connected Vehicle Security Act of 2026, marks a significant protectionist step for the country's automotive industry."
+   }
+  ],
+  "created": "2026-12-17T19:42:44Z",
+  "url": "a/2026-12-17-us-congress-approves-bipartisan-legislation-banning-chinese-automobiles-91d4.html"
+ },
+ {
+  "id": "ed1571a7b171dc8b",
+  "region": "international",
+  "category": "news",
+  "title": "France Passes Legislation Abolishing Conjugal Duty for Married Spouses",
+  "summary": "French lawmakers have amended the Civil Code to clarify that marriage carries no legal requirement to engage in sexual relations.",
+  "paragraphs": [
+   "France has formally amended its laws to state explicitly that married spouses are not legally obligated to have sexual relations with each other, France 24 reported on Thursday. The decision abolishes a legal concept known as conjugal duty.",
+   "According to France 24, human rights groups had campaigned for the reform after several French courts granted divorces based on an individual refusing sexual relations with their partner. The legislative update amends the French Civil Code and follows a previous ruling issued by the European Court of Human Rights."
+  ],
+  "sources": [
+   {
+    "source": "France 24",
+    "title": "France scraps legal obligation for married couples to have sex",
+    "link": "https://www.france24.com/en/france/20261217-france-scraps-legal-obligation-for-married-couples-to-have-sex",
+    "published": "2026-12-17T16:37:33Z",
+    "used_text": "France on Thursday changed its law to explicitly state that married couples are not obilged to have sex with each other. The move follows pressure from human rights organisations after some French courts have granted divorces on the basis of a spouse refusing to have sex."
+   },
+   {
+    "source": "France 24",
+    "title": "France ends legal obligation for married couples to have sex",
+    "link": "https://www.france24.com/en/video/20261217-france-ends-legal-obligation-for-married-couples-to-have-sex",
+    "published": "2026-12-17T15:56:53Z",
+    "used_text": "France has voted to abolish the centuries-old legal doctrine of \"conjugal duty\", amending its Civil Code to explicitly state that marriage does not create an obligation for spouses to engage in sexual relations. The legislative change follows a ruling by the European Court of Human Rights, which…"
+   }
+  ],
+  "created": "2026-12-17T19:42:44Z",
+  "url": "a/2026-12-17-france-passes-legislation-abolishing-conjugal-duty-for-married-spouses-ed15.html"
+ },
+ {
+  "id": "41825f04d4ccabc8",
+  "region": "international",
+  "category": "news",
+  "title": "European Union Pledges 60 Million Euros to Serbia Following Factory Explosion",
+  "summary": "The European Commission has announced a 60 million euro aid package for Serbia following a lethal factory blast.",
+  "paragraphs": [
+   "European Commission leadership has announced a 60 million euro emergency assistance package for Serbia to help recovery efforts after an explosion at an explosives manufacturing facility, Euronews reported. The aid pledge coincided with the European Commission president's initial trip to Serbia since political changes occurred there in October.",
+   "The blast took place in the town of Barič, leading to the evacuation of nearly 6,000 residents, according to Euronews. When residents returned five days later, they faced severe damage to homes, empty streets, and destroyed vehicles, with authorities keeping the town closed to permanent resettlement."
+  ],
+  "sources": [
+   {
+    "source": "Euronews",
+    "title": "EU offers Serbia €60 million in emergency support after explosives factory disaster",
+    "link": "https://www.euronews.com/2026/12/17/eu-offers-serbia-60-million-in-emergency-support-after-explosives-factory-disaster",
+    "published": "2026-12-17T19:19:06Z",
+    "used_text": "The European Commission president announced the recovery package during her first visit to Serbia since the country's political upheaval in October."
+   },
+   {
+    "source": "Euronews",
+    "title": "Serbia: Residents return to devastated homes after deadly factory blasts",
+    "link": "https://www.euronews.com/video/2026/12/17/serbia-residents-return-to-devastated-homes-after-deadly-factory-blasts",
+    "published": "2026-12-17T16:22:15Z",
+    "used_text": "Five days after deadly factory explosions devastated Barič, residents returned on Thursday to find deserted streets, wrecked vehicles and badly damaged homes. Nearly 6,000 people were evacuated from the Serbian town and remain unable to return for good."
+   }
+  ],
+  "created": "2026-12-17T19:42:44Z",
+  "url": "a/2026-12-17-european-union-pledges-60-million-euros-to-serbia-following-4182.html"
+ },
+ {
+  "id": "e7890bf195376f0c",
+  "region": "international",
+  "category": "sports",
+  "title": "Equestrian Events Face Potential Removal From Brisbane 2032 Olympic Roster",
+  "summary": "Equestrian disciplines could be dropped from the 2032 Summer Olympic Games as the International Olympic Committee evaluates program changes.",
+  "paragraphs": [
+   "Equestrian sports are among nine disciplines that could be removed from the Olympic program ahead of the Brisbane 2032 Games, according to DW. Other sports facing potential removal include field hockey and golf, while organizers evaluate adding nine replacement events, such as flag football and cricket.",
+   "BBC Sport reported that British equestrian athletes were blindsided by the decision after learning their events had missed out on automatic inclusion for the 2032 Games in Brisbane, leaving competitors worried about the future status of their sport."
+  ],
+  "sources": [
+   {
+    "source": "BBC News",
+    "title": "British equestrian stars 'blindsided' by Brisbane 2032 decision",
+    "link": "https://www.bbc.co.uk/sport/olympics/articles/cqpv99djj2rno?at_medium=RSS&at_campaign=rss",
+    "published": "2026-12-17T19:25:59Z",
+    "used_text": "British equestrian stars tell BBC Sport they are \"worried\" that the sport's disciplines have missed out on an automatic spot at the Brisbane 2032 Olympics."
+   },
+   {
+    "source": "DW",
+    "title": "Olympics could cut 9 sports ahead of Brisbane 2032 — and add 9 others",
+    "link": "https://www.dw.com/en/olympics-could-cut-9-sports-ahead-of-brisbane-2032-and-add-9-others/a-80240868?maca=en-rss-en-all-1573-rdf",
+    "published": "2026-12-17T08:19:00Z",
+    "used_text": "Nine Olympic sports — including field hockey, golf and equestrian events — could be cut as the IOC plans for Brisbane 2032. Nine new disciplines, including cricket and flag football, could replace them."
+   }
+  ],
+  "created": "2026-12-17T19:42:44Z",
+  "url": "a/2026-12-17-equestrian-events-face-potential-removal-from-brisbane-2032-olympic-e789.html"
+ },
+ {
+  "id": "f3a868c417f918b9",
+  "region": "international",
+  "category": "sports",
+  "title": "Asa Tribe Hits Half-Century on England Debut Amid Anrich Nortje Onslaught",
+  "summary": "Asa Tribe scored a half-century in his first Test match for England before South Africa bowler Anrich Nortje checked the tourists' progress.",
+  "paragraphs": [
+   "Asa Tribe marked his Test debut for England by scoring a half-century on the opening day of the first Test match against South Africa at the Bullring in Johannesburg, BBC Sport reported. The achievement capped a rapid rise after Tribe had been outside the England squad just over 24 hours prior.",
+   "According to BBC Sport, Tribe became the first cricketer from Glamorgan to earn an England Test cap since Simon Jones did so in 2005. Despite England making a solid beginning in their first match under head coach Stephen Fleming, South African fast bowler Anrich Nortje derailed their progress with a fierce bowling spell."
+  ],
+  "sources": [
+   {
+    "source": "BBC News",
+    "title": "How debutant Tribe seized the day in the Bullring",
+    "link": "https://www.bbc.co.uk/sport/cricket/articles/cxlyll07zm1qo?at_medium=RSS&at_campaign=rss",
+    "published": "2026-12-17T19:32:40Z",
+    "used_text": "In little more than 24 hours, Asa Tribe went from being outside the England squad to scoring a half-century on his Test debut - this is how he seized the day in Johannesburg."
+   },
+   {
+    "source": "BBC News",
+    "title": "Nortje derails England's solid start to Fleming era",
+    "link": "https://www.bbc.co.uk/sport/cricket/articles/ckd6112259v1o?at_medium=RSS&at_campaign=rss",
+    "published": "2026-12-17T15:43:03Z",
+    "used_text": "England’s promising start to the reign of coach Stephen Fleming is derailed by a thunderous spell from South Africa’s Anrich Nortje and mistakes out of the Bazball era on the first day of the first Test."
+   },
+   {
+    "source": "BBC News",
+    "title": "Who is England's new batter Asa Tribe?",
+    "link": "https://www.bbc.co.uk/sport/cricket/articles/crn4kkjgej1xo?at_medium=RSS&at_campaign=rss",
+    "published": "2026-12-17T10:50:41Z",
+    "used_text": "Asa Tribe is the first Glamorgan player since Simon Jones in 2005 to win an England Test cap."
+   }
+  ],
+  "created": "2026-12-17T19:42:44Z",
+  "url": "a/2026-12-17-asa-tribe-hits-half-century-on-england-debut-amid-f3a8.html"
+ },
+ {
   "id": "fa2004f174ca2620",
   "region": "local",
   "category": "news",
@@ -2036,592 +2783,5 @@
   ],
   "created": "2026-12-15T22:58:04Z",
   "url": "a/2026-12-15-wayne-rooney-condemns-senior-manchester-united-squad-members-cf98.html"
- },
- {
-  "id": "ce800c29899bb51b",
-  "region": "local",
-  "category": "news",
-  "title": "Government Reduces Petrol and Diesel Prices",
-  "summary": "Pakistan's authorities have lowered the prices of petrol and diesel per litre.",
-  "paragraphs": [
-   "The Pakistani government has announced a cut in domestic fuel rates, according to multiple news outlets. 92 News, Samaa, Dawn, and The Express Tribune reported that the price of petrol has been reduced by Rs2 per litre, while the price of diesel has fallen by Rs5 per litre. ARY News also confirmed that the Oil and Gas Regulatory Authority (OGRA) revised the fuel prices.",
-   "The Express Tribune noted that this adjustment takes effect for December 15, following a previous reduction where petrol was lowered by Rs2 per litre and high-speed diesel was decreased by Rs4 per litre until December 14."
-  ],
-  "sources": [
-   {
-    "source": "92 News",
-    "title": "Petrol down by Rs2, diesel falls Rs5 per litre",
-    "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxOYU9ZQ3RtLUQtb2ZZMHF0d0JRNEJNUVc5OWN1a3JwNks3X1hJc1ZEYXEyUm1HQXpRLVlNczlKYW1pOEVhMFZMRGdCWDhXSkg3X1JuMDJpUlZvbmdZX2tieWQ2WExMX255VUIzZmo2SjNCNW1tOEVRZ01iVUgtd2JhYWxJUQ?oc=5",
-    "published": "2026-12-14T17:06:22Z",
-    "used_text": ""
-   },
-   {
-    "source": "ARY News",
-    "title": "OGRA revises petrol, diesel price",
-    "link": "https://arynews.tv/ogra-revises-petrol-diesel-price",
-    "published": "2026-12-14T17:02:16Z",
-    "used_text": "OGRA revises petrol, diesel price"
-   },
-   {
-    "source": "Samaa",
-    "title": "Petrol price cut by Rs2, diesel by Rs5 per litre",
-    "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxON01rbXVHR2djS1BvRHk1VlFnSlZzRzFGUTNucUp6VlNETkZUTm9lQXc2cjdSbHVYYXNvNnlsOExpVXdPMFFReEZXYXRfaVgwSzMtc2V2N0NpdVhmLVhyUFJFT3R6Y25CSFZNZVoxWEVqNS1oUWdzTUhGNjBQeG5KbkZWcDEwQQ?oc=5",
-    "published": "2026-12-14T16:53:20Z",
-    "used_text": ""
-   },
-   {
-    "source": "Dawn",
-    "title": "Govt cuts petrol rate by Rs2 per litre, diesel price by Rs5 per litre",
-    "link": "https://www.dawn.com/news/2051204/govt-cuts-petrol-rate-by-rs2-per-litre-diesel-price-by-rs5-per-litre",
-    "published": "2026-12-14T16:51:54Z",
-    "used_text": "& · ● ●"
-   },
-   {
-    "source": "Express Tribune",
-    "title": "Govt cuts petrol by Rs2, HSD by Rs5 per litre for Dec 15",
-    "link": "https://tribune.com.pk/story/2645570/govt-cuts-petrol-by-rs2-hsd-by-rs5-per-litre-for-dec-15",
-    "published": "2026-12-14T11:47:54Z",
-    "used_text": "Revision comes after govt reduced the price of petrol by Rs2 per litre and HSD by Rs4 per litre until December 14"
-   }
-  ],
-  "created": "2026-12-14T19:02:33Z",
-  "url": "a/2026-12-14-government-reduces-petrol-and-diesel-prices-ce80.html"
- },
- {
-  "id": "5dabcefce1086fa0",
-  "region": "local",
-  "category": "news",
-  "title": "State Bank of Pakistan Maintains Policy Rate at 12 Percent",
-  "summary": "The central bank decided to hold its key interest rate at 12 percent.",
-  "paragraphs": [
-   "The State Bank of Pakistan (SBP) has kept its monetary policy rate unchanged at 12 percent, according to reports by 92 News, ARY News, and Dawn. ARY News noted that the rate was held steady amid persistent inflation concerns.",
-   "Dawn reported that the central bank had previously increased the policy rate by 50 basis points to 12 percent during its earlier monetary policy announcement. In its official statement, the SBP committee highlighted that global crude oil prices had witnessed a decline since the previous meeting."
-  ],
-  "sources": [
-   {
-    "source": "92 News",
-    "title": "SBP keeps policy rate unchanged at 12pc",
-    "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTE41TlhfTlhkbGF1QmtBNVdRTFJGYjA5SnF0NVIwU1d5WXhGN1RJTVNJQk9JU3JMb3dyaU9Fd0xCaFNxZG9YWGhLTkdUU0xKdEx5eE9idkhGSjRsd05FS2dpSXptem5pNUN3eDhZVExhcnBxRGJlUW84VDRqaw?oc=5",
-    "published": "2026-12-14T18:12:07Z",
-    "used_text": ""
-   },
-   {
-    "source": "ARY News",
-    "title": "State Bank keeps policy rate unchanged at 12% amid inflation concerns",
-    "link": "https://arynews.tv/state-bank-keeps-policy-rate-unchanged-at-12-amid-inflation-concerns",
-    "published": "2026-12-14T18:01:32Z",
-    "used_text": "State Bank keeps policy rate unchanged at 12% amid inflation concerns"
-   },
-   {
-    "source": "Dawn",
-    "title": "State Bank of Pakistan keeps policy rate unchanged at 12pc",
-    "link": "https://www.dawn.com/news/2051174/state-bank-of-pakistan-keeps-policy-rate-unchanged-at-12pc",
-    "published": "2026-12-14T12:16:33Z",
-    "used_text": "The State Bank of Pakistan (SBP) on Monday kept the policy rate unchanged at 12 per cent. In its last monetary policy announcement, the central bank raised the policy rate by 50 basis points to 12pc. In its statement, the committee noted that global oil prices had declined since its previous…"
-   }
-  ],
-  "created": "2026-12-14T19:02:33Z",
-  "url": "a/2026-12-14-state-bank-of-pakistan-maintains-policy-rate-at-12-5dab.html"
- },
- {
-  "id": "450d4bbe90de6948",
-  "region": "local",
-  "category": "news",
-  "title": "National Assembly Passes Resolution Condemning Anti-Pakistan Slogans",
-  "summary": "Lawmakers in the National Assembly passed a unanimous resolution against anti-state slogans and flag desecration.",
-  "paragraphs": [
-   "The National Assembly of Pakistan has unanimously adopted a resolution condemning anti-Pakistan slogans and the desecration of the national flag in Karachi, according to reports from 92 News, Samaa, and ARY News.",
-   "Dawn reported that the measure was approved in an apparent move to appease the Muttahida Qaumi Movement-Pakistan (MQM-P) after the party's call-attention notice on the subject was taken off the day's legislative agenda. The matter originated from a case involving anti-state slogans in the city."
-  ],
-  "sources": [
-   {
-    "source": "92 News",
-    "title": "NA passes resolution condemning anti-Pakistan slogans, flag desecration in Karachi",
-    "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOSjBvRTktQWlQSGl5cW9GRXUwY0lLVURnRm00TmFmVk5TQWZBZTJKaHMwa3ZvNUlMQmNiaDU3cWNSUExaWVctZ3NKbkVlNDVFUUpmUE45YWZHSTFUanBWTXVlalpVR1oxeG5jejFYREM5VmFtaHZoRktRQ0Q5NW9mTlp3MmNiZzJtT253bWlaNXF2TXo1Tm5JYmRHc3hNTUFPM0hRcDgzQjR3X3lMNVpNM2RKOA?oc=5",
-    "published": "2026-12-14T18:25:34Z",
-    "used_text": ""
-   },
-   {
-    "source": "Dawn",
-    "title": "NA adopts resolution against anti-state slogans after MQM-P's call-attention notice dropped from agenda",
-    "link": "https://www.dawn.com/news/2051201/na-adopts-resolution-against-anti-state-slogans-after-mqm-ps-call-attention-notice-dropped-from-agenda",
-    "published": "2026-12-14T15:37:25Z",
-    "used_text": "ISLAMABAD: In an apparent move to placate the Muttahida Qaumi Movement-Pakistan (MQM-P), the National Assembly on Monday passed a resolution condemning anti-state slogans despite the party’s call-attention notice for the same being removed from the day’s agenda. The matter centres on a case…"
-   },
-   {
-    "source": "Samaa",
-    "title": "NA unanimously passes resolution against anti-Pakistan slogans in Karachi",
-    "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOeVNyUTc1eG91U3pOdmlzQnk4aXJaNmpqUFpSMW9aVjRBa0pGSWlBNHJ3VHFiVGlGSEdPbXUyTm85WkJhaXlHT0dMYnZTUzBTSTN2bEV4My03SmI2UjQ4VnpBaDNTRmxEZnNJQUJHMVBBQUVzUV80TE5uR2tyeHNUczZNRGtXQnQ0dGlWZzg5TUJUNlBVNEtYbVBvYy1wZVBuTTRIc2tySWE?oc=5",
-    "published": "2026-12-14T14:22:42Z",
-    "used_text": ""
-   },
-   {
-    "source": "ARY News",
-    "title": "NA unanimously passes resolution against anti-Pakistan slogans, flag desecration",
-    "link": "https://arynews.tv/na-unanimously-passes-resolution-against-anti-pakistan-slogans-flag-desecration",
-    "published": "2026-12-14T13:35:50Z",
-    "used_text": "NA unanimously passes resolution against anti-Pakistan slogans, flag desecration"
-   }
-  ],
-  "created": "2026-12-14T19:02:33Z",
-  "url": "a/2026-12-14-national-assembly-passes-resolution-condemning-anti-pakistan-slogans-450d.html"
- },
- {
-  "id": "6fc2aa84115fdc6b",
-  "region": "local",
-  "category": "news",
-  "title": "Military Leadership Stresses Synergy Between Armed Forces and Police",
-  "summary": "Field Marshal Asim Munir highlighted the need for unified security efforts to counter terrorism.",
-  "paragraphs": [
-   "Chief of Defence Forces and Chief of Army Staff Field Marshal Asim Munir has called for close coordination and synergy among the army, police, and law enforcement agencies, according to reports from 92 News, Dawn, and Geo News. ARY News reported that the military chief delivered these remarks while visiting the Peshawar Corps Headquarters.",
-   "Statements from the Inter-Services Public Relations (ISPR), cited by Dawn, emphasized that effective collaboration among all security and law enforcement organizations is critical to countering ongoing terrorist threats successfully across the country."
-  ],
-  "sources": [
-   {
-    "source": "92 News",
-    "title": "CDF Asim Munir stresses synergy among army, police, and LEAs to counter terrorism",
-    "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxObm1rRkR3OWxSbm9JWjhaLWRfR1k5cDNEOG5FUU5yemV1R2ZDbi04YVJ0ak5YNjJDY0pmOU5zVzgwT3NuRHc5UDNCczhIWlliS3FlYUN6bkJtRWkzd2lMLXhXbjNnT3pYaUVSdmRkRDZ5ZDQ5dGxsNlV6eVdvSFhISnpQOXBWTUMwbjYwb05uUDVpem9saHIwN1dVeGNqdmlKVU5Idk42b3BLYUlhTUJGYg?oc=5",
-    "published": "2026-12-14T16:36:04Z",
-    "used_text": ""
-   },
-   {
-    "source": "Dawn",
-    "title": "CDF Munir stresses need for 'synergy' between army and LEAs in fight against terrorism: ISPR",
-    "link": "https://www.dawn.com/news/2051212/cdf-munir-stresses-need-for-synergy-between-army-and-leas-in-fight-against-terrorism-ispr",
-    "published": "2026-12-14T16:01:02Z",
-    "used_text": "Chief of Defence Forces and Chief of Army Staff Field Marshal Asim Munir on Monday stressed the need for “close coordination and synergy” among the army, police and all other law enforcement agencies, adding that it was “critical to countering terrorist threats effectively”. According to the…"
-   },
-   {
-    "source": "ARY News",
-    "title": "Field Marshal Asim Munir visits Peshawar Corps HQ, stresses coordination against terrorism",
-    "link": "https://arynews.tv/field-marshal-asim-munir-visits-peshawar-corps-hq-stresses-coordination-against-terrorism",
-    "published": "2026-12-14T15:49:41Z",
-    "used_text": "Field Marshal Asim Munir visits Peshawar Corps HQ, stresses coordination against terrorism"
-   },
-   {
-    "source": "Geo News",
-    "title": "CDF Munir stresses close coordination, synergy among army, LEAs to counter terrorism",
-    "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQNDQ2NGhDampBSlRkOFVrOHkwYy1nOUctM0JNb21iOFZTa0p1UmVnQXNfWlpsT1BUbXdOWXk5U0F6b0tVY1VvNkJrb21lTHNENndCbHlXNVJhTU4tR1R5aW5hMHVrWGNOZEtLYUVYQ1N6b25aYUEyMVU4V3NVTUgtR3Z0V09JYWpldXFKanpKTVhja0F4MVZsRkw2aThnWkdnSkJrWHNNNV9FMGlYc0E?oc=5",
-    "published": "2026-12-14T15:45:00Z",
-    "used_text": ""
-   },
-   {
-    "source": "Dawn",
-    "title": "CDF Munir stresses need for 'close coordination, synergy' in fight against terrorism: ISPR",
-    "link": "https://www.dawn.com/news/2051212/cdf-munir-stresses-need-for-close-coordination-synergy-in-fight-against-terrorism-ispr",
-    "published": "2026-12-14T15:38:46Z",
-    "used_text": "Chief of Defence Forces and Chief of Army Staff Field Marshal Asim Munir on Monday stressed the need for “close coordination and synergy” among the army, police and all other law enforcement agencies, adding that it was “critical to countering terrorist threats effectively”. According to the…"
-   }
-  ],
-  "created": "2026-12-14T19:02:33Z",
-  "url": "a/2026-12-14-military-leadership-stresses-synergy-between-armed-forces-and-police-6fc2.html"
- },
- {
-  "id": "6e9e761da4abd165",
-  "region": "local",
-  "category": "news",
-  "title": "PPP Invites Opposition to Join Parliamentary Electoral Reforms Committee",
-  "summary": "A Pakistan Peoples Party delegation approached opposition leaders to participate in electoral reform talks.",
-  "paragraphs": [
-   "A senior Pakistan Peoples Party (PPP) delegation met with opposition figures in both Houses of Parliament to extend a formal invitation to join a proposed parliamentary committee on electoral reforms, according to Dawn, Aaj News, and ARY News. Dawn reported that this meeting followed an earlier initiative by PPP Chairman Bilawal Bhutto-Zardari on December 8 calling for opposition discussions.",
-   "Meanwhile, ARY News reported that Barrister Saif expressed opposition to Pakistan Tehreek-e-Insaf (PTI) negotiating with the PPP, stating that holding talks would run contrary to instructions issued by the PTI founder."
-  ],
-  "sources": [
-   {
-    "source": "Dawn",
-    "title": "PPP meets opposition leaders, extends invitation to join electoral reforms committee",
-    "link": "https://www.dawn.com/news/2051213/ppp-meets-opposition-leaders-extends-invitation-to-join-electoral-reforms-committee",
-    "published": "2026-12-14T18:59:31Z",
-    "used_text": "A high-level PPP delegation on Monday met leaders of the opposition in both Houses of Parliament and formally invited them to join the proposed parliamentary committee on electoral reforms. The meeting comes after PPP Chairman Bilawal Bhutto-Zardari on Dec 8 invited the opposition to hold talks…"
-   },
-   {
-    "source": "Aaj News",
-    "title": "PPP renews call for PTI to join electoral reforms committee",
-    "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxPUG1IWTRqcHpoenplNGo3VjA5YjJST1V1SjV3TVFFVkVnTmVoc0d3em1qeGZVX1BTMExsTmh2SUFWOGtDOGp5YmZ2WXVlQjdia0dzbUVobDQ4endJNU9PVDVoUHk2YWlNUVQ0U2pwS3R3WklCMjA2b1k1VnRqaVJjRVRZZ1NrSGE5RUdEZFlRM1lubW9JMHZOaE9JVmVMQQ?oc=5",
-    "published": "2026-12-14T18:25:55Z",
-    "used_text": ""
-   },
-   {
-    "source": "ARY News",
-    "title": "PPP delegation invites opposition leaders to join electoral reforms committee",
-    "link": "https://arynews.tv/ppp-delegation-invites-opposition-leaders-to-join-electoral-reforms-committee",
-    "published": "2026-12-14T15:54:44Z",
-    "used_text": "PPP delegation invites opposition leaders to join electoral reforms committee"
-   },
-   {
-    "source": "ARY News",
-    "title": "Barrister Saif opposes PTI talks with PPP, says negotiations violate founder’s directives",
-    "link": "https://arynews.tv/barrister-saif-opposes-pti-talks-with-ppp-says-negotiations-violate-founders-directives",
-    "published": "2026-12-14T12:43:37Z",
-    "used_text": "Barrister Saif opposes PTI talks with PPP, says negotiations violate founder’s directives"
-   }
-  ],
-  "created": "2026-12-14T19:02:33Z",
-  "url": "a/2026-12-14-ppp-invites-opposition-to-join-parliamentary-electoral-reforms-committee-6e9e.html"
- },
- {
-  "id": "b3b57c70b4df595f",
-  "region": "local",
-  "category": "news",
-  "title": "Violent Attack on Polio Team Leads to Fatal Clashes in Bajaur",
-  "summary": "Two attackers and two health workers were killed during an assault on a polio drive in Bajaur.",
-  "paragraphs": [
-   "Two assailants were shot dead by police in Khyber Pakhtunkhwa's Bajaur district after launching an attack against an anti-polio vaccination team, according to Dawn and ARY News. Dawn reported that two polio health workers lost their lives in the assault, marking the second attack on the current vaccination campaign in Bajaur.",
-   "ARY News additionally reported that a police officer was martyred during the security operation that led to the killing of the two suspects."
-  ],
-  "sources": [
-   {
-    "source": "Dawn",
-    "title": "Police shoot dead 2 attackers in KP’s Bajaur after assault on polio vaccination team",
-    "link": "https://www.dawn.com/news/2051172/police-shoot-dead-2-attackers-in-kps-bajaur-after-assault-on-polio-vaccination-team",
-    "published": "2026-12-14T15:08:55Z",
-    "used_text": "BAJAUR: Two assailants were shot dead by police on Monday after they attacked a vaccination team in Khyber Pakhtunkhwa’s Bajaur district, officials said. Two polio workers were killed in the assault on the vaccination team. It marked the second attack on the ongoing anti-polio drive in Bajaur. A…"
-   },
-   {
-    "source": "ARY News",
-    "title": "Two suspects in polio team attack killed, cop martyred in Bajaur operation",
-    "link": "https://arynews.tv/two-suspects-in-polio-team-attack-killed-cop-martyred-in-bajaur-operation",
-    "published": "2026-12-14T11:55:55Z",
-    "used_text": "Two suspects in polio team attack killed, cop martyred in Bajaur operation"
-   }
-  ],
-  "created": "2026-12-14T19:02:33Z",
-  "url": "a/2026-12-14-violent-attack-on-polio-team-leads-to-fatal-clashes-b3b5.html"
- },
- {
-  "id": "bbf08f244379bc4d",
-  "region": "local",
-  "category": "news",
-  "title": "Prime Minister Shehbaz Sharif Notes Security Gains in Khyber Pakhtunkhwa",
-  "summary": "PM Shehbaz Sharif cited improved security in Khyber Pakhtunkhwa during an apex committee gathering.",
-  "paragraphs": [
-   "Prime Minister Shehbaz Sharif stated that a great improvement has been registered in the overall security situation across Khyber Pakhtunkhwa, Dawn and 92 News reported. He delivered his remarks during an address to the federal apex committee in Peshawar.",
-   "According to Dawn and 92 News, the prime minister noted that security measures enforced under governor's rule, which has been established in the province since October 11, have successfully weakened terrorist networks. Addressing the political outlook, ARY News reported that Ali Amin Gandapur expressed hope that governor's rule will conclude prior to February 11."
-  ],
-  "sources": [
-   {
-    "source": "ARY News",
-    "title": "Governor’s rule will hopefully end before Feb. 11, says Ali Amin Gandapur",
-    "link": "https://arynews.tv/governors-rule-will-hopefully-end-before-feb-11-says-ali-amin-gandapur",
-    "published": "2026-12-14T16:09:07Z",
-    "used_text": "Governor’s rule will hopefully end before Feb. 11, says Ali Amin Gandapur"
-   },
-   {
-    "source": "Dawn",
-    "title": "‘Great improvement’ being reported in KP’s security situation, PM tells apex committee meeting in Peshawar",
-    "link": "https://www.dawn.com/news/2051170/great-improvement-being-reported-in-kps-security-situation-pm-tells-apex-committee-meeting-in-peshawar",
-    "published": "2026-12-14T12:51:37Z",
-    "used_text": "Prime Minister Shehbaz Sharif on Monday said “great improvement” had been reported in the security situation in Khyber Pakhtunkhwa, where governor’s rule has been in place since Oct 11. He made the remarks while addressing a meeting of the federal apex committee in Peshawar. The meeting was held…"
-   },
-   {
-    "source": "92 News",
-    "title": "PM Shehbaz says steps under governor’s rule have weakened terror networks in KP",
-    "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNZ2lmWFN0dVk0Nzh4WWFnaHBkcVh4aGF3OFlaWENOZm0xR0NDSkpVVS01aU1mLWFuRFJISlh6OXFFMHBzUVZIU0k0MVBUX0xFNXE3QmZNUW84d3FWYTNxWWpZZ0htRHhoM3pQU3NQMkdUNl9ZZUZ5bXVEd3dRVExYenh5M3ZXXzBMR2cyLURXdlhsMlJoZEtmeGFLMmFidDduUm1tSjg5V2tCUFJlRnRZ?oc=5",
-    "published": "2026-12-14T11:43:48Z",
-    "used_text": ""
-   }
-  ],
-  "created": "2026-12-14T19:02:33Z",
-  "url": "a/2026-12-14-prime-minister-shehbaz-sharif-notes-security-gains-in-khyber-bbf0.html"
- },
- {
-  "id": "8fa335e20017274c",
-  "region": "local",
-  "category": "news",
-  "title": "Inquiry Fixes Responsibility for HIV Outbreak at Karachi's Valika Hospital",
-  "summary": "An inquiry into an HIV outbreak at Valika Hospital found 28 individuals responsible and recommended penalties.",
-  "paragraphs": [
-   "An investigation into an HIV outbreak at Valika Hospital has determined that 28 people bear responsibility for the incident, according to ARY News.",
-   "The news outlet further reported that the inquiry committee has formally recommended the implementation of major penalties against 22 officials linked to the hospital outbreak."
-  ],
-  "sources": [
-   {
-    "source": "ARY News",
-    "title": "Valika Hospital HIV inquiry holds 28 responsible",
-    "link": "https://arynews.tv/valika-hospital-hiv-inquiry-holds-28-responsible",
-    "published": "2026-12-14T15:18:43Z",
-    "used_text": "Valika Hospital HIV inquiry holds 28 responsible"
-   },
-   {
-    "source": "ARY News",
-    "title": "Valika Hospital HIV outbreak inquiry recommends major penalties against 22 officials",
-    "link": "https://arynews.tv/valika-hospital-hiv-outbreak-inquiry-recommends-major-penalties-against-22-officials",
-    "published": "2026-12-14T14:32:05Z",
-    "used_text": "Valika Hospital HIV outbreak inquiry recommends major penalties against 22 officials"
-   }
-  ],
-  "created": "2026-12-14T19:02:33Z",
-  "url": "a/2026-12-14-inquiry-fixes-responsibility-for-hiv-outbreak-at-karachi-s-8fa3.html"
- },
- {
-  "id": "131eb1e845601bbb",
-  "region": "local",
-  "category": "sports",
-  "title": "Mitchell Marsh Signs Record Pakistan Super League Deal",
-  "summary": "Australia's Mitchell Marsh has secured a major multimillion-dollar contract with Hyderabad Kingsmen.",
-  "paragraphs": [
-   "Australia's white-ball captain Mitchell Marsh has entered into a three-year contract with Pakistan Super League (PSL) franchise Hyderabad Kingsmen, according to Dawn and The Express Tribune. Dawn reported via franchise sources that the deal is valued at $8.4 million, which translates to roughly $2.8 million per tournament season.",
-   "The Express Tribune described the agreement as the second mega international signing for PSL 12. In related developments, Dawn and Geo News reported that the Board of Control for Cricket in India will review its Indian Premier League (IPL) contract regulations after Marsh chose to withdraw from the IPL."
-  ],
-  "sources": [
-   {
-    "source": "Dawn",
-    "title": "Hyderabad Kingsmen sign Mitchell Marsh for record $8.4m PSL deal",
-    "link": "https://www.dawn.com/news/2051220/hyderabad-kingsmen-sign-mitchell-marsh-for-record-84m-psl-deal",
-    "published": "2026-12-14T17:39:03Z",
-    "used_text": "Australia’s T20I captain Mitchell Marsh has signed a three-year contract with Pakistan Super League (PSL) franchise Hyderabad Kingsmen in a deal reportedly worth $8.4 million, according to sources close to the franchise. The agreement, worth approximately $2.8m per season, is among the most…"
-   },
-   {
-    "source": "Express Tribune",
-    "title": "Hyderabad Kingsmen sign Mitchell Marsh for PSL 12",
-    "link": "https://tribune.com.pk/story/2645567/hyderabad-kingsmen-sign-mitchell-marsh-for-psl-12",
-    "published": "2026-12-14T10:42:12Z",
-    "used_text": "This is the second mega international signing for the league this year"
-   },
-   {
-    "source": "Dawn",
-    "title": "IPL contracts to be reviewed after Mitchell Marsh and Marco Jansen pull out",
-    "link": "https://www.dawn.com/news/2051167/ipl-contracts-to-be-reviewed-after-mitchell-marsh-and-marco-jansen-pull-out",
-    "published": "2026-12-14T07:53:57Z",
-    "used_text": "India’s cricket board will review Indian Premier League (IPL) contract rules after late withdrawals by Australia’s Mitchell Marsh and South Africa’s Marco Jansen, a senior official told AFP on Monday. All-rounder Marsh, Australia’s white-ball captain, announced his IPL retirement on Sunday, citing…"
-   },
-   {
-    "source": "Geo News",
-    "title": "IPL contracts to be reviewed after Marsh and Jansen pull out",
-    "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOUVl2bHFOc2FJVXdXOThqbVZ0eGN6bnBHNzV1UmxRZUJNckhMMzloM0pzMnotYTc2NU44cE10M2RBZFYwMjRzbVl6WW9ZSVNKN3E1V3haLVNJYVRaRVlCLTZsY1kxeno5Y1hBVHkxbU9NeTBadWt2NVV5bHNSSWNCWnZtV2FhMURaNlloWkVROXRmTG94SkdTUg?oc=5",
-    "published": "2026-12-14T07:26:37Z",
-    "used_text": ""
-   }
-  ],
-  "created": "2026-12-14T19:02:33Z",
-  "url": "a/2026-12-14-mitchell-marsh-signs-record-pakistan-super-league-deal-131e.html"
- },
- {
-  "id": "5a11179bd281bf53",
-  "region": "local",
-  "category": "sports",
-  "title": "Jake Fraser-McGurk Joins Multan Sultans in Big PSL Move",
-  "summary": "Australian batter Jake Fraser-McGurk has chosen to play in the PSL instead of entering the IPL auction.",
-  "paragraphs": [
-   "Australian cricketer Jake Fraser-McGurk has joined Pakistan Super League franchise Multan Sultans in a lucrative transfer, according to The Express Tribune and 92 News.",
-   "Both outlets confirmed that following the big-money PSL contract, Fraser-McGurk made the decision to skip the Indian Premier League auction, mirroring a similar choice made by fellow Australian player Mitchell Marsh."
-  ],
-  "sources": [
-   {
-    "source": "92 News",
-    "title": "Jake Fraser-McGurk follows Mitchell Marsh in choosing PSL over IPL",
-    "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNa2p1cXROTWlMWWJNOHlzeHVNc0JfLWY4N2tnZ3VyNGVHeDlBVUotcm9wUUN3QWFkTHNzTTNnbFU5eFZ1dlZfMkwwRW9IVi01ZVg0RU8xeW43RFl5VG5RX2trMGdySEpKdlpxZmJpUnJIVm0tczFBbXdoVEFYUjdoSGI1SXhaaDBYSVUxRHlSMUpsT1R0aXhPM09uLUV3X1E?oc=5",
-    "published": "2026-12-14T14:07:37Z",
-    "used_text": ""
-   },
-   {
-    "source": "Express Tribune",
-    "title": "Fraser-McGurk joins Multan in big-money move",
-    "link": "https://tribune.com.pk/story/2645556/fraser-mcgurk-joins-multan-in-big-money-move",
-    "published": "2026-12-14T08:12:18Z",
-    "used_text": "Australian set to skip IPL auction after lucrative PSL deal"
-   }
-  ],
-  "created": "2026-12-14T19:02:33Z",
-  "url": "a/2026-12-14-jake-fraser-mcgurk-joins-multan-sultans-in-big-psl-5a11.html"
- },
- {
-  "id": "602851e8cf3236f3",
-  "region": "international",
-  "category": "news",
-  "title": "Deadly Earthquake Hits Northwestern China",
-  "summary": "A magnitude 5.8 earthquake has struck China's Gansu province, leaving dozens dead and over a hundred injured amid freezing conditions.",
-  "paragraphs": [
-   "A 5.8-magnitude earthquake has struck northwestern China's Gansu province, Euronews reported. The disaster has caused widespread destruction, collapsing buildings and homes across rural and rugged areas.",
-   "Casualty counts varied slightly across reports. Euronews and France 24 reported that at least 62 people were killed. France 24 also reported 61 dead in an earlier update, matching a figure reported by BBC News. Euronews and France 24 reported that 121 people were injured, while France 24 also cited 129 injured in separate dispatches.",
-   "Rescue efforts are being conducted under severe weather conditions. Euronews noted that more than 900 rescuers have deployed to search through collapsed rubble in heavy snow and freezing temperatures, while BBC News and France 24 confirmed that dozens of survivors are feared trapped."
-  ],
-  "sources": [
-   {
-    "source": "Euronews",
-    "title": "China earthquake kills at least 62 as hundreds of rescuers search rubble in freezing conditions",
-    "link": "https://www.euronews.com/video/2026/12/14/china-earthquake-kills-at-least-62-as-hundreds-of-rescuers-search-rubble-in-freezing-condi",
-    "published": "2026-12-14T15:30:22Z",
-    "used_text": "At least 62 people have been killed and 121 injured after a 5.8-magnitude earthquake struck northwestern China's Gansu province. More than 900 rescuers have been deployed to search collapsed buildings for survivors, working through heavy snow and freezing temperatures."
-   },
-   {
-    "source": "BBC News",
-    "title": "China earthquake kills 61 as rescuers search for survivors in freezing weather",
-    "link": "https://www.bbc.co.uk/news/articles/c6p9d30727jro?at_medium=RSS&at_campaign=rss",
-    "published": "2026-12-14T15:03:43Z",
-    "used_text": "Dozens are believed to be trapped as the quake in Gansu collapsed buildings and homes."
-   },
-   {
-    "source": "France 24",
-    "title": "Earthquake kills at least 62, injures 129 in China's freezing northwest",
-    "link": "https://www.france24.com/en/video/20261214-earthquake-kills-at-least-62-injures-129-in-china-s-freezing-northwest",
-    "published": "2026-12-14T11:35:44Z",
-    "used_text": "Rescuers scoured collapsed buildings after an earthquake struck a rugged wintry area of northwestern China on Monday, killing at least 61 people and injuring 121. Footage from state broadcaster CCTV showed dozens of rescue workers battling snowy, subzero weather in rural areas of Gansu province…"
-   },
-   {
-    "source": "France 24",
-    "title": "Earthquake kills at least 62, injures 129 in China's freezing northwest",
-    "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQSDhfWEVsX0ZudjRVeGhhVDkxa291NXVmdUluUkw1TnZTTDF0ZGNDS1ZrWVVacWJHdzA0S1cyRDZpdGFmUjJZRWtseHNzOUNsZmtHeDNRVXFncmUwNWN2b19KOUw2UXpnWUJNRWdGT21JNEFNVzI5NWk4QzRQYk5RbjhxXzlyUndGUTZFX0pxVUZtYmNVMXM3WERLOFYtQ3lHZEZzNnphZUpnMkJSZEV6WUItQQ?oc=5",
-    "published": "2026-12-14T11:27:05Z",
-    "used_text": ""
-   }
-  ],
-  "created": "2026-12-14T19:02:33Z",
-  "url": "a/2026-12-14-deadly-earthquake-hits-northwestern-china-6028.html"
- },
- {
-  "id": "ae9dc6dde8338529",
-  "region": "international",
-  "category": "news",
-  "title": "Deadly Explosions at Serbian Munitions Factory Devastate Town",
-  "summary": "A series of explosions at an explosives factory in Barič, Serbia, has killed 14 people and injured over 1,700.",
-  "paragraphs": [
-   "Residents have started returning to Barič, near Belgrade, following a series of massive blasts at an explosives plant that killed at least 14 people and injured more than 1,700, according to France 24 and Euronews. The disaster displaced thousands of people, shattered windows, and severely damaged local homes.",
-   "The explosions occurred at the Prva Iskra factory, which manufactures TNT and other high explosives, Euronews reported. Ongoing detonations initially hampered emergency responders attempting to access the site. BBC News and France 24 reported that the precise cause of the blast remains unestablished, with rumours pointing toward human error, mechanical failure, or potential sabotage.",
-   "Serbia observed a second day of national mourning on Monday, France 24 reported. Blood donors rallied in Belgrade to assist the victims as investigators continue looking into the disaster, according to Euronews."
-  ],
-  "sources": [
-   {
-    "source": "BBC News",
-    "title": "In the absence of answers, rumours swirl over deadly Serbian explosion",
-    "link": "https://www.bbc.co.uk/news/articles/cm702ly4n49eo?at_medium=RSS&at_campaign=rss",
-    "published": "2026-12-14T17:55:28Z",
-    "used_text": "Human error, mechanical failure or state-sponsored sabotage – whatever the story of Prva Iskra may be, it is a defining one."
-   },
-   {
-    "source": "France 24",
-    "title": "Serbia: Barić residents return to homes devastated by factory explosions",
-    "link": "https://www.france24.com/en/video/20261214-serbia-bari%C4%87-residents-return-to-homes-devastated-by-factory-explosions",
-    "published": "2026-12-14T15:01:51Z",
-    "used_text": "Locals are beginning to return home to Barić, in the suburbs of Belgrade, after a series of deadly blasts at a nearby explosives factory killed at least 14 people, injured more than 1,700 and displaced thousands. The blasts devastated the surrounding area, damaging homes, shattering windows and…"
-   },
-   {
-    "source": "Al Jazeera",
-    "title": "Serbia blast is latest at a European arms factory: What’s going on?",
-    "link": "https://www.aljazeera.com/news/2026/12/14/serbia-blast-is-latest-at-a-european-arms-factory-whats-going-on?traffic_source=rss",
-    "published": "2026-12-14T14:16:43Z",
-    "used_text": "Spate of fires and explosions at European arms factories raises concerns over sabotage."
-   },
-   {
-    "source": "France 24",
-    "title": "Ruins smoulder in Serbian town, two days after blast",
-    "link": "https://www.france24.com/en/video/20261214-ruins-smoulder-in-serbian-town-two-days-after-blast",
-    "published": "2026-12-14T13:17:20Z",
-    "used_text": "Serbia on Monday marked the second day of national mourning after a devastating explosion in the town of Baric early on Saturday killed at least 14 people. The cause of the blast, at a factory for explosives, has not been established so far."
-   },
-   {
-    "source": "Euronews",
-    "title": "Serbia: Scenes of devastation as residents return to blast-hit Barič",
-    "link": "https://www.euronews.com/video/2026/12/14/serbia-scenes-of-devastation-as-residents-return-to-blast-hit-baric",
-    "published": "2026-12-14T13:11:36Z",
-    "used_text": "Residents of Barič returned to their devastated homes on Monday 14 December 2026 to retrieve belongings and assess the damage caused by explosions at the nearby explosives factory, which killed 14 people and injured more than 1,700. In Belgrade, blood donors rallied to support the victims."
-   },
-   {
-    "source": "Euronews",
-    "title": "Ongoing detonations hinder emergency access to Serbia explosives factory blast site",
-    "link": "https://www.euronews.com/2026/12/14/ongoing-detonations-hinder-emergency-access-to-serbia-explosives-factory-blast-site",
-    "published": "2026-12-14T12:29:11Z",
-    "used_text": "The Prva Iskra factory in Barič manufactures TNT and other high explosives using \"the latest, most modern equipment available,\" according to its website."
-   }
-  ],
-  "created": "2026-12-14T19:02:33Z",
-  "url": "a/2026-12-14-deadly-explosions-at-serbian-munitions-factory-devastate-town-ae9d.html"
- },
- {
-  "id": "99543700e340e206",
-  "region": "international",
-  "category": "news",
-  "title": "Conservative Candidate David Lisnard Rallies Supporters in Lyon",
-  "summary": "French presidential hopeful David Lisnard gathered 15,000 supporters at a major rally in Lyon ahead of the 2027 election.",
-  "paragraphs": [
-   "French presidential contender David Lisnard drew a crowd of approximately 15,000 people to a rally in Lyon on Sunday, according to reports from France 24 and Euronews. France 24 described the event as the largest conservative political rally in France since François Fillon's gathering at the Trocadero in 2017.",
-   "Lisnard, who currently serves as the mayor of Cannes, is campaigning on an economic platform that combines radical spending cuts, labour market deregulation, and stricter immigration controls, France 24 reported. Euronews noted that Lisnard is attempting to unite France's divided right and centre by pairing economic liberalism with appeals to far-right voters.",
-   "With France's presidential election only months away in 2027, Lisnard has seen rising numbers in opinion polls, France 24 reported."
-  ],
-  "sources": [
-   {
-    "source": "Euronews",
-    "title": "From Lyon's euphoric rally to the ballot box: How far can David Lisnard go?",
-    "link": "https://www.euronews.com/2026/12/14/from-lyons-euphoric-rally-to-the-ballot-box-how-far-can-david-lisnard-go",
-    "published": "2026-12-14T16:42:10Z",
-    "used_text": "Drawing 15,000 people to his Lyon rally, right wing presidential candidate David Lisnard sought to prove his popularity is more than just a social media phenomenon. Combining radical economic liberalism with overtures to far-right voters, can he unite France's divided right and centre?"
-   },
-   {
-    "source": "France 24",
-    "title": "Rising French right-wing hopeful rallies 15,000 supporters at Lyon rally",
-    "link": "https://www.france24.com/en/video/20261214-rising-french-right-wing-hopeful-rallies-15-000-supporters-at-lyon-rally",
-    "published": "2026-12-14T15:05:35Z",
-    "used_text": "French presidential candidate ⁠David Lisnard, ​the conservative mayor of Cannes who wants to cut regulation and shrink the ​state, drew a crowd of some 15,000 people in Lyon on Sunday – marking the largest rally for a conservative candidate since François Fillon's event at the Trocadero ​in ‌2017.…"
-   },
-   {
-    "source": "France 24",
-    "title": "David Lisnard: The 2027 French presidential hopeful rising in the polls",
-    "link": "https://www.france24.com/en/tv-shows/a-week-in-france/20261214-david-lisnard-the-2027-french-presidential-hopeful-rising-in-the-polls",
-    "published": "2026-12-14T14:34:18Z",
-    "used_text": "With France's 2027 presidential election now just months away, a new contender on the right is gaining ground in the polls. David Lisnard, the mayor of Cannes, is campaigning on a platform of significant public spending cuts, labour market deregulation and tighter immigration controls. Recent…"
-   }
-  ],
-  "created": "2026-12-14T19:02:33Z",
-  "url": "a/2026-12-14-conservative-candidate-david-lisnard-rallies-supporters-in-lyon-9954.html"
- },
- {
-  "id": "2f755d9f897c76f1",
-  "region": "international",
-  "category": "sports",
-  "title": "Manchester City Appeals 114 Premier League Charges",
-  "summary": "Manchester City has opened its legal appeal against an independent commission's findings on Premier League financial rule breaches.",
-  "paragraphs": [
-   "Manchester City's legal appeal against an independent commission's verdict regarding Premier League financial rules has begun in central London, according to BBC News and Euronews. The reigning champions are contesting 114 charges brought against them by the league, Euronews reported.",
-   "Club lawyer Lord Pannick stated he was confident as the proceedings commenced, BBC News reported. Manchester City maintains its innocence regarding the accusations. Euronews reported that a final decision is expected in the new year.",
-   "Potential punishments could severely affect the club if the verdict is upheld. According to Euronews, penalties could include points deductions, the stripping of previously won titles, or even relegation from the English top flight."
-  ],
-  "sources": [
-   {
-    "source": "Euronews",
-    "title": "Manchester City begin appeal against 114 Premier League charges",
-    "link": "https://www.euronews.com/2026/12/14/manchester-city-begin-appeal-against-114-premier-league-charges",
-    "published": "2026-12-14T15:41:36Z",
-    "used_text": "The club says it is innocent, and a ruling expected in the new year could lead to points deductions, stripped titles or even relegation."
-   },
-   {
-    "source": "BBC News",
-    "title": "Man City lawyer Pannick 'confident' as appeal begins",
-    "link": "https://www.bbc.co.uk/sport/football/articles/cj7520vd4pvgo?at_medium=RSS&at_campaign=rss",
-    "published": "2026-12-14T12:46:18Z",
-    "used_text": "Manchester City's appeal against an independent commission's verdict that they breached Premier League financial rules begins in central London."
-   }
-  ],
-  "created": "2026-12-14T19:02:33Z",
-  "url": "a/2026-12-14-manchester-city-appeals-114-premier-league-charges-2f75.html"
- },
- {
-  "id": "72be489461b214bd",
-  "region": "international",
-  "category": "sports",
-  "title": "Beauden Barrett Signs Prem Rugby Deal with Bristol Bears",
-  "summary": "All Blacks star Beauden Barrett has agreed to join English rugby club Bristol Bears for next season.",
-  "paragraphs": [
-   "Bristol Bears have announced a deal to sign New Zealand rugby international Beauden Barrett for next season, BBC News reported. The transfer brings the All Blacks star to English Prem Rugby.",
-   "Bristol Bears director of rugby Pat Lam detailed the move, explaining that his personal touch and the overall appeal of Bristol helped attract Barrett to the organisation, according to BBC News.",
-   "The high-profile recruitment represents a major acquisition for the English club as they prepare for their upcoming campaign with the New Zealand playmaker."
-  ],
-  "sources": [
-   {
-    "source": "BBC News",
-    "title": "Lam's personal touch and the draw of Bristol - how Barrett became a Bear",
-    "link": "https://www.bbc.co.uk/sport/rugby-union/articles/cmn90wpl5jv3o?at_medium=RSS&at_campaign=rss",
-    "published": "2026-12-14T18:30:56Z",
-    "used_text": "Bristol Bears director of rugby Pat Lam explains how they signed All Black great Beauden Barrett and what attracted him to the club."
-   },
-   {
-    "source": "BBC News",
-    "title": "New Zealand superstar Barrett to join Bristol",
-    "link": "https://www.bbc.co.uk/sport/rugby-union/articles/c9n70dez2v31o?at_medium=RSS&at_campaign=rss",
-    "published": "2026-12-14T08:12:56Z",
-    "used_text": "Bristol Bears announce a deal to bring New Zealand star Beauden Barrett to English Prem Rugby next season."
-   }
-  ],
-  "created": "2026-12-14T19:02:33Z",
-  "url": "a/2026-12-14-beauden-barrett-signs-prem-rugby-deal-with-bristol-bears-72be.html"
  }
 ]
