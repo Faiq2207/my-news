@@ -1,10 +1,10 @@
 {
- "updated": "2026-12-17T05:57:39Z",
+ "updated": "2026-12-17T13:13:47Z",
  "sources": [
   {
    "source": "BBC News",
    "region": "international",
-   "items": 68,
+   "items": 69,
    "via": "rss"
   },
   {
@@ -100,7 +100,7 @@
   {
    "source": "92 News",
    "region": "local",
-   "items": 39,
+   "items": 40,
    "via": "google-news"
   },
   {
@@ -124,13 +124,13 @@
   {
    "source": "PTV News",
    "region": "local",
-   "items": 1,
-   "via": "google-news"
+   "items": 0,
+   "via": "failed"
   },
   {
    "source": "Dawn",
    "region": "local",
-   "items": 59,
+   "items": 57,
    "via": "rss"
   }
  ]
