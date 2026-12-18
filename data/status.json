@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-17T22:50:31Z",
+ "updated": "2026-12-18T02:23:56Z",
  "sources": [
   {
    "source": "BBC News",
@@ -58,7 +58,7 @@
   {
    "source": "NHK World",
    "region": "international",
-   "items": 38,
+   "items": 37,
    "via": "google-news"
   },
   {
@@ -118,7 +118,7 @@
   {
    "source": "GNN",
    "region": "local",
-   "items": 3,
+   "items": 5,
    "via": "google-news"
   },
   {
