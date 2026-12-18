@@ -1,5 +1,710 @@
 [
  {
+  "id": "291b88028a148ffc",
+  "region": "local",
+  "category": "news",
+  "title": "Pakistan Government Approves New Financial Assistance Policy for Terrorism Victims",
+  "summary": "Pakistan has introduced a revised compensation framework granting up to Rs5 million to support victims of terrorism and their families.",
+  "paragraphs": [
+   "The federal cabinet has approved a new financial assistance policy for victims of terrorism, according to reports by Dawn and The Express Tribune. Dunya News also noted that the 2026 financial assistance framework received official approval to aid affected citizens.",
+   "Under the terms of the policy, legal heirs of martyred victims will receive Rs5 million. The plan also allocates Rs3 million for individuals who suffer severe injuries resulting in permanent disabilities, while victims enduring serious injuries without permanent disability will be granted Rs1 million, as detailed by Dawn, ARY News, and The Express Tribune."
+  ],
+  "sources": [
+   {
+    "source": "Dawn",
+    "title": "Govt announces new financial assistance policy for victims of terrorism",
+    "link": "https://www.dawn.com/news/2052104/govt-announces-new-financial-assistance-policy-for-victims-of-terrorism",
+    "published": "2026-12-18T07:25:58Z",
+    "used_text": "The government has announced a new financial assistance policy for victims of terrorism, providing Rs5 million to the legal heirs of those martyred, Rs3m to seriously injured victims suffering permanent disabilities and Rs1m to those seriously injured but without permanent disabilities. The policy…"
+   },
+   {
+    "source": "ARY News",
+    "title": "Rs 5 million for heirs of martyrs under new 2026 terrorism aid policy",
+    "link": "https://arynews.tv/rs-5-million-for-heirs-of-martyrs-under-new-2026-terrorism-aid-policy",
+    "published": "2026-12-18T06:13:04Z",
+    "used_text": "Rs 5 million for heirs of martyrs under new 2026 terrorism aid policy"
+   },
+   {
+    "source": "Dunya News",
+    "title": "Pakistan approves 2026 financial assistance framework for terrorism victims",
+    "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPVnNmTzg5b2hzWEVxRDlNM2xCb0F1aWVKeXVWWlhXVExhbTFXdlRPTzh4SDJ5NFU5Wk8zR1RWNGRoSmxrQXR5NVJzNWMtQXdndy1zYlY0YVBPWlE4RHVzbjRNSVlJNkNETWt2RTJDTGNZVnhza3JURmI0RDFzR3Zza0lTaVlWOFZpeFc0NERzVUc2bTFWRTB4OHV5MEtzSEtVZWthQjBybWFWbFVwMkRJ0gFWQVVfeXFMTzdpamJjazFlT29TXzFqV0lkanVpT2FGZm9RbkwyaUFoZDQtSVRZUHJBcVlnNS1OOUpsaUtVUnZOM3pPX0lLaDVST3JGYXB6UmFYUjhUQXc?oc=5",
+    "published": "2026-12-18T05:30:01Z",
+    "used_text": ""
+   },
+   {
+    "source": "Express Tribune",
+    "title": "Cabinet approves new financial assistance policy for terrorism victims",
+    "link": "https://tribune.com.pk/story/2646177/cabinet-approves-new-financial-assistance-policy-for-terrorism-victims",
+    "published": "2026-12-18T01:24:41Z",
+    "used_text": "Under new policy, martyrs' heirs to receive Rs5m, permanently disabled Rs3m, other severely injured Rs1m"
+   }
+  ],
+  "created": "2026-12-18T09:29:16Z",
+  "url": "a/2026-12-18-pakistan-government-approves-new-financial-assistance-policy-for-terrorism-291b.html"
+ },
+ {
+  "id": "1c41a6508ade51e2",
+  "region": "local",
+  "category": "news",
+  "title": "Field Marshal Asim Munir Evaluates Military Preparedness in Karachi and Hyderabad",
+  "summary": "Armed forces leadership conducted security and operational reviews across Karachi and Hyderabad defense installations.",
+  "paragraphs": [
+   "Chief of Defence Forces Field Marshal Asim Munir conducted visits to defense facilities in Karachi and Hyderabad to review operational preparedness, according to reports from ARY News, 92 News, and The Express Tribune. During his trip, he evaluated the Karachi Corps Headquarters, the Karachi Shipyard, and the Malir Industrial Park.",
+   "According to The Express Tribune and Samaa, the military leadership stressed the necessity of maintaining high training standards and combat readiness to counter both internal and external threats. Munir also commended the close coordination between Pakistan's armed forces, police units, and other law enforcement agencies."
+  ],
+  "sources": [
+   {
+    "source": "Samaa",
+    "title": "Army chief stresses protecting country against internal, external threats",
+    "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQR1BVSWI5Z0t6ZjBWRGV3NXRtMWotQXdmSTFkODdLWExvbF9KaThIQlZHUkFPWDJLb01ZWWpHTXV6czZBLTltNnJ2SXN1dkxQQnZpcEdqaHhGeUdVczgxUFA2aGJ1OHRrMlZPS1FMRjZ5a2lZTW5GelFRalFPanRuQUhweG96UndDQXRoRzc1Xzc2SF9aeWdJc2swVjlxU0JabXNfbEt0UQ?oc=5",
+    "published": "2026-12-18T08:08:31Z",
+    "used_text": ""
+   },
+   {
+    "source": "ARY News",
+    "title": "Field Marshal Asim Munir reviews operational preparedness during visit to Karachi Corps HQ",
+    "link": "https://arynews.tv/asim-munir-field-marshal-visit-to-karachi-corps-hq-ispr",
+    "published": "2026-12-18T07:48:03Z",
+    "used_text": "Field Marshal Asim Munir reviews operational preparedness during visit to Karachi Corps HQ"
+   },
+   {
+    "source": "92 News",
+    "title": "CDF Asim Munir visits Karachi Shipyard, Malir Industrial Park",
+    "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxOZlRrdDJ4Tk5YcXhHYXlVN1dRek9RQUpFQW0waWMySDRQLWVaZEl2ZXl1a0oyZ1Vrdmptd0x1b1Q3a1gtaURFOWlLRzJPa25WbXQ2ck1kN1JqOUJTWS05ME1ScjNYYjItVDB0Q3RrWnVkNDNfNFptbUN5aTJ2NU03SWhLbnpLV0p3bFZPUVM0aG53NVY0TzQ0?oc=5",
+    "published": "2026-12-18T06:35:49Z",
+    "used_text": ""
+   },
+   {
+    "source": "Dunya News",
+    "title": "Field Marshal Asim Munir Visits Karachi Shipyard | Major Defence Development | Dunya News",
+    "link": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxPdGtqNUVaTjh4QlVtWHROTHB6VlVzX1JXVmFEcDNqQXlObVU2SW1VaVR4dG9HRkt2QnBxWTVCaThLc1FuOGZ6R1E0TjR0NGlGSW1wM1l1dVRtem9uUVV5QXQ0Z2VvR3JzMHF0OTJjODNrVWt5em0wbVRJUTNGVG1RS0VMeFhHdGp3bmlMUkMxdUdxTnkySlVNRTNDQzdGTUhjblgwSmVqYjhGcy04NlN1UFVsSFFLSTFraGRndXRDaks0dlF4VmpyRkMyQzZ2Zk5QbjdyRzVqdmRMdjdj?oc=5",
+    "published": "2026-12-18T06:22:15Z",
+    "used_text": ""
+   },
+   {
+    "source": "Express Tribune",
+    "title": "CDF Munir stresses combat readiness, high training standards during Karachi, Hyderabad visits",
+    "link": "https://tribune.com.pk/story/2646186/cdf-munir-stresses-combat-readiness-high-training-standards-during-karachi-hyderabad-visits",
+    "published": "2026-12-18T02:30:29Z",
+    "used_text": "Appreciates high state of readiness, close coordination amongst armed forces, police and law enforcement agencies"
+   }
+  ],
+  "created": "2026-12-18T09:29:16Z",
+  "url": "a/2026-12-18-field-marshal-asim-munir-evaluates-military-preparedness-in-karachi-1c41.html"
+ },
+ {
+  "id": "05ed1f921423d571",
+  "region": "local",
+  "category": "news",
+  "title": "Pakistan Joins Multilateral Talks on Middle East Impasse in Berlin",
+  "summary": "Pakistani officials engaged in diplomatic discussions with regional and European counterparts regarding Middle Eastern security and US-Iran tensions.",
+  "paragraphs": [
+   "Deputy Prime Minister Ishaq Dar took part in regional and European talks hosted in Berlin to address ongoing Middle East conflicts, Samaa reported. The discussions focused on finding diplomatic pathways to stabilize the wider region.",
+   "Dawn reported that a quadrilateral bloc comprising Pakistan, Turkiye, Egypt, and Saudi Arabia met together and engaged four European partners. The high-level meeting was convened to explore methods to break the current impasse in the process between the United States and Iran, alongside evaluating regional security matters."
+  ],
+  "sources": [
+   {
+    "source": "Samaa",
+    "title": "Dar joins regional, European talks on Middle East conflicts in Berlin",
+    "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNMDJKdHhzTl96dXM3dWttc1dwd0ZocmVYZTRHLVk4SDJ1SlExMmhSLWFjZ3dSTTZoWW9mSW12Q2FkdTBLNFNCX0VZelZONVFnck9HSDdJTkJ5Y0FMV2E0c3puUzFOZVQyanA5SWplaGJuSEQzTzdjSTFzQjBsY25rNUZPdFBabUJuQTBLNFVJWmFQeFNoU05pcnIxa0V0UFpfWEE?oc=5",
+    "published": "2026-12-18T07:20:02Z",
+    "used_text": ""
+   },
+   {
+    "source": "Dawn",
+    "title": "Pakistan, Turkiye, Egypt and Saudi Arabia to meet European partners today on US-Iran impasse",
+    "link": "https://www.dawn.com/news/2052106/pakistan-turkiye-egypt-and-saudi-arabia-to-meet-european-partners-today-on-us-iran-impasse",
+    "published": "2026-12-18T07:06:35Z",
+    "used_text": "The quadrilateral bloc of Pakistan, Turkiye, Egypt and Saudi Arabia will meet as a group as well as with its four European partners on Friday to explore ways of breaking the impasse in the US-Iran process, besides discussing the broader security situation in the Middle East. The moot is expected to…"
+   }
+  ],
+  "created": "2026-12-18T09:29:16Z",
+  "url": "a/2026-12-18-pakistan-joins-multilateral-talks-on-middle-east-impasse-in-05ed.html"
+ },
+ {
+  "id": "1a882a82179ce1b9",
+  "region": "local",
+  "category": "news",
+  "title": "Prime Minister Accepts Resignation of Special Assistant Huzaifa Rehman",
+  "summary": "Prime Minister Shehbaz Sharif has formally accepted the resignation tendered by special assistant Huzaifa Rehman.",
+  "paragraphs": [
+   "Prime Minister Shehbaz Sharif has accepted the resignation of Special Assistant to the Prime Minister Huzaifa Rehman, according to ARY News and Geo News. Official confirmation followed recent developments surrounding the aide's status in the federal administration.",
+   "Geo News reported that the resignation was accepted amid what was described as an online smear campaign directed against Rehman on social media platforms."
+  ],
+  "sources": [
+   {
+    "source": "Geo News",
+    "title": "PM accepts aide Huzaifa Rehman's resignation amid social media 'smear campaign'",
+    "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOTWZIektZX3MzVVZaRHNTNi05dnlIbEZJbS1WVHVGZHA2UTZuRmdfZlJtNU15TVUyVDc4QU1lTkdyLTdGUG5MN01iZkk4RDZlNzhxaE1oVi01QW5jZkk1THEwTUdDYkIzbWFkZkM2TFZXVE5wbUp0eDExS0RNVURJTGUwdzBsZmJFSHM0Qzd5Tmk5ZVZTbVlZRjE2eDVNMW9rQ19za2V4bzlNdndnSEE?oc=5",
+    "published": "2026-12-18T07:06:00Z",
+    "used_text": ""
+   },
+   {
+    "source": "ARY News",
+    "title": "PM Shehbaz accepts resignation of SAPM Huzaifa Rehman",
+    "link": "https://arynews.tv/pm-shehbaz-accepts-resignation-of-sapm-huzifa-rehman",
+    "published": "2026-12-18T06:18:30Z",
+    "used_text": "PM Shehbaz accepts resignation of SAPM Huzaifa Rehman"
+   }
+  ],
+  "created": "2026-12-18T09:29:16Z",
+  "url": "a/2026-12-18-prime-minister-accepts-resignation-of-special-assistant-huzaifa-rehman-1a88.html"
+ },
+ {
+  "id": "e83cd069ccf79b36",
+  "region": "local",
+  "category": "news",
+  "title": "Pakistan and Singapore Pursue Expanded Bilateral Trade and Investment Ties",
+  "summary": "Pakistan and Singapore have agreed to strengthen bilateral commercial ties and expand engagement with ASEAN markets.",
+  "paragraphs": [
+   "Pakistan and Singapore are seeking to build stronger trade and investment relations, Samaa reported. Bilateral discussions centered on identifying joint commercial opportunities and expanding financial cooperation.",
+   "According to 92 News, both countries agreed to actively boost trade and economic relations, placing particular emphasis on enhancing ties within the Association of Southeast Asian Nations framework."
+  ],
+  "sources": [
+   {
+    "source": "Samaa",
+    "title": "Pakistan, Singapore seek stronger trade and investment ties",
+    "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNOFRMdG1rZ3Y3Rmk2UjhoNmI2ZldMREJ1ZVdaZEUzUENrREJuTHVCLVBzRUdlMGNVZl9JZ0lWT0E3aVdJN1RrWHZaSTRnZjZaOHVMNDBIYm9OWmpGN3pZZkhHbkh0QmRmOW9kU0JkMThsTmY0ZVduWFB3RGVfbVJrYUQ3dTUxak5TUTBfbWlfSzNrSHpK?oc=5",
+    "published": "2026-12-18T07:06:44Z",
+    "used_text": ""
+   },
+   {
+    "source": "92 News",
+    "title": "Pakistan, Singapore agree to boost trade and economic ties with ASEAN",
+    "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPU1RDbEJrZzBndTFPVmk2NnNncE1rWlBodGlwdmhKakt4T3JOWDBQUEFURWZnMkZiSVc4S2tpc2lyX0VCYmVpTXVReGFOY2ZraHRlLWsxNE9SR3A3V2JKU0lYbDAzcV81akRuanM5ZzJwOWZkeUpRbnV6bDg1S1FlMmZtTnRjN0ZWVTh3ZUhNeWdlRXNFUkdXWFA0MXdsM2p0VHc?oc=5",
+    "published": "2026-12-18T05:06:10Z",
+    "used_text": ""
+   }
+  ],
+  "created": "2026-12-18T09:29:16Z",
+  "url": "a/2026-12-18-pakistan-and-singapore-pursue-expanded-bilateral-trade-and-investment-e83c.html"
+ },
+ {
+  "id": "838e7042cd89fe36",
+  "region": "local",
+  "category": "news",
+  "title": "Pakistan Honors Nishan-e-Haider Recipient Lance Naik Muhammad Mehfooz",
+  "summary": "Tributes were paid nationwide to Lance Naik Muhammad Mehfooz Shaheed on the 55th anniversary of his martyrdom.",
+  "paragraphs": [
+   "The 55th martyrdom anniversary of Lance Naik Muhammad Mehfooz Shaheed was observed across Pakistan, according to ARY News and 92 News. The military paid homage to the soldier for his supreme sacrifice in service of the nation.",
+   "Dunya News and Aaj News highlighted that Mehfooz was awarded the Nishan-e-Haider, Pakistan's highest military honor, recognizing him as a national hero within the Pakistan Army."
+  ],
+  "sources": [
+   {
+    "source": "ARY News",
+    "title": "55th martyrdom anniversary of Lance Naik Muhammad Mehfooz Shaheed being observed today",
+    "link": "https://arynews.tv/55th-martyrdom-anniversary-of-lance-naik-muhammad-mehfooz-shaheed-being-observed-today",
+    "published": "2026-12-18T07:20:18Z",
+    "used_text": "55th martyrdom anniversary of Lance Naik Muhammad Mehfooz Shaheed being observed today"
+   },
+   {
+    "source": "Aaj News",
+    "title": "Muhammad Mahfuz Shaheed | Nishan-e-Haider | Pakistan Army Hero",
+    "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE9PZEZIN0lDY0Rva1ozRUd4U24tSVBhdFZxWG9PNW9XRURUXzFzSW9VZzFCbXNoaWRQeW9WSTY5WEk4ajg5TzRpdUVjQmlYanJMZXFv?oc=5",
+    "published": "2026-12-18T07:07:08Z",
+    "used_text": ""
+   },
+   {
+    "source": "92 News",
+    "title": "Pak Army pay tribute to Lance Naik Muhammad Mehfooz Shaheed on 55th martyrdom anniversary",
+    "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQRFdmZU9PRVY4eGxKREVSS2dCY1V3RWhFTmREdnJCTXM5Q3ZxVk5hSERKV29QdVRycXI5Q0dEa2pBZUR5TXdSZzl5UHJCSE1ORzYyMmtxd2E0Vk9Gcmc3bVFLYlVYVDFrb1hoR2xBMmhLR1pxX1FSZUIyQi1DNWh5TzNtaDZlMl8zVzlKRWlrbG40aElUX2c3YTdLdVczWUNwTHJIOVRkVkIyaUxKeWNXekFWQURjZjdrWmVFV3VB?oc=5",
+    "published": "2026-12-18T06:53:39Z",
+    "used_text": ""
+   },
+   {
+    "source": "Dunya News",
+    "title": "Tribute paid to Lance Naik Muhammad Mehfooz Shaheed on martyrdom anniversary",
+    "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOMXIyVkNkS210TU92cGh2OFFQSnFXbVZGYkp4MXNPZDNyUGp2R0k4MkVITzlGbkRfdHEyODVGYnIzOXNvc3VIZHkwa0dzLVA5Zy1ycjlsczM4SFRFWnlhXzdvT3QzcWtENHVBS2x5d2Z1Z2xTTnk2bUJDYm9ockVrWEtlcUVrNDJkcktBUDl1LTY1ckw1WVIwZHR2M1l5d2xwZEFxUEI4MFJJUE8taVR30gFWQVVfeXFMT3ZGNURoaEVyRVBzeHIzWlJndzQ2WFZSUXduWGdmTjFLOTVvdE9aU3hFWEltRFJyOE9KLTM0eHdZVU13b01heU8xSXpyQWVqcFdJWDJVcXc?oc=5",
+    "published": "2026-12-18T04:03:12Z",
+    "used_text": ""
+   }
+  ],
+  "created": "2026-12-18T09:29:16Z",
+  "url": "a/2026-12-18-pakistan-honors-nishan-e-haider-recipient-lance-naik-muhammad-838e.html"
+ },
+ {
+  "id": "63279bbebce60b2d",
+  "region": "local",
+  "category": "news",
+  "title": "Appointment of Prime Minister's Five Advisers Challenged in Lahore High Court",
+  "summary": "A legal petition before the Lahore High Court challenges the government's decision to grant federal ministerial powers to five prime ministerial advisers.",
+  "paragraphs": [
+   "The Lahore High Court has taken up a legal challenge concerning five advisers to the prime minister, Dunya News reported in breaking news coverage.",
+   "According to Dunya News, the court challenge specifically disputes the executive move to grant the full powers of federal ministers to the five nominated prime ministerial advisers."
+  ],
+  "sources": [
+   {
+    "source": "Dunya News",
+    "title": "Lahore High Court Takes Up Case Against PM�s Five Advisers | Breaking News | Dunya News",
+    "link": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxQanZPZXpBN2l1Q2R0TGZZcV9rVFZhWV81VWNIcXBxbzdqRTU3TEhFSlppQlhCNld5RDFJWExwc0s1ek5wWEdPVXlPcW1XZmN5ay1qdllGQWdPbW1FaGNzcXZwTmlDRFV1TWYyQV8tLURJanRhb1dxbXdjSVo2WmMxcnR3eDhUMXVjR3dTeUwzMkx0TVd0dkRlUFJueG9vVUEwR19UR0RkMWxYNXkzVXdiNmxXTXZ5Ukp3TS0wN01FNTNFT1R5dVZYSTNpYlpuY2RZMzhXNUhDb3c?oc=5",
+    "published": "2026-12-18T08:42:41Z",
+    "used_text": ""
+   },
+   {
+    "source": "Dunya News",
+    "title": "Move to grant federal ministers' powers to 5 advisors to PM challenged in LHC",
+    "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNWDlnbzllLXJUZmtPWHo0Nm84bncxMzlmNE9pdHBUeE9qV1V5QXZDZEpEUWJxQzNJWWNKc0tjWTVTbDkyQ0ppcHVhX1M3ZHFyMGFKNnhkVnBZNDgyeEprYW42UEFpMzE0b3FKTzFjNjZjVlVRZ1NKd0ZoR29Qb1R3ZDZFbW54Nk94dzI1bjRqVE9id3dfRkYxYTlfaGVKQkV1X2MyY0NZZjZjY3fSAVZBVV95cUxNa1pwQkx4QUxqelR6dndEbGV3d3VxTVNMTTFVR0FaRGQtcXBrSVRNazJ2VUlodDZoekk2RFFMZ0V5T1B1NVhHRmdUMktSZFdIWXlXdXpsdw?oc=5",
+    "published": "2026-12-18T01:05:24Z",
+    "used_text": ""
+   }
+  ],
+  "created": "2026-12-18T09:29:16Z",
+  "url": "a/2026-12-18-appointment-of-prime-minister-s-five-advisers-challenged-in-6327.html"
+ },
+ {
+  "id": "4c93f31cc757c33c",
+  "region": "local",
+  "category": "news",
+  "title": "Pemra Prohibits Artificial Intelligence Depictions of Quaid-i-Azam",
+  "summary": "Electronic media regulators in Pakistan have issued an advisory prohibiting broadcasts using AI depictions of Mohammad Ali Jinnah.",
+  "paragraphs": [
+   "The Pakistan Electronic Media Regulatory Authority has issued formal directives instructing satellite television channels to refrain from broadcasting AI-generated imagery and videos of Quaid-i-Azam Mohammad Ali Jinnah, Dawn reported.",
+   "According to the media regulatory authority's official advisory released in Islamabad, Pemra highlighted recent observations concerning television licensee broadcasts, prompting regulatory intervention to restrict artificial intelligence reproductions of the founding leader."
+  ],
+  "sources": [
+   {
+    "source": "Dawn",
+    "title": "Pemra directs TV channels to refrain from using AI-generated images, videos of Quaid-i-Azam",
+    "link": "https://www.dawn.com/news/2052115/pemra-directs-tv-channels-to-refrain-from-using-ai-generated-images-videos-of-quaid-i-azam",
+    "published": "2026-12-18T09:07:17Z",
+    "used_text": "ISLAMABAD: The Pakistan Electronic Media Regulatory Authority (Pemra) on Friday directed television channels to refrain from using AI-generated images and videos of Quaid-i-Azam Mohammad Ali Jinnah. In an advisory issued to satellite television channel licensees, Pemra said it had observed with…"
+   }
+  ],
+  "created": "2026-12-18T09:29:16Z",
+  "url": "a/2026-12-18-pemra-prohibits-artificial-intelligence-depictions-of-quaid-i-azam-4c93.html"
+ },
+ {
+  "id": "4cbb2b9778172884",
+  "region": "local",
+  "category": "sports",
+  "title": "PCB Chairman Rejects Indian Controversy as International Players Join PSL",
+  "summary": "Pakistan Cricket Board chief Mohsin Naqvi has defended player recruitment for the PSL, calling on cricket administrators to avoid political drama.",
+  "paragraphs": [
+   "Pakistan Cricket Board chairman Mohsin Naqvi responded to backlash from India after several prominent international cricket stars signed with Pakistan Super League teams instead of the Indian Premier League, according to Dawn. Naqvi urged stakeholders to keep the sport clear of politics and controversy despite threats of sanctions.",
+   "Dawn and The Express Tribune reported on the growing migration of players, highlighted by New Zealand's Mark Chapman pulling out of the IPL auction to become Islamabad United's second direct signing. In addition, PCB official Aaqib Javed asserted that the PSL maintains superior cricket quality due to its fast bowling and rising investment levels, while Naqvi pledged to develop the tournament into a global powerhouse."
+  ],
+  "sources": [
+   {
+    "source": "Dawn",
+    "title": "Mark Chapman opts for PSL over IPL as Islamabad United confirm trio of signings",
+    "link": "https://www.dawn.com/news/2052122/mark-chapman-opts-for-psl-over-ipl-as-islamabad-united-confirm-trio-of-signings",
+    "published": "2026-12-18T09:19:48Z",
+    "used_text": "Mark Chapman became the latest player to pull out of the Indian Premier League (IPL) auction as the New Zealander was snapped up by Pakistan Super League (PSL) franchise Islamabad United as its second direct signing, it announced on Friday. Chapman’s decision comes amid a surge of direct signings…"
+   },
+   {
+    "source": "Dawn",
+    "title": "‘Keep it sport’: Naqvi responds to Indian uproar as PSL attracts IPL-bound stars",
+    "link": "https://www.dawn.com/news/2052118/keep-it-sport-naqvi-responds-to-indian-uproar-as-psl-attracts-ipl-bound-stars",
+    "published": "2026-12-18T08:38:22Z",
+    "used_text": "Pakistan Cricket Board (PCB) chairman Mohsin Naqvi on Thursday urged stakeholders to keep cricket separate from politics and other controversies as the Pakistan Super League (PSL) attracted a growing number of international players, triggering a strong reaction in India and threats of sanctions…"
+   },
+   {
+    "source": "Express Tribune",
+    "title": "Aaqib Javed claims PSL has edge over IPL in cricket quality",
+    "link": "https://tribune.com.pk/story/2646196/aaqib-javed-claims-psl-has-edge-over-ipl-in-cricket-quality",
+    "published": "2026-12-18T03:23:42Z",
+    "used_text": "PCB official says league’s fast bowling, fierce contests and rising investment attract global stars"
+   },
+   {
+    "source": "Express Tribune",
+    "title": "Naqvi vows to turn PSL into global cricket powerhouse",
+    "link": "https://tribune.com.pk/story/2646189/naqvi-vows-to-turn-psl-into-global-cricket-powerhouse",
+    "published": "2026-12-18T02:45:01Z",
+    "used_text": "PCB chief backs major investment, promises top stars and timely Karachi stadium completion"
+   }
+  ],
+  "created": "2026-12-18T09:29:16Z",
+  "url": "a/2026-12-18-pcb-chairman-rejects-indian-controversy-as-international-players-join-4cbb.html"
+ },
+ {
+  "id": "55add63c63797033",
+  "region": "international",
+  "category": "news",
+  "title": "Deadly Mudslide Hits Peruvian Andes",
+  "summary": "At least 19 people have died and dozens of homes were destroyed after a mudslide struck Peru's Andean region.",
+  "paragraphs": [
+   "A devastating mudslide in the Peruvian Andes has claimed the lives of at least 19 people, according to reports from Euronews and DW. DW reported that almost two dozen homes were destroyed in the catastrophe, while search and rescue operations remain underway. Euronews noted that the disaster, triggered by heavy rains in Peru's Huancavelica region, prompted the deployment of military rescue units.",
+   "Peruvian President Keiko Fujimori expressed heartfelt condolences to the families of those affected, as reported by Euronews. The president stated that emergency teams had been mobilized to search for missing individuals, assist impacted households, and provide medical care to the injured."
+  ],
+  "sources": [
+   {
+    "source": "Euronews",
+    "title": "At least 19 people killed after mudslide in Peruvian Andes",
+    "link": "https://www.euronews.com/2026/12/18/at-least-19-people-killed-after-mudslide-in-peruvian-andes",
+    "published": "2026-12-18T09:27:59Z",
+    "used_text": "Peruvian President Keiko Fujimori expressed her \"heartfelt condolences\" to the families of the victims and said emergency teams had been mobilised to \"search for missing people, care for the injured and assist affected families.\""
+   },
+   {
+    "source": "DW",
+    "title": "Mudslide in Peruvian Andes causes death and destruction",
+    "link": "https://www.dw.com/en/mudslide-in-peruvian-andes-causes-death-and-destruction/a-80260655?maca=en-rss-en-all-1573-rdf",
+    "published": "2026-12-18T08:47:00Z",
+    "used_text": "Search and rescue operations are underway after a mudslide killed at least 19 people. Almost two dozen homes have been destroyed."
+   },
+   {
+    "source": "Euronews",
+    "title": "Deadly landslide buries homes in Peru's Andean region",
+    "link": "https://www.euronews.com/video/2026/12/18/deadly-landslide-buries-homes-in-perus-andean-region",
+    "published": "2026-12-18T08:30:25Z",
+    "used_text": "A deadly landslide triggered by heavy rains destroys homes in Peru's Huancavelica region, prompting the deployment of military search and rescue teams."
+   }
+  ],
+  "created": "2026-12-18T09:29:16Z",
+  "url": "a/2026-12-18-deadly-mudslide-hits-peruvian-andes-55ad.html"
+ },
+ {
+  "id": "820ee5ba93dc6ad1",
+  "region": "international",
+  "category": "news",
+  "title": "Bank of Japan Raises Key Interest Rate to 1.5 Percent",
+  "summary": "The Bank of Japan has raised its benchmark interest rate to 1.5 percent, reaching levels unseen in over three decades.",
+  "paragraphs": [
+   "The Bank of Japan lifted its key interest rate to 1.5 percent, according to reports from Al Jazeera and NHK World. Al Jazeera reported that the borrowing benchmark reached its highest level since 1995, citing rising energy expenses and the expansion of artificial intelligence as driving factors. Meanwhile, Euronews reported that the rate marked a new 31-year high as the central bank aims to stabilize inflation while the yen has faced sustained pressure.",
+   "BBC News reported that this decision marked the third rate increase of the year, ending the period with the most rate hikes since 1989. Following the announcement, BOJ Governor Ueda stated that rate hikes will continue, as reported by NHK World. An expert cited by NHK World added that the bank is likely to keep raising rates into next year."
+  ],
+  "sources": [
+   {
+    "source": "NHK World",
+    "title": "BOJ Governor Ueda: Rate hikes to continue",
+    "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTFBZWjZfamRyZDRoUWkwM3lwdnJvbVlSNnJEX3Z6R2V4a2NLaWZXYW40ajQwNnhkOFgyankzRjZFOS1QSGpUMWU2WVNwNkhfWVV0eVp3NVRISm90Z2cwWG5IcnB1OA?oc=5",
+    "published": "2026-12-18T09:06:13Z",
+    "used_text": ""
+   },
+   {
+    "source": "NHK World",
+    "title": "Expert: BOJ likely to keep raising rates into next year",
+    "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTFBINWh1OFFSM04teHYtTXFFSTRnbnZwcFJjS1NwMjJ4RDhqNmNsNmlXZ3FhLXp6SGdYeVNIUjBfdE9JR0dhX0doempFUmhBczQwMWFrajg0RzRXT3p6ZUFFdXpwYw?oc=5",
+    "published": "2026-12-18T08:47:03Z",
+    "used_text": ""
+   },
+   {
+    "source": "Al Jazeera",
+    "title": "Japan hikes interest rates to highest level since 1995",
+    "link": "https://www.aljazeera.com/economy/2026/12/18/japan-hikes-interest-rates-to-highest-level-since-1995?traffic_source=rss",
+    "published": "2026-12-18T08:44:43Z",
+    "used_text": "Bank of Japan lifts key rate to 1.5 percent amid AI boom and higher energy costs."
+   },
+   {
+    "source": "BBC News",
+    "title": "Japan lifts interest rate again, ending the year with most hikes since 1989",
+    "link": "https://www.bbc.co.uk/news/articles/c5y4jj91yrlyo?at_medium=RSS&at_campaign=rss",
+    "published": "2026-12-18T08:12:12Z",
+    "used_text": "The move is the third time the BoJ has lifted borrowing costs this year as it grapples with controlling inflation."
+   },
+   {
+    "source": "NHK World",
+    "title": "BOJ raises key interest rate to 1.5% | NHK WORLD-JAPAN News",
+    "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE5pQ0NKaS1ROUdSZThhbktwcjE1VDM3NEk4aXdaaEdKUXdGODRvRHNpcWR6M1R2azY5eFdwNHdzWDJOTDNlSzRQTTRrV05NMkZYdFZXLVJLVG1RQlVDWmNGbEgzcw?oc=5",
+    "published": "2026-12-18T05:37:28Z",
+    "used_text": ""
+   },
+   {
+    "source": "Euronews",
+    "title": "Japan's central bank raises benchmark interest rate in bid to stabilise inflation marking new 31-year high",
+    "link": "https://www.euronews.com/2026/12/18/japans-central-bank-raises-benchmark-interest-rate-in-bid-to-stabilise-inflation-marking-n",
+    "published": "2026-12-18T05:32:25Z",
+    "used_text": "The Japanese yen has been in decline for months due to ongoing domestic economic pressures and external factors, chief among them, the war in Iran and its ensuing energy crisis."
+   }
+  ],
+  "created": "2026-12-18T09:29:16Z",
+  "url": "a/2026-12-18-bank-of-japan-raises-key-interest-rate-to-1-820e.html"
+ },
+ {
+  "id": "bd7f53d4b04788cc",
+  "region": "international",
+  "category": "news",
+  "title": "Toll Rises to 42 in Indian Coal Mine Explosion",
+  "summary": "The death toll from an underground coal mine explosion in West Bengal has risen to 42 as rescue hopes dim.",
+  "paragraphs": [
+   "The death toll from an explosion at an underground coal mine in West Bengal, India, has climbed to 42, according to reports by DW, France 24, Sky News, and Al Jazeera. France 24 reported that 58 workers were originally trapped inside the facility after the blast occurred almost a week ago.",
+   "Rescue leaders reported that hope of discovering survivors is fading, according to DW and Sky News. Al Jazeera reported that hazardous conditions have hindered operations, with carbon monoxide levels reaching over 40 times the permitted limit in certain sections. DW also noted that authorities have arrested three people in connection with the incident."
+  ],
+  "sources": [
+   {
+    "source": "DW",
+    "title": "India news: West Bengal coal mine blast toll rises to 42",
+    "link": "https://www.dw.com/en/india-news-west-bengal-coal-mine-blast-toll-rises-to-42/live-80260614?maca=en-rss-en-all-1573-rdf",
+    "published": "2026-12-18T08:20:00Z",
+    "used_text": "Three people have been arrested, and the rescue chief says hope of finding survivors is fading. Meanwhile, PM Modi and Ukrainian President Zelenskyy discussed peace efforts. DW has the latest."
+   },
+   {
+    "source": "France 24",
+    "title": "Dozens dead in India coal mine explosion, rescuers still searching for survivors",
+    "link": "https://www.france24.com/en/asia-pacific/20261218-dozens-dead-in-india-coal-mine-explosion-rescuers-still-searching-for-survivors",
+    "published": "2026-12-18T07:36:07Z",
+    "used_text": "At least 42 people have been confirmed dead after an explosion in a coal mine in West Bengal almost a week ago, authorities said. In all, 58 people were trapped in the mine following the blast and rescue workers are still searching for survivors."
+   },
+   {
+    "source": "Sky News",
+    "title": "India mine explosion deaths rise as hopes fade of finding survivors",
+    "link": "https://news.sky.com/story/india-mine-explosion-deaths-rise-to-42-as-hopes-fade-of-finding-survivors-13625199",
+    "published": "2026-12-18T07:09:00Z",
+    "used_text": "The number of people killed in an explosion at an underground coal mine in India has risen to 42 as hopes fade of finding survivors."
+   },
+   {
+    "source": "Al Jazeera",
+    "title": "Death toll from India coal mine explosion rises to 42",
+    "link": "https://www.aljazeera.com/news/2026/12/18/death-toll-from-india-coal-mine-explosion-rises-to-42?traffic_source=rss",
+    "published": "2026-12-18T06:40:21Z",
+    "used_text": "Carbon monoxide levels in parts of the mine have exceeded 40 times the permissible limit."
+   }
+  ],
+  "created": "2026-12-18T09:29:16Z",
+  "url": "a/2026-12-18-toll-rises-to-42-in-indian-coal-mine-explosion-bd7f.html"
+ },
+ {
+  "id": "d11c20bb948d66cc",
+  "region": "international",
+  "category": "news",
+  "title": "US Congress Overrides Trump Veto on Epstein Files",
+  "summary": "Lawmakers in both chambers of the US Congress voted to override Donald Trump's veto on releasing Jeffrey Epstein files.",
+  "paragraphs": [
+   "The United States Congress has voted to override a presidential veto by Donald Trump, passing a measure requiring the release of remaining files related to Jeffrey Epstein, according to reports by NHK World, Euronews, and Al Jazeera. Euronews reported that both chambers achieved an almost unanimous vote, which top House Democrat Hakeem Jeffries hailed as a major victory for the American public.",
+   "Al Jazeera noted that Republican lawmakers joined forces with Democrats to push the legislation through over the veto. In response, Donald Trump defended his original rejection of the bill by maintaining that he has nothing to hide, according to Euronews."
+  ],
+  "sources": [
+   {
+    "source": "NHK World",
+    "title": "US Congress overrides Trump's veto of Epstein files bill | NHK WORLD-JAPAN News",
+    "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE1xUnVtdzVaNEdZTHJlM0xKTF82RzN6SVVwSG1GMURJZDRyeUR0bzNJZHZxZ1JtZE9Kc01uR2pNSnZXSGlNdHlrVE8wc19sNkpSV0Q2NzA3TE8xd0VRWC1tMnFpRQ?oc=5",
+    "published": "2026-12-18T06:19:44Z",
+    "used_text": ""
+   },
+   {
+    "source": "Euronews",
+    "title": "Trump says he has 'nothing to hide' after Congress overrides Epstein files veto",
+    "link": "https://www.euronews.com/video/2026/12/18/trump-says-he-has-nothing-to-hide-after-congress-overrides-epstein-files-veto",
+    "published": "2026-12-18T05:01:08Z",
+    "used_text": "US President Donald Trump has defended his decision to veto legislation requiring the release of additional files related to Jeffrey Epstein, saying he has \"nothing to hide\"."
+   },
+   {
+    "source": "Euronews",
+    "title": "US Congress almost unanimously overrides Trump's presidential veto to block release of remaining Epstein files",
+    "link": "https://www.euronews.com/2026/12/18/us-congress-almost-unanimously-overrides-trumps-presidential-veto-to-block-release-of-rema",
+    "published": "2026-12-18T04:51:53Z",
+    "used_text": "Democrats hailed the almost unanimous vote to override Trump’s presidential veto in both Congressional chambers as a major victory. Top house Democrat Hakeem Jeffries celebrated the moment as the triumph of the American people."
+   },
+   {
+    "source": "Al Jazeera",
+    "title": "Republicans defy Trump and override veto to release Epstein files",
+    "link": "https://www.aljazeera.com/video/newsfeed/2026/12/18/republicans-defy-trump-and-override-veto-to-release-epstein-files?traffic_source=rss",
+    "published": "2026-12-18T01:01:40Z",
+    "used_text": "Republican lawmakers have joined Democrats to override Trump's veto of a law forcing the release of more Epstein files."
+   }
+  ],
+  "created": "2026-12-18T09:29:16Z",
+  "url": "a/2026-12-18-us-congress-overrides-trump-veto-on-epstein-files-d11c.html"
+ },
+ {
+  "id": "e6ab37a4073b1d10",
+  "region": "international",
+  "category": "news",
+  "title": "Ukrainian Forces Strike Crimean Bridge",
+  "summary": "A Moscow-installed official confirmed that Ukrainian strikes targeted the bridge connecting Russia to annexed Crimea.",
+  "paragraphs": [
+   "A Ukrainian attack targeted the bridge connecting Russia to the annexed Crimean peninsula early on Friday, according to reports from BBC News and France 24. Russian-installed officials confirmed the incident, stating that emergency services responded to the site and vehicular traffic across the crossing was temporarily halted.",
+   "The full extent of the structural damage remains unclear, BBC News reported. Euronews noted that Ukrainian forces had previously targeted the bridge during major strikes in November, which hit both rail and road sections and resulted in a partial collapse of the infrastructure."
+  ],
+  "sources": [
+   {
+    "source": "BBC News",
+    "title": "Ukraine strikes Russian bridge to Crimea, Moscow-installed official says",
+    "link": "https://www.bbc.co.uk/news/articles/cvglrr7804rro?at_medium=RSS&at_campaign=rss",
+    "published": "2026-12-18T08:07:32Z",
+    "used_text": "The extent of the damage is unclear, but the Russian-installed head of Crimea says traffic is suspended and emergency services are on the scene."
+   },
+   {
+    "source": "Euronews",
+    "title": "Three killed in Ukrainian strike on occupied territory as Crimean Bridge targeted again",
+    "link": "https://www.euronews.com/2026/12/18/three-killed-in-ukrainian-strike-on-occupied-territory-as-explosions-heard-near-crimean-br",
+    "published": "2026-12-18T06:59:58Z",
+    "used_text": "Ukrainian forces carried out major strikes against the Crimean Bridge in November, hitting both the road and rail sections and causing part of the structure to collapse."
+   },
+   {
+    "source": "France 24",
+    "title": "Live: Ukraine attacks Russia’s bridge to Crimea, Moscow-installed official says",
+    "link": "https://www.france24.com/en/europe/20261218-live-ukraine-attacks-russia-bridge-crimea-moscow-installed-official-says",
+    "published": "2026-12-18T06:57:24Z",
+    "used_text": "Ukraine attacked Russia’s bridge to the annexed peninsula of Crimea early on Friday, a Moscow-installed official said. Traffic was temporarily suspended. The bridge is a key military target for Ukraine and has been the subject of several attacks in the past. Follow our liveblog for all the latest…"
+   }
+  ],
+  "created": "2026-12-18T09:29:16Z",
+  "url": "a/2026-12-18-ukrainian-forces-strike-crimean-bridge-e6ab.html"
+ },
+ {
+  "id": "c30c584ed52938a5",
+  "region": "international",
+  "category": "news",
+  "title": "Three Killed in US Strike on Caribbean Vessel",
+  "summary": "A United States military strike targeting a boat in the Caribbean Sea left three people dead.",
+  "paragraphs": [
+   "A lethal US military strike on a vessel in the Caribbean Sea resulted in three fatalities, according to Euronews, Al Jazeera, and DW. US Southern Command stated that the operation targeted a boat navigating established drug-trafficking corridors, identifying the targets as narco-terrorists, DW reported.",
+   "This incident marks the fourth such operation within three weeks, according to Al Jazeera, which noted that more than 250 individuals on vessels have been killed under the Trump administration. Euronews and DW reported that external critics have questioned the effectiveness and legal validity of conducting such lethal operations in international waters."
+  ],
+  "sources": [
+   {
+    "source": "Al Jazeera",
+    "title": "US military strike on boat in the Caribbean kills three people",
+    "link": "https://www.aljazeera.com/news/2026/12/18/us-military-strike-on-boat-in-the-caribbean-kills-three-people?traffic_source=rss",
+    "published": "2026-12-18T07:23:53Z",
+    "used_text": "A fourth such strike in three weeks, with the Trump administration having killed more than 250 people on vessels."
+   },
+   {
+    "source": "Euronews",
+    "title": "Three people killed in latest US military strike on boat accused of smuggling drugs in the Caribbean Sea",
+    "link": "https://www.euronews.com/2026/12/18/three-people-killed-in-latest-us-military-strike-on-boat-accused-of-smuggling-drugs-in-the",
+    "published": "2026-12-18T05:07:24Z",
+    "used_text": "Trump vowed in the wake of his campaign trail to fight drug smugglers and cartels, particularly those trafficking fentanyl. Many have questioned however the legitimacy and effectiveness of his administration’s strikes in international waters."
+   },
+   {
+    "source": "DW",
+    "title": "US strike kills three 'narco-terrorists' in Caribbean",
+    "link": "https://www.dw.com/en/us-strike-kills-three-narco-terrorists-in-caribbean/a-80260429?maca=en-rss-en-all-1573-rdf",
+    "published": "2026-12-18T04:39:00Z",
+    "used_text": "US Southern Command said it carried out a \"lethal strike\" on a vessel \"operating along established narco-trafficking routes.\" Critics have questioned the legality and effectiveness of such operations."
+   }
+  ],
+  "created": "2026-12-18T09:29:16Z",
+  "url": "a/2026-12-18-three-killed-in-us-strike-on-caribbean-vessel-c30c.html"
+ },
+ {
+  "id": "6bc8bb6effafb10f",
+  "region": "international",
+  "category": "news",
+  "title": "Australian Royal Commission Concludes Bondi Attack Inquiry",
+  "summary": "An Australian inquiry determined that intelligence agencies could not have prevented the December 2025 Bondi Beach attack.",
+  "paragraphs": [
+   "An Australian royal commission examining antisemitism has found that counter-terror agencies suffered no intelligence failure that could have prevented the deadly December 2025 Bondi Beach assault, according to France 24, DW, and BBC News. BBC News noted that the inquiry was established after two gunmen killed 15 people during a Jewish festival.",
+   "The inquiry concluded that allocating extra counter-terrorism resources would not have stopped the attack, BBC News reported. To address broader safety concerns, the commission recommended extensive reforms across gun licensing, hate-crime reporting mechanisms, and public educational programs, according to France 24."
+  ],
+  "sources": [
+   {
+    "source": "BBC News",
+    "title": "Extra counter-terror resources could not have prevented Bondi attack, antisemitism inquiry says",
+    "link": "https://www.bbc.co.uk/news/articles/cqdj11emnmpno?at_medium=RSS&at_campaign=rss",
+    "published": "2026-12-18T08:22:27Z",
+    "used_text": "The royal commission was set up after two gunmen killed 15 people at a Jewish festival last December."
+   },
+   {
+    "source": "France 24",
+    "title": "Australia inquiry finds no intelligence failure before Bondi attack",
+    "link": "https://www.france24.com/en/australia/20261218-australia-inquiry-finds-no-intelligence-failure-before-bondi-attack",
+    "published": "2026-12-18T04:16:03Z",
+    "used_text": "Australia’s royal commission has recommended sweeping measures to combat antisemitism, including reforms to gun licensing, hate-crime reporting and education, while finding no intelligence failure that could have prevented the December 2025 Bondi Beach massacre."
+   },
+   {
+    "source": "DW",
+    "title": "Bondi attack may not have been preventable, Australia inquiry says",
+    "link": "https://www.dw.com/en/bondi-attack-may-not-have-been-preventable-australia-inquiry-says/a-80260413?maca=en-rss-en-all-1573-rdf",
+    "published": "2026-12-18T04:09:00Z",
+    "used_text": "The antisemitism probe found that there were no intelligence failures before the Hanukkah massacre at Australia's Bondi Beach last year."
+   }
+  ],
+  "created": "2026-12-18T09:29:16Z",
+  "url": "a/2026-12-18-australian-royal-commission-concludes-bondi-attack-inquiry-6bc8.html"
+ },
+ {
+  "id": "4f65f0264f142389",
+  "region": "international",
+  "category": "news",
+  "title": "UN Deadlock Persists Over Next Secretary-General",
+  "summary": "With Antonio Guterres's term expiring shortly, the UN Security Council remains unable to select a successor.",
+  "paragraphs": [
+   "The United Nations Security Council is currently deadlocked over selecting a new secretary-general as Antonio Guterres prepares to step down, according to reports from DW and Euronews. DW reported that Guterres has only two weeks remaining in his term, yet council members have failed to reach an agreement despite having a year to negotiate.",
+   "Euronews reported that the diplomatic stalemate persists even after diplomats conducted 11 rounds of informal voting. The continued impasse leaves the global organization with an urgent leadership vacancy that must be resolved before the end of the year."
+  ],
+  "sources": [
+   {
+    "source": "DW",
+    "title": "Why UN's search for a new leader has proven to be so difficult",
+    "link": "https://www.dw.com/en/why-un-s-search-for-a-new-leader-has-proven-to-be-so-difficult/a-80260026?maca=en-rss-en-all-1573-rdf",
+    "published": "2026-12-18T08:29:00Z",
+    "used_text": "UN Secretary-General Antonio Guterres's term ends in two weeks. Despite having a year to decide, the Security Council still can't agree on a successor. How did we get here, and what happens next?"
+   },
+   {
+    "source": "Euronews",
+    "title": "Europe Today: UN in deadlock over choice of next secretary-general",
+    "link": "https://www.euronews.com/2026/12/18/europe-today-un-in-deadlock-over-choice-of-next-secretary-general",
+    "published": "2026-12-18T07:02:19Z",
+    "used_text": "The race is on to find a new UN secretary general by the end of the year. After 11 rounds of informal voting, the Security Council still cannot agree on a candidate."
+   }
+  ],
+  "created": "2026-12-18T09:29:16Z",
+  "url": "a/2026-12-18-un-deadlock-persists-over-next-secretary-general-4f65.html"
+ },
+ {
+  "id": "d7cfbaf4833712e5",
+  "region": "international",
+  "category": "sports",
+  "title": "Netflix Wins US Broadcasting Rights for 2030 and 2034 World Cups",
+  "summary": "FIFA has confirmed that Netflix secured the United States broadcasting rights for the 2030 and 2034 men's World Cups.",
+  "paragraphs": [
+   "Streaming giant Netflix has acquired the media rights to broadcast the 2030 and 2034 men's football World Cups in the United States, according to statements confirmed by FIFA and reported by BBC News, CNBC, and Al Jazeera. Euronews reported that Netflix's winning bid was estimated to be worth approximately $3.8 billion.",
+   "The agreement ends the previous run held by Fox Sports, which Euronews reported had retained the English-language US broadcast rights for the last three editions of both the men's and women's tournaments. Al Jazeera added that Netflix secured the rights following an active bidding contest with Fox."
+  ],
+  "sources": [
+   {
+    "source": "Euronews",
+    "title": "Netflix lands US broadcast rights for 2030 and 2034 men's football World Cups",
+    "link": "https://www.euronews.com/2026/12/18/netflix-lands-us-broadcast-rights-for-2030-and-2034-mens-football-world-cups",
+    "published": "2026-12-18T08:20:59Z",
+    "used_text": "Fox Sports had held the US English-language broadcasting rights to the last three editions of both the men's and women's World Cups. Netflix's winning bid for the 2030 and 2034 men's tournaments is reported to have been valued at around $3.8 billion."
+   },
+   {
+    "source": "Al Jazeera",
+    "title": "FIFA confirms Netflix wins US broadcasting rights for 2030, 2034 World Cups",
+    "link": "https://www.aljazeera.com/sports/2026/12/18/fifa-world-cup-2030-2034-netflix-broadcasting-rights-united-states-fox?traffic_source=rss",
+    "published": "2026-12-18T06:07:13Z",
+    "used_text": "Netflix wins US rights for the next two editions of the men's World Cup after a bidding war with broadcaster Fox."
+   },
+   {
+    "source": "BBC News",
+    "title": "Netflix wins US rights for 2030 & 2034 World Cups",
+    "link": "https://www.bbc.co.uk/sport/football/articles/cmy9771elvwjo?at_medium=RSS&at_campaign=rss",
+    "published": "2026-12-17T23:09:32Z",
+    "used_text": "Netflix wins the rights to show the 2030 and 2034 men's World Cups in the United States."
+   },
+   {
+    "source": "CNBC",
+    "title": "FIFA confirms 2030 and 2034 men's World Cups will air on Netflix in the U.S.",
+    "link": "https://www.cnbc.com/2026/12/17/fifa-announces-2030-2034-mens-world-cups-will-air-on-netflix-in-us.html",
+    "published": "2026-12-17T22:36:17Z",
+    "used_text": "Netflix has confirmed it has purchased the media rights to the 2030 and 2034 U.S. men's World Cup."
+   }
+  ],
+  "created": "2026-12-18T09:29:16Z",
+  "url": "a/2026-12-18-netflix-wins-us-broadcasting-rights-for-2030-and-2034-d7cf.html"
+ },
+ {
+  "id": "7464159a8bd7438f",
+  "region": "international",
+  "category": "sports",
+  "title": "Real Madrid Advances in Copa del Rey",
+  "summary": "Real Madrid moved into the Copa del Rey last 16 with a 3-1 win over Real Avila.",
+  "paragraphs": [
+   "Real Madrid booked a place in the round of 16 of the Copa del Rey after securing a 3-1 victory over Spanish fourth-tier side Real Avila, according to reports from France 24 and Al Jazeera. France 24 reported that goals were scored by Denzel Dumfries, Carlos Espi, and Vinicius Jr.",
+   "With this result, the capital club moves forward to the next round of the tournament. Al Jazeera reported that Real Madrid joins fellow contenders Barcelona, Atletico Madrid, and defending champions Real Sociedad in the last 16 of the Spanish cup competition."
+  ],
+  "sources": [
+   {
+    "source": "Al Jazeera",
+    "title": "Real Madrid advance to Copa del Rey last-16 as Vinicius Jr strikes",
+    "link": "https://www.aljazeera.com/sports/2026/12/18/real-madrid-copa-del-rey-avila-vinicius-dumfries-espi-football?traffic_source=rss",
+    "published": "2026-12-18T07:31:21Z",
+    "used_text": "Los Blancos joined Barcelona, Atletico Madrid and defending champions Real Sociedad in the last 16 of the Spanish Cup."
+   },
+   {
+    "source": "France 24",
+    "title": "Spain: Real Madrid beat Real Ávila to reach Copa del Rey last 16",
+    "link": "https://www.france24.com/en/tv-shows/sports/20261218-spain-real-madrid-beat-real-%C3%A1vila-3-1-to-reach-copa-del-rey-last-16",
+    "published": "2026-12-18T06:12:35Z",
+    "used_text": "Thanks to goals from Denzel Dumfries, Carlos Espi and Vinnícius Jr, Real Madrid secured a comfortable 3-1 victory over Real Ávila, a Spanish fourth-tier side, and progressed to round 16 of the Copa del Rey."
+   }
+  ],
+  "created": "2026-12-18T09:29:16Z",
+  "url": "a/2026-12-18-real-madrid-advances-in-copa-del-rey-7464.html"
+ },
+ {
   "id": "f75ae7d3afaef2b7",
   "region": "local",
   "category": "news",
