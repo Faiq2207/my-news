@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-18T16:17:21Z",
+ "updated": "2026-12-18T20:38:21Z",
  "sources": [
   {
    "source": "BBC News",
@@ -34,8 +34,8 @@
   {
    "source": "France 24",
    "region": "international",
-   "items": 20,
-   "via": "google-news"
+   "items": 24,
+   "via": "rss"
   },
   {
    "source": "DW",
@@ -58,7 +58,7 @@
   {
    "source": "NHK World",
    "region": "international",
-   "items": 35,
+   "items": 40,
    "via": "google-news"
   },
   {
@@ -100,14 +100,14 @@
   {
    "source": "92 News",
    "region": "local",
-   "items": 19,
+   "items": 30,
    "via": "google-news"
   },
   {
    "source": "Hum News",
    "region": "local",
-   "items": 0,
-   "via": "failed"
+   "items": 1,
+   "via": "google-news"
   },
   {
    "source": "Aaj News",
@@ -118,7 +118,7 @@
   {
    "source": "GNN",
    "region": "local",
-   "items": 4,
+   "items": 9,
    "via": "google-news"
   },
   {
@@ -130,7 +130,7 @@
   {
    "source": "Dawn",
    "region": "local",
-   "items": 58,
+   "items": 59,
    "via": "rss"
   }
  ]
