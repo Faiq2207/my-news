@@ -1,5 +1,794 @@
 [
  {
+  "id": "72047d1a5aac0718",
+  "region": "local",
+  "category": "news",
+  "title": "Pakistan Condemns Fatal Firing by Indian Border Security Force at Kasur",
+  "summary": "Pakistan has strongly denounced unprovoked firing by the Indian Border Security Force along the Kasur border that resulted in the death of a Pakistani farmer.",
+  "paragraphs": [
+   "Pakistan has strongly condemned unprovoked firing by the Indian Border Security Force along the Kasur border that killed a Pakistani civilian. Dawn, Geo News, Dunya News, and ARY News reported that the Foreign Office denounced the act and dismissed India's unsubstantiated allegations.",
+   "According to Dawn and 92 News, the Foreign Office has called on the Indian government to carry out an immediate, transparent, and impartial inquiry into the fatal shooting of the farmer. Samaa further reported that Pakistan plans to summon an Indian diplomat over the border killing."
+  ],
+  "sources": [
+   {
+    "source": "Samaa",
+    "title": "Pakistan to summon Indian diplomat over civilian's killing at Kasur border",
+    "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxOQUNrVjV1VU9MbHFkUXRaNWRYUjVjb3A1S200LXpvWjFnR3ZsOVFGZHJjUTdFRVZ6NEU5SElGUmJLdkluRUpnbTE5cC1zZERGZ0F6N0xCaUxPX2FUQmZGZE1BU1RMZkN5b2Eyb1lmdkFwZXpVaUVUWk5qT0tzWmJoNDllcVktT0lPczlUbzNyQ2tzeXJZSG9RcHZ0VEUtcFFxWlE4T3FXN2RqOHBWcFlPWVZidm1HeU1FTjFWdw?oc=5",
+    "published": "2026-12-19T17:25:34Z",
+    "used_text": ""
+   },
+   {
+    "source": "Dawn",
+    "title": "'Unsubstantiated allegations': FO condemns 'unprovoked' firing by India's BSF that killed Pakistani farmer",
+    "link": "https://www.dawn.com/news/2052345/unsubstantiated-allegations-fo-condemns-unprovoked-firing-by-indias-bsf-that-killed-pakistani-farmer",
+    "published": "2026-12-19T11:09:14Z",
+    "used_text": "Pakistan on Saturday strongly condemned the Indian Border Security Force’s (BSF) “unprovoked firing” along the Kasur border, which resulted in the death of a Pakistani citizen, and called on the Indian government to conduct an immediate, transparent and impartial investigation, according to a…"
+   },
+   {
+    "source": "92 News",
+    "title": "Pakistan condemns Indian BSF firing that killed civilian along Kasur border",
+    "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOM3lSQTh0YlBiUVMyRWRfSFgyTFk0OGlEazg3TXdyNlJCaFFfY2ZQd2pZSl9hRWE1UkpFSjZZQWJfb2dfakRpOXA1dTlPV0ZMUFVZUE9zaHpLUnFJdENzRUd3czVUb19DVS13em5USnVJWllCU2tQeFlCenFUb2FON1RYSjlha0pHT0xzRGozMzNnanV4dl9GM3phSmZHcENnVVRab0lXazNQVG8?oc=5",
+    "published": "2026-12-19T10:28:18Z",
+    "used_text": ""
+   },
+   {
+    "source": "Geo News",
+    "title": "Pakistan condemns killing of civilian in 'unprovoked' Indian firing along Kasur border",
+    "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNbGVTLTBMR29yQTFITmUxeHdldHdyODNWUDA3UUNxQ3NPOXdrYzJUY1hiX3VWRVFveVZBM2V4cXA5ZVo4a21lWlZoT3lZN0ZfTzByZ3k2ZWFNM0xwZjN1b01GSm10NktiSko4SUFKVVQwcHZRdklvaTVieHVTWXhGR0R2LXdvNGdwRDkzVkw2OUdFRWctc3hyM0dFN3Q4V1VBSmF2YzJoSzl3VnJRUUNwcWE0Qjc0ZGd2?oc=5",
+    "published": "2026-12-19T10:12:51Z",
+    "used_text": ""
+   },
+   {
+    "source": "Dunya News",
+    "title": "Pakistan condemns BSF firing that killed farmer along Kasur border",
+    "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPYVhQQzdJeVVwbVBsZ0JqS3JSbFpYU1VXMWlpaEFaZjdVQ0gwZkE5aFVwY3pUZ29zTVhlUkNWR0VlNmR0R0tiNV8xMWxEeDdna292bFphWmNpUXlLU3ZMNUMtOG9lYlFEM21nN25xbXRsM3NqWnJyRHlKRGJYVzcwdVkzbW9mdVdPSFR6ZVdEcnJQWUQtY01LeWhqdUlVa2dndURnWm56eXQtQdIBVkFVX3lxTE5rR2ZVenpGRG5DVktEa1F2RlAyXzY3OFBQOEo1bXRuNmF2WDgwdkxUeEVtMzJNc2lhWm5QRnJhMWhpdXBBVzJLYk5haEVLdFFsdko0X1FR?oc=5",
+    "published": "2026-12-19T10:11:49Z",
+    "used_text": ""
+   },
+   {
+    "source": "ARY News",
+    "title": "Pakistan condemns killing of civilian in Indian BSF firing along Kasur border",
+    "link": "https://arynews.tv/pakistan-condemns-killing-of-civilian-in-indian-bsf-firing-along-kasur-border",
+    "published": "2026-12-19T10:08:03Z",
+    "used_text": "Pakistan condemns killing of civilian in Indian BSF firing along Kasur border"
+   },
+   {
+    "source": "Aaj News",
+    "title": "Indian BSF Opens Fire at Kasur Border | Pakistan Condemns | 02PM HEADLINES 19 DEC 2026",
+    "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE01Q2UxSVYzYXA0NE5CYkZtMWhUM3FtWnZWNGlQNG5ZdmYtMEgwVmJraGNuN21kOEtwZTh1dUVLSkJSSjJyVUthWDQ4blEtUDlLQlZF?oc=5",
+    "published": "2026-12-19T09:57:06Z",
+    "used_text": ""
+   }
+  ],
+  "created": "2026-12-19T19:06:06Z",
+  "url": "a/2026-12-19-pakistan-condemns-fatal-firing-by-indian-border-security-force-7204.html"
+ },
+ {
+  "id": "a87fd6b4e25c3517",
+  "region": "local",
+  "category": "news",
+  "title": "Prime Minister's Fuel Relief Scheme to Conclude on December 20",
+  "summary": "The federal government will conclude its petrol subsidy scheme on December 20 after providing Rs80 billion in relief.",
+  "paragraphs": [
+   "The Prime Minister's fuel relief scheme is scheduled to conclude on Dec 20, according to reports from Dawn, Geo News, Dunya News, and ARY News. The initiative was originally introduced to shield the public from economic pressures caused by rising fuel costs during the Middle East crisis.",
+   "The Express Tribune reported via the IT ministry that the Rs80b initiative reached 20 million families, covering approximately 100 million individuals. Dawn similarly noted that around Rs80 billion in relief was disbursed. Meanwhile, ARY News reported that Jamaat-i-Islami has called for an extension of the subsidy program as the government prepares to end it on Sunday."
+  ],
+  "sources": [
+   {
+    "source": "ARY News",
+    "title": "JI seeks extension of petrol relief scheme as Govt moves to end subsidy",
+    "link": "https://arynews.tv/ji-seeks-extension-of-petrol-relief-scheme-as-govt-moves-to-end-subsidy",
+    "published": "2026-12-19T17:55:59Z",
+    "used_text": "JI seeks extension of petrol relief scheme as Govt moves to end subsidy"
+   },
+   {
+    "source": "Aaj News",
+    "title": "Petrol Relief Scheme Deadline: Last Date to Get Subsidy Revealed | 08PM HEADLINES 19 DEC",
+    "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE0tVHZpUVdlcFVFSnVPRDZwQVJiRHBrSWtDaEV5U2VpMzJoTzlUY2VoamJmcktMdEM3WG5CdUFUMnVlWnhSQlBUajZXUGdqRi02Wlp3?oc=5",
+    "published": "2026-12-19T15:52:03Z",
+    "used_text": ""
+   },
+   {
+    "source": "Dawn",
+    "title": "PM's fuel scheme to conclude on Dec 20 after providing Rs80bn in relief",
+    "link": "https://www.dawn.com/news/2052363/pms-fuel-scheme-to-conclude-on-dec-20-after-providing-rs80bn-in-relief",
+    "published": "2026-12-19T14:59:03Z",
+    "used_text": "ISLAMABAD: The Prime Minister’s fuel relief scheme , launched to protect people from the economic impact of rising petroleum prices amid the Middle East crisis, will conclude on Dec 20 after providing around Rs80 billion in relief to the public. According to a spokesperson for the Ministry of…"
+   },
+   {
+    "source": "Dunya News",
+    "title": "Rs80bn fuel relief scheme to end on December 20 after helping 20 million families",
+    "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQV2N1MnN6am1LVVpKbUpzcWNSbDBRemMzUW9OWGxrbUVpcU9RU2MyOTlrWTN6TnRzdkU1ZVVpbmVwXzlxcmtTLTFVbWxDNzdEQU03Nk5ic2lVZlhkMVIxTFIzZVUwdFhRVXF6emU1ekxzVkZtWnJwQ3pIUlBuLUlmREdicFRlVUMwN3l6alY2aVF0RXdOQUxNbU1sc1R5a0h2ZWMtQV9xSkUzYV9YOWgw0gFWQVVfeXFMUDdEUDgxQmRWZTYzcTRJVFpCN043YURiaUVoQ2xsNUNWZWhVRi15dkxxSTJxUkFxSmRNSUVpdW9hQUJaMjM0QUxxOWVFeVI4Smt0Yi1Ed1E?oc=5",
+    "published": "2026-12-19T14:34:08Z",
+    "used_text": ""
+   },
+   {
+    "source": "ARY News",
+    "title": "Government to end petrol relief scheme on Sunday",
+    "link": "https://arynews.tv/government-to-end-petrol-relief-scheme-on-sunday",
+    "published": "2026-12-19T14:19:51Z",
+    "used_text": "Government to end petrol relief scheme on Sunday"
+   },
+   {
+    "source": "Geo News",
+    "title": "Govt fuel subsidy scheme to end on December 20: sources",
+    "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQUngxX0dUa2ZtMW4wcEE4N3AzY2NaMGtPczZXUXU5VGFQdjdzbUJnOFFhd185WWEtbDlzcXd2UmxmcHZweHVhT2NWcW5kRldKVjUyOVNpSk1ITGxtemZidlBvMjl2Qm1JNDBUY2xFX2ZfaEY4ZDl3bXZUVGdYb1FBMWNISTRUNGRTM1lNQWppcXI?oc=5",
+    "published": "2026-12-19T11:46:00Z",
+    "used_text": ""
+   },
+   {
+    "source": "Express Tribune",
+    "title": "PM’s fuel subsidy scheme to wrap up on Dec 20, Rs80b disbursed in relief: IT ministry",
+    "link": "https://tribune.com.pk/story/2646398/pms-fuel-scheme-to-wrap-up-on-dec-20-rs80b-disbursed-in-relief-it-ministry",
+    "published": "2026-12-19T10:32:05Z",
+    "used_text": "Says the subsidy benefited 20 million families, comprising around 100 million people"
+   }
+  ],
+  "created": "2026-12-19T19:06:06Z",
+  "url": "a/2026-12-19-prime-minister-s-fuel-relief-scheme-to-conclude-on-a87f.html"
+ },
+ {
+  "id": "66c4816481be16ec",
+  "region": "local",
+  "category": "news",
+  "title": "Bilawal Bhutto-Zardari Warns Against Plots to Divide Sindh",
+  "summary": "PPP Chairman Bilawal Bhutto-Zardari has alleged conspiracies to divide Sindh following political debate over establishing new provinces.",
+  "paragraphs": [
+   "PPP Chairman Bilawal Bhutto-Zardari stated on Saturday that conspiracies were underway to divide the province of Sindh, according to Dawn and Express Tribune. He declared that citizens would remain united and resist any attempts to break up the province or harm the federation.",
+   "These statements followed political discussions on administrative divisions. ARY News and Samaa reported that a deadlock emerged between the PML-N and PPP after Prime Minister Shehbaz Sharif rejected Bilawal's request to oppose new provinces. Separately, Dawn reported that Jamaat-i-Islami leader Naeemur Rehman backed calls for smaller provinces and asked for Karachi to be made a mega-city."
+  ],
+  "sources": [
+   {
+    "source": "Dawn",
+    "title": "Bilawal says 'conspiracies' afoot to divide Sindh",
+    "link": "https://www.dawn.com/news/2052372/bilawal-says-conspiracies-afoot-to-divide-sindh",
+    "published": "2026-12-19T17:32:19Z",
+    "used_text": "PPP Chairman Bilawal Bhutto-Zardari on Saturday alleged that conspiracies were being hatched to divide Sindh, vowing that the people would stand together and not allow such a plan to come to fruition. The remarks come amid growing sentiment across the political spectrum supporting the creation of…"
+   },
+   {
+    "source": "ARY News",
+    "title": "PML-N, PPP deadlock persists over new provinces as PM rejects Bilawal’s proposal",
+    "link": "https://arynews.tv/pml-n-ppp-deadlock-persists-over-new-provinces-as-pm-rejects-bilawals-proposal",
+    "published": "2026-12-19T16:03:03Z",
+    "used_text": "PML-N, PPP deadlock persists over new provinces as PM rejects Bilawal’s proposal"
+   },
+   {
+    "source": "Aaj News",
+    "title": "Sindh Will Always Remain United, Says Bilawal Bhutto Zardari",
+    "link": "https://news.google.com/rss/articles/CBMiTEFVX3lxTFA4WGt4VlI5d29rSWRnTlNjUGpLMm1CRFpwZ1VNVVZQOVpreUpqeWVSMHNodlo5V1htWU9CQnBYbjdDc2pyaG9tcE1QQno?oc=5",
+    "published": "2026-12-19T14:12:04Z",
+    "used_text": ""
+   },
+   {
+    "source": "Express Tribune",
+    "title": "'Conspiracy' underway to break Sindh, Bilawal says days after talk with PM Shehbaz on provinces",
+    "link": "https://tribune.com.pk/story/2646405/conspiracy-underway-to-break-sindh-bilawal-says-days-after-talk-with-pm-shehbaz-on-provinces",
+    "published": "2026-12-19T12:53:01Z",
+    "used_text": "PPP chairman vows people of Sindh will stand united against any attempt to undermine the federation, divide province"
+   },
+   {
+    "source": "Samaa",
+    "title": "PM Shehbaz refuses Bilawal’s request to oppose new provinces",
+    "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPN1VKQkVEWlA4a2UybW5BWjAzYkxmUDRBNm9nMFlEUXBpX3NwU2s2bVc1MWFnSUJETW5JWWd0SzMydDd0dk92aGJMeVpSdHBrcW9hak1zeHRCcUt6dWxFNlVSSDdwUWJnMmRPczBtQy1GMk1xcEtuRUNhc0JweWFBdEZiSHEycEZvOE44cDlKTEVkcmt3U3A0?oc=5",
+    "published": "2026-12-19T11:33:45Z",
+    "used_text": ""
+   },
+   {
+    "source": "Dawn",
+    "title": "JI's Naeem backs calls for new provinces, demands Karachi be recognised as mega-city",
+    "link": "https://www.dawn.com/news/2052346/jis-naeem-backs-calls-for-new-provinces-demands-karachi-be-recognised-as-mega-city",
+    "published": "2026-12-19T10:28:31Z",
+    "used_text": "Jamaat-i-Islami chief Naeemur Rehman on Saturday expressed his support for creating new, smaller provinces and called for Karachi to be declared a “mega-city”. Addressing a press conference in Karachi, Naeem stressed that his party had always been in favour of small, manageable provinces. JI’s…"
+   }
+  ],
+  "created": "2026-12-19T19:06:06Z",
+  "url": "a/2026-12-19-bilawal-bhutto-zardari-warns-against-plots-to-divide-sindh-66c4.html"
+ },
+ {
+  "id": "6dcc2df6417fc3bf",
+  "region": "local",
+  "category": "news",
+  "title": "Foreign Minister Ishaq Dar Engages Global Leaders at Berlin Summit",
+  "summary": "Deputy Prime Minister Ishaq Dar held bilateral discussions with foreign ministers in Berlin, highlighting ties with Saudi Arabia.",
+  "paragraphs": [
+   "Deputy Prime Minister and Foreign Minister Ishaq Dar participated in high-level diplomatic meetings on the sidelines of the R4+E4 gathering in Berlin, according to Dawn and Dunya News. During a meeting with Saudi Foreign Minister Prince Faisal bin Farhan Al Saud, both sides highlighted the special bond connecting their nations.",
+   "Dar also held discussions with the foreign ministers of the United Kingdom, France, and Italy, as reported by Dawn, Dunya News, and Aaj News. In an additional diplomatic engagement reported by Samaa, Dar spoke with Iranian counterpart Araghchi, emphasizing the resolution of longstanding disputes through dialogue."
+  ],
+  "sources": [
+   {
+    "source": "Samaa",
+    "title": "Dar tells Araghchi to resolve longstanding disputes through dialogue",
+    "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNTV9RUFdYbG43dXpodjZHb2VTcHNseXFyMGt0NVgyMG1ic0VVQ2RUWUhxWURUTmNDT29OWHJYTzNoLUJ6R0ZKdUE3eDhTVHZzcEpCY3N5N3lDZ090RnoxSHdpbGU2blZaemRKbG5TWDhpOEdXVWpTSHJRYmxFUjRiYWRSU0hna1FRdk90WnA0cVVWcUZiU2I2WExpQkViSXlMZmFJZDZYbG1iSlpUa211TzBJby0?oc=5",
+    "published": "2026-12-19T17:59:44Z",
+    "used_text": ""
+   },
+   {
+    "source": "Aaj News",
+    "title": "Ishaq Dar Holds Key Meetings with Foreign Ministers in Berlin",
+    "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE5pRUFacVNuOHZEei1FZmZvUnoxMWdpenB6Ykc5dV9YVkpJT3p1UkdKeEd3YTJJM20telFzNFFWU0R2cWQ1dFA1WmZDUi1jOVgwdV9v?oc=5",
+    "published": "2026-12-19T14:57:06Z",
+    "used_text": ""
+   },
+   {
+    "source": "Dawn",
+    "title": "Islamabad, Riyadh hail ‘special bond’ in Berlin meeting; Dar also meets foreign ministers of UK, France, Italy",
+    "link": "https://www.dawn.com/news/2052334/islamabad-riyadh-hail-special-bond-in-berlin-meeting-dar-also-meets-foreign-ministers-of-uk-france-italy",
+    "published": "2026-12-19T11:53:50Z",
+    "used_text": "Deputy Prime Minister and Foreign Minister Ishaq Dar and Saudi FM Prince Faisal bin Farhan Al Saud on Saturday underscored the special bond between their countries as the two leaders met on the sidelines of the R4+E4 ministerial gathering in Berlin. DPM Dar is in Berlin, where he attended the 2nd…"
+   },
+   {
+    "source": "Dunya News",
+    "title": "Dar holds talks with Saudi, British and French FMs on sidelines of Berlin summit",
+    "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPMjBlVkYweWRmbHpJcHItdFNrWFZOTGlIOUlFbkRHSFh3cEloemF1aDIzSnRPdzk2TGxOZl9QMHhjUzBjS1ZwckkxZjVCNE5ocE9jcjZxX0JvdmpMSEMxdWpGV3lCRHB3ZVNRY2FoOG41ajRocjFmWEFnZEN1QUJjV0JVN1hjTjhLU0R0OFNQNHN4UnlSa05jb0t3cENoXy12ZmR3YTA3ZEthZ3JnMEHSAVZBVV95cUxQc0tjNnRDMUpuQUFLOXR4YUJBVlRqRllBeS1peF9lUHZMQWs2N2dsYV9qREUtRVVOVzhiSkxfSnRHclN3ZFZ5dlhKaUVQbTNZS182cnV2QQ?oc=5",
+    "published": "2026-12-19T10:18:47Z",
+    "used_text": ""
+   }
+  ],
+  "created": "2026-12-19T19:06:06Z",
+  "url": "a/2026-12-19-foreign-minister-ishaq-dar-engages-global-leaders-at-berlin-6dcc.html"
+ },
+ {
+  "id": "1b40df10c3ce7c0b",
+  "region": "local",
+  "category": "news",
+  "title": "Lahore Initiates Trial Run for Trackless Tram Service",
+  "summary": "Lahore has launched a trial run for its trackless tram service with a set fare of Rs20.",
+  "paragraphs": [
+   "Lahore has commenced a trial run of its new trackless tram service, Dunya News reported. The operational trial features an introductory passenger fare fixed at Rs20.",
+   "Samaa reported that the official timetable and fare structures for the service were formally announced, marking a step forward in the city's modern public transport system."
+  ],
+  "sources": [
+   {
+    "source": "Samaa",
+    "title": "Lahore announces schedule and fares for trackless tram service",
+    "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOUHZSY193ck9jMm53Y0ZaSDRYeGp5Q2luYVhEcFdnWnhUNVZ1azZubjZYNkgwZWwyZ2o2Y0tDZ2F5WXlJWkZCd0tBR2Z5a0ZOQzVaT0pLeFpvS1RRZzJhcTZBcE03ZnQ0aG1CRkstc200Qnk3MUhfVUU3U1JwbWRuLWhiby1XR0RzNW1SMVBTNUNqd2dWVTl5MGZnVnpjbmstQlFtX2RoTnBTN3Jl?oc=5",
+    "published": "2026-12-19T15:00:25Z",
+    "used_text": ""
+   },
+   {
+    "source": "Dunya News",
+    "title": "Lahore launches trial run of trackless tram service with Rs20 fare",
+    "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNR185LU1nQkRtelFaa0xrVE4wZEdEQXdBWkJuX0xDbEU1VWFycmt0c05uS2JnT1JqV3FUQVJIaFNRNWJyYXVBM0pGT2RmME9YemIwMWNKUnNPNl90LXRXZ3FGMVNaa1dYaUtEZl9wVTZiaWdZdTBmVVc4Wmt6NXZYUjA0S1lvZVh0SXZkbl9oZjZtc3hNRnFpRVcwaXNUWnd3NjBZN09sakVMd9IBVkFVX3lxTE04UENkdUtqZ2F6bkFfc0FzQVRzTTQ0NVpjdVBCWDgyWG1oOHNKYm5FMFpTRzZKN1FPYkh3WXNiOGFnYmw1Zk0yZGlVV3RCM2dGc0JlSWp3?oc=5",
+    "published": "2026-12-19T14:27:17Z",
+    "used_text": ""
+   }
+  ],
+  "created": "2026-12-19T19:06:06Z",
+  "url": "a/2026-12-19-lahore-initiates-trial-run-for-trackless-tram-service-1b40.html"
+ },
+ {
+  "id": "07ec830c3691ad09",
+  "region": "local",
+  "category": "news",
+  "title": "Pakistan Delivers 100 Tonnes of Relief Goods to Maldives After Cyclone Kaani",
+  "summary": "Pakistan dispatched 100 tonnes of emergency humanitarian supplies to the Maldives following Cyclone Kaani.",
+  "paragraphs": [
+   "Pakistan has dispatched a dedicated cargo flight loaded with 100 tonnes of humanitarian supplies to support regions devastated by Cyclone Kaani in the Maldives, Dawn reported via the Foreign Office on Saturday.",
+   "The island nation was hit by a cyclone for the first time across a span of 150 years last week, bringing torrential rainfall and significant disruption to local communities."
+  ],
+  "sources": [
+   {
+    "source": "Dawn",
+    "title": "Pakistan dispatches 100 tonnes of humanitarian aid to Maldives in wake of Cyclone Kaani",
+    "link": "https://www.dawn.com/news/2052354/pakistan-dispatches-100-tonnes-of-humanitarian-aid-to-maldives-in-wake-of-cyclone-kaani",
+    "published": "2026-12-19T12:38:52Z",
+    "used_text": "Pakistan has dispatched a special cargo flight carrying 100 tonnes of humanitarian aid for communities affected by Cyclone Kaani in the Maldives, the Foreign Office (FO) said on Saturday. Maldives was hit by a cyclone for the first time in 150 years last week, with the storm bringing torrential…"
+   }
+  ],
+  "created": "2026-12-19T19:06:06Z",
+  "url": "a/2026-12-19-pakistan-delivers-100-tonnes-of-relief-goods-to-maldives-07ec.html"
+ },
+ {
+  "id": "56423d470663773d",
+  "region": "local",
+  "category": "news",
+  "title": "Supreme Court Rules on Dower Rights and Family Court Support",
+  "summary": "The Supreme Court ruled that omissions in a nikahnama do not void dower rights, while institutionalizing psychosocial services in courts.",
+  "paragraphs": [
+   "The Supreme Court of Pakistan ruled on Saturday that a wife retains her right to dower, or haq mehr, even if relevant columns are left blank in the nikahnama by the registrar, according to Dawn. The court held that an ante-nuptial agreement fixing dower remains legally binding.",
+   "In a separate measure on Saturday, Dawn reported that the apex court decided to institutionalize psychosocial support services within family and gender-based violence courts, addressing emotional distress experienced by vulnerable women and children."
+  ],
+  "sources": [
+   {
+    "source": "Dawn",
+    "title": "SC decides to institutionalise psychosocial support services at family, gender-based violence courts",
+    "link": "https://www.dawn.com/news/2052361/sc-decides-to-institutionalise-psychosocial-support-services-at-family-gender-based-violence-courts",
+    "published": "2026-12-19T13:40:58Z",
+    "used_text": "ISLAMABAD: Recognising that women and children often experience considerable emotional distress, psychological trauma and social vulnerability when they come into contact or conflict with the law, the Supreme Court on Saturday decided to institutionalise psychosocial support services in family…"
+   },
+   {
+    "source": "Dawn",
+    "title": "Wife retains right to dower even if details omitted from nikahnama, rules SC",
+    "link": "https://www.dawn.com/news/2052356/wife-retains-right-to-dower-even-if-details-omitted-from-nikahnama-rules-sc",
+    "published": "2026-12-19T13:09:43Z",
+    "used_text": "ISLAMABAD: The Supreme Court (SC) has ruled that any omission in the formal columns of the nikahnama by the nikkah registrar does not extinguish the wife’s right to dower ( haq mehr ), it emerged on Saturday. “An ante-nuptial written agreement executed between parties or their elders fixing…"
+   }
+  ],
+  "created": "2026-12-19T19:06:06Z",
+  "url": "a/2026-12-19-supreme-court-rules-on-dower-rights-and-family-court-5642.html"
+ },
+ {
+  "id": "f474e3a9d7d0ac45",
+  "region": "local",
+  "category": "news",
+  "title": "Authorities Announce Measures on Sugarcane Prices",
+  "summary": "Federal and provincial authorities have moved to regulate sugarcane purchase rates across Pakistan.",
+  "paragraphs": [
+   "The central government has fixed the purchase price of sugarcane at Rs425 per maund, Samaa reported on Saturday.",
+   "At the provincial level, ARY News reported that the Chief Minister of Sindh announced a uniform sugarcane price following emergency negotiations aimed at resolving pricing concerns."
+  ],
+  "sources": [
+   {
+    "source": "Samaa",
+    "title": "Centre fixes sugarcane purchase price at Rs425 per maund",
+    "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQQlZ0R2gxd05QaU44QUI0ZHJPN1NRZE5JdFR6V2ZzS0M5TkY0Smx6dnJfWFpZZzNPWENGb015UXFkeWg4ajFUcURoNTV0YmRpSFJNMXhZSzV5VmdoX3oyeGN5UXBVME50NWxHQnpjbnVhczV4MEZZdFlobUtQWXVVTHVrdDlSNERLdnNoeDBTNHhpS2xQQ3p4cGhiYXZ0cE0ydm9vUA?oc=5",
+    "published": "2026-12-19T17:42:00Z",
+    "used_text": ""
+   },
+   {
+    "source": "ARY News",
+    "title": "CM Sindh announces uniform sugarcane price after emergency talks",
+    "link": "https://arynews.tv/cm-sindh-announces-uniform-sugarcane-price-after-emergency-talks",
+    "published": "2026-12-19T16:16:04Z",
+    "used_text": "CM Sindh announces uniform sugarcane price after emergency talks"
+   }
+  ],
+  "created": "2026-12-19T19:06:06Z",
+  "url": "a/2026-12-19-authorities-announce-measures-on-sugarcane-prices-f474.html"
+ },
+ {
+  "id": "a2887351e967b0da",
+  "region": "local",
+  "category": "sports",
+  "title": "PSL Franchises Approach Travis Head After League Withdrawal",
+  "summary": "Pakistan Super League teams have targeted Australian batsman Travis Head amid debate over his league availability.",
+  "paragraphs": [
+   "Franchises in the Pakistan Super League have targeted Australian batter Travis Head following his withdrawal from the IPL, ARY News reported. However, conflicting reports emerged regarding his commitment to the tournament.",
+   "Aaj News reported that Head declined an offer from the PSL to remain firm on avoiding league cricket. In contrast, Express Tribune stated that Head has kept the door open for the PSL in the future while opting to skip 2027 leagues to balance his international career."
+  ],
+  "sources": [
+   {
+    "source": "Aaj News",
+    "title": "Travis Head Declines PSL Offer, Stays Firm on Avoiding League Cricket",
+    "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTFBVSU5aanFkbFlQa09VMXFNRGc1VTFoYzBzQTNqM1h1NXJmNkJpYzZQaWpyYWlxempCblBaZmlrdWJOeFB3VnFuZDFQaEpVRmwwTG5J?oc=5",
+    "published": "2026-12-19T15:52:03Z",
+    "used_text": ""
+   },
+   {
+    "source": "Express Tribune",
+    "title": "Head keeps PSL door open, skips 2027 leagues",
+    "link": "https://tribune.com.pk/story/2646397/head-keeps-psl-door-open-skips-2027-leagues",
+    "published": "2026-12-19T10:14:46Z",
+    "used_text": "Australian batsman prioritises international cricket and work-life balance"
+   },
+   {
+    "source": "ARY News",
+    "title": "PSL franchises target Travis Head after IPL withdrawal",
+    "link": "https://arynews.tv/psl-franchises-target-travis-head-after-ipl-withdrawal",
+    "published": "2026-12-19T09:39:15Z",
+    "used_text": "PSL franchises target Travis Head after IPL withdrawal"
+   }
+  ],
+  "created": "2026-12-19T19:06:06Z",
+  "url": "a/2026-12-19-psl-franchises-approach-travis-head-after-league-withdrawal-a288.html"
+ },
+ {
+  "id": "7f6b157b92d7671f",
+  "region": "local",
+  "category": "sports",
+  "title": "Hyderabad Kingsmen Propose $50 Million PSL Deal for Virat Kohli",
+  "summary": "Reports emerge that the owner of PSL side Hyderabad Kingsmen has offered Virat Kohli an upfront deal worth $50 million.",
+  "paragraphs": [
+   "The owner of the Hyderabad Kingsmen franchise has put forward a $50m deal to sign Indian star batsman Virat Kohli for the Pakistan Super League, Samaa reported. ARY News also reported that an upfront offer of $50m was placed on the table.",
+   "The development comes as Express Tribune reported that PCB chief Mohsin Naqvi defended the PSL during ongoing rows regarding player availability in global leagues, describing pressure on boards and threats directed at players as improper."
+  ],
+  "sources": [
+   {
+    "source": "ARY News",
+    "title": "$50m offer ‘up front’ on table for Virat Kohli to join PSL",
+    "link": "https://arynews.tv/50m-offer-up-front-on-table-for-virat-kohli-to-join-psl",
+    "published": "2026-12-19T12:36:51Z",
+    "used_text": "$50m offer ‘up front’ on table for Virat Kohli to join PSL"
+   },
+   {
+    "source": "Samaa",
+    "title": "Hyderabad Kingsmen owner offers Virat Kohli $50m PSL deal",
+    "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxOcTRhU2w4SmVxb3dXRW9JMWRmcXJrLVNTdm9tTWp4bTdHRks1RWF4YTltSWw4WmNtb1ZZaVJLUjl3ZUVvZTkwN3JJQldIR1dBRERNLTl2eVZGSmU2c3FhY29wZ2xJWHVjbU9rZ1RVXzBESTFLaTZBUzFsSTNZSDFYX0NYNWRoSDVmX005YW9TNmdxUQ?oc=5",
+    "published": "2026-12-19T10:29:21Z",
+    "used_text": ""
+   },
+   {
+    "source": "Express Tribune",
+    "title": "Naqvi backs HBL PSL amid IPL row",
+    "link": "https://tribune.com.pk/story/2646390/naqvi-backs-psl-amid-ipl-row",
+    "published": "2026-12-19T08:28:21Z",
+    "used_text": "PCB chief says threats against players and pressure on boards are inappropriate"
+   }
+  ],
+  "created": "2026-12-19T19:06:06Z",
+  "url": "a/2026-12-19-hyderabad-kingsmen-propose-50-million-psl-deal-for-virat-7f6b.html"
+ },
+ {
+  "id": "eba11fe1342d72c1",
+  "region": "international",
+  "category": "news",
+  "title": "Nationwide Cost-of-Living Protests Spark Hundreds of Arrests Across France",
+  "summary": "French authorities deployed 70,000 police officers across the country to handle widespread demonstrations over living costs.",
+  "paragraphs": [
+   "French authorities deployed 70,000 police officers across the country on Saturday amid concerns over a repeat of violent unrest and looting that occurred in October, according to DW, Euronews, and France 24. Protests took place despite bans imposed on demonstrations in city centres, as reported by Euronews and Sky News.",
+   "Sky News reported that police arrested 370 individuals nationwide after demonstrators ignored prohibitions. According to France's Interior Ministry, approximately 73,000 people took part in protests across the country, with 5,500 demonstrators gathering in Paris alone, Euronews detailed.",
+   "The renewed demonstrations occurred on the final shopping weekend before Christmas, leading businesses in cities including Paris and Marseille to board up windows, DW noted. Earlier disruptions and scattered riots in October had already contributed to a decline in foreign visitors, according to DW."
+  ],
+  "sources": [
+   {
+    "source": "DW",
+    "title": "France: Hundreds arrested in cost-of-living protests before Christmas",
+    "link": "https://www.dw.com/en/france-hundreds-arrested-in-cost-of-living-protests-before-christmas/a-80266005?maca=en-rss-en-all-1573-rdf",
+    "published": "2026-12-19T18:44:00Z",
+    "used_text": "Some 70,000 officers were deployed across France due to fears of a repeat of the violence and looting seen during cost-of-living protests in October."
+   },
+   {
+    "source": "Sky News",
+    "title": "Hundreds arrested as protesters take to streets of France for cost-of-living demonstrations",
+    "link": "https://news.sky.com/story/hundreds-arrested-as-protesters-take-to-streets-of-france-for-cost-of-living-demonstrations-13625889",
+    "published": "2026-12-19T18:37:00Z",
+    "used_text": "French police have arrested 370 people nationwide after protesters defied bans to participate in demonstrations over the cost of living."
+   },
+   {
+    "source": "Euronews",
+    "title": "France deploys 70,000 police officers for nationwide protests, amid ban on city centre demonstrations",
+    "link": "https://www.euronews.com/2026/12/19/france-deploys-70000-police-officers-for-nationwide-protests-amid-ban-on-city-centre-demon",
+    "published": "2026-12-19T18:35:54Z",
+    "used_text": "According to France's Interior Ministry, some 73,000 people took place in demonstrations across the country on Saturday, including 5,500 in Paris alone."
+   },
+   {
+    "source": "Al Jazeera",
+    "title": "France deploys 70,000 police nationwide ahead of cost-of-living protests",
+    "link": "https://www.aljazeera.com/news/2026/12/19/france-deploys-police-nationwide-ahead-of-cost-of-living-protests?traffic_source=rss",
+    "published": "2026-12-19T13:26:57Z",
+    "used_text": "Interior Ministry bans protests in key cities following October 17 clashes and looting incidents."
+   },
+   {
+    "source": "DW",
+    "title": "France braces for fresh cost-of-living protests before Christmas",
+    "link": "https://www.dw.com/en/france-braces-for-fresh-cost-of-living-protests-before-christmas/a-80266005?maca=en-rss-en-all-1573-rdf",
+    "published": "2026-12-19T12:16:00Z",
+    "used_text": "Businesses from Paris to Marseille have boarded up windows ahead of fresh cost-of-living protests. French businesses are already struggling with a decline in foreign visitors after scattered riots and looting in October."
+   },
+   {
+    "source": "DW",
+    "title": "France faces fresh cost-of-living protests before Christmas",
+    "link": "https://www.dw.com/en/france-faces-fresh-cost-of-living-protests-before-christmas/a-80266005?maca=en-rss-en-all-1573-rdf",
+    "published": "2026-12-19T12:16:00Z",
+    "used_text": "Businesses from Paris to Marseille have boarded up windows amid fresh cost-of-living protests. French businesses are already struggling with a decline in foreign visitors after scattered riots and looting in October."
+   }
+  ],
+  "created": "2026-12-19T19:06:06Z",
+  "url": "a/2026-12-19-nationwide-cost-of-living-protests-spark-hundreds-of-arrests-eba1.html"
+ },
+ {
+  "id": "f825fb0039a87f22",
+  "region": "international",
+  "category": "news",
+  "title": "Romania Blames Russia for Black Sea Drone Attacks on Merchant Vessels",
+  "summary": "Romanian officials have accused Russia of launching drone strikes that targeted three cargo vessels in the Black Sea.",
+  "paragraphs": [
+   "Romanian President Nicusor Dan and national authorities have accused Russia of carrying out drone strikes against three commercial cargo ships operating in the Black Sea, according to Fox News, BBC News, and DW. DW reported that one of the attacked merchant vessels caught fire, while a Romanian F-16 fighter jet shot down an unmanned aircraft in Romanian airspace.",
+   "President Dan described the incident as part of a broader war of aggression directed at Europe, Fox News reported. Romania's foreign ministry strongly condemned the strikes, calling them an irresponsible escalation, Euronews reported, noting that a captain was reported missing.",
+   "European Council President Antonio Costa condemned the strikes off the Romanian coast, calling them reckless actions that severely threaten maritime security, according to France 24."
+  ],
+  "sources": [
+   {
+    "source": "Fox News",
+    "title": "Romanian president blames Russia for Black Sea drone strikes, warns of wider war against Europe",
+    "link": "https://www.foxnews.com/world/romanian-president-blames-russia-black-sea-drone-strikes-warns-wider-war-europe",
+    "published": "2026-12-19T17:54:06Z",
+    "used_text": "Nicusor Dan blames Russia for drone strikes on three commercial vessels in the Black Sea, calling the attacks part of a wider war of aggression on Europe."
+   },
+   {
+    "source": "BBC News",
+    "title": "Romania accuses Russia of attacking three cargo ships in Nato country's waters",
+    "link": "https://www.bbc.co.uk/news/articles/ck1wrwzzd1vxo?at_medium=RSS&at_campaign=rss",
+    "published": "2026-12-19T17:22:40Z",
+    "used_text": "Concern has been growing across Europe over Russian moves against countries backing Ukraine."
+   },
+   {
+    "source": "DW",
+    "title": "Romania says Russia is targeting ships in Black Sea drone attacks",
+    "link": "https://www.dw.com/en/romania-says-russia-is-targeting-ships-in-black-sea-drone-attacks/a-80266664?maca=en-rss-en-all-1573-rdf",
+    "published": "2026-12-19T16:48:00Z",
+    "used_text": "Romania accuses Russia of targeting three merchant ships in Black Sea drone attacks, setting one vessel ablaze. An F-16 fighter jet also shot down a drone in Romanian airspace amid rising tensions."
+   },
+   {
+    "source": "France 24",
+    "title": "EU chief condemns 'Russian drone attacks' on commercial vessels in Romanian waters",
+    "link": "https://www.france24.com/en/europe/20261219-eu-chief-condemns-russian-drone-attacks-on-commercial-vessels-in-romanian-waters",
+    "published": "2026-12-19T13:42:54Z",
+    "used_text": "European Council president Antonio Costa on Saturday condemned drone attacks against three merchant ships in the Black Sea off the coast of Romania as \"reckless\" moves that \"pose a serious threat to maritime security\". Russia was “⁠without a doubt⁠” behind the drone strikes on Friday, Romanian…"
+   },
+   {
+    "source": "Euronews",
+    "title": "Captain missing after drones strike three merchant ships in Black Sea",
+    "link": "https://www.euronews.com/2026/12/19/captain-missing-after-drones-strike-three-merchant-ships-in-black-sea",
+    "published": "2026-12-19T08:51:02Z",
+    "used_text": "The Romanian foreign ministry said it \"strongly condemns\" the attacks on commercial vessels in the Black Sea, calling them \"yet another irresponsible escalation.\""
+   }
+  ],
+  "created": "2026-12-19T19:06:06Z",
+  "url": "a/2026-12-19-romania-blames-russia-for-black-sea-drone-attacks-on-f825.html"
+ },
+ {
+  "id": "fbfecb9854522fb6",
+  "region": "international",
+  "category": "news",
+  "title": "Nepal and Syria Demand UN Investigation After Israeli Strike Kills Peacekeepers",
+  "summary": "Nepal and Syria are calling for an independent United Nations investigation into an Israeli strike that killed four Nepali peacekeepers.",
+  "paragraphs": [
+   "The foreign ministers of Nepal and Syria have demanded a United Nations-led investigation and full accountability following an Israeli strike that killed four Nepali peacekeepers in Syria on Wednesday, according to reports from France 24 and Al Jazeera.",
+   "Nepal's foreign minister visited Damascus and Tel Aviv, stating that those responsible for the deaths must be brought to justice, Al Jazeera noted. France 24 reported that Israel deployed troops into a UN-monitored buffer zone after the fall of Bashar al-Assad in 2024.",
+   "Relatives of the fallen soldiers have publicly demanded accountability for the attack on the UN post, Al Jazeera reported."
+  ],
+  "sources": [
+   {
+    "source": "France 24",
+    "title": "Nepal, Syria demand independent UN probe of Israeli strike that killed four peacekeepers",
+    "link": "https://www.france24.com/en/middle-east/20261219-nepal-syria-demand-independent-un-probe-of-israeli-strike-that-killed-four-peacekeepers",
+    "published": "2026-12-19T18:57:38Z",
+    "used_text": "Nepal's foreign minister and his Syrian counterpart on Saturday called for a United Nations-led investigation into the Israeli strike that killed four Nepalese peacekeepers in Syria on Wednesday. Since the fall of Bashar al-Assad in 2024, Israel has deployed troops to a UN-monitored buffer zone…"
+   },
+   {
+    "source": "Al Jazeera",
+    "title": "Nepal, Syria press Israel for accountability over peacekeepers’ deaths",
+    "link": "https://www.aljazeera.com/video/newsfeed/2026/12/19/nepal-syria-press-israel-for-accountability-over-peacekeepers-deaths?traffic_source=rss",
+    "published": "2026-12-19T13:41:45Z",
+    "used_text": "Nepal and Syria are demanding accountability from Israel over the killing of four Nepali peacekeepers this week."
+   },
+   {
+    "source": "Al Jazeera",
+    "title": "Nepal, Syria want ‘accountability’ after Israeli strike killed peacekeepers",
+    "link": "https://www.aljazeera.com/news/2026/12/19/nepal-syria-want-accountability-after-israeli-strike-killed-peacekeepers?traffic_source=rss",
+    "published": "2026-12-19T12:27:30Z",
+    "used_text": "Nepal's FM, on a trip to Damascus and Tel Aviv, says those responsible for the deaths of four Nepalis must face justice."
+   },
+   {
+    "source": "Al Jazeera",
+    "title": "‘We need justice’: Families mourn Nepali soldiers killed by Israel in Syria",
+    "link": "https://www.aljazeera.com/features/2026/12/19/we-need-justice-families-mourn-nepali-troops-killed-by-israel-in-syria?traffic_source=rss",
+    "published": "2026-12-19T08:53:59Z",
+    "used_text": "Relatives of four Nepali peacekeepers killed in Israeli attack on UN post in southern Syria demand accountability."
+   }
+  ],
+  "created": "2026-12-19T19:06:06Z",
+  "url": "a/2026-12-19-nepal-and-syria-demand-un-investigation-after-israeli-strike-fbfe.html"
+ },
+ {
+  "id": "c13bbc54551eacc5",
+  "region": "international",
+  "category": "news",
+  "title": "Trump Threatens Troop Withdrawal from South Korea Over Trade and Defense Costs",
+  "summary": "United States President Donald Trump has warned that US troops could be withdrawn from South Korea if bilateral disputes over trade and defense funding are not resolved.",
+  "paragraphs": [
+   "President Donald Trump has threatened to pull United States forces out of South Korea unless Seoul pays more toward military presence costs and removes its trade surplus with the US, according to CNBC, DW, and Euronews.",
+   "The warning was issued as Trump hosted the South Korean president for a summit, DW and Euronews reported. Despite the threat, South Korean officials played down the likelihood of an immediate troop departure after both leaders agreed to continue discussions regarding trade and security issues, including nuclear-powered submarines, according to Euronews.",
+   "DW also reported that during the summit, Trump stated he expects to hold talks with North Korean leader Kim Jong Un next year."
+  ],
+  "sources": [
+   {
+    "source": "Euronews",
+    "title": "Trump threatens to withdraw US troops from South Korea over trade and defence costs",
+    "link": "https://www.euronews.com/2026/12/19/trump-threatens-to-withdraw-us-troops-from-south-korea-over-trade-and-defence-costs",
+    "published": "2026-12-19T11:00:30Z",
+    "used_text": "South Korean officials played down the possibility of an imminent withdrawal after the US and South Korean presidents agreed to continue talks on trade and security, including nuclear-powered submarines."
+   },
+   {
+    "source": "CNBC",
+    "title": "Trump presses South Korea on trade gap, troop costs at summit",
+    "link": "https://www.cnbc.com/2026/12/19/trump-presses-south-korea-on-trade-gap-troop-costs-at-summit.html",
+    "published": "2026-12-19T10:50:35Z",
+    "used_text": "President Trump threatened to withdraw U.S. troops from South Korea unless Seoul pays more for their presence and eliminates its trade surplus with the U.S."
+   },
+   {
+    "source": "DW",
+    "title": "Trump eyes talks with North Korea's Kim Jong Un 'next year'",
+    "link": "https://www.dw.com/en/trump-eyes-talks-with-north-korea-s-kim-jong-un-next-year/a-80265667?maca=en-rss-en-all-1573-rdf",
+    "published": "2026-12-19T09:22:00Z",
+    "used_text": "While hosting South Korea's president, US President Donald Trump said he expected to meet with Kim Jong Un. He also threatened to withdraw US troops from South Korea unless the governments reach a deal over costs."
+   },
+   {
+    "source": "Al Jazeera",
+    "title": "Trump threatens to pull US troops from South Korea over trade deficit",
+    "link": "https://www.aljazeera.com/news/2026/12/19/trump-threatens-to-pull-us-troops-from-south-korea-over-trade-deficit?traffic_source=rss",
+    "published": "2026-12-19T08:55:02Z",
+    "used_text": "The US president says he will pull the troops out unless the two can reach a deal on trade and military costs."
+   }
+  ],
+  "created": "2026-12-19T19:06:06Z",
+  "url": "a/2026-12-19-trump-threatens-troop-withdrawal-from-south-korea-over-trade-c13b.html"
+ },
+ {
+  "id": "af30494bd4f89b9c",
+  "region": "international",
+  "category": "news",
+  "title": "China Cancels 'Dune' Movie Premiere Over Dalai Lama Costume Controversy",
+  "summary": "Advance screenings and the premiere of the new 'Dune' film have been canceled in China following a dispute over costume designs.",
+  "paragraphs": [
+   "The Chinese premiere of the new 'Dune' film has been canceled following reported discontent in Beijing over a costume inspired by robes worn by the Dalai Lama, according to DW and Al Jazeera.",
+   "BBC News reported that an apology was issued for comments made by the production's costume designer after the premiere was scrapped. Advance screenings have also been pulled from cinemas across multiple Chinese cities, BBC News and Al Jazeera stated.",
+   "Despite the cancellation of preview events and the premiere, tickets remain on sale for the film's nationwide theatrical release, Al Jazeera noted."
+  ],
+  "sources": [
+   {
+    "source": "Al Jazeera",
+    "title": "China scraps ‘Dune’ premiere amid Dalai Lama-inspired costume controversy",
+    "link": "https://www.aljazeera.com/news/2026/12/19/china-scraps-dune-premiere-amid-dalai-lama-inspired-costume-controversy?traffic_source=rss",
+    "published": "2026-12-19T18:04:30Z",
+    "used_text": "Tickets remain on sale for the film’s nationwide release despite the cancellation of advance screenings."
+   },
+   {
+    "source": "BBC News",
+    "title": "Dune apologises for costume designer's comments after China premiere cancelled",
+    "link": "https://www.bbc.co.uk/news/articles/c6y80857zv9no?at_medium=RSS&at_campaign=rss",
+    "published": "2026-12-19T12:37:58Z",
+    "used_text": "Cinemas in several Chinese cities have also pulled advance screenings."
+   },
+   {
+    "source": "DW",
+    "title": "China 'Dune' premiere canceled amid rumored costume furor",
+    "link": "https://www.dw.com/en/china-dune-premiere-canceled-amid-rumored-costume-furor/a-80265577?maca=en-rss-en-all-1573-rdf",
+    "published": "2026-12-19T08:53:00Z",
+    "used_text": "The Chinese premiere of the new \"Dune\" movie has been canceled, according to the film's Weibo account. This comes amid reported displeasure in Beijing over a costume modeled on robes worn by the Dalai Lama."
+   }
+  ],
+  "created": "2026-12-19T19:06:06Z",
+  "url": "a/2026-12-19-china-cancels-dune-movie-premiere-over-dalai-lama-costume-af30.html"
+ },
+ {
+  "id": "435023b570cc6caf",
+  "region": "international",
+  "category": "news",
+  "title": "Six Killed in Bangladesh Clashes Between Police and Sheikh Hasina Supporters",
+  "summary": "Violent confrontations between security personnel and supporters of ousted Prime Minister Sheikh Hasina have left six people dead in Bangladesh.",
+  "paragraphs": [
+   "Clashes in Bangladesh between security forces and supporters of ousted Prime Minister Sheikh Hasina have resulted in 6 deaths and left more than 50 people injured, DW reported.",
+   "Demonstrators blocked highways across the country to demand that Hasina be allowed to return from her exile in India, according to DW."
+  ],
+  "sources": [
+   {
+    "source": "DW",
+    "title": "Bangladesh: 6 killed in clashes with supporters of ousted PM Hasina",
+    "link": "https://www.dw.com/en/bangladesh-6-killed-in-clashes-with-supporters-of-ousted-pm-hasina/a-80266899?maca=en-rss-en-all-1573-rdf",
+    "published": "2026-12-19T18:57:00Z",
+    "used_text": "The clashes between security forces and supporters of ousted Prime Minister Sheikh Hasina also injured more than 50 people, as protesters blocked highways, demanding her return from exile in India."
+   }
+  ],
+  "created": "2026-12-19T19:06:06Z",
+  "url": "a/2026-12-19-six-killed-in-bangladesh-clashes-between-police-and-sheikh-4350.html"
+ },
+ {
+  "id": "17e201ac42c23d66",
+  "region": "international",
+  "category": "news",
+  "title": "UN Security Council Approves Phased UNIFIL Exit from Lebanon",
+  "summary": "The United Nations Security Council has agreed on terms for the complete phased departure of UNIFIL peacekeepers from Lebanon during 2027.",
+  "paragraphs": [
+   "The United Nations Security Council voted on Friday in favor of a resolution laying out the phased withdrawal of the UNIFIL peacekeeping mission from Lebanon during 2027, France 24 reported. The 15-member council backed terms submitted by France after discussions with the United States and other international partners.",
+   "The decision will conclude a peacekeeping deployment that has operated in Lebanon for 48 years, France 24 and Al Jazeera reported. The announcement came as two people were killed by an Israeli strike in southern Lebanon, where Israeli forces remain deployed, according to Al Jazeera."
+  ],
+  "sources": [
+   {
+    "source": "Al Jazeera",
+    "title": "Two killed by Israeli strike on southern Lebanon as UN peacekeepers to exit",
+    "link": "https://www.aljazeera.com/news/2026/12/19/two-killed-by-israeli-strike-on-southern-lebanon-as-un-peacekeepers-to-exit?traffic_source=rss",
+    "published": "2026-12-19T15:45:05Z",
+    "used_text": "The attack comes as UN peacekeepers prepare to leave southern Lebanon, where Israel continues to occupy territory."
+   },
+   {
+    "source": "Al Jazeera",
+    "title": "UNIFIL’s 48 years in Lebanon: A history of the UN’s deadliest mission",
+    "link": "https://www.aljazeera.com/video/newsfeed/2026/12/19/unifils-48-years-in-lebanon-a-history-of-the-uns-deadliest-mission?traffic_source=rss",
+    "published": "2026-12-19T11:20:58Z",
+    "used_text": "UNIFIL is set to withdraw from Lebanon after 48 years. Al Jazeera revisits some of the deadliest attacks on its force."
+   },
+   {
+    "source": "France 24",
+    "title": "United Nations Security Council backs phased UNIFIL exit from Lebanon",
+    "link": "https://www.france24.com/en/un-security-council-backs-phased-unifil-exit-from-lebanon",
+    "published": "2026-12-19T10:54:23Z",
+    "used_text": "The UN Security Council adopted a resolution setting out how UNIFIL peacekeepers will withdraw from Lebanon during 2027 after nearly five decades, with the 15-member body voting on ​Friday in ‌favor of terms proposed by France after negotiations with the US and others."
+   }
+  ],
+  "created": "2026-12-19T19:06:06Z",
+  "url": "a/2026-12-19-un-security-council-approves-phased-unifil-exit-from-lebanon-17e2.html"
+ },
+ {
+  "id": "2c67786b8065a3da",
+  "region": "international",
+  "category": "news",
+  "title": "American Soldier Convicted of Wire Fraud Over Maduro Bets on Polymarket",
+  "summary": "A US soldier has been convicted of wire fraud after using an online prediction market to bet on the removal of Nicolas Maduro.",
+  "paragraphs": [
+   "A United States Special Forces soldier who participated in the capture of former Venezuelan leader Nicolas Maduro has been convicted of wire fraud by a federal jury, according to France 24 and Al Jazeera.",
+   "France 24 reported that the serviceman placed over $30,000 across 13 wagers on the platform Polymarket only days before Maduro was seized. While convicted on wire fraud, the soldier was acquitted on other charges, Al Jazeera noted.",
+   "The soldier, identified by Al Jazeera as Gannon Van Dyke, faces up to 20 years in prison, with a federal judge scheduling sentencing for June 25."
+  ],
+  "sources": [
+   {
+    "source": "Al Jazeera",
+    "title": "US soldier convicted over Nicolas Maduro Polymarket bets, acquitted on others",
+    "link": "https://www.aljazeera.com/news/2026/12/19/us-soldier-convicted-over-nicolas-maduro-polymarket-bets-acquitted-on-others?traffic_source=rss",
+    "published": "2026-12-19T15:11:18Z",
+    "used_text": "Gannon Van Dyke faces up to 20 years in prison for wire fraud, sentencing set for June 25 by federal judge."
+   },
+   {
+    "source": "France 24",
+    "title": "US soldier who helped capture Maduro convicted for betting on ex-Venezuelan leader’s ouster",
+    "link": "https://www.france24.com/en/americas/20261219-us-soldier-who-helped-capture-maduro-convicted-for-betting-on-ex-venezuelan-leader-s-ouster",
+    "published": "2026-12-19T09:56:18Z",
+    "used_text": "An American soldier who helped capture Venezuela’s ex-leader Nicolas Maduro and made online bets on his ouster, has been convicted of wire fraud. The US Special Forces soldier placed more than $30,000 in 13 bets on Polymarket just days before Maduro’s seizure. His sentence is expected to be…"
+   }
+  ],
+  "created": "2026-12-19T19:06:06Z",
+  "url": "a/2026-12-19-american-soldier-convicted-of-wire-fraud-over-maduro-bets-2c67.html"
+ },
+ {
+  "id": "ce5f1fd851225c4d",
+  "region": "international",
+  "category": "sports",
+  "title": "Thomas Müller Lifts 36th Career Trophy as Vancouver Whitecaps Win MLS Cup",
+  "summary": "Thomas Müller secured his 36th career trophy after helping the Vancouver Whitecaps defeat the New England Revolution in the MLS Cup final.",
+  "paragraphs": [
+   "Former German international Thomas Müller captured the 36th trophy of his professional career as the Vancouver Whitecaps won their first MLS Cup title, DW and BBC News reported.",
+   "The Whitecaps clinched the championship with a 1-0 victory over the New England Revolution, according to both DW and BBC News. DW noted that the triumph was also the first MLS Cup victory for Müller, who had lost out the previous year, while BBC News noted that Gauld also helped the team secure the title."
+  ],
+  "sources": [
+   {
+    "source": "DW",
+    "title": "Thomas Müller wins 36th career trophy with MLS Cup victory",
+    "link": "https://www.dw.com/en/thomas-müller-wins-36th-career-trophy-with-mls-cup-victory/a-80266482?maca=en-rss-en-all-1573-rdf",
+    "published": "2026-12-19T15:14:00Z",
+    "used_text": "Germany's Thomas Müller won the 36th trophy of his career as the Vancouver Whitecaps beat the New England Revolution 1-0 to claim their first MLS Cup. It was also a first for Müller, who lost out last year."
+   },
+   {
+    "source": "BBC News",
+    "title": "Muller and Gauld help Vancouver win first MLS Cup",
+    "link": "https://www.bbc.co.uk/sport/football/articles/cmx272925q9do?at_medium=RSS&at_campaign=rss",
+    "published": "2026-12-19T10:38:08Z",
+    "used_text": "Former Germany forward Thomas Muller helps Vancouver Whitecaps claim their first MLS Cup with a 1-0 win against New England Revolution."
+   }
+  ],
+  "created": "2026-12-19T19:06:06Z",
+  "url": "a/2026-12-19-thomas-m-ller-lifts-36th-career-trophy-as-vancouver-ce5f.html"
+ },
+ {
+  "id": "c731d3e4896aef9f",
+  "region": "international",
+  "category": "sports",
+  "title": "Jose Mourinho Shuts Down Potential Real Madrid Exit for Endrick",
+  "summary": "Real Madrid manager Jose Mourinho has dismissed the possibility of Brazilian striker Endrick leaving the club.",
+  "paragraphs": [
+   "Real Madrid manager Jose Mourinho has ruled out a departure for Brazilian forward Endrick despite the player's concerns regarding playing time, according to reports from Al Jazeera and BBC News.",
+   "Earlier in the week, the Brazil international publicly stated that he wished to leave Real Madrid due to a lack of minutes on the pitch, Al Jazeera reported. Mourinho responded by stating that the door was even more closed on Endrick's exit, remarking that the striker's chances of leaving had worsened following his public comments, according to BBC News."
+  ],
+  "sources": [
+   {
+    "source": "Al Jazeera",
+    "title": "Mourinho rules out Endrick exit from Real Madrid amid game time concerns",
+    "link": "https://www.aljazeera.com/sports/2026/12/19/endrick-real-madrid-transfer-january-jose-mourinho-la-liga-football?traffic_source=rss",
+    "published": "2026-12-19T11:55:53Z",
+    "used_text": "Earlier this week, Brazil international Endrick said he wanted to leave Real because of a lack of ​playing time."
+   },
+   {
+    "source": "BBC News",
+    "title": "Door 'even more closed' on Endrick exit - Mourinho",
+    "link": "https://www.bbc.co.uk/sport/football/articles/c9vg2g8ejk0no?at_medium=RSS&at_campaign=rss",
+    "published": "2026-12-19T11:42:40Z",
+    "used_text": "Real Madrid manager Jose Mourinho says Endrick's chances of leaving the club have only got worse after the striker's public request to depart."
+   }
+  ],
+  "created": "2026-12-19T19:06:06Z",
+  "url": "a/2026-12-19-jose-mourinho-shuts-down-potential-real-madrid-exit-for-c731.html"
+ },
+ {
   "id": "0a92f358b00621e3",
   "region": "local",
   "category": "news",
