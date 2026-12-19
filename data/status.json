@@ -1,10 +1,10 @@
 {
- "updated": "2026-12-18T20:38:21Z",
+ "updated": "2026-12-19T00:34:05Z",
  "sources": [
   {
    "source": "BBC News",
    "region": "international",
-   "items": 61,
+   "items": 62,
    "via": "rss"
   },
   {
@@ -100,8 +100,8 @@
   {
    "source": "92 News",
    "region": "local",
-   "items": 30,
-   "via": "google-news"
+   "items": 0,
+   "via": "failed"
   },
   {
    "source": "Hum News",
