@@ -1,5 +1,559 @@
 [
  {
+  "id": "4c0a224c0c7e9eba",
+  "region": "local",
+  "category": "news",
+  "title": "Pakistan Highlights Evidence of Indian and Afghan Nexus in Reko Diq Attack",
+  "summary": "Military and diplomatic officials have presented findings linking Indian facilitation and Afghan territory to the deadly attack at Reko Diq.",
+  "paragraphs": [
+   "Director General of Inter-Services Public Relations Lieutenant General Ahmed Sharif Chaudhry presented details showing Indian and Afghan involvement in the Reko Diq attack, as reported by Dawn. Dawn and ARY News noted that the DG ISPR described the incident as transnational terrorism and premeditated murder, with ARY News adding that the Foreign Secretary and DG ISPR stated the operation was executed with Indian facilitation from Afghan soil.",
+   "According to Samaa and Geo News, the DG ISPR briefed diplomats and vowed that all individuals who facilitated the assault would be held accountable. Samaa also reported that the DG ISPR criticized New Delhi during his remarks, describing India as a terrorist state."
+  ],
+  "sources": [
+   {
+    "source": "Dawn",
+    "title": "‘Transnational terrorism’: DG ISPR details India-Afghanistan nexus behind Reko Diq attack",
+    "link": "https://www.dawn.com/news/2052793/transnational-terrorism-dg-ispr-details-india-afghanistan-nexus-behind-reko-diq-attack",
+    "published": "2026-12-21T18:19:16Z",
+    "used_text": "Inter-Services Public Relations (ISPR) Director General Lieutenant General Ahmed Sharif Chaudhry on Monday presented evidence of Indian and Afghan involvement in the Reko Diq attack, describing it as “cold-blooded, premeditated murder” and an act of transnational terrorism. Earlier this month,…"
+   },
+   {
+    "source": "Samaa",
+    "title": "'Terrorist India, not shining India': ISPR DG targets New Delhi",
+    "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNQXA3bkVDYnRnYk1XNWVaQlFXcHRYZHAwTnZ6Ty1rVVRLVGREcXFVT0pySlFFdGVvVHBNQmtpRGNKOE0yc2dqUmNuRkFIUlNBSmJOQkg0WGpyZTdQUmZ1STNJdDU4WHlqc3pqemxwQm1JNUxucDNnRDBER3lnQlhqYzF4S1VXR29Ja0xUTjdkMG9qMm1XRkE?oc=5",
+    "published": "2026-12-21T17:01:59Z",
+    "used_text": ""
+   },
+   {
+    "source": "ARY News",
+    "title": "Reko Diq attack carried out with Indian facilitation from Afghan soil: DG ISPR, Foreign Secretary",
+    "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOUHJUb0tsZkFyR2IzWVRsUHUzMnNhUEItUk5oODh5eEdkLVZVWFdqd0h5X3ZvblVfWGM0OEVVMjRCYjlncmxIeXlHN0ZJRnM3VXoyRHpONVdCQkJTd2pmcmNGWERkcC1NQ1lZT3RTYlFUX0hwN3VjRDM3V3VmT29DRllGb3Z4TlZqclBYUmJUS2xlRWlXMTQzWTZrSVVqTmlBRGxoTXZKUVNfTjdfRzB0VF9sNEg?oc=5",
+    "published": "2026-12-21T13:46:10Z",
+    "used_text": ""
+   },
+   {
+    "source": "ARY News",
+    "title": "Reko Diq attack carried out with Indian facilitation from Afghan soil: DG ISPR, Foreign Secretary",
+    "link": "https://arynews.tv/reko-diq-attack-carried-out-with-indian-facilitation-from-afghan-soil-dg-ispr-foreign-secretary",
+    "published": "2026-12-21T13:46:10Z",
+    "used_text": "Reko Diq attack carried out with Indian facilitation from Afghan soil: DG ISPR, Foreign Secretary"
+   },
+   {
+    "source": "Samaa",
+    "title": "Live: ISPR DG briefs diplomats on Reko Diq terrorist attack",
+    "link": "https://news.google.com/rss/articles/CBMiRkFVX3lxTE4yWGhlQTJ3OWdCODlIZWRTa25NQWNXN09CTWtfV0FjcGREM1BEUDdZODg4SmU0S2FPX1QzOFpPYXNRNHpxUkE?oc=5",
+    "published": "2026-12-21T13:20:05Z",
+    "used_text": ""
+   },
+   {
+    "source": "Geo News",
+    "title": "All facilitators of Reko Diq attack will be brought to justice, vows ISPR chief",
+    "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxOWjhGRGJCTnFneVY5dEFSZ25YM0JPMTlNMkZ3NVRQVzJOMGw0ckdMTGwybHZ3WkN1QXNvMWoxRlZNMXdkV2oyQzhLZkRfYUt5ZEN0YWU0Y0huWUN6SWIyQS0wNkFibDNfdGpTSWVEd3lvWDdIRXRyY0NybEFyT3VUOXR0QzlFa2JDT3dta3RPVlBSWGVYYXhhSTlfUnZZcVBQVGRoOGZuTGpITG5MU1BmSkY5ZFdqTXRhelNILUN3?oc=5",
+    "published": "2026-12-21T12:11:00Z",
+    "used_text": ""
+   },
+   {
+    "source": "Aaj News",
+    "title": "Reko Diq Incident | DG ISPR and Foreign Secretary to Brief Media",
+    "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNY1A1bHdxbmRwUjEwVkhNcjZENjU4SXNpZXNrU25wOV9TSjQ5azJqdkVTN25yM0tSeEUwWXFEUUQyaTlpT0FPRlVKaEZBZlptOTJkNXoyZGEzdTNZZTBZTEFleWZDdlBJQ3I1YUI1RXRnaTU2eGVNZ0M2cDhMMWJUM0RselNudUN3OHVmY0VBSzRFVzllNW5FdFZzN28yOEdIVGxndmw3UGlSOS1tQmc?oc=5",
+    "published": "2026-12-21T12:07:09Z",
+    "used_text": ""
+   }
+  ],
+  "created": "2026-12-21T22:36:03Z",
+  "url": "a/2026-12-21-pakistan-highlights-evidence-of-indian-and-afghan-nexus-in-4c0a.html"
+ },
+ {
+  "id": "353480a182cac58b",
+  "region": "local",
+  "category": "news",
+  "title": "Prime Minister Shehbaz Sharif Holds High-Level Meetings in Oman",
+  "summary": "Prime Minister Shehbaz Sharif visited Muscat to advance bilateral cooperation and strengthen diplomatic ties with Oman.",
+  "paragraphs": [
+   "Prime Minister Shehbaz Sharif conducted a delegation-level meeting with Oman's Sultan Haitham bin Tariq at the Qasr Al Barakah presidential palace during a two-day official trip to Muscat, Dawn reported. Samaa reported that both leaders reached an agreement to enhance cooperation across key economic sectors.",
+   "ARY News reported that the Prime Minister also met with the Omani Foreign Minister, with both sides reaffirming their commitment to deepen their bilateral partnership. According to 92 News, Pakistan and Oman pledged to bolster ties across various areas during the prime ministerial visit."
+  ],
+  "sources": [
+   {
+    "source": "Dawn",
+    "title": "PM Shehbaz, Oman’s sultan hold delegation-level meeting at presidential palace in Muscat",
+    "link": "https://www.dawn.com/news/2052759/pm-shehbaz-omans-sultan-hold-delegation-level-meeting-at-presidential-palace-in-muscat",
+    "published": "2026-12-21T18:38:35Z",
+    "used_text": "Prime Minister Shehbaz Sharif and Oman’s sultan, Haitham bin Tariq, held a delegation-level meeting at the Qasr Al Barakah presidential palace in Muscat on Monday. The premier is on a two-day official visit to Oman and reached Muscat earlier in the day. وزیرِ اعظم محمد شہباز شریف کا مسقط میں صدارتی…"
+   },
+   {
+    "source": "ARY News",
+    "title": "PM, Omani FM reaffirm resolve to deepen partnership",
+    "link": "https://arynews.tv/pm-omani-fm-reaffirm-resolve-to-deepen-partnership",
+    "published": "2026-12-21T18:28:55Z",
+    "used_text": "PM, Omani FM reaffirm resolve to deepen partnership"
+   },
+   {
+    "source": "92 News",
+    "title": "Pakistan, Oman vow to strengthen bilateral ties during PM Shehbaz’s Visit",
+    "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQYUlRZ3ByeTBsNjZEbkVtV0RXTmU2ME5aTzFlQUQ3OUswaER6Um9EeE1PMi13am5IZG9XV1NycmZ6NGxqeGFjLVlLTTk3SEJvV0pEYmRVeENTMUZzaFlDZ0JGX3RoNkQzYkZKWEcyTUxkOTdxRHpKOTNyMHFNdG5Sd0lNWjhyMDJtR3pIZVRfQ2l3ZVBNb0N6YkVvS1lWQXAxZUNpcHF3?oc=5",
+    "published": "2026-12-21T11:53:26Z",
+    "used_text": ""
+   },
+   {
+    "source": "Samaa",
+    "title": "Shehbaz, Oman’s sultan agree to boost bilateral cooperation in key sectors",
+    "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPdWtFSlRfOEdCUEd1SE0tR0pRY0pQd29BTzVCc0xTci1NLXV5dnVzdGd0YkdBMFFLLUtDTk5ENTZvS3c2QXdtS3Fvb1ByZUUyaWVwYmxVS3BoS1RxVDc1YjRhckdoQnYxU01ObEVTZjlEVjJRTWtQZW1yQXdUMFBMTVBjRnJacFMxQm9xYlZUM2FyckxOOGlWRVFncUNxWDFUdWE1UVJOcU8?oc=5",
+    "published": "2026-12-21T11:41:58Z",
+    "used_text": ""
+   }
+  ],
+  "created": "2026-12-21T22:36:03Z",
+  "url": "a/2026-12-21-prime-minister-shehbaz-sharif-holds-high-level-meetings-in-3534.html"
+ },
+ {
+  "id": "d91c9e71c7bc57e3",
+  "region": "local",
+  "category": "news",
+  "title": "Government Adjusts Fuel Prices for the Coming Period",
+  "summary": "The federal government has kept petrol prices unchanged while reducing the price of high-speed diesel.",
+  "paragraphs": [
+   "The federal government announced updated fuel rates for consumers, according to 92 News. Dawn and Samaa reported that the authorities kept the price of petrol completely unchanged while reducing the cost of diesel by 1 rupee.",
+   "Express Tribune confirmed that petrol prices were maintained without change, adding that the 1 rupee reduction lowered the price of high-speed diesel to 313 rupees for December 22."
+  ],
+  "sources": [
+   {
+    "source": "92 News",
+    "title": "Govt announces new prices for petrol, diesel",
+    "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxQcGF6blRiU3Bya1A0dUdPZTlPZUlnd2Vvd2hhYWNoOGF1Z2s2Qnc1cEM3RlZXU2FuY2tsakRMZ2FpeTVsSGg1UEszYmphRXIyYTJCckhqaVc4VTVlUWYxNVpCOXVMZlJJWjlHUkV5STFoWFZTTWVMQjNxVVVlQ05CeGE5OA?oc=5",
+    "published": "2026-12-21T17:54:03Z",
+    "used_text": ""
+   },
+   {
+    "source": "Samaa",
+    "title": "Govt keeps petrol price unchanged, cuts diesel by Rs1",
+    "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPcjFyaVJpT2F1Y0ljWGg0dUc2d1ZjWUtfS0xwQ0FLdEM0ampKejRyVWFDcGJoTGh1U0tEUmwyMHhtdmZweWRYZ3JOUTVNNk9zNWJmeFp4QVM1eXFwSl9SVHF1SE5XSkhQNUE2N3llOXpnSlZHVFk5UGthUFR3bjlhNkNER3B4UnVDNU1jeQ?oc=5",
+    "published": "2026-12-21T17:12:04Z",
+    "used_text": ""
+   },
+   {
+    "source": "Dawn",
+    "title": "Govt cuts diesel price by Re1, keeps petrol rate unchanged",
+    "link": "https://www.dawn.com/news/2052830/govt-cuts-diesel-price-by-re1-keeps-petrol-rate-unchanged",
+    "published": "2026-12-21T17:07:27Z",
+    "used_text": "& · ● ●"
+   },
+   {
+    "source": "Express Tribune",
+    "title": "Petrol unchanged as high-speed diesel reduced by Re1 for Dec 22",
+    "link": "https://tribune.com.pk/story/2646712/petrol-unchanged-as-high-speed-diesel-reduced-by-re1-for-dec-22",
+    "published": "2026-12-21T11:54:46Z",
+    "used_text": "High-speed diesel price is now Rs313"
+   }
+  ],
+  "created": "2026-12-21T22:36:03Z",
+  "url": "a/2026-12-21-government-adjusts-fuel-prices-for-the-coming-period-d91c.html"
+ },
+ {
+  "id": "fa0d432da4628032",
+  "region": "local",
+  "category": "news",
+  "title": "Islamabad High Court Issues Strict Warning Over Campus Drug Use",
+  "summary": "The IHC has warned educational leaders that administrations could face criminal cases if drugs or vapes are detected on campus.",
+  "paragraphs": [
+   "The Islamabad High Court issued a stern caution to school and college leadership regarding narcotics on academic grounds, according to Dawn. Justice Raja Inaam Ameen expressed deep alarm over the spreading prevalence of illicit substances among enrolled youth.",
+   "Dawn reported that the court specifically cautioned that official cases may be filed directly against educational administrations if illegal drugs or vapes are discovered inside their facilities."
+  ],
+  "sources": [
+   {
+    "source": "Dawn",
+    "title": "IHC warns of cases against educational administrations over drugs, vapes on campuses",
+    "link": "https://www.dawn.com/news/2052812/ihc-warns-of-cases-against-educational-administrations-over-drugs-vapes-on-campuses",
+    "published": "2026-12-21T14:35:03Z",
+    "used_text": "ISLAMABAD: The Islamabad High Court (IHC) on Monday warned that cases could be registered against the administrations of educational institutions if drugs or vapes were found on their premises, expressing serious concern over the growing menace of narcotics among students. Justice Raja Inaam Ameen…"
+   }
+  ],
+  "created": "2026-12-21T22:36:03Z",
+  "url": "a/2026-12-21-islamabad-high-court-issues-strict-warning-over-campus-drug-fa0d.html"
+ },
+ {
+  "id": "d0ea93e69e278132",
+  "region": "local",
+  "category": "news",
+  "title": "Attorney General Mansoor Usman Awan Highlights Artificial Intelligence Dangers",
+  "summary": "Pakistan's top legal officer addressed the risks of synthetic media and deepfakes while noting tools to combat disinformation.",
+  "paragraphs": [
+   "Attorney General for Pakistan Mansoor Usman Awan discussed the challenges posed by generative artificial intelligence during a seminar organized at Bahria University in Islamabad, Dawn reported. The appearance was also reported by Aaj News.",
+   "According to Dawn, the AGP explained that generative AI blurs the boundary between falsehoods and reality by fabricating bogus experts and news, while also pointing out that advanced technology can simultaneously assist in detecting and combating misinformation."
+  ],
+  "sources": [
+   {
+    "source": "Dawn",
+    "title": "AGP Awan says AI blurs lines between truth and lies but can help counter misinformation",
+    "link": "https://www.dawn.com/news/2052796/agp-awan-says-ai-blurs-lines-between-truth-and-lies-but-can-help-counter-misinformation",
+    "published": "2026-12-21T12:59:13Z",
+    "used_text": "Attorney General for Pakistan (AGP) Mansoor Usman Awan on Monday warned about generative artificial intelligence creating “fabricated news and fictitious experts”, which make it difficult to tell apart what is genuine and what is not. Addressing a seminar at Bahria University in Islamabad, AGP Awan…"
+   },
+   {
+    "source": "Aaj News",
+    "title": "Attorney General Mansoor Usman Awan | AI Risks | Misinformation",
+    "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE1NTkc0MXI3OHZ1aDNaV2NXbFh1bThWOVVib0xNbUluVlNxRTM4amdqUXhDUE44RFF6TThHMzJQNzBkc2F0cGR2bDFvM0VrMFVwYUln?oc=5",
+    "published": "2026-12-21T11:37:06Z",
+    "used_text": ""
+   }
+  ],
+  "created": "2026-12-21T22:36:03Z",
+  "url": "a/2026-12-21-attorney-general-mansoor-usman-awan-highlights-artificial-intelligence-dangers-d0ea.html"
+ },
+ {
+  "id": "c348d28cc90eecf2",
+  "region": "local",
+  "category": "sports",
+  "title": "Pakistan Women Make History With Series Triumph in West Indies",
+  "summary": "Pakistan's women's cricket team has sealed their first-ever ODI series victory on West Indian soil.",
+  "paragraphs": [
+   "The Pakistan women's national cricket team accomplished a historic milestone by securing their first-ever One-Day International series victory in the West Indies, 92 News reported.",
+   "The landmark series triumph marks a significant breakthrough for the national women's cricket setup in foreign conditions, according to 92 News."
+  ],
+  "sources": [
+   {
+    "source": "92 News",
+    "title": "Pakistan women clinch historic first ODI series win in West Indies",
+    "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQczhtSW4xWTlLOFNIV2QzYW1DRjNaNjZzQk5LOFNTakxOSUptYkZHNlYtcG9pUlVlci1HdWpGblE4UGhjUTl0YkRkQlBYS3I4UnpaQVNBU3gyanhMTENGejNOZm5LWV8yMktEVlV5X1JpZ01xMERFOUhRYmotS2RnWlBPenNkT0dZZnZmUFA0REtTa0FTS0V6akhuWERQWGc?oc=5",
+    "published": "2026-12-21T14:21:19Z",
+    "used_text": ""
+   }
+  ],
+  "created": "2026-12-21T22:36:03Z",
+  "url": "a/2026-12-21-pakistan-women-make-history-with-series-triumph-in-west-c348.html"
+ },
+ {
+  "id": "64c7343e2e731d20",
+  "region": "international",
+  "category": "news",
+  "title": "US Congress Moves to Restrict AI Chip Exports to China Following Nvidia Scandal",
+  "summary": "United States lawmakers have approved legislation tightening export controls on artificial intelligence chips following scrutiny surrounding Nvidia.",
+  "paragraphs": [
+   "The United States Congress has passed legislation to impose tighter restrictions on artificial intelligence chip exports, BBC News and CNBC reported. The measures came amid the fallout from a scandal involving Nvidia CEO Jensen Huang, which renewed efforts to restrict China's access to advanced computing technology. According to CNBC, the House approved export control bills sending them to Trump, while the Senate had previously backed tighter controls unanimously.",
+   "Al Jazeera noted that the legislation grants Congress enhanced oversight over AI chip exports and mandates that companies track specific chips. BBC News reported that China pledged to implement countermeasures against the American export restrictions. Lawmakers acted out of concern over preserving the United States' technological edge over China, particularly after Jensen Huang faced questioning in Congress regarding the potential smuggling of chips, according to BBC News."
+  ],
+  "sources": [
+   {
+    "source": "BBC News",
+    "title": "US Congress passes AI chip export restrictions in wake of Nvidia scandal",
+    "link": "https://www.bbc.co.uk/news/articles/ckq66r34m9z0o?at_medium=RSS&at_campaign=rss",
+    "published": "2026-12-21T22:31:20Z",
+    "used_text": "Lawmakers have been increasingly concerned in recent weeks about the US maintaining its edge over China in the battle for chip technology."
+   },
+   {
+    "source": "CNBC",
+    "title": "House passes AI export control bills, sending them to Trump amid Nvidia scandal fallout",
+    "link": "https://www.cnbc.com/2026/12/21/house-ai-chip-export-control-nvidia.html",
+    "published": "2026-12-21T22:08:11Z",
+    "used_text": "Amid Nvidia CEO Jensen Huang's scandal, lawmakers renewed a push to crack down on China's access to advanced AI chips."
+   },
+   {
+    "source": "Al Jazeera",
+    "title": "US House votes to tighten AI chip exports to China amid Nvidia scandal",
+    "link": "https://www.aljazeera.com/news/2026/12/21/us-house-votes-to-tighten-ai-chip-exports-to-china-amid-nvidia-scandal?traffic_source=rss",
+    "published": "2026-12-21T21:55:59Z",
+    "used_text": "The new measures would give Congress greater oversight of AI chip exports and require companies to track certain chips."
+   },
+   {
+    "source": "BBC News",
+    "title": "China vows measures against US laws to restrict AI chip exports",
+    "link": "https://www.bbc.co.uk/news/articles/cqp88nw0nxyyo?at_medium=RSS&at_campaign=rss",
+    "published": "2026-12-21T15:54:41Z",
+    "used_text": "It comes after Nvidia's Jensen Huang was grilled by Congress about whether he knew chips were being smuggled into China."
+   },
+   {
+    "source": "CNBC",
+    "title": "AI trade in focus as Senate passes bill to tighten chip export controls",
+    "link": "https://www.cnbc.com/2026/12/21/briefing-room-chip-exports-nvidia.html",
+    "published": "2026-12-21T12:28:47Z",
+    "used_text": "More fallout from the Nvidia scandal after the U.S. Senate unanimously backed tighter controls on advanced artificial intelligence chips."
+   }
+  ],
+  "created": "2026-12-21T22:36:03Z",
+  "url": "a/2026-12-21-us-congress-moves-to-restrict-ai-chip-exports-to-64c7.html"
+ },
+ {
+  "id": "1e7f2652a197703a",
+  "region": "international",
+  "category": "news",
+  "title": "UN Security Council Selects Catherine Pollard as Caretaker Chief",
+  "summary": "The United Nations Security Council has recommended Catherine Pollard of Guyana to serve as the interim secretary-general.",
+  "paragraphs": [
+   "The United Nations Security Council has chosen Catherine Pollard to lead the organization on an interim basis, Euronews and France 24 reported. Pollard, a top official from Guyana, was officially picked as caretaker UN chief.",
+   "According to Euronews, the Council's resolution explicitly stated that Pollard will not be considered for an appointment as the next permanent secretary-general."
+  ],
+  "sources": [
+   {
+    "source": "Euronews",
+    "title": "Security Council recommends top official Catherine Pollard as caretaker UN chief",
+    "link": "https://www.euronews.com/2026/12/21/security-council-recommends-top-official-catherine-pollard-as-caretaker-un-chief",
+    "published": "2026-12-21T22:07:30Z",
+    "used_text": "The resolution said Pollard would not be considered for appointment as the next permanent secretary-general."
+   },
+   {
+    "source": "France 24",
+    "title": "🔴 Security Council picks Guyana's Catherine Pollard as interim UN secretary-general",
+    "link": "https://www.france24.com/en/americas/20261221-security-council-picks-top-official-catherine-pollard-as-interim-un-chief",
+    "published": "2026-12-21T21:18:17Z",
+    "used_text": ""
+   }
+  ],
+  "created": "2026-12-21T22:36:03Z",
+  "url": "a/2026-12-21-un-security-council-selects-catherine-pollard-as-caretaker-chief-1e7f.html"
+ },
+ {
+  "id": "825d04d17158bd11",
+  "region": "international",
+  "category": "news",
+  "title": "British Man Sentenced to Life for Drugging and Raping Wife in Pelicot-Like Case",
+  "summary": "A UK court has handed down a life sentence to Philip Young for drugging and raping his wife over 13 years.",
+  "paragraphs": [
+   "A British court has sentenced Philip Young to life imprisonment after he pleaded guilty to 56 offences, which included rape, sexual assault, and administering a substance with intent, according to Euronews and DW. Young drugged and raped his wife, arranging for other men found online to abuse her over a span of more than 13 years.",
+   "Al Jazeera reported that the victim, Joanne Young, chose to waive her right to anonymity to encourage other victims to step forward. France 24 and Euronews noted that the proceedings drew comparisons to the case of Gisèle Pelicot in France, where a husband invited dozens of strangers to rape his unconscious wife. DW stated that Young received an order to serve at least 24 years behind bars, while France 24 reported the life sentence was issued with no early release."
+  ],
+  "sources": [
+   {
+    "source": "Al Jazeera",
+    "title": "British court sentences man to life for raping ex-wife in Pelicot-like case",
+    "link": "https://www.aljazeera.com/news/2026/12/21/british-court-sentences-man-to-life-for-raping-ex-wife-in-pelicot-like-case?traffic_source=rss",
+    "published": "2026-12-21T20:59:07Z",
+    "used_text": "Joanne Young chose to waive her anonymity, saying she hoped case would encourage other victims to come forward."
+   },
+   {
+    "source": "Euronews",
+    "title": "UK man handed life sentence for drugging, raping and advertising wife for abuse over 13 years",
+    "link": "https://www.euronews.com/2026/12/21/uk-man-handed-life-sentence-for-drugging-raping-and-advertising-wife-for-abuse-over-13-yea",
+    "published": "2026-12-21T16:23:43Z",
+    "used_text": "The case has drawn comparisons with that of Gisèle Pelicot, whose husband was found guilty in France in 2024 of inviting dozens of men to rape her while she was unconscious."
+   },
+   {
+    "source": "Euronews",
+    "title": "UK man Philip Young jailed for life for drugging and raping wife Joanne",
+    "link": "https://www.euronews.com/video/2026/12/21/uk-man-philip-young-jailed-for-life-for-drugging-and-raping-wife-joanne",
+    "published": "2026-12-21T16:14:03Z",
+    "used_text": "A British man who drugged and raped his wife and arranged for other men to sexually abuse her over more than 13 years has been sentenced to life imprisonment. Philip Young pleaded guilty to 56 offences, including rape, sexual assault and administering a substance with intent."
+   },
+   {
+    "source": "DW",
+    "title": "UK man gets life sentence for drugging, raping his wife",
+    "link": "https://www.dw.com/en/uk-man-gets-life-sentence-for-drugging-raping-his-wife/a-80271507?maca=en-rss-en-all-1573-rdf",
+    "published": "2026-12-21T15:10:00Z",
+    "used_text": "Philip Young has been sentenced to at least 24 years behind bars after pleading guilty to 56 charges. These involved drugging and raping his ex-wife in a case that had similarities to the abuse endured by Gisele Pelicot."
+   },
+   {
+    "source": "France 24",
+    "title": "UK man who raped wife in Pelicot-like case given life sentence",
+    "link": "https://www.france24.com/en/europe/20261221-uk-man-who-raped-wife-in-pelicot-like-case-given-life-sentence",
+    "published": "2026-12-21T14:11:36Z",
+    "used_text": "A British man who raped his unconscious wife and invited strangers found online to sexually abuse her was sentenced by a British judge on Monday to \"life imprisonment\" with no early release. In a case with echoes of the Gisèle Pelicot case in France, Philip Young, a former Conservative councillor,…"
+   }
+  ],
+  "created": "2026-12-21T22:36:03Z",
+  "url": "a/2026-12-21-british-man-sentenced-to-life-for-drugging-and-raping-825d.html"
+ },
+ {
+  "id": "a3bd6869353c17eb",
+  "region": "international",
+  "category": "news",
+  "title": "UN Panel Warns South Sudan Faces Threat of Famine",
+  "summary": "Food security experts warn South Sudan could suffer from famine by March as hunger levels worsen.",
+  "paragraphs": [
+   "United Nations-backed food security experts have issued warnings that parts of South Sudan could be struck by famine in early 2027, according to Al Jazeera and DW. Al Jazeera reported that millions of individuals across the nation are confronting worsening, severe hunger.",
+   "DW reported that the UN food agency is scaling up interventions to head off the impending crisis by the end of March. According to DW, the deepening humanitarian emergency has been intensified by renewed conflict, restrictions on humanitarian aid access, and recent reductions in funding."
+  ],
+  "sources": [
+   {
+    "source": "Al Jazeera",
+    "title": "Famine threatens South Sudan as millions face worsening hunger",
+    "link": "https://www.aljazeera.com/video/newsfeed/2026/12/21/famine-threatens-south-sudan-as-millions-face-worsening-hunger?traffic_source=rss",
+    "published": "2026-12-21T21:41:29Z",
+    "used_text": "A UN-backed panel warns famine could hit parts of South Sudan by March 2027, as millions face severe hunger."
+   },
+   {
+    "source": "DW",
+    "title": "UN food agency scales up efforts to prevent famine in South Sudan",
+    "link": "https://www.dw.com/en/un-food-agency-scales-up-efforts-to-prevent-famine-in-south-sudan/a-80273094?maca=en-rss-en-all-1573-rdf",
+    "published": "2026-12-21T20:46:00Z",
+    "used_text": "UN-backed food security experts have warned that famine could strike parts of South Sudan by the end of March. Renewed fighting, access to aid restrictions and funding cuts have deepened the country’s hunger crisis."
+   }
+  ],
+  "created": "2026-12-21T22:36:03Z",
+  "url": "a/2026-12-21-un-panel-warns-south-sudan-faces-threat-of-famine-a3bd.html"
+ },
+ {
+  "id": "9b79ea881f52c1ab",
+  "region": "international",
+  "category": "news",
+  "title": "French President Macron Proposes New Multinational Mission for Southern Lebanon",
+  "summary": "Emmanuel Macron has visited French peacekeepers in Lebanon and suggested deploying a new international force.",
+  "paragraphs": [
+   "French President Emmanuel Macron visited French troops deployed with the United Nations peacekeeping mission in southern Lebanon, Euronews and France 24 reported. During the visit, Macron praised the French soldiers for carrying out an essential, demanding, and dangerous regional security mission.",
+   "France 24 reported that the trip occurred amid heightened friction between Hezbollah and the Lebanese government. During the visit, Macron proposed the deployment of a new multinational mission in the region and called for an Israeli withdrawal from its occupation in southern Lebanon, noting the ongoing presence of the current UNIFIL mission."
+  ],
+  "sources": [
+   {
+    "source": "Euronews",
+    "title": "Macron calls for 'new multinational mission' in southern Lebanon as he visits French troops",
+    "link": "https://www.euronews.com/2026/12/21/macron-calls-for-new-multinational-mission-in-southern-lebanon-as-he-visits-french-troops",
+    "published": "2026-12-21T20:55:49Z",
+    "used_text": "Macron said French soldiers were carrying out a \"demanding and dangerous mission\" in southern Lebanon, calling it \"essential to the security of the entire region.\""
+   },
+   {
+    "source": "France 24",
+    "title": "Lebanon: Macron visits French peacekeepers",
+    "link": "https://www.france24.com/en/video/20261221-lebanon-macron-visits-french-peacekeepers",
+    "published": "2026-12-21T17:34:46Z",
+    "used_text": "🇱🇧 🇫🇷 French President Emmanuel #Macron visited French peacekeepers in #Lebanon on December 21. His trip comes amid heightened tension between the Lebanese government and #Hezbollah."
+   },
+   {
+    "source": "France 24",
+    "title": "Macron calls for new force, Israeli withdrawal from Lebanon during UN peacekeeper visit",
+    "link": "https://www.france24.com/en/middle-east/20261221-macron-in-lebanon-calls-for-new-international-force-for-southern-lebanon",
+    "published": "2026-12-21T16:13:33Z",
+    "used_text": "French President Emmanuel Macron on Monday suggested deploying ​a new multinational mission in Lebanon and called for Israel to withdraw from its occupation in the south of the country while he visited French troops deployed with the UN ​mission. The current peacekeeping mission known as UNIFIL is…"
+   }
+  ],
+  "created": "2026-12-21T22:36:03Z",
+  "url": "a/2026-12-21-french-president-macron-proposes-new-multinational-mission-for-southern-9b79.html"
+ },
+ {
+  "id": "d8cfdac5fcb7b822",
+  "region": "international",
+  "category": "news",
+  "title": "Egyptian Music Icon Mohamed Mounir Passes Away at 72",
+  "summary": "Renowned Egyptian singer Mohamed Mounir, known as 'The King', has died at the age of 72.",
+  "paragraphs": [
+   "Celebrated Egyptian singer Mohamed Mounir, known popularly as El Malik or 'The King', has died at age 72, Al Jazeera and DW reported.",
+   "According to DW, Mounir was instrumental in bringing his native Nubian culture into the mainstream of Egyptian popular music. DW added that while the singer rarely made political remarks, his songs served as anthems for multiple social and political movements over several decades."
+  ],
+  "sources": [
+   {
+    "source": "Al Jazeera",
+    "title": "Egyptian music legend Mohamed Mounir dies at 72",
+    "link": "https://www.aljazeera.com/video/newsfeed/2026/12/21/egyptian-music-legend-mohamed-mounir-dies-at-72?traffic_source=rss",
+    "published": "2026-12-21T20:50:13Z",
+    "used_text": "El Malik (The King) and Egyptian music legend Mohamed Mounir has died at the age of 72."
+   },
+   {
+    "source": "DW",
+    "title": "Mohamed Mounir, star Egyptian singer, dies at 72",
+    "link": "https://www.dw.com/en/mohamed-mounir-star-egyptian-singer-dies-at-72/a-80269566?maca=en-rss-en-all-1573-rdf",
+    "published": "2026-12-21T12:19:00Z",
+    "used_text": "Mohamed Mounir helped bring his native Nubian culture to popular success in Egypt. Though he rarely commented on politics, his songs became anthems for several political and social movements across the decades."
+   }
+  ],
+  "created": "2026-12-21T22:36:03Z",
+  "url": "a/2026-12-21-egyptian-music-icon-mohamed-mounir-passes-away-at-72-d8cf.html"
+ },
+ {
+  "id": "ac530f9024220eda",
+  "region": "international",
+  "category": "news",
+  "title": "Authorities Shoot Two Polar Bears in Iceland After Rare Sighting",
+  "summary": "Icelandic officials have killed two stray polar bears out of concern for the public's safety.",
+  "paragraphs": [
+   "Officials in Iceland have shot and killed two polar bears following a search operation, DW and BBC News reported. The two animals were identified by authorities as likely being a mother and her cub.",
+   "BBC News reported that police chose to shoot the animals because they were considered unpredictable predators. Both DW and BBC News highlighted that sightings of polar bears are extremely rare in Iceland, as the species is not native to the country."
+  ],
+  "sources": [
+   {
+    "source": "DW",
+    "title": "Iceland kills two stray polar bears over public safety concerns",
+    "link": "https://www.dw.com/en/iceland-kills-two-stray-polar-bears-over-public-safety-concerns/a-80272275?maca=en-rss-en-all-1573-rdf",
+    "published": "2026-12-21T19:48:00Z",
+    "used_text": "Icelandic authorities have killed two polar bears, believed to be a mother and her cub, following an extensive search operation. Polar bear sightings are rare in Iceland, where the animals are not native."
+   },
+   {
+    "source": "BBC News",
+    "title": "Two polar bears killed in Iceland after rare sighting in country",
+    "link": "https://www.bbc.co.uk/news/articles/c5evvjwm0l7no?at_medium=RSS&at_campaign=rss",
+    "published": "2026-12-21T18:58:37Z",
+    "used_text": "The animals, thought to be mother and cub, were shot as they were \"unpredictable predators\", police said."
+   }
+  ],
+  "created": "2026-12-21T22:36:03Z",
+  "url": "a/2026-12-21-authorities-shoot-two-polar-bears-in-iceland-after-rare-ac53.html"
+ },
+ {
+  "id": "e4c90659966f1222",
+  "region": "international",
+  "category": "sports",
+  "title": "Swarm of Bees Halts Football Match in Benin",
+  "summary": "A top-flight football match in Benin was stopped when an aggressive swarm of bees swept across the pitch.",
+  "paragraphs": [
+   "A top-flight football fixture in Benin had to be suspended after an unexpected invasion by a swarm of bees, France 24, Al Jazeera, and BBC News reported.",
+   "France 24 reported that players were forced to dive onto the ground and crawl toward the safety of the changing rooms to escape the insects. BBC News and Al Jazeera confirmed the match was halted as players took evasive cover."
+  ],
+  "sources": [
+   {
+    "source": "France 24",
+    "title": "Benin footballers duck for cover as bees swarm pitch",
+    "link": "https://www.france24.com/en/africa/20261221-benin-footballers-duck-for-cover-as-bees-swarm-pitch",
+    "published": "2026-12-21T16:25:34Z",
+    "used_text": "A football match in Benin took an unexpected turn when a swarm of bees invaded the pitch, sending players diving to the ground and crawling towards the changing rooms."
+   },
+   {
+    "source": "Al Jazeera",
+    "title": "Football match in Benin halted after swarm of bees invades pitch",
+    "link": "https://www.aljazeera.com/video/newsfeed/2026/12/21/football-match-in-benin-halted-after-swarm-of-bees-invades-pitch?traffic_source=rss",
+    "published": "2026-12-21T14:01:14Z",
+    "used_text": "A football match in Benin was halted after a swarm of bees invaded the pitch, forcing players to take cover."
+   },
+   {
+    "source": "BBC News",
+    "title": "Buzz off! Swarm of bees stops game in Benin",
+    "link": "https://www.bbc.co.uk/sport/football/videos/cmgeedvy0jvlo?at_medium=RSS&at_campaign=rss",
+    "published": "2026-12-21T13:11:29Z",
+    "used_text": "Watch the moment a swarm of bees forced a top-flight game in Benin to be briefly suspended as the players were forced to take evasive action."
+   }
+  ],
+  "created": "2026-12-21T22:36:03Z",
+  "url": "a/2026-12-21-swarm-of-bees-halts-football-match-in-benin-e4c9.html"
+ },
+ {
+  "id": "408b591feffd0a46",
+  "region": "international",
+  "category": "sports",
+  "title": "Manchester United Sinks to Bottom of the Premier League",
+  "summary": "Manchester United has dropped to the very bottom of the Premier League table ahead of Christmas.",
+  "paragraphs": [
+   "Manchester United has slumped to rock bottom of the Premier League table, Al Jazeera and BBC News reported. According to Al Jazeera, a defeat against Arsenal confirmed that the club will spend Christmas Day in last place, marking a 90-year low point for the team.",
+   "BBC News noted that the club faces an uphill battle to escape the relegation zone and is contemplating January transfer targets, including a striker, a center-back, and a left-back. Additionally, BBC News reported interest from Manchester United in Espanyol striker Roberto Fernandez."
+  ],
+  "sources": [
+   {
+    "source": "Al Jazeera",
+    "title": "Manchester United go rock bottom of the Premier League",
+    "link": "https://www.aljazeera.com/video/newsfeed/2026/12/21/manchester-united-go-rock-bottom-of-the-premier-league?traffic_source=rss",
+    "published": "2026-12-21T21:28:35Z",
+    "used_text": "Al Jazeera’s Ahmed Ghoneim joins Man United fans as they slumped to rock bottom of the Premier League table."
+   },
+   {
+    "source": "BBC News",
+    "title": "Man Utd want Espanyol's Fernandez - Tuesday's gossip",
+    "link": "https://www.bbc.co.uk/sport/football/articles/cm7885gnddp0o?at_medium=RSS&at_campaign=rss",
+    "published": "2026-12-21T20:47:06Z",
+    "used_text": "Manchester United are interested in Espanyol striker Roberto Fernandez, Liverpool will not sell Rio Ngumoha and Arsenal want Danish midfielder Victor Froholdt."
+   },
+   {
+    "source": "BBC News",
+    "title": "Striker, centre-back, left-back - rock bottom Man Utd's January transfer plan",
+    "link": "https://www.bbc.co.uk/sport/football/articles/cmvggxz6ve3wo?at_medium=RSS&at_campaign=rss",
+    "published": "2026-12-21T14:14:15Z",
+    "used_text": "Manchester United need to buy their way out of trouble at the bottom of the Premier League. It might not be easy"
+   },
+   {
+    "source": "Al Jazeera",
+    "title": "Manchester United fans watch their team sink to 90-year low",
+    "link": "https://www.aljazeera.com/video/newsfeed/2026/12/21/manchester-united-fans-watch-their-team-sink-to-90-year-low?traffic_source=rss",
+    "published": "2026-12-21T11:43:14Z",
+    "used_text": "Defeat against Arsenal means United will be bottom of the Premier League on Christmas Day."
+   }
+  ],
+  "created": "2026-12-21T22:36:03Z",
+  "url": "a/2026-12-21-manchester-united-sinks-to-bottom-of-the-premier-league-408b.html"
+ },
+ {
   "id": "2b24127b559421ed",
   "region": "local",
   "category": "news",
@@ -3240,365 +3794,5 @@
   ],
   "created": "2026-12-19T09:06:42Z",
   "url": "a/2026-12-19-bayern-munich-close-gap-on-bundesliga-leaders-with-bremen-ac74.html"
- },
- {
-  "id": "aafb26ed9b368bc1",
-  "region": "international",
-  "category": "news",
-  "title": "US Congress Overrides Trump Veto on Jeffrey Epstein Records Bill",
-  "summary": "United States lawmakers have successfully overturned President Donald Trump's veto of legislation mandating the release of files concerning Jeffrey Epstein.",
-  "paragraphs": [
-   "The United States Congress has voted to override President Donald Trump's veto of the Epstein Files Transparence Act II, DW and France 24 reported. According to France 24, lawmakers voted overwhelmingly on Thursday, with Republicans joining Democrats to pass the measure requiring the release of additional files linked to late sex offender Jeffrey Epstein. France 24 noted that the administration is now considering a legal challenge, while Trump stated he has nothing to hide.",
-   "DW reported that the legislation has now taken effect following the historic vote. Al Jazeera noted that presidential vetoes have been overridden only 112 times in US history, frequently during significant political clashes between the executive and legislative branches."
-  ],
-  "sources": [
-   {
-    "source": "DW",
-    "title": "What'll happen with Epstein files after Congress overrides Trump veto?",
-    "link": "https://www.dw.com/en/what-ll-happen-with-epstein-files-after-congress-overrides-trump-veto/a-80264884?maca=en-rss-en-all-1573-rdf",
-    "published": "2026-12-18T19:17:00Z",
-    "used_text": "In a historic vote, the US Congress overturned the president's veto of the Epstein Files Transparence Act II, which has now gone into effect. What's next?"
-   },
-   {
-    "source": "France 24",
-    "title": "US Congress overrides Trump's Epstein veto in humiliating rebuke",
-    "link": "https://www.france24.com/en/video/20261218-us-congress-overrides-trump-s-epstein-veto-in-humiliating-rebuke",
-    "published": "2026-12-18T15:48:57Z",
-    "used_text": "US lawmakers voted overwhelmingly Thursday to override Donald Trump's veto of a bill to force the release of more files on Jeffrey Epstein, with Republicans joining Democrats to hand a stunning rebuke to the weakened president. Trump, whose second presidency has been dogged by the scandal over the…"
-   },
-   {
-    "source": "France 24",
-    "title": "Epstein files: Trump says he has ‘nothing to hide’ as Congress overrides veto",
-    "link": "https://www.france24.com/en/epstein-files-trump-says-he-has-nothing-to-hide-as-congress-overrides-veto",
-    "published": "2026-12-18T15:42:49Z",
-    "used_text": "US President Donald Trump says he has \"nothing to hide\" after Congress stunningly overturned his veto on a bill to force the release of files on late sex offender Jeffrey Epstein."
-   },
-   {
-    "source": "France 24",
-    "title": "Congress overrides Trump's veto of the Epstein bill - what happens now?",
-    "link": "https://www.france24.com/en/americas/20261218-congress-overrides-trump-s-veto-of-the-epstein-bill-what-happens-now",
-    "published": "2026-12-18T15:00:51Z",
-    "used_text": "US lawmakers on Thursday overrode President Donald Trump’s veto of a bill seeking the release of more records relating to disgraced financier Jeffrey Epstein in an overwhelming rebuke of the White House. The administration is now considering a legal challenge to the law."
-   },
-   {
-    "source": "Al Jazeera",
-    "title": "From Trump to Reagan, Nixon to Roosevelt: a history of US veto overrides",
-    "link": "https://www.aljazeera.com/news/2026/12/18/from-trump-to-reagan-nixon-to-roosevelt-a-history-of-us-veto-overrides?traffic_source=rss",
-    "published": "2026-12-18T11:35:05Z",
-    "used_text": "US presidential vetoes have been overridden only 112 times, often amid dramatic political clashes in Congress."
-   }
-  ],
-  "created": "2026-12-18T19:44:35Z",
-  "url": "a/2026-12-18-us-congress-overrides-trump-veto-on-jeffrey-epstein-records-aafb.html"
- },
- {
-  "id": "915bf51e8f6d3362",
-  "region": "international",
-  "category": "news",
-  "title": "Migrant Vessel Capsizes Off Lampedusa Resulting in Multiple Fatalities",
-  "summary": "A rubber boat carrying migrants from Libya has wrecked near the Italian island of Lampedusa on International Migrants Day.",
-  "paragraphs": [
-   "At least 15 women and children drowned after a rubber dinghy struck rocks and overturned off Italy's Lampedusa island, according to France 24 and DW. BBC News reported at least 14 fatalities, specifying eight women and six children among the dead, while another France 24 report placed the death toll at at least 16. BBC News and France 24 confirmed that 32 people were rescued from the water.",
-   "The vessel originally departed from Libya carrying roughly 50 people, according to DW, while Al Jazeera reported 49 individuals on board. DW noted the tragedy lifted the Mediterranean death toll for the year to nearly 2,000, coinciding with International Migrants Day."
-  ],
-  "sources": [
-   {
-    "source": "France 24",
-    "title": "15 women and children drown as migrant boat hits rocks off Lampedusa",
-    "link": "https://www.france24.com/en/video/20261218-15-women-and-children-drown-as-migrant-boat-hits-rocks-off-lampedusa",
-    "published": "2026-12-18T15:45:57Z",
-    "used_text": "At least 15 women and children drowned on Friday after their rubber dinghy hit rocks as they tried to reach Italy's Lampedusa island in the dark. The boat capsized \"just metres from safety\" as the world marks International Migrants Day, said the Save the Children charity. Thirty-two people were…"
-   },
-   {
-    "source": "DW",
-    "title": "At least 15 people drown after boat capsizes off Italy's Lampedusa",
-    "link": "https://www.dw.com/en/at-least-15-people-drown-after-boat-capsizes-off-italy-s-lampedusa/a-80262717?maca=en-rss-en-all-1573-rdf",
-    "published": "2026-12-18T15:35:00Z",
-    "used_text": "The victims were on a boat carrying about 50 people when it left Libya on Wednesday. The drownings, which pushed this year's Mediterranean death toll to nearly 2,000, happened on International Migrants Day."
-   },
-   {
-    "source": "Al Jazeera",
-    "title": "Boat sinks off Italy’s Lampedusa killing at least 15 migrants",
-    "link": "https://www.aljazeera.com/news/2026/12/18/shipwreck-off-italys-lampedusa-kills-at-least-15-migrants?traffic_source=rss",
-    "published": "2026-12-18T14:55:45Z",
-    "used_text": "Dinghy with 49 aboard set off from Libya before hitting rocks off the Italian island."
-   },
-   {
-    "source": "BBC News",
-    "title": "At least 14 migrants dead as dinghy hits rocks off Italian island",
-    "link": "https://www.bbc.co.uk/news/articles/c9gklllyxd5xo?at_medium=RSS&at_campaign=rss",
-    "published": "2026-12-18T11:57:00Z",
-    "used_text": "Eight of them were women and six were children. A further 32 people were rescued, while several others remain missing."
-   },
-   {
-    "source": "France 24",
-    "title": "15 women and children drown as migrant boat hits rocks off Lampedusa",
-    "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOU1NIaTR1ZFFrUGl5b3IxV1hzNm1WTWt6ZHVDNXg3YTVfaDdMNkJqYV9HZ3M0Vk9qc3ZUSXdVUTdfYWJoR2pwdUo5TF9OX1EwbUMxTG52TnloZ29HOE1OX0lGa2N3NUh2akd1MmVscV9GYmpPU0Vxb0ZhMWF3UUNKX2tfZnBRLUxRZGRhQzdpVHdTN21xY3lmV2hWMGxZUDVzZmJYSk5GdE4tdFU5YmZEWDRCTFRtZw?oc=5",
-    "published": "2026-12-18T11:35:33Z",
-    "used_text": ""
-   },
-   {
-    "source": "France 24",
-    "title": "At least 16 women and children drown in migrant shipwreck off Lampedusa",
-    "link": "https://www.france24.com/en/italy/20261218-at-least-15-women-and-children-drown-in-migrant-shipwreck-off-lampedusa",
-    "published": "2026-12-18T11:35:33Z",
-    "used_text": "At least 16 women and children drowned on Friday when a migrant boat from Libya capsized near Italy's Lampedusa island. The tragedy, which happened on International Migrants Day, has renewed calls to address deadly crossings in the central Mediterranean."
-   }
-  ],
-  "created": "2026-12-18T19:44:35Z",
-  "url": "a/2026-12-18-migrant-vessel-capsizes-off-lampedusa-resulting-in-multiple-fatalities-915b.html"
- },
- {
-  "id": "602e3b393572903f",
-  "region": "international",
-  "category": "news",
-  "title": "Death Toll Climbs to 42 in Indian Coal Mine Explosion",
-  "summary": "The casualty count from a coal mine disaster in India has increased to 42 as safety concerns surface across the sector.",
-  "paragraphs": [
-   "The number of deaths resulting from a blast at an Indian coal mine has risen to at least 42, France 24, Euronews, and NHK World reported. According to Euronews, emergency teams had penetrated approximately 2.9 kilometres into the mine by early Friday before rescue operations were temporarily halted due to damage to the facility's ventilation system.",
-   "France 24 reported that the tragedy highlights serious cracks within India's growing coal industry, arguing that operations exploit vulnerable workers while ignoring miner safety standards."
-  ],
-  "sources": [
-   {
-    "source": "France 24",
-    "title": "The human cost of India’s growing coal industry",
-    "link": "https://www.france24.com/en/asia-pacific/20261218-the-human-cost-of-india-s-growing-coal-industry",
-    "published": "2026-12-18T19:27:44Z",
-    "used_text": "A tragedy at a mine that has so far led to the deaths of at least of 42 people shows how the cracks in India’s growing coal sector exploit the most vulnerable and turn a blind eye to the safety of miners."
-   },
-   {
-    "source": "Euronews",
-    "title": "Death toll at Indian coal mine blast rises to 42 as rescue efforts temporarily pause",
-    "link": "https://www.euronews.com/2026/12/18/death-toll-at-indian-coal-mine-blast-rises-to-42-as-rescue-efforts-temporarily-pause",
-    "published": "2026-12-18T13:29:15Z",
-    "used_text": "Rescuers had advanced about 2.9 kilometres into the mine by early Friday before operations were suspended due to a damaged ventilation system, the company said."
-   },
-   {
-    "source": "NHK World",
-    "title": "India coal mine blast: Death toll climbs to 42",
-    "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE9lcGl2akVjZVdScUJMdnlvRE5Bc1dncU5UdXRYVnFlRWhpTU5FNVBLQzZ3dnhVOUc3bkFPaFhaNWJzbEVWdmtHZWFKUXdvRVZhSnFzYVVmUUlhaS1Zd1c5V184OA?oc=5",
-    "published": "2026-12-18T12:42:35Z",
-    "used_text": ""
-   }
-  ],
-  "created": "2026-12-18T19:44:35Z",
-  "url": "a/2026-12-18-death-toll-climbs-to-42-in-indian-coal-mine-602e.html"
- },
- {
-  "id": "68855b212dee5be0",
-  "region": "international",
-  "category": "news",
-  "title": "European Union Expands Accession Talks with Ukraine and Moldova",
-  "summary": "The European Union has moved ahead with accession negotiations for Ukraine and Moldova after Hungary withdrew its veto.",
-  "paragraphs": [
-   "The European Union has opened all remaining negotiating chapters for the accession bids of Ukraine and Moldova, France 24 and Euronews reported. Euronews noted that Hungary lifted its veto, allowing all clusters to proceed, though wartime conditions, national scale, and agricultural matters complicate Kyiv's process. Ukraine has completed only 15% of necessary reforms.",
-   "According to Euronews, Moldova is positioned to advance more rapidly and aims to conclude its accession negotiations by 2028. France 24 reported that the step marks meaningful progress toward membership despite past obstacles and ongoing wartime hurdles."
-  ],
-  "sources": [
-   {
-    "source": "France 24",
-    "title": "'Shared success': Ukraine, Moldova reach milestone in EU accession bids",
-    "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNMlVJeFhTRC1OcENWa3VzRjVsbUtoTkdtSjVZRVg3bl9VRFF2Qm80NW5xbXlCWnppSHRaR2JMcW1jdjVpNW9WQ1NIa2FsaHlDX25XQ2d6eTMtRmVNUVR5N0dHLUh2MFBaS1Z0NzZyX1NYUFBJbnFDNE5IbTQ0akpyM0xsQlBuMFNHQzdPLVprVzdncGNvS3kyTTh6NlJobV9FR3h1ZGJSV242NWthaF95bA?oc=5",
-    "published": "2026-12-18T13:58:32Z",
-    "used_text": ""
-   },
-   {
-    "source": "France 24",
-    "title": "'Shared success': Ukraine, Moldova reach milestone in EU accession bids",
-    "link": "https://www.france24.com/en/europe/20261218-shared-success-ukraine-moldova-reach-milestone-in-eu-accession-bids",
-    "published": "2026-12-18T13:58:32Z",
-    "used_text": "The European Union opened the remaining areas of accession negotiations with Ukraine and Moldova, marking progress in their bids to join the bloc. The move brings Kyiv closer to its goal despite delays linked to Hungary and wartime challenges."
-   },
-   {
-    "source": "Euronews",
-    "title": "Hungary lifts its veto on Ukraine’s EU accession. But the real winner is Moldova",
-    "link": "https://www.euronews.com/2026/12/18/hungary-lifts-its-veto-on-ukraines-eu-accession-but-the-real-winner-is-moldova",
-    "published": "2026-12-18T11:29:43Z",
-    "used_text": "Hungary has lifted its veto, so all clusters are open for Ukraine and Moldova. Moldova, which aims to finish talks by 2028, is set to pull ahead. Ukraine has done only 15% of the required reforms, and the war, its size and farming make its bid much harder."
-   }
-  ],
-  "created": "2026-12-18T19:44:35Z",
-  "url": "a/2026-12-18-european-union-expands-accession-talks-with-ukraine-and-moldova-6885.html"
- },
- {
-  "id": "b3d423771924f731",
-  "region": "international",
-  "category": "news",
-  "title": "Japan Overhauls Defense Strategy and Approves Budget Expansion",
-  "summary": "Japan has updated its national security strategy and approved defense spending hikes, citing regional crisis concerns.",
-  "paragraphs": [
-   "The Japanese government announced a major overhaul of its national security strategy on Friday, approving steep increases to its defense budget, France 24 and DW reported. Both outlets noted that authorities cited a strong sense of crisis as the primary driver behind the shift.",
-   "According to DW, the policy adjustment marks Japan's largest postwar military expansion and will prepare the nation to fight in an extended regional conflict. France 24 reported that Prime Minister Sanae Takaichi has established national defense as a central priority of her conservative agenda."
-  ],
-  "sources": [
-   {
-    "source": "France 24",
-    "title": "Japan overhauls defence strategy citing 'strong sense of crisis'",
-    "link": "https://www.france24.com/en/video/20261218-japan-overhauls-defence-strategy-citing-strong-sense-of-crisis",
-    "published": "2026-12-18T15:55:31Z",
-    "used_text": "Japan overhauled its national security strategy and approved sharp increases to the defence budget on Friday due to a \"strong sense of crisis\", the government announced. Prime Minister Sanae Takaichi, seen as a China hawk, has made national defence a priority of her conservative agenda. FRANCE 24's…"
-   },
-   {
-    "source": "DW",
-    "title": "Japan embarks on largest postwar military buildup",
-    "link": "https://www.dw.com/en/japan-embarks-on-largest-postwar-military-buildup/a-80261392?maca=en-rss-en-all-1573-rdf",
-    "published": "2026-12-18T12:31:00Z",
-    "used_text": "Japan has revamped its security strategy and hiked its defense budget with the government citing \"a strong sense of crisis\" as prompting the move. The shift will allow Japan to fight in a prolonged regional conflict."
-   }
-  ],
-  "created": "2026-12-18T19:44:35Z",
-  "url": "a/2026-12-18-japan-overhauls-defense-strategy-and-approves-budget-expansion-b3d4.html"
- },
- {
-  "id": "49db0bf81043a1fb",
-  "region": "international",
-  "category": "news",
-  "title": "German States Support Motion to Review Potential AfD Ban",
-  "summary": "German regional states have endorsed an assessment to determine whether the far-right AfD party can be banned under constitutional law.",
-  "paragraphs": [
-   "Germany's upper house of parliament has approved a non-binding motion to explore a possible ban on the far-right Alternative for Germany party, Sky News reported. BBC News noted that 12 of Germany's 16 federal states supported establishing a commission to examine whether prohibiting the AfD would comply with the constitution.",
-   "According to DW, the initiative has triggered visible divisions within Germany's governing coalition regarding how to address the party. DW also reported that the AfD accused rival politicians of trying to sideline the organization."
-  ],
-  "sources": [
-   {
-    "source": "BBC News",
-    "title": "German states back commission to assess possible ban on far-right AfD",
-    "link": "https://www.bbc.co.uk/news/articles/cm7022219kl4o?at_medium=RSS&at_campaign=rss",
-    "published": "2026-12-18T15:51:58Z",
-    "used_text": "Twelve of Germany's 16 states have backed the move to examine whether a ban on the AfD would be possible under the constitution."
-   },
-   {
-    "source": "Sky News",
-    "title": "German states back motion which could lead to ban of far-right AfD party",
-    "link": "https://news.sky.com/story/german-states-back-motion-which-could-lead-to-ban-of-far-right-afd-party-13625362",
-    "published": "2026-12-18T15:46:00Z",
-    "used_text": "Germany’s upper house of parliament has backed a non-binding motion which could lead to a ban on the far-right Alternative for Germany (AfD) party."
-   },
-   {
-    "source": "DW",
-    "title": "Germany news: Coalition divided over approach to AfD ban",
-    "link": "https://www.dw.com/en/germany-news-coalition-divided-over-approach-to-afd-ban/live-80260581?maca=en-rss-en-all-1573-rdf",
-    "published": "2026-12-18T13:05:00Z",
-    "used_text": "Germany's governing coalition showed signs of division over a possible ban on the far-right AfD. The party itself accused its political opponents of trying to sideline it. Follow DW for the latest."
-   }
-  ],
-  "created": "2026-12-18T19:44:35Z",
-  "url": "a/2026-12-18-german-states-support-motion-to-review-potential-afd-ban-49db.html"
- },
- {
-  "id": "18bd404ac62cc0e4",
-  "region": "international",
-  "category": "news",
-  "title": "Belgian Authorities Seize Thousands of Works in Art Forgery Inquiry",
-  "summary": "Investigators in Belgium have confiscated up to 6,500 counterfeit pieces of art during an international probe.",
-  "paragraphs": [
-   "Judicial authorities in Belgium have seized thousands of artworks as part of an investigation into international forgery, Al Jazeera and Euronews reported. Euronews indicated that up to 6,500 pieces were confiscated.",
-   "According to Euronews, Belgian officials directed a search at a Pablo Picasso exhibition held in western France, where an expert review determined that nearly every examined piece was counterfeit. Al Jazeera reported that the probe focuses on fakes imitating works by Pablo Picasso, Claude Monet, and Salvador Dali."
-  ],
-  "sources": [
-   {
-    "source": "Al Jazeera",
-    "title": "Belgian forgery investigators seize thousands of artworks",
-    "link": "https://www.aljazeera.com/news/2026/12/18/belgian-forgery-investigators-seize-thousands-of-artworks?traffic_source=rss",
-    "published": "2026-12-18T17:04:16Z",
-    "used_text": "Investigation focuses on counterfeits of works by Pablo Picasso, Claude Monet and Salvador Dali, among others."
-   },
-   {
-    "source": "Euronews",
-    "title": "Belgium seizes up to 6,500 artworks in international forgery probe",
-    "link": "https://www.euronews.com/2026/12/18/belgium-seizes-up-to-6500-artworks-in-international-forgery-probe",
-    "published": "2026-12-18T14:55:10Z",
-    "used_text": "Belgian judicial authorities ordered a search at a Pablo Picasso exhibition in western France, and an expert assessment concluded that \"almost all of the pieces examined were counterfeits\"."
-   }
-  ],
-  "created": "2026-12-18T19:44:35Z",
-  "url": "a/2026-12-18-belgian-authorities-seize-thousands-of-works-in-art-forgery-18bd.html"
- },
- {
-  "id": "355171d7b729ca73",
-  "region": "international",
-  "category": "news",
-  "title": "Historic Wooden Church in Zaporizhzhia Destroyed by Russian Attack",
-  "summary": "A Russian military strike has burnt down a historic Cossack wooden church in Zaporizhzhia, Ukraine.",
-  "paragraphs": [
-   "A Russian strike has destroyed a historic Cossack-style wooden church in Zaporizhzhia, according to Al Jazeera and Euronews. Video footage showed the structure completely engulfed in flames following the attack, Al Jazeera reported.",
-   "Euronews stated that the destroyed sanctuary was situated on Khortytsia Island, citing details provided by Ukraine's emergency services."
-  ],
-  "sources": [
-   {
-    "source": "Al Jazeera",
-    "title": "Russian strike sets wooden Ukrainian church ablaze",
-    "link": "https://www.aljazeera.com/video/newsfeed/2026/12/18/aje-onl-nf_russian-strike-sets-ukrainian-church-ablaze-181226?traffic_source=rss",
-    "published": "2026-12-18T16:17:39Z",
-    "used_text": "Footage shows a wooden Cossack-style church engulfed in flames in Zaporizhzhia, Ukraine, after a Russian strike."
-   },
-   {
-    "source": "Euronews",
-    "title": "Russian strike destroys historic Cossack church in Ukraine's Zaporizhzhia",
-    "link": "https://www.euronews.com/video/2026/12/18/russian-strike-destroys-historic-cossack-church-in-ukraines-zaporizhzhia",
-    "published": "2026-12-18T15:30:49Z",
-    "used_text": "A historic Cossack-style church on Khortytsia Island in Zaporizhzhia was destroyed by fire after a Russian strike, according to Ukraine's emergency services."
-   }
-  ],
-  "created": "2026-12-18T19:44:35Z",
-  "url": "a/2026-12-18-historic-wooden-church-in-zaporizhzhia-destroyed-by-russian-attack-3551.html"
- },
- {
-  "id": "ebe50bf7d44e0f0a",
-  "region": "international",
-  "category": "sports",
-  "title": "Netflix Secures US Broadcast Rights for 2030 and 2034 Men's World Cups",
-  "summary": "Streaming service Netflix has agreed to a multi-billion-pound deal to broadcast the men's FIFA World Cups in the US.",
-  "paragraphs": [
-   "Netflix has acquired the United States broadcasting rights for the 2030 and 2034 men's World Cups, BBC News and Euronews reported. BBC News valued the broadcast package at £3.1bn.",
-   "According to Euronews, the winning bid carries an estimated value of roughly $3.8 billion. Euronews noted that Fox Sports had previously held the English-language broadcast rights in the United States for the past three editions of the men's and women's tournaments."
-  ],
-  "sources": [
-   {
-    "source": "BBC News",
-    "title": "The future is now? Breaking down Netflix's £3.1bn World Cup swoop",
-    "link": "https://www.bbc.co.uk/sport/football/articles/cqx2e20mdg6ko?at_medium=RSS&at_campaign=rss",
-    "published": "2026-12-18T18:24:59Z",
-    "used_text": "BBC Sport looks at Netflix's £3.1bn deal to show the 2030 and 2034 men's World Cups in the United States."
-   },
-   {
-    "source": "Euronews",
-    "title": "Netflix lands US broadcast rights for 2030 and 2034 men's football World Cups",
-    "link": "https://www.euronews.com/2026/12/18/netflix-lands-us-broadcast-rights-for-2030-and-2034-mens-football-world-cups",
-    "published": "2026-12-18T08:20:59Z",
-    "used_text": "Fox Sports had held the US English-language broadcasting rights to the last three editions of both the men's and women's World Cups. Netflix's winning bid for the 2030 and 2034 men's tournaments is reported to have been valued at around $3.8 billion."
-   }
-  ],
-  "created": "2026-12-18T19:44:35Z",
-  "url": "a/2026-12-18-netflix-secures-us-broadcast-rights-for-2030-and-2034-ebe5.html"
- },
- {
-  "id": "a4af3a51f26ecd07",
-  "region": "international",
-  "category": "sports",
-  "title": "Charlotte Dujardin Wins Seventh London Dressage World Cup Freestyle Title",
-  "summary": "British equestrian Charlotte Dujardin has secured a record-breaking seventh London freestyle dressage championship.",
-  "paragraphs": [
-   "Three-time Olympic champion Charlotte Dujardin won the dressage World Cup freestyle event at the London International Horse Show riding Brave Heart, BBC News reported. The result delivered her two victories in two days at the competition.",
-   "According to BBC News, the triumph represents a record-breaking seventh dressage World Cup Grand Prix freestyle title for Dujardin in London."
-  ],
-  "sources": [
-   {
-    "source": "BBC News",
-    "title": "Dujardin secures double triumph in London",
-    "link": "https://www.bbc.co.uk/sport/equestrian/articles/cr78289l533go?at_medium=RSS&at_campaign=rss",
-    "published": "2026-12-18T18:45:50Z",
-    "used_text": "Three-time Olympic champion Charlotte Dujardin makes it two wins in two days as she rides Brave Heart to victory in the dressage World Cup freestyle event at the London International Horse Show."
-   },
-   {
-    "source": "BBC News",
-    "title": "Dujardin wins record seventh London dressage title",
-    "link": "https://www.bbc.co.uk/sport/equestrian/videos/cj62p2lv31k4o?at_medium=RSS&at_campaign=rss",
-    "published": "2026-12-18T17:55:02Z",
-    "used_text": "Charlotte Dujardin claims a record-breaking seventh dressage World Cup Grand Prix freestyle title at the London International Horse Show."
-   }
-  ],
-  "created": "2026-12-18T19:44:35Z",
-  "url": "a/2026-12-18-charlotte-dujardin-wins-seventh-london-dressage-world-cup-freestyle-a4af.html"
  }
 ]

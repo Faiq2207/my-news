@@ -1,5 +1,559 @@
 [
  {
+  "id": "4c0a224c0c7e9eba",
+  "region": "local",
+  "category": "news",
+  "title": "Pakistan Highlights Evidence of Indian and Afghan Nexus in Reko Diq Attack",
+  "summary": "Military and diplomatic officials have presented findings linking Indian facilitation and Afghan territory to the deadly attack at Reko Diq.",
+  "paragraphs": [
+   "Director General of Inter-Services Public Relations Lieutenant General Ahmed Sharif Chaudhry presented details showing Indian and Afghan involvement in the Reko Diq attack, as reported by Dawn. Dawn and ARY News noted that the DG ISPR described the incident as transnational terrorism and premeditated murder, with ARY News adding that the Foreign Secretary and DG ISPR stated the operation was executed with Indian facilitation from Afghan soil.",
+   "According to Samaa and Geo News, the DG ISPR briefed diplomats and vowed that all individuals who facilitated the assault would be held accountable. Samaa also reported that the DG ISPR criticized New Delhi during his remarks, describing India as a terrorist state."
+  ],
+  "sources": [
+   {
+    "source": "Dawn",
+    "title": "‘Transnational terrorism’: DG ISPR details India-Afghanistan nexus behind Reko Diq attack",
+    "link": "https://www.dawn.com/news/2052793/transnational-terrorism-dg-ispr-details-india-afghanistan-nexus-behind-reko-diq-attack",
+    "published": "2026-12-21T18:19:16Z",
+    "used_text": "Inter-Services Public Relations (ISPR) Director General Lieutenant General Ahmed Sharif Chaudhry on Monday presented evidence of Indian and Afghan involvement in the Reko Diq attack, describing it as “cold-blooded, premeditated murder” and an act of transnational terrorism. Earlier this month,…"
+   },
+   {
+    "source": "Samaa",
+    "title": "'Terrorist India, not shining India': ISPR DG targets New Delhi",
+    "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNQXA3bkVDYnRnYk1XNWVaQlFXcHRYZHAwTnZ6Ty1rVVRLVGREcXFVT0pySlFFdGVvVHBNQmtpRGNKOE0yc2dqUmNuRkFIUlNBSmJOQkg0WGpyZTdQUmZ1STNJdDU4WHlqc3pqemxwQm1JNUxucDNnRDBER3lnQlhqYzF4S1VXR29Ja0xUTjdkMG9qMm1XRkE?oc=5",
+    "published": "2026-12-21T17:01:59Z",
+    "used_text": ""
+   },
+   {
+    "source": "ARY News",
+    "title": "Reko Diq attack carried out with Indian facilitation from Afghan soil: DG ISPR, Foreign Secretary",
+    "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOUHJUb0tsZkFyR2IzWVRsUHUzMnNhUEItUk5oODh5eEdkLVZVWFdqd0h5X3ZvblVfWGM0OEVVMjRCYjlncmxIeXlHN0ZJRnM3VXoyRHpONVdCQkJTd2pmcmNGWERkcC1NQ1lZT3RTYlFUX0hwN3VjRDM3V3VmT29DRllGb3Z4TlZqclBYUmJUS2xlRWlXMTQzWTZrSVVqTmlBRGxoTXZKUVNfTjdfRzB0VF9sNEg?oc=5",
+    "published": "2026-12-21T13:46:10Z",
+    "used_text": ""
+   },
+   {
+    "source": "ARY News",
+    "title": "Reko Diq attack carried out with Indian facilitation from Afghan soil: DG ISPR, Foreign Secretary",
+    "link": "https://arynews.tv/reko-diq-attack-carried-out-with-indian-facilitation-from-afghan-soil-dg-ispr-foreign-secretary",
+    "published": "2026-12-21T13:46:10Z",
+    "used_text": "Reko Diq attack carried out with Indian facilitation from Afghan soil: DG ISPR, Foreign Secretary"
+   },
+   {
+    "source": "Samaa",
+    "title": "Live: ISPR DG briefs diplomats on Reko Diq terrorist attack",
+    "link": "https://news.google.com/rss/articles/CBMiRkFVX3lxTE4yWGhlQTJ3OWdCODlIZWRTa25NQWNXN09CTWtfV0FjcGREM1BEUDdZODg4SmU0S2FPX1QzOFpPYXNRNHpxUkE?oc=5",
+    "published": "2026-12-21T13:20:05Z",
+    "used_text": ""
+   },
+   {
+    "source": "Geo News",
+    "title": "All facilitators of Reko Diq attack will be brought to justice, vows ISPR chief",
+    "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxOWjhGRGJCTnFneVY5dEFSZ25YM0JPMTlNMkZ3NVRQVzJOMGw0ckdMTGwybHZ3WkN1QXNvMWoxRlZNMXdkV2oyQzhLZkRfYUt5ZEN0YWU0Y0huWUN6SWIyQS0wNkFibDNfdGpTSWVEd3lvWDdIRXRyY0NybEFyT3VUOXR0QzlFa2JDT3dta3RPVlBSWGVYYXhhSTlfUnZZcVBQVGRoOGZuTGpITG5MU1BmSkY5ZFdqTXRhelNILUN3?oc=5",
+    "published": "2026-12-21T12:11:00Z",
+    "used_text": ""
+   },
+   {
+    "source": "Aaj News",
+    "title": "Reko Diq Incident | DG ISPR and Foreign Secretary to Brief Media",
+    "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNY1A1bHdxbmRwUjEwVkhNcjZENjU4SXNpZXNrU25wOV9TSjQ5azJqdkVTN25yM0tSeEUwWXFEUUQyaTlpT0FPRlVKaEZBZlptOTJkNXoyZGEzdTNZZTBZTEFleWZDdlBJQ3I1YUI1RXRnaTU2eGVNZ0M2cDhMMWJUM0RselNudUN3OHVmY0VBSzRFVzllNW5FdFZzN28yOEdIVGxndmw3UGlSOS1tQmc?oc=5",
+    "published": "2026-12-21T12:07:09Z",
+    "used_text": ""
+   }
+  ],
+  "created": "2026-12-21T22:36:03Z",
+  "url": "a/2026-12-21-pakistan-highlights-evidence-of-indian-and-afghan-nexus-in-4c0a.html"
+ },
+ {
+  "id": "353480a182cac58b",
+  "region": "local",
+  "category": "news",
+  "title": "Prime Minister Shehbaz Sharif Holds High-Level Meetings in Oman",
+  "summary": "Prime Minister Shehbaz Sharif visited Muscat to advance bilateral cooperation and strengthen diplomatic ties with Oman.",
+  "paragraphs": [
+   "Prime Minister Shehbaz Sharif conducted a delegation-level meeting with Oman's Sultan Haitham bin Tariq at the Qasr Al Barakah presidential palace during a two-day official trip to Muscat, Dawn reported. Samaa reported that both leaders reached an agreement to enhance cooperation across key economic sectors.",
+   "ARY News reported that the Prime Minister also met with the Omani Foreign Minister, with both sides reaffirming their commitment to deepen their bilateral partnership. According to 92 News, Pakistan and Oman pledged to bolster ties across various areas during the prime ministerial visit."
+  ],
+  "sources": [
+   {
+    "source": "Dawn",
+    "title": "PM Shehbaz, Oman’s sultan hold delegation-level meeting at presidential palace in Muscat",
+    "link": "https://www.dawn.com/news/2052759/pm-shehbaz-omans-sultan-hold-delegation-level-meeting-at-presidential-palace-in-muscat",
+    "published": "2026-12-21T18:38:35Z",
+    "used_text": "Prime Minister Shehbaz Sharif and Oman’s sultan, Haitham bin Tariq, held a delegation-level meeting at the Qasr Al Barakah presidential palace in Muscat on Monday. The premier is on a two-day official visit to Oman and reached Muscat earlier in the day. وزیرِ اعظم محمد شہباز شریف کا مسقط میں صدارتی…"
+   },
+   {
+    "source": "ARY News",
+    "title": "PM, Omani FM reaffirm resolve to deepen partnership",
+    "link": "https://arynews.tv/pm-omani-fm-reaffirm-resolve-to-deepen-partnership",
+    "published": "2026-12-21T18:28:55Z",
+    "used_text": "PM, Omani FM reaffirm resolve to deepen partnership"
+   },
+   {
+    "source": "92 News",
+    "title": "Pakistan, Oman vow to strengthen bilateral ties during PM Shehbaz’s Visit",
+    "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQYUlRZ3ByeTBsNjZEbkVtV0RXTmU2ME5aTzFlQUQ3OUswaER6Um9EeE1PMi13am5IZG9XV1NycmZ6NGxqeGFjLVlLTTk3SEJvV0pEYmRVeENTMUZzaFlDZ0JGX3RoNkQzYkZKWEcyTUxkOTdxRHpKOTNyMHFNdG5Sd0lNWjhyMDJtR3pIZVRfQ2l3ZVBNb0N6YkVvS1lWQXAxZUNpcHF3?oc=5",
+    "published": "2026-12-21T11:53:26Z",
+    "used_text": ""
+   },
+   {
+    "source": "Samaa",
+    "title": "Shehbaz, Oman’s sultan agree to boost bilateral cooperation in key sectors",
+    "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPdWtFSlRfOEdCUEd1SE0tR0pRY0pQd29BTzVCc0xTci1NLXV5dnVzdGd0YkdBMFFLLUtDTk5ENTZvS3c2QXdtS3Fvb1ByZUUyaWVwYmxVS3BoS1RxVDc1YjRhckdoQnYxU01ObEVTZjlEVjJRTWtQZW1yQXdUMFBMTVBjRnJacFMxQm9xYlZUM2FyckxOOGlWRVFncUNxWDFUdWE1UVJOcU8?oc=5",
+    "published": "2026-12-21T11:41:58Z",
+    "used_text": ""
+   }
+  ],
+  "created": "2026-12-21T22:36:03Z",
+  "url": "a/2026-12-21-prime-minister-shehbaz-sharif-holds-high-level-meetings-in-3534.html"
+ },
+ {
+  "id": "d91c9e71c7bc57e3",
+  "region": "local",
+  "category": "news",
+  "title": "Government Adjusts Fuel Prices for the Coming Period",
+  "summary": "The federal government has kept petrol prices unchanged while reducing the price of high-speed diesel.",
+  "paragraphs": [
+   "The federal government announced updated fuel rates for consumers, according to 92 News. Dawn and Samaa reported that the authorities kept the price of petrol completely unchanged while reducing the cost of diesel by 1 rupee.",
+   "Express Tribune confirmed that petrol prices were maintained without change, adding that the 1 rupee reduction lowered the price of high-speed diesel to 313 rupees for December 22."
+  ],
+  "sources": [
+   {
+    "source": "92 News",
+    "title": "Govt announces new prices for petrol, diesel",
+    "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxQcGF6blRiU3Bya1A0dUdPZTlPZUlnd2Vvd2hhYWNoOGF1Z2s2Qnc1cEM3RlZXU2FuY2tsakRMZ2FpeTVsSGg1UEszYmphRXIyYTJCckhqaVc4VTVlUWYxNVpCOXVMZlJJWjlHUkV5STFoWFZTTWVMQjNxVVVlQ05CeGE5OA?oc=5",
+    "published": "2026-12-21T17:54:03Z",
+    "used_text": ""
+   },
+   {
+    "source": "Samaa",
+    "title": "Govt keeps petrol price unchanged, cuts diesel by Rs1",
+    "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPcjFyaVJpT2F1Y0ljWGg0dUc2d1ZjWUtfS0xwQ0FLdEM0ampKejRyVWFDcGJoTGh1U0tEUmwyMHhtdmZweWRYZ3JOUTVNNk9zNWJmeFp4QVM1eXFwSl9SVHF1SE5XSkhQNUE2N3llOXpnSlZHVFk5UGthUFR3bjlhNkNER3B4UnVDNU1jeQ?oc=5",
+    "published": "2026-12-21T17:12:04Z",
+    "used_text": ""
+   },
+   {
+    "source": "Dawn",
+    "title": "Govt cuts diesel price by Re1, keeps petrol rate unchanged",
+    "link": "https://www.dawn.com/news/2052830/govt-cuts-diesel-price-by-re1-keeps-petrol-rate-unchanged",
+    "published": "2026-12-21T17:07:27Z",
+    "used_text": "& · ● ●"
+   },
+   {
+    "source": "Express Tribune",
+    "title": "Petrol unchanged as high-speed diesel reduced by Re1 for Dec 22",
+    "link": "https://tribune.com.pk/story/2646712/petrol-unchanged-as-high-speed-diesel-reduced-by-re1-for-dec-22",
+    "published": "2026-12-21T11:54:46Z",
+    "used_text": "High-speed diesel price is now Rs313"
+   }
+  ],
+  "created": "2026-12-21T22:36:03Z",
+  "url": "a/2026-12-21-government-adjusts-fuel-prices-for-the-coming-period-d91c.html"
+ },
+ {
+  "id": "fa0d432da4628032",
+  "region": "local",
+  "category": "news",
+  "title": "Islamabad High Court Issues Strict Warning Over Campus Drug Use",
+  "summary": "The IHC has warned educational leaders that administrations could face criminal cases if drugs or vapes are detected on campus.",
+  "paragraphs": [
+   "The Islamabad High Court issued a stern caution to school and college leadership regarding narcotics on academic grounds, according to Dawn. Justice Raja Inaam Ameen expressed deep alarm over the spreading prevalence of illicit substances among enrolled youth.",
+   "Dawn reported that the court specifically cautioned that official cases may be filed directly against educational administrations if illegal drugs or vapes are discovered inside their facilities."
+  ],
+  "sources": [
+   {
+    "source": "Dawn",
+    "title": "IHC warns of cases against educational administrations over drugs, vapes on campuses",
+    "link": "https://www.dawn.com/news/2052812/ihc-warns-of-cases-against-educational-administrations-over-drugs-vapes-on-campuses",
+    "published": "2026-12-21T14:35:03Z",
+    "used_text": "ISLAMABAD: The Islamabad High Court (IHC) on Monday warned that cases could be registered against the administrations of educational institutions if drugs or vapes were found on their premises, expressing serious concern over the growing menace of narcotics among students. Justice Raja Inaam Ameen…"
+   }
+  ],
+  "created": "2026-12-21T22:36:03Z",
+  "url": "a/2026-12-21-islamabad-high-court-issues-strict-warning-over-campus-drug-fa0d.html"
+ },
+ {
+  "id": "d0ea93e69e278132",
+  "region": "local",
+  "category": "news",
+  "title": "Attorney General Mansoor Usman Awan Highlights Artificial Intelligence Dangers",
+  "summary": "Pakistan's top legal officer addressed the risks of synthetic media and deepfakes while noting tools to combat disinformation.",
+  "paragraphs": [
+   "Attorney General for Pakistan Mansoor Usman Awan discussed the challenges posed by generative artificial intelligence during a seminar organized at Bahria University in Islamabad, Dawn reported. The appearance was also reported by Aaj News.",
+   "According to Dawn, the AGP explained that generative AI blurs the boundary between falsehoods and reality by fabricating bogus experts and news, while also pointing out that advanced technology can simultaneously assist in detecting and combating misinformation."
+  ],
+  "sources": [
+   {
+    "source": "Dawn",
+    "title": "AGP Awan says AI blurs lines between truth and lies but can help counter misinformation",
+    "link": "https://www.dawn.com/news/2052796/agp-awan-says-ai-blurs-lines-between-truth-and-lies-but-can-help-counter-misinformation",
+    "published": "2026-12-21T12:59:13Z",
+    "used_text": "Attorney General for Pakistan (AGP) Mansoor Usman Awan on Monday warned about generative artificial intelligence creating “fabricated news and fictitious experts”, which make it difficult to tell apart what is genuine and what is not. Addressing a seminar at Bahria University in Islamabad, AGP Awan…"
+   },
+   {
+    "source": "Aaj News",
+    "title": "Attorney General Mansoor Usman Awan | AI Risks | Misinformation",
+    "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE1NTkc0MXI3OHZ1aDNaV2NXbFh1bThWOVVib0xNbUluVlNxRTM4amdqUXhDUE44RFF6TThHMzJQNzBkc2F0cGR2bDFvM0VrMFVwYUln?oc=5",
+    "published": "2026-12-21T11:37:06Z",
+    "used_text": ""
+   }
+  ],
+  "created": "2026-12-21T22:36:03Z",
+  "url": "a/2026-12-21-attorney-general-mansoor-usman-awan-highlights-artificial-intelligence-dangers-d0ea.html"
+ },
+ {
+  "id": "c348d28cc90eecf2",
+  "region": "local",
+  "category": "sports",
+  "title": "Pakistan Women Make History With Series Triumph in West Indies",
+  "summary": "Pakistan's women's cricket team has sealed their first-ever ODI series victory on West Indian soil.",
+  "paragraphs": [
+   "The Pakistan women's national cricket team accomplished a historic milestone by securing their first-ever One-Day International series victory in the West Indies, 92 News reported.",
+   "The landmark series triumph marks a significant breakthrough for the national women's cricket setup in foreign conditions, according to 92 News."
+  ],
+  "sources": [
+   {
+    "source": "92 News",
+    "title": "Pakistan women clinch historic first ODI series win in West Indies",
+    "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQczhtSW4xWTlLOFNIV2QzYW1DRjNaNjZzQk5LOFNTakxOSUptYkZHNlYtcG9pUlVlci1HdWpGblE4UGhjUTl0YkRkQlBYS3I4UnpaQVNBU3gyanhMTENGejNOZm5LWV8yMktEVlV5X1JpZ01xMERFOUhRYmotS2RnWlBPenNkT0dZZnZmUFA0REtTa0FTS0V6akhuWERQWGc?oc=5",
+    "published": "2026-12-21T14:21:19Z",
+    "used_text": ""
+   }
+  ],
+  "created": "2026-12-21T22:36:03Z",
+  "url": "a/2026-12-21-pakistan-women-make-history-with-series-triumph-in-west-c348.html"
+ },
+ {
+  "id": "64c7343e2e731d20",
+  "region": "international",
+  "category": "news",
+  "title": "US Congress Moves to Restrict AI Chip Exports to China Following Nvidia Scandal",
+  "summary": "United States lawmakers have approved legislation tightening export controls on artificial intelligence chips following scrutiny surrounding Nvidia.",
+  "paragraphs": [
+   "The United States Congress has passed legislation to impose tighter restrictions on artificial intelligence chip exports, BBC News and CNBC reported. The measures came amid the fallout from a scandal involving Nvidia CEO Jensen Huang, which renewed efforts to restrict China's access to advanced computing technology. According to CNBC, the House approved export control bills sending them to Trump, while the Senate had previously backed tighter controls unanimously.",
+   "Al Jazeera noted that the legislation grants Congress enhanced oversight over AI chip exports and mandates that companies track specific chips. BBC News reported that China pledged to implement countermeasures against the American export restrictions. Lawmakers acted out of concern over preserving the United States' technological edge over China, particularly after Jensen Huang faced questioning in Congress regarding the potential smuggling of chips, according to BBC News."
+  ],
+  "sources": [
+   {
+    "source": "BBC News",
+    "title": "US Congress passes AI chip export restrictions in wake of Nvidia scandal",
+    "link": "https://www.bbc.co.uk/news/articles/ckq66r34m9z0o?at_medium=RSS&at_campaign=rss",
+    "published": "2026-12-21T22:31:20Z",
+    "used_text": "Lawmakers have been increasingly concerned in recent weeks about the US maintaining its edge over China in the battle for chip technology."
+   },
+   {
+    "source": "CNBC",
+    "title": "House passes AI export control bills, sending them to Trump amid Nvidia scandal fallout",
+    "link": "https://www.cnbc.com/2026/12/21/house-ai-chip-export-control-nvidia.html",
+    "published": "2026-12-21T22:08:11Z",
+    "used_text": "Amid Nvidia CEO Jensen Huang's scandal, lawmakers renewed a push to crack down on China's access to advanced AI chips."
+   },
+   {
+    "source": "Al Jazeera",
+    "title": "US House votes to tighten AI chip exports to China amid Nvidia scandal",
+    "link": "https://www.aljazeera.com/news/2026/12/21/us-house-votes-to-tighten-ai-chip-exports-to-china-amid-nvidia-scandal?traffic_source=rss",
+    "published": "2026-12-21T21:55:59Z",
+    "used_text": "The new measures would give Congress greater oversight of AI chip exports and require companies to track certain chips."
+   },
+   {
+    "source": "BBC News",
+    "title": "China vows measures against US laws to restrict AI chip exports",
+    "link": "https://www.bbc.co.uk/news/articles/cqp88nw0nxyyo?at_medium=RSS&at_campaign=rss",
+    "published": "2026-12-21T15:54:41Z",
+    "used_text": "It comes after Nvidia's Jensen Huang was grilled by Congress about whether he knew chips were being smuggled into China."
+   },
+   {
+    "source": "CNBC",
+    "title": "AI trade in focus as Senate passes bill to tighten chip export controls",
+    "link": "https://www.cnbc.com/2026/12/21/briefing-room-chip-exports-nvidia.html",
+    "published": "2026-12-21T12:28:47Z",
+    "used_text": "More fallout from the Nvidia scandal after the U.S. Senate unanimously backed tighter controls on advanced artificial intelligence chips."
+   }
+  ],
+  "created": "2026-12-21T22:36:03Z",
+  "url": "a/2026-12-21-us-congress-moves-to-restrict-ai-chip-exports-to-64c7.html"
+ },
+ {
+  "id": "1e7f2652a197703a",
+  "region": "international",
+  "category": "news",
+  "title": "UN Security Council Selects Catherine Pollard as Caretaker Chief",
+  "summary": "The United Nations Security Council has recommended Catherine Pollard of Guyana to serve as the interim secretary-general.",
+  "paragraphs": [
+   "The United Nations Security Council has chosen Catherine Pollard to lead the organization on an interim basis, Euronews and France 24 reported. Pollard, a top official from Guyana, was officially picked as caretaker UN chief.",
+   "According to Euronews, the Council's resolution explicitly stated that Pollard will not be considered for an appointment as the next permanent secretary-general."
+  ],
+  "sources": [
+   {
+    "source": "Euronews",
+    "title": "Security Council recommends top official Catherine Pollard as caretaker UN chief",
+    "link": "https://www.euronews.com/2026/12/21/security-council-recommends-top-official-catherine-pollard-as-caretaker-un-chief",
+    "published": "2026-12-21T22:07:30Z",
+    "used_text": "The resolution said Pollard would not be considered for appointment as the next permanent secretary-general."
+   },
+   {
+    "source": "France 24",
+    "title": "🔴 Security Council picks Guyana's Catherine Pollard as interim UN secretary-general",
+    "link": "https://www.france24.com/en/americas/20261221-security-council-picks-top-official-catherine-pollard-as-interim-un-chief",
+    "published": "2026-12-21T21:18:17Z",
+    "used_text": ""
+   }
+  ],
+  "created": "2026-12-21T22:36:03Z",
+  "url": "a/2026-12-21-un-security-council-selects-catherine-pollard-as-caretaker-chief-1e7f.html"
+ },
+ {
+  "id": "825d04d17158bd11",
+  "region": "international",
+  "category": "news",
+  "title": "British Man Sentenced to Life for Drugging and Raping Wife in Pelicot-Like Case",
+  "summary": "A UK court has handed down a life sentence to Philip Young for drugging and raping his wife over 13 years.",
+  "paragraphs": [
+   "A British court has sentenced Philip Young to life imprisonment after he pleaded guilty to 56 offences, which included rape, sexual assault, and administering a substance with intent, according to Euronews and DW. Young drugged and raped his wife, arranging for other men found online to abuse her over a span of more than 13 years.",
+   "Al Jazeera reported that the victim, Joanne Young, chose to waive her right to anonymity to encourage other victims to step forward. France 24 and Euronews noted that the proceedings drew comparisons to the case of Gisèle Pelicot in France, where a husband invited dozens of strangers to rape his unconscious wife. DW stated that Young received an order to serve at least 24 years behind bars, while France 24 reported the life sentence was issued with no early release."
+  ],
+  "sources": [
+   {
+    "source": "Al Jazeera",
+    "title": "British court sentences man to life for raping ex-wife in Pelicot-like case",
+    "link": "https://www.aljazeera.com/news/2026/12/21/british-court-sentences-man-to-life-for-raping-ex-wife-in-pelicot-like-case?traffic_source=rss",
+    "published": "2026-12-21T20:59:07Z",
+    "used_text": "Joanne Young chose to waive her anonymity, saying she hoped case would encourage other victims to come forward."
+   },
+   {
+    "source": "Euronews",
+    "title": "UK man handed life sentence for drugging, raping and advertising wife for abuse over 13 years",
+    "link": "https://www.euronews.com/2026/12/21/uk-man-handed-life-sentence-for-drugging-raping-and-advertising-wife-for-abuse-over-13-yea",
+    "published": "2026-12-21T16:23:43Z",
+    "used_text": "The case has drawn comparisons with that of Gisèle Pelicot, whose husband was found guilty in France in 2024 of inviting dozens of men to rape her while she was unconscious."
+   },
+   {
+    "source": "Euronews",
+    "title": "UK man Philip Young jailed for life for drugging and raping wife Joanne",
+    "link": "https://www.euronews.com/video/2026/12/21/uk-man-philip-young-jailed-for-life-for-drugging-and-raping-wife-joanne",
+    "published": "2026-12-21T16:14:03Z",
+    "used_text": "A British man who drugged and raped his wife and arranged for other men to sexually abuse her over more than 13 years has been sentenced to life imprisonment. Philip Young pleaded guilty to 56 offences, including rape, sexual assault and administering a substance with intent."
+   },
+   {
+    "source": "DW",
+    "title": "UK man gets life sentence for drugging, raping his wife",
+    "link": "https://www.dw.com/en/uk-man-gets-life-sentence-for-drugging-raping-his-wife/a-80271507?maca=en-rss-en-all-1573-rdf",
+    "published": "2026-12-21T15:10:00Z",
+    "used_text": "Philip Young has been sentenced to at least 24 years behind bars after pleading guilty to 56 charges. These involved drugging and raping his ex-wife in a case that had similarities to the abuse endured by Gisele Pelicot."
+   },
+   {
+    "source": "France 24",
+    "title": "UK man who raped wife in Pelicot-like case given life sentence",
+    "link": "https://www.france24.com/en/europe/20261221-uk-man-who-raped-wife-in-pelicot-like-case-given-life-sentence",
+    "published": "2026-12-21T14:11:36Z",
+    "used_text": "A British man who raped his unconscious wife and invited strangers found online to sexually abuse her was sentenced by a British judge on Monday to \"life imprisonment\" with no early release. In a case with echoes of the Gisèle Pelicot case in France, Philip Young, a former Conservative councillor,…"
+   }
+  ],
+  "created": "2026-12-21T22:36:03Z",
+  "url": "a/2026-12-21-british-man-sentenced-to-life-for-drugging-and-raping-825d.html"
+ },
+ {
+  "id": "a3bd6869353c17eb",
+  "region": "international",
+  "category": "news",
+  "title": "UN Panel Warns South Sudan Faces Threat of Famine",
+  "summary": "Food security experts warn South Sudan could suffer from famine by March as hunger levels worsen.",
+  "paragraphs": [
+   "United Nations-backed food security experts have issued warnings that parts of South Sudan could be struck by famine in early 2027, according to Al Jazeera and DW. Al Jazeera reported that millions of individuals across the nation are confronting worsening, severe hunger.",
+   "DW reported that the UN food agency is scaling up interventions to head off the impending crisis by the end of March. According to DW, the deepening humanitarian emergency has been intensified by renewed conflict, restrictions on humanitarian aid access, and recent reductions in funding."
+  ],
+  "sources": [
+   {
+    "source": "Al Jazeera",
+    "title": "Famine threatens South Sudan as millions face worsening hunger",
+    "link": "https://www.aljazeera.com/video/newsfeed/2026/12/21/famine-threatens-south-sudan-as-millions-face-worsening-hunger?traffic_source=rss",
+    "published": "2026-12-21T21:41:29Z",
+    "used_text": "A UN-backed panel warns famine could hit parts of South Sudan by March 2027, as millions face severe hunger."
+   },
+   {
+    "source": "DW",
+    "title": "UN food agency scales up efforts to prevent famine in South Sudan",
+    "link": "https://www.dw.com/en/un-food-agency-scales-up-efforts-to-prevent-famine-in-south-sudan/a-80273094?maca=en-rss-en-all-1573-rdf",
+    "published": "2026-12-21T20:46:00Z",
+    "used_text": "UN-backed food security experts have warned that famine could strike parts of South Sudan by the end of March. Renewed fighting, access to aid restrictions and funding cuts have deepened the country’s hunger crisis."
+   }
+  ],
+  "created": "2026-12-21T22:36:03Z",
+  "url": "a/2026-12-21-un-panel-warns-south-sudan-faces-threat-of-famine-a3bd.html"
+ },
+ {
+  "id": "9b79ea881f52c1ab",
+  "region": "international",
+  "category": "news",
+  "title": "French President Macron Proposes New Multinational Mission for Southern Lebanon",
+  "summary": "Emmanuel Macron has visited French peacekeepers in Lebanon and suggested deploying a new international force.",
+  "paragraphs": [
+   "French President Emmanuel Macron visited French troops deployed with the United Nations peacekeeping mission in southern Lebanon, Euronews and France 24 reported. During the visit, Macron praised the French soldiers for carrying out an essential, demanding, and dangerous regional security mission.",
+   "France 24 reported that the trip occurred amid heightened friction between Hezbollah and the Lebanese government. During the visit, Macron proposed the deployment of a new multinational mission in the region and called for an Israeli withdrawal from its occupation in southern Lebanon, noting the ongoing presence of the current UNIFIL mission."
+  ],
+  "sources": [
+   {
+    "source": "Euronews",
+    "title": "Macron calls for 'new multinational mission' in southern Lebanon as he visits French troops",
+    "link": "https://www.euronews.com/2026/12/21/macron-calls-for-new-multinational-mission-in-southern-lebanon-as-he-visits-french-troops",
+    "published": "2026-12-21T20:55:49Z",
+    "used_text": "Macron said French soldiers were carrying out a \"demanding and dangerous mission\" in southern Lebanon, calling it \"essential to the security of the entire region.\""
+   },
+   {
+    "source": "France 24",
+    "title": "Lebanon: Macron visits French peacekeepers",
+    "link": "https://www.france24.com/en/video/20261221-lebanon-macron-visits-french-peacekeepers",
+    "published": "2026-12-21T17:34:46Z",
+    "used_text": "🇱🇧 🇫🇷 French President Emmanuel #Macron visited French peacekeepers in #Lebanon on December 21. His trip comes amid heightened tension between the Lebanese government and #Hezbollah."
+   },
+   {
+    "source": "France 24",
+    "title": "Macron calls for new force, Israeli withdrawal from Lebanon during UN peacekeeper visit",
+    "link": "https://www.france24.com/en/middle-east/20261221-macron-in-lebanon-calls-for-new-international-force-for-southern-lebanon",
+    "published": "2026-12-21T16:13:33Z",
+    "used_text": "French President Emmanuel Macron on Monday suggested deploying ​a new multinational mission in Lebanon and called for Israel to withdraw from its occupation in the south of the country while he visited French troops deployed with the UN ​mission. The current peacekeeping mission known as UNIFIL is…"
+   }
+  ],
+  "created": "2026-12-21T22:36:03Z",
+  "url": "a/2026-12-21-french-president-macron-proposes-new-multinational-mission-for-southern-9b79.html"
+ },
+ {
+  "id": "d8cfdac5fcb7b822",
+  "region": "international",
+  "category": "news",
+  "title": "Egyptian Music Icon Mohamed Mounir Passes Away at 72",
+  "summary": "Renowned Egyptian singer Mohamed Mounir, known as 'The King', has died at the age of 72.",
+  "paragraphs": [
+   "Celebrated Egyptian singer Mohamed Mounir, known popularly as El Malik or 'The King', has died at age 72, Al Jazeera and DW reported.",
+   "According to DW, Mounir was instrumental in bringing his native Nubian culture into the mainstream of Egyptian popular music. DW added that while the singer rarely made political remarks, his songs served as anthems for multiple social and political movements over several decades."
+  ],
+  "sources": [
+   {
+    "source": "Al Jazeera",
+    "title": "Egyptian music legend Mohamed Mounir dies at 72",
+    "link": "https://www.aljazeera.com/video/newsfeed/2026/12/21/egyptian-music-legend-mohamed-mounir-dies-at-72?traffic_source=rss",
+    "published": "2026-12-21T20:50:13Z",
+    "used_text": "El Malik (The King) and Egyptian music legend Mohamed Mounir has died at the age of 72."
+   },
+   {
+    "source": "DW",
+    "title": "Mohamed Mounir, star Egyptian singer, dies at 72",
+    "link": "https://www.dw.com/en/mohamed-mounir-star-egyptian-singer-dies-at-72/a-80269566?maca=en-rss-en-all-1573-rdf",
+    "published": "2026-12-21T12:19:00Z",
+    "used_text": "Mohamed Mounir helped bring his native Nubian culture to popular success in Egypt. Though he rarely commented on politics, his songs became anthems for several political and social movements across the decades."
+   }
+  ],
+  "created": "2026-12-21T22:36:03Z",
+  "url": "a/2026-12-21-egyptian-music-icon-mohamed-mounir-passes-away-at-72-d8cf.html"
+ },
+ {
+  "id": "ac530f9024220eda",
+  "region": "international",
+  "category": "news",
+  "title": "Authorities Shoot Two Polar Bears in Iceland After Rare Sighting",
+  "summary": "Icelandic officials have killed two stray polar bears out of concern for the public's safety.",
+  "paragraphs": [
+   "Officials in Iceland have shot and killed two polar bears following a search operation, DW and BBC News reported. The two animals were identified by authorities as likely being a mother and her cub.",
+   "BBC News reported that police chose to shoot the animals because they were considered unpredictable predators. Both DW and BBC News highlighted that sightings of polar bears are extremely rare in Iceland, as the species is not native to the country."
+  ],
+  "sources": [
+   {
+    "source": "DW",
+    "title": "Iceland kills two stray polar bears over public safety concerns",
+    "link": "https://www.dw.com/en/iceland-kills-two-stray-polar-bears-over-public-safety-concerns/a-80272275?maca=en-rss-en-all-1573-rdf",
+    "published": "2026-12-21T19:48:00Z",
+    "used_text": "Icelandic authorities have killed two polar bears, believed to be a mother and her cub, following an extensive search operation. Polar bear sightings are rare in Iceland, where the animals are not native."
+   },
+   {
+    "source": "BBC News",
+    "title": "Two polar bears killed in Iceland after rare sighting in country",
+    "link": "https://www.bbc.co.uk/news/articles/c5evvjwm0l7no?at_medium=RSS&at_campaign=rss",
+    "published": "2026-12-21T18:58:37Z",
+    "used_text": "The animals, thought to be mother and cub, were shot as they were \"unpredictable predators\", police said."
+   }
+  ],
+  "created": "2026-12-21T22:36:03Z",
+  "url": "a/2026-12-21-authorities-shoot-two-polar-bears-in-iceland-after-rare-ac53.html"
+ },
+ {
+  "id": "e4c90659966f1222",
+  "region": "international",
+  "category": "sports",
+  "title": "Swarm of Bees Halts Football Match in Benin",
+  "summary": "A top-flight football match in Benin was stopped when an aggressive swarm of bees swept across the pitch.",
+  "paragraphs": [
+   "A top-flight football fixture in Benin had to be suspended after an unexpected invasion by a swarm of bees, France 24, Al Jazeera, and BBC News reported.",
+   "France 24 reported that players were forced to dive onto the ground and crawl toward the safety of the changing rooms to escape the insects. BBC News and Al Jazeera confirmed the match was halted as players took evasive cover."
+  ],
+  "sources": [
+   {
+    "source": "France 24",
+    "title": "Benin footballers duck for cover as bees swarm pitch",
+    "link": "https://www.france24.com/en/africa/20261221-benin-footballers-duck-for-cover-as-bees-swarm-pitch",
+    "published": "2026-12-21T16:25:34Z",
+    "used_text": "A football match in Benin took an unexpected turn when a swarm of bees invaded the pitch, sending players diving to the ground and crawling towards the changing rooms."
+   },
+   {
+    "source": "Al Jazeera",
+    "title": "Football match in Benin halted after swarm of bees invades pitch",
+    "link": "https://www.aljazeera.com/video/newsfeed/2026/12/21/football-match-in-benin-halted-after-swarm-of-bees-invades-pitch?traffic_source=rss",
+    "published": "2026-12-21T14:01:14Z",
+    "used_text": "A football match in Benin was halted after a swarm of bees invaded the pitch, forcing players to take cover."
+   },
+   {
+    "source": "BBC News",
+    "title": "Buzz off! Swarm of bees stops game in Benin",
+    "link": "https://www.bbc.co.uk/sport/football/videos/cmgeedvy0jvlo?at_medium=RSS&at_campaign=rss",
+    "published": "2026-12-21T13:11:29Z",
+    "used_text": "Watch the moment a swarm of bees forced a top-flight game in Benin to be briefly suspended as the players were forced to take evasive action."
+   }
+  ],
+  "created": "2026-12-21T22:36:03Z",
+  "url": "a/2026-12-21-swarm-of-bees-halts-football-match-in-benin-e4c9.html"
+ },
+ {
+  "id": "408b591feffd0a46",
+  "region": "international",
+  "category": "sports",
+  "title": "Manchester United Sinks to Bottom of the Premier League",
+  "summary": "Manchester United has dropped to the very bottom of the Premier League table ahead of Christmas.",
+  "paragraphs": [
+   "Manchester United has slumped to rock bottom of the Premier League table, Al Jazeera and BBC News reported. According to Al Jazeera, a defeat against Arsenal confirmed that the club will spend Christmas Day in last place, marking a 90-year low point for the team.",
+   "BBC News noted that the club faces an uphill battle to escape the relegation zone and is contemplating January transfer targets, including a striker, a center-back, and a left-back. Additionally, BBC News reported interest from Manchester United in Espanyol striker Roberto Fernandez."
+  ],
+  "sources": [
+   {
+    "source": "Al Jazeera",
+    "title": "Manchester United go rock bottom of the Premier League",
+    "link": "https://www.aljazeera.com/video/newsfeed/2026/12/21/manchester-united-go-rock-bottom-of-the-premier-league?traffic_source=rss",
+    "published": "2026-12-21T21:28:35Z",
+    "used_text": "Al Jazeera’s Ahmed Ghoneim joins Man United fans as they slumped to rock bottom of the Premier League table."
+   },
+   {
+    "source": "BBC News",
+    "title": "Man Utd want Espanyol's Fernandez - Tuesday's gossip",
+    "link": "https://www.bbc.co.uk/sport/football/articles/cm7885gnddp0o?at_medium=RSS&at_campaign=rss",
+    "published": "2026-12-21T20:47:06Z",
+    "used_text": "Manchester United are interested in Espanyol striker Roberto Fernandez, Liverpool will not sell Rio Ngumoha and Arsenal want Danish midfielder Victor Froholdt."
+   },
+   {
+    "source": "BBC News",
+    "title": "Striker, centre-back, left-back - rock bottom Man Utd's January transfer plan",
+    "link": "https://www.bbc.co.uk/sport/football/articles/cmvggxz6ve3wo?at_medium=RSS&at_campaign=rss",
+    "published": "2026-12-21T14:14:15Z",
+    "used_text": "Manchester United need to buy their way out of trouble at the bottom of the Premier League. It might not be easy"
+   },
+   {
+    "source": "Al Jazeera",
+    "title": "Manchester United fans watch their team sink to 90-year low",
+    "link": "https://www.aljazeera.com/video/newsfeed/2026/12/21/manchester-united-fans-watch-their-team-sink-to-90-year-low?traffic_source=rss",
+    "published": "2026-12-21T11:43:14Z",
+    "used_text": "Defeat against Arsenal means United will be bottom of the Premier League on Christmas Day."
+   }
+  ],
+  "created": "2026-12-21T22:36:03Z",
+  "url": "a/2026-12-21-manchester-united-sinks-to-bottom-of-the-premier-league-408b.html"
+ },
+ {
   "id": "2b24127b559421ed",
   "region": "local",
   "category": "news",
