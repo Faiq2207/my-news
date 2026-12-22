@@ -1,5 +1,627 @@
 [
  {
+  "id": "26f205791d0c16bf",
+  "region": "local",
+  "category": "news",
+  "title": "National Assembly Passes Resolution Paying Homage to Quaid-i-Azam",
+  "summary": "The National Assembly adopted a resolution to honor Quaid-i-Azam Mohammad Ali Jinnah ahead of his 150th birthday anniversary.",
+  "paragraphs": [
+   "According to Dawn, the National Assembly passed a resolution on Tuesday paying homage to Quaid-i-Azam Mohammad Ali Jinnah ahead of his 150th birthday, which falls on December 25.",
+   "The report noted that Jinnah was born on December 25, 1876. However, Dawn reported that only 25 members were present in the 336-member house when the resolution was adopted."
+  ],
+  "sources": [
+   {
+    "source": "Dawn",
+    "title": "National Assembly passes resolution paying homage to Quaid-i-Azam ahead of his 150th birth anniversary",
+    "link": "https://www.dawn.com/news/2053016/national-assembly-passes-resolution-paying-homage-to-quaid-i-azam-ahead-of-his-150th-birth-anniversary",
+    "published": "2026-12-22T09:10:18Z",
+    "used_text": "ISLAMABAD: The National Assembly on Tuesday passed a resolution paying homage to Quaid-i-Azam Mohammad Ali Jinnah ahead of his 150th birthday —falling on Dec 25. However, when the resolution was adopted, only 25 members were present in the 336-member house. Jinnah was born on Dec 25, 1876, in…"
+   }
+  ],
+  "created": "2026-12-22T10:05:03Z",
+  "url": "a/2026-12-22-national-assembly-passes-resolution-paying-homage-to-quaid-i-26f2.html"
+ },
+ {
+  "id": "1196531150650a6a",
+  "region": "local",
+  "category": "news",
+  "title": "Pakistan and Oman Focus on Bilateral Trade and Economic Cooperation",
+  "summary": "Prime Minister Shehbaz Sharif discussed expanding trade and investment projects during his visit to Oman.",
+  "paragraphs": [
+   "According to ARY News and Dawn, Prime Minister Shehbaz Sharif expressed his desire for $4 billion in Pakistan-Oman trade and invited investment in special economic zones during his visit to Oman.",
+   "Dawn reported that a delegation from Oman is set to visit Pakistan in January 2027 to discuss projects for mutual investment and bilateral trade. Additionally, ARY News and Dunya News noted that the prime minister hailed the establishment of the OPFA and the revival of the Pakistan Social Club in Oman.",
+   "Geo News also reported that PM Shehbaz commended Oman's role in promoting regional peace and stated that Pakistan is making all-out efforts for a ceasefire in Hormuz and Bab el-Mandeb."
+  ],
+  "sources": [
+   {
+    "source": "ARY News",
+    "title": "PM Shehbaz eyes $4bn Pakistan-Oman trade, invites investment in special economic zones",
+    "link": "https://arynews.tv/pm-shehbaz-eyes-4bn-pakistan-oman-trade-invites-investment-in-special-economic-zones",
+    "published": "2026-12-22T08:50:13Z",
+    "used_text": "PM Shehbaz eyes $4bn Pakistan-Oman trade, invites investment in special economic zones"
+   },
+   {
+    "source": "Dawn",
+    "title": "PM says delegation from Oman to visit Pakistan next month to discuss trade, investment projects",
+    "link": "https://www.dawn.com/news/2053003/pm-says-delegation-from-oman-to-visit-pakistan-next-month-to-discuss-trade-investment-projects",
+    "published": "2026-12-22T08:42:10Z",
+    "used_text": "A delegation from Oman is set to visit Pakistan in January 2027, Prime Minister Shehbaz Sharif said on Tuesday, adding that the two sides would discuss projects for mutual investment and bilateral trade. The premier was speaking at a welcome ceremony held in his honour by Pakistanis in Oman, during…"
+   },
+   {
+    "source": "Dunya News",
+    "title": "PM Shehbaz hails establishment of OPFA, revival of Pakistan Social Club in Oman",
+    "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTFAyd192M2hRRng5c0swU2lmWTlnOHUzck9yaHA1MFBuN2lLSGgtSXFlTjVfdE1qbDNFMVBac2diLVdtcHljMnV4WTFaRHR6TmtZ0gFWQVVfeXFMUEVpUXhzTHNPVG1tZ1hlRkhmV1hLMkFteVhST09TQVU3aXlEWktMQXI5ZENkTzZBaGhRSFdPNnBxSEhEQkdsYWhsU2R3UV9pd1BJN3pIMWc?oc=5",
+    "published": "2026-12-22T08:29:53Z",
+    "used_text": ""
+   },
+   {
+    "source": "Dunya News",
+    "title": "PM Shehbaz hails establishment of OPFA, revival of Pakistan Social Club in Oman",
+    "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPZndOaGhTV0paNmhSRGFNVDdFNUk2M3hSakFSdEVZNWVRZ0ZtWGxqU00xZmlGNEcyRVhtV0hIUUhzbHlpemNUWjJkWG9QU0Zpc1JsUi03eGpHdjlUVkZ6NVZWWFFDUGh0UmVBdE1BSnJVZ2l3TTg2dGNPVi1DcDY5WXpVQ01nSkY3Wi1hcHJONFBzLTJPeEVnaUtSLW9DenREOWIzbVBfaEl5dVNmRGfSAVZBVV95cUxQRWlReHNMc09UbW1nWGVGSGZXWEsyQW15WFJPT1NBVTdpeURaS0xBcjlkQ2RPNkFoaFFIV082cHFISERCR2xhaGxTZHdRX2l3UEk3ekgxZw?oc=5",
+    "published": "2026-12-22T08:15:26Z",
+    "used_text": ""
+   },
+   {
+    "source": "Geo News",
+    "title": "Pakistan making all-out efforts for ceasefire in Hormuz, Bab el-Mandeb, says PM in Oman",
+    "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxPTy1STTBXdHlCVzRZMlY2R1JBU3dOVUxuY1BrYU91OWdzMHZjdWQ1MXpZV3NRU1ZHR3F1V2p5c2hWRjFFaWFuTWpOVTM3SThKQWJTYVprY2h3STFMaGdvUlQ5bG81YVRNd1pqUW1RUjMxcjJRb0RuVTBUdzdtTG5MQ0RBeXM1dmJiMVVBLVh6eWdzWE5TbjFNd3o5ZzZxNUFlTUE2cURlRk1Ga2F3STBhNmJxcXVIa1hmQi1pNHh4Z0cyYXdB?oc=5",
+    "published": "2026-12-22T07:14:00Z",
+    "used_text": ""
+   },
+   {
+    "source": "ARY News",
+    "title": "PM Sharif commends Oman’s role in promoting regional peace",
+    "link": "https://arynews.tv/pm-sharif-commends-omans-role-in-promoting-regional-peace",
+    "published": "2026-12-22T05:12:11Z",
+    "used_text": "PM Sharif commends Oman’s role in promoting regional peace"
+   }
+  ],
+  "created": "2026-12-22T10:05:03Z",
+  "url": "a/2026-12-22-pakistan-and-oman-focus-on-bilateral-trade-and-economic-1196.html"
+ },
+ {
+  "id": "1b955cbbe028a44d",
+  "region": "local",
+  "category": "news",
+  "title": "Nadra Introduces Dedicated UAN Helpline for Overseas Pakistanis",
+  "summary": "Nadra launched a new helpline and quadrupled service agents to facilitate overseas citizens.",
+  "paragraphs": [
+   "According to Dunya News and Dawn, the National Database Registration Authority (Nadra) introduced a dedicated UAN helpline (111-092-786) to facilitate overseas Pakistanis.",
+   "Dawn reported that Interior Minister Mohsin Naqvi announced these measures on Tuesday, adding that Nadra has also quadrupled the number of service agents to assist citizens abroad."
+  ],
+  "sources": [
+   {
+    "source": "Dunya News",
+    "title": "NADRA introduces dedicated UAN helpline to facilitate overseas Pakistanis",
+    "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE5ILUhoSDIxZmZvZk5zcTZ0Q1pfVWxVdEpJT0FjejBrNnpoYlpwY0l1LUVWYW80ZHlPUGpkdFFVbHdrbkhpSTB1UUZsd3BYTGVW0gFWQVVfeXFMUFhkb3BadVJ3SXBYUm9ybVdkTTVSTHBESzN1X1p1T2hCTTZBT1JlYV8taV9fR3dDUkVZWXN4VllzYmlSejE5SzBwYUtIZzlsYTg0VjBBTnc?oc=5",
+    "published": "2026-12-22T07:52:16Z",
+    "used_text": ""
+   },
+   {
+    "source": "Dawn",
+    "title": "Nadra launches dedicated UAN helpline to facilitate overseas Pakistanis",
+    "link": "https://www.dawn.com/news/2053004/nadra-launches-dedicated-uan-helpline-to-facilitate-overseas-pakistanis",
+    "published": "2026-12-22T07:10:46Z",
+    "used_text": "Interior Minister Mohsin Naqvi on Tuesday announced measures taken by the National Database Registration Authority (Nadra) to assist overseas Pakistanis, including the setting up of a helpline. “Nadra has introduced a dedicated UAN (111-092-786) and quadrupled the number of service agents to…"
+   }
+  ],
+  "created": "2026-12-22T10:05:03Z",
+  "url": "a/2026-12-22-nadra-introduces-dedicated-uan-helpline-for-overseas-pakistanis-1b95.html"
+ },
+ {
+  "id": "3d47aa65402e62dc",
+  "region": "local",
+  "category": "news",
+  "title": "Barrick Mining Declares Force Majeure on Reko Diq Following Attack",
+  "summary": "Barrick Mining declared force majeure at the Reko Diq project following an incident.",
+  "paragraphs": [
+   "According to ARY News and Aaj News, Barrick Mining declared force majeure on Reko Diq.",
+   "Aaj News specifically noted that the declaration came after an attack at the site."
+  ],
+  "sources": [
+   {
+    "source": "ARY News",
+    "title": "Barrick Mining declares force majeure on Reko Diq",
+    "link": "https://arynews.tv/barrick-mining-declares-force-majeure-on-reko-diq",
+    "published": "2026-12-22T09:36:56Z",
+    "used_text": "Barrick Mining declares force majeure on Reko Diq"
+   },
+   {
+    "source": "Aaj News",
+    "title": "Barrick declares force majeure at Reko Diq after attack",
+    "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQcVdhZzc5MExtd0RtQUI4MFl2WndEM3VlVk54OTZEdWxWQi1NQ2gzRzZrSll5eHdCVzgwZG5WejNTQW9GdU84RGtNZlBrMEZVQS1USVAxaUVIUlV6S01ZVXc0RE44cDk0Vzh4QWExcFN3RGg4TUc5QmVXODlUNG5HQzVVS3haV1ZScVZkS093alVhMG5mOTJnTQ?oc=5",
+    "published": "2026-12-22T06:41:59Z",
+    "used_text": ""
+   }
+  ],
+  "created": "2026-12-22T10:05:03Z",
+  "url": "a/2026-12-22-barrick-mining-declares-force-majeure-on-reko-diq-following-3d47.html"
+ },
+ {
+  "id": "46dd4af09333cbb6",
+  "region": "local",
+  "category": "news",
+  "title": "Tehran Investigates Attack That Killed Four Pakistani Citizens in Iran",
+  "summary": "Iran's foreign ministry stated it is probing an attack in Sistan-Baluchestan that resulted in casualties among Pakistani citizens.",
+  "paragraphs": [
+   "According to Dawn, Tehran's foreign ministry announced on Monday that it is investigating an attack that claimed the lives of four Pakistani citizens in Iran.",
+   "The Foreign Office stated on Sunday that the incident occurred in Iran's Sistan-Baluchestan province and also left two other individuals injured, though the Iranian foreign ministry did not provide further details on the nature of the attack."
+  ],
+  "sources": [
+   {
+    "source": "Dawn",
+    "title": "Iran says it is investigating attack that claimed lives of 4 Pakistani citizens",
+    "link": "https://www.dawn.com/news/2052995/iran-says-it-is-investigating-attack-that-claimed-lives-of-4-pakistani-citizens",
+    "published": "2026-12-22T05:40:22Z",
+    "used_text": "Tehran’s foreign ministry said on Monday that it is investigating an attack that claimed the lives of four Pakistani citizens in Iran. It did not provide details on the nature of the attack, which the Foreign Office said on Sunday occurred in Iran’s Sistan-Baluchestan province and also left two…"
+   }
+  ],
+  "created": "2026-12-22T10:05:03Z",
+  "url": "a/2026-12-22-tehran-investigates-attack-that-killed-four-pakistani-citizens-in-46dd.html"
+ },
+ {
+  "id": "dad7aff3e469c8ea",
+  "region": "local",
+  "category": "news",
+  "title": "Tragic Roof Collapse Claims Lives in Sheikhupura",
+  "summary": "Four children and a pregnant teacher died after a tuition center roof collapsed in Sheikhupura.",
+  "paragraphs": [
+   "According to ARY News, a tragic incident occurred in Sheikhupura where a tuition center roof collapsed.",
+   "The collapse resulted in the deaths of four children and a pregnant teacher."
+  ],
+  "sources": [
+   {
+    "source": "ARY News",
+    "title": "Four children, pregnant teacher killed as tuition centre roof collapses in Sheikhupura",
+    "link": "https://arynews.tv/four-children-pregnant-teacher-killed-as-tuition-centre-roof-collapses-in-sheikhupura",
+    "published": "2026-12-22T06:55:12Z",
+    "used_text": "Four children, pregnant teacher killed as tuition centre roof collapses in Sheikhupura"
+   }
+  ],
+  "created": "2026-12-22T10:05:03Z",
+  "url": "a/2026-12-22-tragic-roof-collapse-claims-lives-in-sheikhupura-dad7.html"
+ },
+ {
+  "id": "ab1d86e55e297835",
+  "region": "local",
+  "category": "news",
+  "title": "Police Officer Arrested After Naseebo Lal's Viral Singing Video",
+  "summary": "A Lahore police officer was taken into custody following a viral video featuring singer Naseebo Lal at a police station.",
+  "paragraphs": [
+   "According to Geo News, ARY News, and Samaa, Lahore police arrested an officer after a singing video of Naseebo Lal at a police station went viral.",
+   "ARY News and Geo News reported that the video landed the cop behind bars."
+  ],
+  "sources": [
+   {
+    "source": "Geo News",
+    "title": "Naseebo Lal viral singing video at Lahore police station lands cop behind bars",
+    "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNTy1ISmxaanAxUm8zMTFBV0wxZFgwOXFLZlFFQk12ZGE0a3VuNy0xak9aYWVxRmkxbDlYN2RXX0kzYkdNT3lqbzB4eW5EaW1Ca3g3NjFRT01ncm55ZDI3a1F6NlgyNXRKQkhqX3RZRkxERWJna3QyN2pJTkRER2dpVWd1RUJiblRxZlRnejBIYnM2TjZUVEJmcEoydjVBRm1FdGNfNXFNNzVqeUJLY01KTw?oc=5",
+    "published": "2026-12-22T09:04:00Z",
+    "used_text": ""
+   },
+   {
+    "source": "ARY News",
+    "title": "Naseebo Lal police station singing video goes viral: Officer arrested",
+    "link": "https://arynews.tv/naseebo-lal-police-station-singing-video-goes-viral-officer-arrested",
+    "published": "2026-12-22T06:50:31Z",
+    "used_text": "Naseebo Lal police station singing video goes viral: Officer arrested"
+   },
+   {
+    "source": "Samaa",
+    "title": "Lahore police arrest officer after Naseebo Lal's viral singing video",
+    "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNY3BxenUxUE1qYVpSRUlzZ1FhUTJndUtMUy10WHdpeTJsNjhPN1dSZ05xLTM3UzJLWUxTWjUzLUhwZ0J3ekNhWFAwVEZ2cnUwQmxyOUY3c3U0V3dFOU9ZdnFBZ3lRbUxCd09yc1hhUnVoZ0Nvb3h0ZDJjejV6N292MHlURVVhaVZ3aFJtVm1ZSElBNjRZbzdTX1FuVmYxLVpjTXc?oc=5",
+    "published": "2026-12-22T06:47:50Z",
+    "used_text": ""
+   }
+  ],
+  "created": "2026-12-22T10:05:03Z",
+  "url": "a/2026-12-22-police-officer-arrested-after-naseebo-lal-s-viral-singing-ab1d.html"
+ },
+ {
+  "id": "6b2efa5422053bcf",
+  "region": "local",
+  "category": "news",
+  "title": "Study in Lahore Finds Dark Particles in Blood Linked to Smog",
+  "summary": "A roadside experiment in Lahore revealed dark particles on red blood cells after walking on Mall Road during smog conditions.",
+  "paragraphs": [
+   "According to Dawn, a roadside experiment involving eight volunteers in Lahore found an increase in unidentified dark particles or inclusions visible on red blood cells.",
+   "The changes were observed after the volunteers walked along the city's busy Mall Road for 80 minutes, prompting a health expert to call for large-scale research into the effects of the city's smog."
+  ],
+  "sources": [
+   {
+    "source": "Dawn",
+    "title": "Study finds dark particles in blood from smog in Lahore",
+    "link": "https://www.dawn.com/news/2052972/study-finds-dark-particles-in-blood-from-smog-in-lahore",
+    "published": "2026-12-22T08:52:27Z",
+    "used_text": "LAHORE: A roadside experiment involving eight volunteers in Lahore has found an increase in unidentified dark particles or inclusions visible on red blood cells after they walked along the city’s busy Mall Road for 80 minutes, prompting a health expert to call for large-scale research into the…"
+   }
+  ],
+  "created": "2026-12-22T10:05:03Z",
+  "url": "a/2026-12-22-study-in-lahore-finds-dark-particles-in-blood-linked-6b2e.html"
+ },
+ {
+  "id": "9fee96acf12ec9e4",
+  "region": "local",
+  "category": "sports",
+  "title": "Uncertainty Surrounds Mohammad Rizwan's Travel Status Despite Clearance",
+  "summary": "Reports indicate uncertainty regarding Pakistan batter Mohammad Rizwan's travel status despite government assurance.",
+  "paragraphs": [
+   "According to the Express Tribune, Mohammad Rizwan's travel status remains unclear despite government assurance.",
+   "A media report cited by the publication indicated that the Pakistan batter remains on a provisional travel blacklist despite receiving clearance from the Interior Ministry."
+  ],
+  "sources": [
+   {
+    "source": "Express Tribune",
+    "title": "Rizwan’s travel status remains unclear despite government assurance",
+    "link": "https://tribune.com.pk/story/2646840/rizwans-travel-status-remains-unclear-despite-government-assurance",
+    "published": "2026-12-22T02:52:37Z",
+    "used_text": "Media report says Pakistan batter remains on provisional travel blacklist despite Interior Ministry clearance"
+   }
+  ],
+  "created": "2026-12-22T10:05:03Z",
+  "url": "a/2026-12-22-uncertainty-surrounds-mohammad-rizwan-s-travel-status-despite-clearance-9fee.html"
+ },
+ {
+  "id": "d668496ad9342250",
+  "region": "local",
+  "category": "sports",
+  "title": "Karachi to Host President's Cup to Aid 2027 ODI World Cup Preparations",
+  "summary": "Karachi is set to host the President's Cup, a one-day event aimed at sharpening preparations for the 2027 ODI World Cup.",
+  "paragraphs": [
+   "According to the Express Tribune, Karachi is set to host the President's Cup.",
+   "The 31-match one-day event is designed to sharpen preparations for the 2027 ODI World Cup."
+  ],
+  "sources": [
+   {
+    "source": "Express Tribune",
+    "title": "Karachi set to host President’s Cup",
+    "link": "https://tribune.com.pk/story/2646839/karachi-set-to-host-presidents-cup",
+    "published": "2026-12-22T02:22:37Z",
+    "used_text": "The 31-match one-day event will sharpen 2027 ODI World Cup preparations"
+   }
+  ],
+  "created": "2026-12-22T10:05:03Z",
+  "url": "a/2026-12-22-karachi-to-host-president-s-cup-to-aid-2027-d668.html"
+ },
+ {
+  "id": "56341a44ab142205",
+  "region": "international",
+  "category": "news",
+  "title": "US House Approves AI Chip Export Restrictions",
+  "summary": "The US House of Representatives has passed legislation to restrict advanced AI chip exports to China, drawing criticism from Beijing, the EU, and ASML.",
+  "paragraphs": [
+   "According to France 24 and DW, the US House of Representatives has approved legislation designed to prevent China from acquiring advanced semiconductor chips vital to the artificial intelligence industry. CNBC reported that the House passed the bill tightening AI export controls, prompting chipmaking equipment maker ASML to note that the legislation could limit its ability to service tools in China and worsen chip shortages.",
+   "France 24 and Euronews noted that Beijing called the US measures egregious and vowed to take countermeasures. Meanwhile, the European Union and European leaders expressed regret and criticized the restrictions for imposing extraterritorial curbs on allies, with the measures now awaiting signature by President Donald Trump."
+  ],
+  "sources": [
+   {
+    "source": "France 24",
+    "title": "EU 'regrets' adoption of new US chip export restrictions as China vows 'countermeasures'",
+    "link": "https://www.france24.com/en/tv-shows/business/20261222-eu-regrets-adoption-of-new-us-chip-export-restrictions-while-china-vows-countermeasures",
+    "published": "2026-12-22T09:27:49Z",
+    "used_text": "After the US Congress approved a bill that would further curb the export of AI chips, China called the move \"egregious in nature\" and vowed to take countermeasures. Meanwhile the European Union expressed regret at the measure which could affect EU manufacturers of chipmaking equipment like ASML. In…"
+   },
+   {
+    "source": "CNBC",
+    "title": "ASML shares fall 3% after House passes bill tightening AI export controls",
+    "link": "https://www.cnbc.com/2026/12/22/asml-us-export-chip-rules-match-act-china.html",
+    "published": "2026-12-22T08:39:46Z",
+    "used_text": "ASML says U.S. legislation could limit its ability to service chipmaking tools in China, worsen chip shortages and spur Chinese alternatives."
+   },
+   {
+    "source": "DW",
+    "title": "US Congress approves restrictions on AI chip exports",
+    "link": "https://www.dw.com/en/us-congress-approves-restrictions-on-ai-chip-exports/a-80273290?maca=en-rss-en-all-1573-rdf",
+    "published": "2026-12-22T06:45:00Z",
+    "used_text": "The measures aim to keep China from acquiring chips vital to the artificial intelligence industry. Beijing called the US measures \"egregious,\" and leaders in the EU and the Netherlands were also critical of the decision."
+   },
+   {
+    "source": "France 24",
+    "title": "US lawmakers pass bill tightening AI chip exports to China",
+    "link": "https://www.france24.com/en/americas/20261222-us-lawmakers-pass-bill-tightening-ai-chip-exports-to-china",
+    "published": "2026-12-22T00:22:19Z",
+    "used_text": "The US House of Representatives has unanimously passed legislation tightening controls on exports of advanced semiconductor chips to China, prompting Beijing to threaten retaliatory measures and the European Union to warn against restrictions on US allies."
+   },
+   {
+    "source": "DW",
+    "title": "US: House approves restrictions on chip exports",
+    "link": "https://www.dw.com/en/us-house-approves-restrictions-on-chip-exports/a-80273290?maca=en-rss-en-all-1573-rdf",
+    "published": "2026-12-21T23:49:00Z",
+    "used_text": "The move is intended to prevent China from gaining access to chips vital for the artificial intelligence industry. The measures will now have to be signed by President Donald Trump."
+   }
+  ],
+  "created": "2026-12-22T10:05:03Z",
+  "url": "a/2026-12-22-us-house-approves-ai-chip-export-restrictions-5634.html"
+ },
+ {
+  "id": "8de8ee6e843a5a25",
+  "region": "international",
+  "category": "news",
+  "title": "SpaceX Launches Starship and Catches Super Heavy Booster",
+  "summary": "SpaceX successfully launched its massive Starship rocket from Texas and caught the Super Heavy booster mid-air at the launch pad.",
+  "paragraphs": [
+   "According to France 24 and Al Jazeera, SpaceX launched its giant Starship rocket from Texas, successfully catching its Super Heavy booster at the launch pad during its 16th test flight. Euronews reported that the company achieved this successful mid-air booster recovery as part of its broader aim for a double recovery to make the entire rocket reusable.",
+   "France 24 added that the upper stage of the rocket is scheduled to return after releasing 24 Starlink satellites in order to test further landing capabilities."
+  ],
+  "sources": [
+   {
+    "source": "Euronews",
+    "title": "SpaceX Starship catches booster mid-air in Texas test, aims for double recovery",
+    "link": "https://www.euronews.com/2026/12/22/spacex-starship-catches-booster-mid-air-in-texas-test-aims-for-double-recovery",
+    "published": "2026-12-22T06:14:50Z",
+    "used_text": "SpaceX successfully recovers the Starship booster after launch in Texas. Next, a more ambitious goal: land the spacecraft too and make the whole rocket reusable."
+   },
+   {
+    "source": "Al Jazeera",
+    "title": "SpaceX catches Starship booster, part one of double catch",
+    "link": "https://www.aljazeera.com/video/newsfeed/2026/12/22/spacex-catches-starship-booster-part-one-of-double-catch?traffic_source=rss",
+    "published": "2026-12-22T02:33:04Z",
+    "used_text": "SpaceX has successfully caught its Super Heavy booster during Starship’s 16th test flight."
+   },
+   {
+    "source": "France 24",
+    "title": "SpaceX launches world's largest rocket, successfully catches booster",
+    "link": "https://www.france24.com/en/americas/20261222-spacex-launches-starship-rocket-attempts-first-double-catch-of-booster-and-spacecraft",
+    "published": "2026-12-22T02:16:08Z",
+    "used_text": "SpaceX launched its giant Starship rocket from Texas on Monday, successfully catching its Super Heavy booster at the launch pad as it attempts to recover both stages of the vehicle for the first time. The upper stage is due to return on Tuesday after releasing 24 Starlink satellites, in a test of…"
+   }
+  ],
+  "created": "2026-12-22T10:05:03Z",
+  "url": "a/2026-12-22-spacex-launches-starship-and-catches-super-heavy-booster-8de8.html"
+ },
+ {
+  "id": "86e58c1a2c8d786b",
+  "region": "international",
+  "category": "news",
+  "title": "Catherine Pollard Named Interim UN Security Council Chief",
+  "summary": "Senior UN official Catherine Pollard has been nominated as interim leader of the UN Security Council starting January 1.",
+  "paragraphs": [
+   "According to France 24 and Al Jazeera, senior UN official Catherine Pollard has been named interim leader of the UN Security Council amid a leadership crisis and deep divisions that stalled the search for a successor to outgoing Secretary-General Antonio Guterres.",
+   "France 24 reported that Pollard is described as a safe pair of hands capable of keeping a close eye on spending. Al Jazeera and France 24 noted that she is expected to take up the role on January 1 pending formal approval by the full General Assembly."
+  ],
+  "sources": [
+   {
+    "source": "France 24",
+    "title": "UN Security Council picks interim chief",
+    "link": "https://www.france24.com/en/un-security-council-picks-interim-chief",
+    "published": "2026-12-22T09:29:05Z",
+    "used_text": "Catherine Pollard is being described as a safe pair of hands, capable of keeping a close eye on spending. The senior UN official has been named interim leader of the UN Security Council, pending formal approval by the full General Assembly. She is expected to take up the role on January 1 and serve…"
+   },
+   {
+    "source": "Al Jazeera",
+    "title": "Who is Catherine Pollard, the interim UN chief, and what happens next?",
+    "link": "https://www.aljazeera.com/news/2026/12/22/who-is-catherine-pollard-the-interim-un-chief-and-what-happens-next?traffic_source=rss",
+    "published": "2026-12-22T09:25:20Z",
+    "used_text": "Deadlock among world powers has left the United Nations facing a leadership crisis."
+   },
+   {
+    "source": "Al Jazeera",
+    "title": "UN appoints caretaker chief as search for Guterres successor stalls",
+    "link": "https://www.aljazeera.com/video/newsfeed/2026/12/22/un-appoints-caretaker-chief-as-search-for-guterres-successor-stalls?traffic_source=rss",
+    "published": "2026-12-22T05:11:45Z",
+    "used_text": "Catherine Pollard will serve as caretaker UN secretary-general from January 1."
+   },
+   {
+    "source": "Al Jazeera",
+    "title": "UN Security Council recommends Catherine Pollard as interim chief",
+    "link": "https://www.aljazeera.com/news/2026/12/22/un-security-council-recommends-catherine-pollard-as-interim-chief?traffic_source=rss",
+    "published": "2026-12-22T03:03:14Z",
+    "used_text": "Deep divisions stall UNSC search for successor to outgoing Secretary-General Antonio Guterres."
+   }
+  ],
+  "created": "2026-12-22T10:05:03Z",
+  "url": "a/2026-12-22-catherine-pollard-named-interim-un-security-council-chief-86e5.html"
+ },
+ {
+  "id": "6ef5f36f77012ed0",
+  "region": "international",
+  "category": "news",
+  "title": "Israeli Prime Minister Gadi Eisenkot Heads to Florida to Meet Trump",
+  "summary": "Israeli Prime Minister Gadi Eisenkot is traveling to Florida for his first overseas visit and meeting with US President Donald Trump.",
+  "paragraphs": [
+   "According to France 24 and Al Jazeera, Israeli Prime Minister Gadi Eisenkot is traveling to Florida for his first overseas visit to meet US President Donald Trump. France 24 reported that the meeting aims to rebuild bilateral ties that were strained during Benjamin Netanyahu's tenure and Israel's war on Gaza.",
+   "Al Jazeera and Euronews noted that Eisenkot departed after praising President Trump, with the discussions expected to cover regional issues including Iran, Gaza, and Syria, while Eisenkot faces challenges regarding Israel's international reputation and domestic political accusations."
+  ],
+  "sources": [
+   {
+    "source": "France 24",
+    "title": "Gadi Eisenkot to meet with Trump in Florida",
+    "link": "https://www.france24.com/en/gadi-eisenkot-to-meet-with-trump-in-florida",
+    "published": "2026-12-22T09:27:48Z",
+    "used_text": "Gadi Eisenkot is heading to Florida for his first overseas visit as Israel's new prime minister, where he is due to meet US President Donald Trump on Tuesday in a bid to strengthen ties with Israel's closest ally. But he faces a major challenge: Israel's international reputation has been severely…"
+   },
+   {
+    "source": "Euronews",
+    "title": "Trump and Eisenkot to discuss Iran, Gaza and Syria in first face-to-face talks",
+    "link": "https://www.euronews.com/2026/12/22/trump-and-eisenkot-to-discuss-iran-gaza-and-syria-in-first-face-to-face-talks",
+    "published": "2026-12-22T06:54:30Z",
+    "used_text": "In the United States, Trump's Democratic rivals swept congressional elections in part on anger over the US joining Netanyahu in attacking Iran and many Democrats have sought to slash support for Israel."
+   },
+   {
+    "source": "Al Jazeera",
+    "title": "Trump to meet Israel’s Eisenkot in Florida: What to expect",
+    "link": "https://www.aljazeera.com/news/2026/12/22/trump-to-meet-israels-eisenkot-in-florida-what-to-expect?traffic_source=rss",
+    "published": "2026-12-22T05:00:41Z",
+    "used_text": "Israel's new prime minister faces the challenge of repairing a relationship strained by US political divisions."
+   },
+   {
+    "source": "Al Jazeera",
+    "title": "Eisenkot leaves for first meeting with President Trump",
+    "link": "https://www.aljazeera.com/video/newsfeed/2026/12/22/eisenkot-leaves-for-first-meeting-with-president-trump?traffic_source=rss",
+    "published": "2026-12-22T02:26:20Z",
+    "used_text": "Israeli Prime Minister Gadi Eisenkot praised US President Donald Trump before departing for their first meeting."
+   },
+   {
+    "source": "France 24",
+    "title": "Israel's Eisenkot to meet Trump for first time, seeking reset in ties after Netanyahu",
+    "link": "https://www.france24.com/en/middle-east/20261222-israel-s-eisenkot-to-meet-trump-for-first-time-seeking-reset-in-ties-after-netanyahu",
+    "published": "2026-12-22T02:05:19Z",
+    "used_text": "Israeli Prime Minister Gadi Eisenkot will meet US President Donald Trump at Mar-a-Lago on Tuesday for the first time since taking office, seeking to rebuild ties strained by Benjamin Netanyahu's divisive tenure and Israel's war on Gaza."
+   }
+  ],
+  "created": "2026-12-22T10:05:03Z",
+  "url": "a/2026-12-22-israeli-prime-minister-gadi-eisenkot-heads-to-florida-to-6ef5.html"
+ },
+ {
+  "id": "640c9b8f90c187d1",
+  "region": "international",
+  "category": "news",
+  "title": "Iran Claims Attack on Kuwait Patriot Missile Site as Nationwide Shutdown Ordered",
+  "summary": "Iran's Revolutionary Guard Corps claimed responsibility for targeting a US Patriot missile site in Kuwait as energy shortages prompt nationwide closures.",
+  "paragraphs": [
+   "According to Al Jazeera and Fox News, Iran's Islamic Revolutionary Guard Corps claimed that it targeted a US Patriot missile defence system and an air base in Kuwait. Al Jazeera and Kuwait military reports noted that sirens sounded across Kuwait City as air defenses responded to incoming missile and drone threats.",
+   "Fox News reported that the escalation coincides with severe energy shortages and gas crises in Iran, which forced Tehran to order a third nationwide shutdown resulting in rolling blackouts."
+  ],
+  "sources": [
+   {
+    "source": "Al Jazeera",
+    "title": "Kuwait condemns Iran attacks after IRGC says it hit US Patriot missile site",
+    "link": "https://www.aljazeera.com/news/2026/12/22/irans-irgc-says-it-hits-us-patriot-missile-site-at-kuwait-military?traffic_source=rss",
+    "published": "2026-12-22T08:14:20Z",
+    "used_text": "Iran's Islamic Revolutionary Guard Corps (IRGC) says it targeted a US Patriot missile defence system."
+   },
+   {
+    "source": "Al Jazeera",
+    "title": "Sirens sound as Kuwait comes under Iranian attack",
+    "link": "https://www.aljazeera.com/video/newsfeed/2026/12/22/sirens-sound-as-kuwait-comes-under-iranian-attack?traffic_source=rss",
+    "published": "2026-12-22T00:20:07Z",
+    "used_text": "Sirens sounded across Kuwait City as the military responded to missile and drone threats."
+   },
+   {
+    "source": "Fox News",
+    "title": "Iran claims missile, drone barrage targeted US air base, Patriot defenses in Kuwait",
+    "link": "https://www.foxnews.com/world/iran-claims-missile-drone-barrage-targeting-us-air-base-patriot-defenses-kuwait",
+    "published": "2026-12-22T00:18:08Z",
+    "used_text": "Kuwait's military says its air defenses shot down enemy missiles and drones as Iran's Revolutionary Guard Corps claimed it targeted a U.S. base in Kuwait."
+   },
+   {
+    "source": "Al Jazeera",
+    "title": "Iran war live: IRGC claims Kuwait attack; 3 Iranians killed in Iraq strike",
+    "link": "https://www.aljazeera.com/news/liveblog/2026/12/22/iran-war-live-irgc-claims-kuwait-attack-3-iranians-killed-in-iraq-strike?traffic_source=rss",
+    "published": "2026-12-22T00:00:00Z",
+    "used_text": "IRGC says it targeted Patriot missiles at Kuwait air base as Iraq condemns deadly drone strike south of Baghdad."
+   }
+  ],
+  "created": "2026-12-22T10:05:03Z",
+  "url": "a/2026-12-22-iran-claims-attack-on-kuwait-patriot-missile-site-as-640c.html"
+ },
+ {
+  "id": "80d8ac7dfc5a11fa",
+  "region": "international",
+  "category": "news",
+  "title": "Australian Authorities Warn of Rising Offshore Cyberattacks",
+  "summary": "Australian officials and spy agencies warn that a surge in recent cyberattacks targeting businesses and public institutions is driven by opportunistic offshore criminals.",
+  "paragraphs": [
+   "According to DW and Al Jazeera, Australian officials and Prime Minister Anthony Albanese's spy agency reported that a surge of recent cyberattacks hitting the country were executed by opportunistic and well-resourced offshore criminals chasing financial gain.",
+   "France 24 noted that intelligence officials warned that these cyberattacks on public institutions and businesses are growing in persistence, frequency, and sophistication, with more than ninety organizations impacted in the current month alone."
+  ],
+  "sources": [
+   {
+    "source": "DW",
+    "title": "Australia says 'offshore' cybercriminals are behind series of hacks",
+    "link": "https://www.dw.com/en/australia-says-offshore-cybercriminals-are-behind-series-of-hacks/a-80273372?maca=en-rss-en-all-1573-rdf",
+    "published": "2026-12-22T04:51:00Z",
+    "used_text": "Australian officials say the surge in hacks that have hit the country in recent weeks were the work of offshore cybercriminals chasing financial gain."
+   },
+   {
+    "source": "Al Jazeera",
+    "title": "Australia’s spy agency blames ‘opportunistic’ criminals for cyberattacks",
+    "link": "https://www.aljazeera.com/news/2026/12/22/australias-spy-agency-blames-opportunistic-criminals-for-cyberattacks?traffic_source=rss",
+    "published": "2026-12-22T04:15:33Z",
+    "used_text": "Prime Minister Anthony Albanese vows to protect consumers and businesses, keep supply chains running."
+   },
+   {
+    "source": "France 24",
+    "title": "Australia warns of growing cyberattack threat and increasingly sophisticated tactics",
+    "link": "https://www.france24.com/en/australia/20261222-australia-warns-of-growing-cyberattack-threat-and-increasingly-sophisticated-tactics",
+    "published": "2026-12-22T03:29:42Z",
+    "used_text": "Australian intelligence officials are warning that cyberattacks on businesses and public institutions are growing in frequency, sophistication and persistence, with more than 90 organisations hit this month alone. Officials believe the attacks have been carried out by well-resourced offshore…"
+   }
+  ],
+  "created": "2026-12-22T10:05:03Z",
+  "url": "a/2026-12-22-australian-authorities-warn-of-rising-offshore-cyberattacks-80d8.html"
+ },
+ {
+  "id": "95541e3764ab8804",
+  "region": "international",
+  "category": "news",
+  "title": "Archaeologists Discover New Burial Shaft in Saqqara Linked to King Ramses II's Family",
+  "summary": "Archaeologists in Egypt have uncovered a new burial shaft at Saqqara belonging to Prince Khaemwaset, a son of King Ramses II.",
+  "paragraphs": [
+   "According to France 24, archaeologists in Egypt unveiled a newly discovered burial shaft located at the ancient necropolis of Saqqara, south of Cairo. The site belongs to Prince Khaemwaset, who was a son of King Ramses II.",
+   "France 24 further reported that the burial grounds contain a collection of artifacts, funerary objects, and sarcophagi belonging to members of the pharaoh's family, including one of his queens and one of his sons."
+  ],
+  "sources": [
+   {
+    "source": "France 24",
+    "title": "Archaeologists in Egypt unearth new burial shaft linked to King Ramses II’s son",
+    "link": "https://www.france24.com/en/archaeologists-in-egypt-unearth-new-burial-shaft-linked-to-king-ramses-ii-s-son",
+    "published": "2026-12-22T09:45:42Z",
+    "used_text": "Archaeologists in Egypt on Monday unveiled a new burial shaft that that belonged to Prince Khaemwaset, a son of King Ramses II at the ancient necropolis of Saqqara, south of Cairo. The shaft was found in the burial grounds of Khaemwaset’s family and includes a collection of artifacts and funerary…"
+   },
+   {
+    "source": "France 24",
+    "title": "New archeological discovery in Egypt",
+    "link": "https://www.france24.com/en/new-archeological-discovery-in-egypt",
+    "published": "2026-12-22T09:33:07Z",
+    "used_text": "It's a discovery that will thrill anyone fascinated by ancient Egypt. Authorities say they have uncovered a burial site belonging to the family of one of history's most famous pharaohs, Ramses II. Inside are the sarcophagi of one of his sons and one of his queens. Our colleagues at France…"
+   }
+  ],
+  "created": "2026-12-22T10:05:03Z",
+  "url": "a/2026-12-22-archaeologists-discover-new-burial-shaft-in-saqqara-linked-to-9554.html"
+ },
+ {
+  "id": "3e4a1f254c0e6230",
+  "region": "international",
+  "category": "news",
+  "title": "India Issues New Immigration Rules Barring Foreigners from Protests",
+  "summary": "New Indian immigration rules prohibit foreign nationals and OCI cardholders from joining anti-government protests, strikes, and demonstrations.",
+  "paragraphs": [
+   "According to BBC News and DW, new immigration orders issued in India prohibit foreigners and OCI cardholders from participating in anti-government demonstrations, strikes, and protests.",
+   "BBC News reported that the order follows an incident weeks prior where a Bollywood actor, Imran Khan, was ordered to leave the country after joining a protest."
+  ],
+  "sources": [
+   {
+    "source": "BBC News",
+    "title": "India bans foreigners from joining anti-government protests",
+    "link": "https://www.bbc.co.uk/news/articles/cm9ddyl099qpo?at_medium=RSS&at_campaign=rss",
+    "published": "2026-12-22T07:46:08Z",
+    "used_text": "The order comes weeks after a Bollywood actor Imran Khan was ordered to leave India after he participated in a protest."
+   },
+   {
+    "source": "DW",
+    "title": "India news: New orders bar foreigners from joining protests",
+    "link": "https://www.dw.com/en/india-news-new-orders-bar-foreigners-from-joining-protests/live-80273525?maca=en-rss-en-all-1573-rdf",
+    "published": "2026-12-22T07:08:00Z",
+    "used_text": "New immigration rules prohibit foreigners and OCI cardholders from participating in anti-government protests, strikes and demonstrations. DW has more."
+   }
+  ],
+  "created": "2026-12-22T10:05:03Z",
+  "url": "a/2026-12-22-india-issues-new-immigration-rules-barring-foreigners-from-protests-3e4a.html"
+ },
+ {
+  "id": "52a6e462ffe1ee0f",
+  "region": "international",
+  "category": "sports",
+  "title": "Neymar Extends Contract with Brazilian Club Santos",
+  "summary": "Neymar has ended speculation regarding his football future by signing a contract extension with Santos until December 2027.",
+  "paragraphs": [
+   "According to BBC News, Brazilian star Neymar has officially resolved ongoing speculation about his future by committing to a new contract.",
+   "The agreement secures his services with the Brazilian club Santos until December 2027."
+  ],
+  "sources": [
+   {
+    "source": "BBC News",
+    "title": "Neymar extends contract with Santos",
+    "link": "https://www.bbc.co.uk/sport/football/articles/c3vggw4rvwz7o?at_medium=RSS&at_campaign=rss",
+    "published": "2026-12-22T08:34:53Z",
+    "used_text": "Neymar ends speculation about his future by signing a new contract until December 2027 with Brazilian club Santos."
+   }
+  ],
+  "created": "2026-12-22T10:05:03Z",
+  "url": "a/2026-12-22-neymar-extends-contract-with-brazilian-club-santos-52a6.html"
+ },
+ {
   "id": "4c0a224c0c7e9eba",
   "region": "local",
   "category": "news",
