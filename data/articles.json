@@ -1,5 +1,677 @@
 [
  {
+  "id": "a10dc010eaf4e684",
+  "region": "local",
+  "category": "news",
+  "title": "Pakistani Security Forces Eliminate 20 Terrorists in Balochistan Operations",
+  "summary": "Security forces killed 20 terrorists during intelligence-based operations in Balochistan's Harnai and Kech districts.",
+  "paragraphs": [
+   "According to Dawn and Dunya News, citing Inter-Services Public Relations (ISPR), security forces eliminated 20 terrorists across multiple intelligence-based operations conducted in the Harnai and Kech districts of Balochistan since Dec 19. ARY News also reported the neutralisation of 20 terrorists in the same areas.",
+   "Dawn reported that the fatalities included 15 ex-Fitna al Khawarij militants, based on an ISPR statement. Additionally, The Express Tribune noted that troops recovered weapons, ammunition, and 7.55 tonnes of narcotics valued at Rs456 million during the course of the operations."
+  ],
+  "sources": [
+   {
+    "source": "Dawn",
+    "title": "Security forces kill 20 terrorists in intelligence-based operations in Balochistan's Harnai and Kech: ISPR",
+    "link": "https://www.dawn.com/news/2053238/security-forces-kill-20-terrorists-in-intelligence-based-operations-in-balochistans-harnai-and-kech-ispr",
+    "published": "2026-12-23T08:56:22Z",
+    "used_text": "Security forces have killed 20 terrorists in the Harnai and Kech districts of Balochistan in multiple intelligence-based operations (IBOs) since Dec 19, Inter-Services Public Relations (ISPR) said on Wednesday. The number included 15 ex- Fitna al Khawarij , a statement issued by ISPR said. Fitna al…"
+   },
+   {
+    "source": "ARY News",
+    "title": "Pakistan security forces neutralise 20 terrorists in Harnai, Kech IBOs: ISPR",
+    "link": "https://arynews.tv/pakistan-security-forces-neutralise-20-terrorists-in-harnai-kech-ibos-ispr",
+    "published": "2026-12-23T08:32:58Z",
+    "used_text": "Pakistan security forces neutralise 20 terrorists in Harnai, Kech IBOs: ISPR"
+   },
+   {
+    "source": "Dunya News",
+    "title": "20 terrorists killed in intelligence-based operations in Balochistan: ISPR",
+    "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOMGJVbFpadXNvTFNJQTRjRGxkQk1HYnZLalVGNDF1VVptYS1YeGRGUFdHeEJRdk5NZ2paOGp6WFdqcTViX3FPZVE5WHQ5eWtCVmU2ckY3djIxbFUwT2dfQlFSdThmX1JaZlZVOEdwWXAtczQzNk14cHBNU01qRmptdXgwV3ZiRjF5Z0lWWnFGbHhwVnY3c01rbUFyOUtxUkV1V3ZLcG8yQ3E3cjRu0gFWQVVfeXFMT1F5YVlOaDRqdmo4UERkMXlHZ0tmVTFhN1pNZlhlMEFxdzk0TEhOTElMcnFTNi1CeGN1dU9rdWZ4RDhIeG1zWTJBaHZ1bUdzN1Z6V25qRUE?oc=5",
+    "published": "2026-12-23T08:05:41Z",
+    "used_text": ""
+   },
+   {
+    "source": "Express Tribune",
+    "title": "Security forces kill 20 terrorists in Balochistan IBOs: ISPR",
+    "link": "https://tribune.com.pk/story/2647037/security-forces-kill-20-terrorists-in-balochistan-ibos-ispr",
+    "published": "2026-12-23T02:51:26Z",
+    "used_text": "Says weapons, ammunition and 7.55 tonnes of narcotics worth Rs456 million were recovered during operation"
+   }
+  ],
+  "created": "2026-12-23T09:53:28Z",
+  "url": "a/2026-12-23-pakistani-security-forces-eliminate-20-terrorists-in-balochistan-operations-a10d.html"
+ },
+ {
+  "id": "74e0b63553220af9",
+  "region": "local",
+  "category": "news",
+  "title": "Pakistan Targets Terrorist Camps in Afghanistan's Paktika Province",
+  "summary": "Pakistani strikes in Afghanistan's Paktika province killed 19 militants according to officials.",
+  "paragraphs": [
+   "Dawn reported that Information Minister Attaullah Tarar announced strikes against terrorist camps and hideouts located in Afghanistan's Paktika province, with preliminary accounts indicating 19 terrorists were killed. Tarar stated the action was part of operation Ghazab-lil Haq aimed at eliminating khwarij.",
+   "The Express Tribune and ARY News similarly reported that precision strikes hit hideouts of Fitna al-Khwarij and associated groups at two sites in Paktika, killing 19 terrorists, including wanted commanders. Samaa also confirmed targeted strikes eliminated 19 militants in the area."
+  ],
+  "sources": [
+   {
+    "source": "Dawn",
+    "title": "Pakistan strikes terrorist camps, hideouts in Afghanistan's Paktika",
+    "link": "https://www.dawn.com/news/2053227/pakistan-strikes-terrorist-camps-hideouts-in-afghanistans-paktika",
+    "published": "2026-12-23T08:20:29Z",
+    "used_text": "Information Minister Attaullah Tarar said on Wednesday that Pakistan targeted terrorist camps and hideouts in Afghanistan’s Paktika province, with initial reports suggesting that 19 terrorists had been killed. “In continuation of operation Ghazab-lil Haq and Pakistan’s resolve to eliminate khwarij…"
+   },
+   {
+    "source": "ARY News",
+    "title": "Pakistan strikes terrorist hideouts in Afghanistan,19 Khawarij killed",
+    "link": "https://arynews.tv/pakistan-strikes-terrorist-hideouts-in-afghanistan19-khawarij-killed",
+    "published": "2026-12-23T07:57:44Z",
+    "used_text": "Pakistan strikes terrorist hideouts in Afghanistan,19 Khawarij killed"
+   },
+   {
+    "source": "Samaa",
+    "title": "Pakistan kills 19 militants in targeted strikes in Afghanistan's Paktika",
+    "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOamMwVU9TTks3YXlULU52NVR5U0o5T19Gd0t6OFlBWFpkTE5EdnktSUF6T1BJM1NfdmREYmNHRlNwMFMyOU9TbmZGaDdIZkE2Y0FCemR2V1hmeWo3Szc1S0s5aExYdDI4TzZSQ05wVzhyWEhwTHdzM3NySktNMEN1VU1JMVMyd0xuTTA0OExOdmVzNGtKSGRfNGhmZ1FDUmFhVy1hdmlPTQ?oc=5",
+    "published": "2026-12-23T07:29:25Z",
+    "used_text": ""
+   },
+   {
+    "source": "Express Tribune",
+    "title": "Pakistan's precision strikes in Afghanistan kill 19 terrorists, including wanted commanders: Tarar",
+    "link": "https://tribune.com.pk/story/2647034/pakistan-strikes-terrorist-camps-hideouts-in-afghanistans-paktika-tarar",
+    "published": "2026-12-23T02:06:06Z",
+    "used_text": "Says strikes targeted camps, hideouts of Fitna al-Khwarij and its affiliates at two locations in Afghanistan's Paktika"
+   }
+  ],
+  "created": "2026-12-23T09:53:28Z",
+  "url": "a/2026-12-23-pakistan-targets-terrorist-camps-in-afghanistan-s-paktika-province-74e0.html"
+ },
+ {
+  "id": "314965fcf9b65493",
+  "region": "local",
+  "category": "news",
+  "title": "NA Speaker Summons Police Chief Following Alleged Arrest of Maulana Abdul Ghafoor Haideri",
+  "summary": "The National Assembly speaker summoned the Islamabad police chief after JUI-F claimed its secretary general was detained.",
+  "paragraphs": [
+   "Dawn reported that the National Assembly speaker summoned the Islamabad police chief on Wednesday after the Jamiat Ulema-i-Islam (JUI-F) claimed that MNA and party secretary general Maulana Abdul Ghafoor Haideri was arrested. The claim emerged on the floor of the National Assembly.",
+   "ARY News had earlier reported that Haideri was detained in Islamabad. The development prompted official intervention in parliament to seek immediate clarification regarding the circumstances surrounding the reported detention."
+  ],
+  "sources": [
+   {
+    "source": "Dawn",
+    "title": "NA speaker summons Islamabad IG after JUI-F claims secretary general Haideri arrested in Islamabad",
+    "link": "https://www.dawn.com/news/2053242/na-speaker-summons-islamabad-ig-after-jui-f-claims-secretary-general-haideri-arrested-in-islamabad",
+    "published": "2026-12-23T09:46:28Z",
+    "used_text": "ISLAMABAD: The National Assembly speaker on Wednesday summoned the Islamabad police chief after the Jamiat Ulema-i-Islam (JUI-F) alleged that the party’s secretary general and MNA Maulana Abdul Ghafoor Haideri had been arrested. The claim of Haideri’s arrest surfaced during the NA session, where…"
+   },
+   {
+    "source": "ARY News",
+    "title": "JUI-F secretary general Abdul Ghafoor Haideri ‘detained’",
+    "link": "https://arynews.tv/abdul-ghafoor-haideri-jui-f-secretary-general-detained",
+    "published": "2026-12-23T06:59:34Z",
+    "used_text": "JUI-F secretary general Abdul Ghafoor Haideri ‘detained’"
+   }
+  ],
+  "created": "2026-12-23T09:53:28Z",
+  "url": "a/2026-12-23-na-speaker-summons-police-chief-following-alleged-arrest-of-3149.html"
+ },
+ {
+  "id": "f9e743f3d4debd85",
+  "region": "local",
+  "category": "news",
+  "title": "Astronaut Zeeshan Ali Hails Historic Pakistan-China Space Mission",
+  "summary": "Pakistani astronaut Zeeshan Ali marked his Tiangong space station flight as a new milestone in bilateral cooperation.",
+  "paragraphs": [
+   "According to Dawn, Pakistani astronaut Zeeshan Ali, who became the first foreign national to board China’s Tiangong space station, described the mission on Wednesday as the beginning of a fresh era in bilateral collaboration. The three-member crew of the Shenzhou-24 mission originally boarded Tiangong on Nov 25.",
+   "Samaa reported that Ali highlighted the flight as a symbol of Pakistan-China space friendship reaching new heights following his participation in the collaborative space mission."
+  ],
+  "sources": [
+   {
+    "source": "Dawn",
+    "title": "Astronaut Zeeshan Ali says Shenzhou-24 space mission ‘starting point of new chapter’ in Pak-China cooperation",
+    "link": "https://www.dawn.com/news/2053229/astronaut-zeeshan-ali-says-shenzhou-24-space-mission-starting-point-of-new-chapter-in-pak-china-cooperation",
+    "published": "2026-12-23T08:52:05Z",
+    "used_text": "Pakistan’s Zeeshan Ali , who became the first foreigner to board China’s Tiangong space station, said on Wednesday the mission was a “starting point of a new chapter” in cooperation between the two countries. On Nov 25, the Shenzhou-24 space flight’s three-man crew entered Tiangong roughly six…"
+   },
+   {
+    "source": "Samaa",
+    "title": "Zeeshan Ali says Pakistan-China space friendship reaches new heights",
+    "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPRjRzZExXMjBmYzBPOHVNTUpxOTJnTGZIVXBNUmRDVlZROFBBc1BfbzVDY3gwN3lzR0FQZ1VRUkZrUHh2QkxEZlpKNUd2MHFTX0ZTbFdBMHh0dUNjQURLSlE2TnQtd3R4cG40Q09FVlNhVGI3NGRObmZXem9hSG1xQm9UWk5ra0FvZHBPNlBrV25nM2xzdkU1Y256Vk5VVVpRSUE?oc=5",
+    "published": "2026-12-23T07:31:45Z",
+    "used_text": ""
+   }
+  ],
+  "created": "2026-12-23T09:53:28Z",
+  "url": "a/2026-12-23-astronaut-zeeshan-ali-hails-historic-pakistan-china-space-mission-f9e7.html"
+ },
+ {
+  "id": "a8c79b5ed1cdb48d",
+  "region": "local",
+  "category": "news",
+  "title": "Pakistan and Sri Lanka Agree to Strengthen Joint Security Cooperation",
+  "summary": "Officials from Pakistan and Sri Lanka agreed to boost cooperation against cybercrime, transnational crime, and narcotics.",
+  "paragraphs": [
+   "Dawn reported that Pakistan and Sri Lanka agreed on Wednesday to expand mutual cooperation to curb cybercrime and transnational crime, according to a statement from the Ministry of Interior. The agreement was reached during talks involving Sri Lankan Minister of Public Security and Parliamentary Affairs Ananda Wijepala and his Pakistani counterparts.",
+   "According to The Express Tribune, Interior Minister Mohsin Naqvi and his Sri Lankan counterpart resolved to enhance counterterrorism and anti-narcotics efforts. Both sides decided to create a joint working group between their interior ministries that will include heads of relevant institutions."
+  ],
+  "sources": [
+   {
+    "source": "Dawn",
+    "title": "Sri Lanka, Pakistan to enhance cooperation to prevent cybercrime",
+    "link": "https://www.dawn.com/news/2053222/sri-lanka-pakistan-to-enhance-cooperation-to-prevent-cybercrime",
+    "published": "2026-12-23T06:36:37Z",
+    "used_text": "Sri Lanka and Pakistan on Wednesday agreed to enhance cooperation to prevent cybercrime and transnational crime, the Ministry of Interior said in a statement. The discussion was held during a meeting between Sri Lankan Minister of Public Security and Parliamentary Affairs Ananda Wijepala, Interior…"
+   },
+   {
+    "source": "Express Tribune",
+    "title": "Naqvi, Sri Lankan counterpart agree to strengthen counterterrorism, anti-narcotics cooperation",
+    "link": "https://tribune.com.pk/story/2647027/naqvi-sri-lankan-counterpart-agree-to-strengthen-counterterrorism-anti-narcotics-cooperation",
+    "published": "2026-12-23T01:19:04Z",
+    "used_text": "Decide to establish joint working group between the two interior ministries, comprising heads of relevant institutions"
+   }
+  ],
+  "created": "2026-12-23T09:53:28Z",
+  "url": "a/2026-12-23-pakistan-and-sri-lanka-agree-to-strengthen-joint-security-a8c7.html"
+ },
+ {
+  "id": "91427fa4055fffa4",
+  "region": "local",
+  "category": "news",
+  "title": "Dispute Arises Over Punjab Sugarcane Minimum Support Price",
+  "summary": "Punjab's sugarcane pricing faces resistance from growers as political parties propose alternative measures.",
+  "paragraphs": [
+   "According to Dunya News, the Punjab government raised the minimum sugarcane price to Rs425 per maund. However, ARY News reported that farmers in Punjab rejected a sugarcane rate of Rs400 per maund amid ongoing concerns over agricultural costs.",
+   "Meanwhile, Dawn reported that the opposition party PTI proposed nationalising sugar mills if government authorities fail to resolve the crisis. PTI also demanded that the official minimum support price for sugarcane be fixed at Rs500 per maund to address ongoing farmer protests."
+  ],
+  "sources": [
+   {
+    "source": "ARY News",
+    "title": "Punjab farmers reject Rs400/maund sugarcane price",
+    "link": "https://arynews.tv/punjab-farmers-reject-rs400-maund-sugarcane-price",
+    "published": "2026-12-23T06:31:42Z",
+    "used_text": "Punjab farmers reject Rs400/maund sugarcane price"
+   },
+   {
+    "source": "Dunya News",
+    "title": "Punjab raises minimum sugarcane price to Rs425 per maund",
+    "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNUzBzVkZudmdYV2NRVVBKbF9uQ3dWbmxJaXF1MDZFN1MteVRwOW1zR3J5Z1JIaXJ6bTBmSEpOWVJaUEZSNWRzZ1ByWXp2WEdrMzloSTlzeFo1WXgzbXFMbzJER2JOem9BdDBQNG94aWdLdmdYS3pfd2c3d24yRDBBZ2htbmhVN0NCLXFFanMtb3dGN1YwMXJ0aFdKZ0fSAVZBVV95cUxNQ2l4RGptYWJUWG8ta1RiZ2szNXhKcGZHX2Y3ZWJKbGVUMFZmWUc4UDF3T2s5cXdTQnVDU2ZjRkJNUWFCSUhWd1lWT2pVSTdvWTZieW0zdw?oc=5",
+    "published": "2026-12-23T04:25:43Z",
+    "used_text": ""
+   },
+   {
+    "source": "Dawn",
+    "title": "PTI floats nationalising sugar mills if crisis unsolvable",
+    "link": "https://www.dawn.com/news/2053150/pti-floats-nationalising-sugar-mills-if-crisis-unsolvable",
+    "published": "2026-12-23T02:05:28Z",
+    "used_text": "ISLAMABAD: The opposition PTI on Tuesday suggested that the government nationalise sugar mills if it cannot resolve the industry’s issues as farmers continue to protest over ‘insufficient’ support price. The party also demanded that the government fix the minimum support price of sugarcane at Rs500…"
+   }
+  ],
+  "created": "2026-12-23T09:53:28Z",
+  "url": "a/2026-12-23-dispute-arises-over-punjab-sugarcane-minimum-support-price-9142.html"
+ },
+ {
+  "id": "e2b3669bf743f97a",
+  "region": "local",
+  "category": "news",
+  "title": "PTI Distances Itself from Imran Khan's Social Media Account in High Court",
+  "summary": "PTI told the Islamabad High Court that it does not manage the X account of party founder Imran Khan.",
+  "paragraphs": [
+   "Dawn reported that the Pakistan Tehreek-e-Insaf (PTI) told the Islamabad High Court on Wednesday that the party does not manage or operate the official X account of its founder, Imran Khan.",
+   "The submission was made during proceedings on a petition originally filed in the court last year, which requested legal action concerning alleged inflammatory statements published on the founder's account."
+  ],
+  "sources": [
+   {
+    "source": "Dawn",
+    "title": "PTI tells IHC it does not operate Imran's X account",
+    "link": "https://www.dawn.com/news/2053225/pti-tells-ihc-it-does-not-operate-imrans-x-account",
+    "published": "2026-12-23T07:47:27Z",
+    "used_text": "ISLAMABAD: PTI on Wednesday distanced itself, before the Islamabad High Court, from the X account of party founder Imran Khan, maintaining that the party did not operate or manage it. The petition , filed in the IHC last year, seeks action against allegedly inflammatory posts made from the official…"
+   }
+  ],
+  "created": "2026-12-23T09:53:28Z",
+  "url": "a/2026-12-23-pti-distances-itself-from-imran-khan-s-social-media-e2b3.html"
+ },
+ {
+  "id": "9942de9ec0242114",
+  "region": "local",
+  "category": "news",
+  "title": "Weather Department Predicts Rain and Snowfall Across Upper Pakistan",
+  "summary": "The Pakistan Meteorological Department forecast rain and snowfall in upper areas between Dec 25 and Dec 27.",
+  "paragraphs": [
+   "Dawn reported that the Pakistan Meteorological Department (PMD) issued a forecast predicting rain and snowfall across the upper areas of Pakistan from Dec 25 to Dec 27. The department explained that a robust western disturbance is expected to reach the country's northern regions on the evening of Dec 25.",
+   "The weather update follows earlier reports by Dunya News discussing rain updates in Lahore, as cold winter weather systems continue to move through various parts of the country."
+  ],
+  "sources": [
+   {
+    "source": "Dunya News",
+    "title": "Rain Begin in Lahore? Meteorological Department Reveals Update | Dunya News.",
+    "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxOZWVLeUJsNEpPa3d2RDZPVGhvc0Izcm50amdnMjRNUHRiYTFQOEFmSmtxcWtlaWw3bWFYN0RUTGlNWEpQTnJKaHlIdVFYMk1qVlo3TUozV0FQNS0wckNpWDdJcTktRDF0RlRrWFdVZzZCMU9aZ0pUbllUX1l3aUNWdG9HcFJ4ZkFwZUZuVGo3SG9uazEySFVuNGRJNmJnVEwtQU93X3ByY2twVGxXVlk4bWNsVDVmWGVESEdGLTdHTEt3cGY3QVNFelQtNA?oc=5",
+    "published": "2026-12-23T08:40:33Z",
+    "used_text": ""
+   },
+   {
+    "source": "Dawn",
+    "title": "Rain, snowfall predicted in country's upper parts from Dec 25 to 27",
+    "link": "https://www.dawn.com/news/2053228/rain-snowfall-predicted-in-countrys-upper-parts-from-dec-25-to-27",
+    "published": "2026-12-23T07:28:53Z",
+    "used_text": "The Pakistan Meteorological Department (PMD) has predicted rain and snowfall in upper parts of the country from Dec 25 (Friday) to Dec 27 (Sunday). In a press release, the department said that a “strong western disturbance” was likely to enter the upper parts of the country in the evening on Dec…"
+   }
+  ],
+  "created": "2026-12-23T09:53:28Z",
+  "url": "a/2026-12-23-weather-department-predicts-rain-and-snowfall-across-upper-pakistan-9942.html"
+ },
+ {
+  "id": "3df3a93b09913050",
+  "region": "local",
+  "category": "sports",
+  "title": "Haris Rauf Urges Pakistan Super League to Increase Local Player Salaries",
+  "summary": "Fast bowler Haris Rauf has called for higher compensation for domestic cricketers playing in the PSL.",
+  "paragraphs": [
+   "ARY News reported that Pakistani fast bowler Haris Rauf publicly called for improved remuneration for local players participating in the Pakistan Super League (PSL).",
+   "According to The Express Tribune, Rauf urged the league's administrators to provide better pay for domestic players while simultaneously praising the tournament's expanding international standing and its push to draw overseas talent."
+  ],
+  "sources": [
+   {
+    "source": "ARY News",
+    "title": "Haris Rauf calls for better pay for Pakistani players in PSL",
+    "link": "https://arynews.tv/haris-rauf-calls-for-better-pay-for-pakistani-players-in-psl",
+    "published": "2026-12-23T09:32:30Z",
+    "used_text": "Haris Rauf calls for better pay for Pakistani players in PSL"
+   },
+   {
+    "source": "Express Tribune",
+    "title": "Haris Rauf urges PSL to pay Pakistani players more",
+    "link": "https://tribune.com.pk/story/2647038/haris-rauf-urges-psl-to-pay-pakistani-players-more",
+    "published": "2026-12-23T02:54:21Z",
+    "used_text": "Fast bowler also praises league's growing global appeal and push to attract overseas stars"
+   }
+  ],
+  "created": "2026-12-23T09:53:28Z",
+  "url": "a/2026-12-23-haris-rauf-urges-pakistan-super-league-to-increase-local-3df3.html"
+ },
+ {
+  "id": "b95bf9dc29ac272d",
+  "region": "local",
+  "category": "sports",
+  "title": "England Scheduled to Visit Pakistan in Upcoming World Test Championship Cycle",
+  "summary": "England will tour Pakistan for a Test series during the next World Test Championship cycle.",
+  "paragraphs": [
+   "The Express Tribune reported that the England cricket team is scheduled to tour Pakistan for a Test series during the next World Test Championship cycle. As part of the broader schedule changes, a Test tour to Sri Lanka has been delayed until 2031.",
+   "ARY News also reported on the development, citing that England is set to visit Pakistan as part of its fixture obligations for the upcoming WTC cycle."
+  ],
+  "sources": [
+   {
+    "source": "ARY News",
+    "title": "England to visit Pakistan in next WTC cycle: report",
+    "link": "https://arynews.tv/england-to-visit-pakistan-in-next-wtc-cycle-report",
+    "published": "2026-12-23T09:35:19Z",
+    "used_text": "England to visit Pakistan in next WTC cycle: report"
+   },
+   {
+    "source": "Express Tribune",
+    "title": "England to tour Pakistan for Test series in next WTC cycle",
+    "link": "https://tribune.com.pk/story/2647047/england-to-tour-pakistan-for-test-series-in-next-wtc-cycle",
+    "published": "2026-12-23T03:50:32Z",
+    "used_text": "Sri Lanka Test visit pushed back to 2031, frustrating Barmy Army"
+   }
+  ],
+  "created": "2026-12-23T09:53:28Z",
+  "url": "a/2026-12-23-england-scheduled-to-visit-pakistan-in-upcoming-world-test-b95b.html"
+ },
+ {
+  "id": "3d674040ce486b97",
+  "region": "international",
+  "category": "news",
+  "title": "Hollywood Legend Clint Eastwood Dies at 96",
+  "summary": "Oscar-winning director and actor Clint Eastwood has died at the age of 96 on his California ranch.",
+  "paragraphs": [
+   "Clint Eastwood, the iconic American actor and Oscar-winning filmmaker, has died at the age of 96, news outlets reported on Wednesday. According to Al Jazeera and DW, Eastwood passed away peacefully of natural causes at his ranch in California. Euronews noted that a family spokesperson confirmed his death to The New York Times.",
+   "Eastwood first rose to prominence in the 1950s starring in the television Western Rawhide, France 24 reported. Over a career spanning more than 100 films, he gained worldwide recognition for starring in spaghetti Westerns and depicting the anti-hero character Dirty Harry, according to DW, Euronews, and CNBC. He later directed and won Academy Awards for Unforgiven and Million Dollar Baby, with DW reporting that he continued directing until 2024.",
+   "Following his death, tributes poured in from across Hollywood, including heartfelt messages from Steven Spielberg, Morgan Freeman, and Arnold Schwarzenegger, according to Euronews."
+  ],
+  "sources": [
+   {
+    "source": "France 24",
+    "title": "Clint Eastwood dies at 96",
+    "link": "https://www.france24.com/en/clint-eastwood-dies-at-96",
+    "published": "2026-12-23T09:18:26Z",
+    "used_text": "Whether on horseback or on foot, playing a cowboy, a lone cop or an ordinary citizen, Clint Eastwood became a Hollywood icon through a series of unforgettable roles. His acting career first took off in the 1950s, when he landed a breakthrough role in the television Western Rawhide. A report by Y.…"
+   },
+   {
+    "source": "DW",
+    "title": "Hollywood monument Clint Eastwood has died",
+    "link": "https://www.dw.com/en/hollywood-monument-clint-eastwood-has-died/a-80283173?maca=en-rss-en-all-1573-rdf",
+    "published": "2026-12-23T07:57:00Z",
+    "used_text": "A spaghetti western star whose \"Dirty Harry\" films made him an anti-hero of the political right, the Oscar-winning actor and filmmaker kept directing until 2024. He has died at the age of 96."
+   },
+   {
+    "source": "Euronews",
+    "title": "Steven Spielberg, Morgan Freeman and Arnold Schwarzenegger lead tributes for Clint Eastwood",
+    "link": "https://www.euronews.com/2026/12/23/steven-spielberg-morgan-freeman-and-arnold-schwarzenegger-lead-tributes-for-clint-eastwood",
+    "published": "2026-12-23T06:56:51Z",
+    "used_text": "“They say you should never meet your heroes. They never met Clint.\" Hollywood stars have shared their heartfelt tributes to Clint Eastwood, the legendary actor and director, who died aged 96."
+   },
+   {
+    "source": "Al Jazeera",
+    "title": "Clint Eastwood, Oscar-winning Hollywood director, dies aged 96",
+    "link": "https://www.aljazeera.com/news/2026/12/23/clint-eastwood-oscar-winning-hollywood-director-dies-aged-96?traffic_source=rss",
+    "published": "2026-12-23T05:32:08Z",
+    "used_text": "The legendary actor, known for Dirty Harry and Unforgiven, died of natural causes on his ranch in California."
+   },
+   {
+    "source": "Al Jazeera",
+    "title": "Clint Eastwood dead at 96",
+    "link": "https://www.aljazeera.com/video/newsfeed/2026/12/23/23-12-clint-eastwood-dies-96-hollywood-actor-director?traffic_source=rss",
+    "published": "2026-12-23T04:34:14Z",
+    "used_text": "Clint Eastwood, the Hollywood actor and Oscar-winning director has died at 96."
+   },
+   {
+    "source": "DW",
+    "title": "Clint Eastwood, Oscar-winning director and actor, dies at 96",
+    "link": "https://www.dw.com/en/clint-eastwood-oscar-winning-director-and-actor-dies-at-96/a-80283027?maca=en-rss-en-all-1573-rdf",
+    "published": "2026-12-23T04:01:00Z",
+    "used_text": "From the mysterious gunslinger in spaghetti Westerns to an Oscar-winning director, Clint Eastwood carved out a unique place in Hollywood. He died peacefully of natural causes."
+   },
+   {
+    "source": "Euronews",
+    "title": "Hollywood icon, actor and director Clint Eastwood dies aged 96",
+    "link": "https://www.euronews.com/2026/12/23/hollywood-icon-actor-and-director-clint-eastwood-dies-aged-96",
+    "published": "2026-12-23T03:41:23Z",
+    "used_text": "The actor and director passed away, a family spokesperson told The New York Times. With over 100 films to his credit, he redefined the Western hero and won Oscars for Unforgiven and Million Dollar Baby."
+   },
+   {
+    "source": "CNBC",
+    "title": "Clint Eastwood, famed tough guy actor and Oscar-winning director, dies at 96",
+    "link": "https://www.cnbc.com/2026/12/23/clint-eastwood-dies-at-96-hollywood-actor.html",
+    "published": "2026-12-23T02:24:22Z",
+    "used_text": "Clint Eastwood, who portrayed characters such as Dirty Harry and \"The Man with No Name\" before becoming an Oscar-winning director, has died at the age of 96."
+   },
+   {
+    "source": "France 24",
+    "title": "Hollywood star and Oscar-winning director Clint Eastwood dies at 96",
+    "link": "https://www.france24.com/en/culture/20261223-hollywood-star-and-oscar-winning-director-clint-eastwood-dies-at-96",
+    "published": "2026-12-23T02:10:52Z",
+    "used_text": ""
+   }
+  ],
+  "created": "2026-12-23T09:53:28Z",
+  "url": "a/2026-12-23-hollywood-legend-clint-eastwood-dies-at-96-3d67.html"
+ },
+ {
+  "id": "66bb38e9a81dee7d",
+  "region": "international",
+  "category": "news",
+  "title": "Trump Meets Israeli PM Eisenkot and Rules Out Immediate Iran Strikes",
+  "summary": "US President Donald Trump held his first meeting with new Israeli Prime Minister Gadi Eisenkot, stating there are no immediate plans for strikes on Iran.",
+  "paragraphs": [
+   "United States President Donald Trump announced there is no immediate plan for fresh military action against Iran following his first official face-to-face meeting with newly appointed Israeli Prime Minister Gadi Eisenkot at Mar-a-Lago in Florida, according to BBC News, CNBC, and France 24. The remarks follow calls from former Israeli Prime Minister Benjamin Netanyahu urging new strikes on Iran.",
+   "According to BBC News and Al Jazeera, Eisenkot praised Trump during the discussions, calling the American president the best friend of Israel. Trump also stated he would back Israel if action is taken against Hamas for failing to disarm, Al Jazeera reported.",
+   "Beyond Iran, the leaders held discussions covering the disarmament of Hamas along with potential Israeli troop withdrawals from Syria, Euronews reported. Meanwhile, Al Jazeera reported that thousands of Israelis took to the streets at home for another night of protests against Eisenkot's government."
+  ],
+  "sources": [
+   {
+    "source": "BBC News",
+    "title": "No immediate plan for further military action in Iran, says Trump after Eisenkot meeting",
+    "link": "https://www.bbc.co.uk/news/articles/cj3vvk1e9wd4o?at_medium=RSS&at_campaign=rss",
+    "published": "2026-12-23T06:15:28Z",
+    "used_text": "In his first meeting with the US president, the new Israeli prime minister described Trump as the \"best friend of Israel\"."
+   },
+   {
+    "source": "Euronews",
+    "title": "Trump rules out immediate joint Iran offensive after meeting Israeli PM Eisenkot",
+    "link": "https://www.euronews.com/2026/12/23/trump-rules-out-immediate-joint-iran-offensive-after-meeting-israeli-pm-eisenkot",
+    "published": "2026-12-23T04:27:00Z",
+    "used_text": "After meeting new Israeli Prime Minister Gadi Eisenkot at Mar-a-Lago, the US president said there are no immediate plans for a joint offensive in Iran. The pair also discussed disarming Hamas and potential Israeli troop withdrawals from Syria."
+   },
+   {
+    "source": "CNBC",
+    "title": "Trump says 'no immediate plan' for new military action against Iran",
+    "link": "https://www.cnbc.com/2026/12/23/us-israel-iran-war-trump-eisenkot.html",
+    "published": "2026-12-23T03:11:07Z",
+    "used_text": "Trump spoke after his first meeting with Israeli Prime Minister Gadi Eisenkot, hours after Benjamin Netanyahu urged new strikes on Iran."
+   },
+   {
+    "source": "Al Jazeera",
+    "title": "Trump meets Israel’s Eisenkot, says he has ‘no immediate plan’ on Iran",
+    "link": "https://www.aljazeera.com/news/2026/12/23/trump-meets-israels-eisenkot-says-he-has-no-immediate-plan-on-iran?traffic_source=rss",
+    "published": "2026-12-23T01:49:45Z",
+    "used_text": "US president meets Israel's Eisenkot in Florida, says he would back Israel if it acts against Hamas for not disarming."
+   },
+   {
+    "source": "Al Jazeera",
+    "title": "Anti-Eisenkot government protests in Israel",
+    "link": "https://www.aljazeera.com/video/newsfeed/2026/12/23/23-12-msv-eisenkot-protests-ashdod?traffic_source=rss",
+    "published": "2026-12-23T01:48:47Z",
+    "used_text": "Thousands of Israelis are protesting for another night against Prime Minister Gadi Eisenkot’s government."
+   },
+   {
+    "source": "Al Jazeera",
+    "title": "Eisenkot thanks ‘best friend of Israel’ Trump",
+    "link": "https://www.aljazeera.com/video/newsfeed/2026/12/23/eisenkot-thanks-best-friend-of-israel-trump?traffic_source=rss",
+    "published": "2026-12-23T01:20:45Z",
+    "used_text": "Israel's new Prime Minister Gadi Eisenkot says he’s ‘appreciative’ of US President Donald Trump's support."
+   },
+   {
+    "source": "France 24",
+    "title": "Trump says 'no immediate plan' for new strikes on Iran after meeting Eisenkot",
+    "link": "https://www.france24.com/en/middle-east/20261223-trump-says-no-immediate-plan-for-new-strikes-on-iran-after-meeting-eisenkot",
+    "published": "2026-12-23T00:39:40Z",
+    "used_text": "President Donald Trump said Tuesday that Washington and Israel were not planning fresh military action against Iran, despite calls from former Israeli leader Benjamin Netanyahu for renewed strikes. Trump met new Prime Minister Gadi Eisenkot in Florida for their first face-to-face talks, covering…"
+   },
+   {
+    "source": "NHK World",
+    "title": "Trump, Israeli PM Eisenkot begin talks in US | NHK WORLD-JAPAN News",
+    "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTFBrZGJxUDVjdElpNWFiVjZWcVhMbDBGMktUbTV5Wk1xODNfUFJBay1NM1FCaFpoQ1ZtMldWMzJMTEduc3o4bVd1VzduV2x2QW5NYnJ3RWpmdzEzWEpQUU84Y3dFaw?oc=5",
+    "published": "2026-12-23T00:25:08Z",
+    "used_text": ""
+   }
+  ],
+  "created": "2026-12-23T09:53:28Z",
+  "url": "a/2026-12-23-trump-meets-israeli-pm-eisenkot-and-rules-out-immediate-66bb.html"
+ },
+ {
+  "id": "bf743c41aa927ece",
+  "region": "international",
+  "category": "news",
+  "title": "SpaceX Recovers Both Stages of Starship Rocket in Milestone Catch",
+  "summary": "SpaceX achieved a first by recovering both stages of its Starship rocket at Starbase following a satellite launch.",
+  "paragraphs": [
+   "SpaceX has achieved a major milestone by successfully recovering both stages of its giant Starship rocket for the first time, Euronews and Al Jazeera reported on Wednesday. Al Jazeera described the achievement as a historic double-catch of the orbital spacecraft.",
+   "According to Euronews, the recovery took place at SpaceX's Starbase facility, where both rocket stages were caught after successfully deploying Starlink communication satellites into Earth's orbit. The achievement marks a key breakthrough in the aerospace firm's efforts to develop fully reusable launch vehicles."
+  ],
+  "sources": [
+   {
+    "source": "Euronews",
+    "title": "SpaceX recovers both stages of Starship rocket for the first time",
+    "link": "https://www.euronews.com/video/2026/12/23/spacex-recovers-both-stages-of-starship-rocket-for-the-first-time",
+    "published": "2026-12-23T08:48:34Z",
+    "used_text": "SpaceX recovers both stages of its giant Starship for the first time, catching them at Starbase after deploying Starlink satellites in orbit."
+   },
+   {
+    "source": "Al Jazeera",
+    "title": "SpaceX completes historic double-catch of orbital rocket",
+    "link": "https://www.aljazeera.com/video/newsfeed/2026/12/23/spacex-completes-historic-double-catch-of-orbital-rocket?traffic_source=rss",
+    "published": "2026-12-23T00:47:26Z",
+    "used_text": "SpaceX has successfully pulled off an historic double-catch of its Starship spacecraft."
+   }
+  ],
+  "created": "2026-12-23T09:53:28Z",
+  "url": "a/2026-12-23-spacex-recovers-both-stages-of-starship-rocket-in-milestone-bf74.html"
+ },
+ {
+  "id": "c80ebc277c4fc840",
+  "region": "international",
+  "category": "news",
+  "title": "IMF Approves $1.6 Billion for Ukraine but Warns of Unsustainable Debt",
+  "summary": "The International Monetary Fund has cleared $1.6 billion for Ukraine while cautioning that the nation's debt burden remains unsustainable.",
+  "paragraphs": [
+   "The International Monetary Fund has approved a new disbursement of $1.6 billion for Ukraine as Russian military attacks continue to strain the country's economy, CNBC and DW reported. The financing comes just ahead of a planned holiday ceasefire between Ukraine and Russia.",
+   "Despite releasing the funds, the global lender issued a strong warning regarding Ukraine's public finances. According to CNBC and DW, the IMF warned that Ukrainian debt remains unsustainable without further restructuring. DW added that the fund projects Ukraine's public debt could exceed 130% of gross domestic product by 2028, with the institution anticipating Russia's war to persist through next year."
+  ],
+  "sources": [
+   {
+    "source": "CNBC",
+    "title": "Ukrainian debt ‘unsustainable,’ IMF warns, ahead of holiday ceasefire with Russia",
+    "link": "https://www.cnbc.com/2026/12/23/imf-ukraine-debt-ceasfire-russia.html",
+    "published": "2026-12-23T09:44:20Z",
+    "used_text": "The IMF approved $1.6 billion for Ukraine and warned that its debt remains unsustainable without further restructuring as Russian attacks strain the economy."
+   },
+   {
+    "source": "DW",
+    "title": "Ukraine: IMF releases $1.6 billion, warns debt remains 'unsustainable'",
+    "link": "https://www.dw.com/en/ukraine-imf-releases-1-6-billion-warns-debt-remains-unsustainable/a-80283025?maca=en-rss-en-all-1573-rdf",
+    "published": "2026-12-23T04:04:00Z",
+    "used_text": "The IMF approved another $1.6 billion for Kyiv but warned that public debt could exceed 130% of GDP by 2028, with the global lender expecting Russia's war to continue through next year."
+   }
+  ],
+  "created": "2026-12-23T09:53:28Z",
+  "url": "a/2026-12-23-imf-approves-1-6-billion-for-ukraine-but-warns-c80e.html"
+ },
+ {
+  "id": "7f17e07b47bc76aa",
+  "region": "international",
+  "category": "news",
+  "title": "Hezbollah Protests Paralyze Beirut Amid Government Disarmament Push",
+  "summary": "Supporters of Hezbollah blocked roads across Beirut to protest government efforts to disarm the militant movement.",
+  "paragraphs": [
+   "Supporters of the Iran-backed militant group Hezbollah launched sweeping protests across Beirut on Wednesday, erecting coordinated roadblocks that caused near-total paralysis of traffic across the Lebanese capital, according to France 24 and Al Jazeera. Protesters blocked bridges, highways, and the primary road leading to the international airport.",
+   "France 24 reported that the escalated demonstrations were organized against the Lebanese government, which is currently seeking to disarm the militant movement. Amid the unrest in the capital, Al Jazeera reported that an emergency response was triggered after the Christmas tree in Beirut's Martyrs' Square was set on fire."
+  ],
+  "sources": [
+   {
+    "source": "France 24",
+    "title": "Hezbollah supporters block roads in escalated anti-government protests in Beirut",
+    "link": "https://www.france24.com/en/middle-east/20261223-hezbollah-supporters-block-roads-in-escalated-anti-government-protests-in-beirut",
+    "published": "2026-12-23T08:10:13Z",
+    "used_text": "Hezbollah supporters on Wednesday blocked roads across Beirut and ramped up protests against the Lebanese government, which is seeking to disarm the Iran-backed militant movement. Roads were closed in and around the Lebanese capital including the main artery to the international airport, the…"
+   },
+   {
+    "source": "Al Jazeera",
+    "title": "Christmas tree in Beirut’s Martyrs’ Square set ablaze",
+    "link": "https://www.aljazeera.com/video/newsfeed/2026/12/23/christmas-tree-in-beiruts-martyrs-square-set-ablaze?traffic_source=rss",
+    "published": "2026-12-23T07:55:34Z",
+    "used_text": "The Christmas tree in Beirut’s Martyrs’ Square was set ablaze amid ongoing protests, prompting an emergency response"
+   },
+   {
+    "source": "Al Jazeera",
+    "title": "Hezbollah supporters step up protests, block many roads in Lebanon’s Beirut",
+    "link": "https://www.aljazeera.com/news/2026/12/23/hezbollah-supporters-block-many-roads-in-lebanons-beirut?traffic_source=rss",
+    "published": "2026-12-23T06:07:12Z",
+    "used_text": "Coordinated roadblocks lead to near-total paralysis of traffic in the capital, shutting bridges and highways."
+   }
+  ],
+  "created": "2026-12-23T09:53:28Z",
+  "url": "a/2026-12-23-hezbollah-protests-paralyze-beirut-amid-government-disarmament-push-7f17.html"
+ },
+ {
+  "id": "9cd36f2499bf9c24",
+  "region": "international",
+  "category": "news",
+  "title": "UK Renews Calls for Release of Imprisoned Activist Jimmy Lai",
+  "summary": "The United Kingdom has urged Hong Kong to free pro-democracy activist Jimmy Lai following reports of his hospitalization.",
+  "paragraphs": [
+   "The United Kingdom has renewed diplomatic calls demanding the release of pro-democracy activist Jimmy Lai from custody in Hong Kong, BBC News and Sky News reported. The diplomatic push followed reports that Lai had been transferred to a hospital.",
+   "According to Sky News, the Financial Times first reported that Lai had been moved to hospital while serving a 20-year prison sentence. BBC News noted that Lai's family members have repeatedly voiced alarms over his deteriorating health during his years behind bars."
+  ],
+  "sources": [
+   {
+    "source": "BBC News",
+    "title": "UK renews calls for release of Jimmy Lai following reports of hospitalisation",
+    "link": "https://www.bbc.co.uk/news/articles/cw8rrdmrgkzxo?at_medium=RSS&at_campaign=rss",
+    "published": "2026-12-23T08:04:26Z",
+    "used_text": "Jimmy Lai's family have repeatedly warned about his deteriorating health during his years spent behind bars."
+   },
+   {
+    "source": "Sky News",
+    "title": "UK calls for release of Jimmy Lai after pro-democracy activist 'taken to hospital in Hong Kong'",
+    "link": "https://news.sky.com/story/uk-calls-for-release-of-jimmy-lai-after-pro-democracy-activist-taken-to-hospital-in-hong-kong-13626962",
+    "published": "2026-12-23T07:07:00Z",
+    "used_text": "Pro-democracy activist Jimmy Lai, who is serving a 20-year prison sentence in Hong Kong, has been taken to hospital, according to the Financial Times."
+   }
+  ],
+  "created": "2026-12-23T09:53:28Z",
+  "url": "a/2026-12-23-uk-renews-calls-for-release-of-imprisoned-activist-jimmy-9cd3.html"
+ },
+ {
+  "id": "3e4340a38a718d74",
+  "region": "international",
+  "category": "news",
+  "title": "US Forces Hold Military Exercises Near Cuba Amid Rising Tensions",
+  "summary": "US troops have launched maritime and amphibious drills near Cuba as political tensions escalate between Washington and Havana.",
+  "paragraphs": [
+   "United States armed forces have launched military training events in the waters near Cuba as Washington ramps up pressure on the island's government, according to France 24, NHK World, and Fox News. France 24 reported that President Donald Trump has escalated pressure on Cuba's communist administration while refusing to rule out regime change.",
+   "Fox News detailed that US Marines initiated joint exercises at Naval Station Guantanamo Bay to address hemispheric threats, with drills focusing on maritime interdiction, casualty evacuation, and personnel recovery. In response to the growing American posture, Cuban President Miguel Diaz-Canel warned that any invasion of the island would turn into hell, France 24 reported."
+  ],
+  "sources": [
+   {
+    "source": "NHK World",
+    "title": "US military holds 'training events' near Cuba | NHK WORLD-JAPAN News",
+    "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE42YjJnUmtOYmVrRk5yZ28wMnlqRGNlakRiQ0ZHNGVERkMtUWxZdlRMRWk2cDU3R0JOR1RhaFhfWVByVXgwbjBqd0tZNW5tMEVJNTdCWjJfSHJjNUtmV0lvOE56NA?oc=5",
+    "published": "2026-12-23T03:45:01Z",
+    "used_text": ""
+   },
+   {
+    "source": "France 24",
+    "title": "US forces conduct military exercises near Cuba as pressure mounts on Havana",
+    "link": "https://www.france24.com/en/americas/20261223-us-forces-conduct-military-exercises-near-cuba-as-pressure-mounts-on-havana",
+    "published": "2026-12-23T02:22:24Z",
+    "used_text": "The US military said Tuesday it was conducting maritime and amphibious exercises near Cuba, as President Donald Trump escalates pressure on the island's communist government and refuses to rule out regime change. Cuban President Miguel Diaz-Canel has warned that any invasion would turn into \"hell…"
+   },
+   {
+    "source": "Fox News",
+    "title": "US Marines launch Guantanamo Bay drills to crush 'hemispheric threats' amid Cuba tension",
+    "link": "https://www.foxnews.com/world/us-marines-launch-guantanamo-bay-drills-crush-hemispheric-threats-cuba-tension",
+    "published": "2026-12-23T01:30:12Z",
+    "used_text": "Joint U.S. military training has begun at Naval Station Guantanamo Bay, covering maritime interdiction, personnel recovery and casualty evacuation."
+   }
+  ],
+  "created": "2026-12-23T09:53:28Z",
+  "url": "a/2026-12-23-us-forces-hold-military-exercises-near-cuba-amid-rising-3e43.html"
+ },
+ {
+  "id": "85f5c56c086235d4",
+  "region": "international",
+  "category": "sports",
+  "title": "Tennis Player Akira Santillan Banned for Seven Years Over Doping",
+  "summary": "The International Tennis Integrity Agency has handed Japan's Akira Santillan a record seven-year suspension for doping.",
+  "paragraphs": [
+   "Japanese tennis player Akira Santillan has received a record seven-year ban from professional competition, BBC News reported on Wednesday. The sanction was handed down by the International Tennis Integrity Agency.",
+   "According to BBC News, the lengthy suspension was issued after the regulatory body found Santillan guilty of multiple doping offences, making it a historic penalty within the sport."
+  ],
+  "sources": [
+   {
+    "source": "BBC News",
+    "title": "Santillan given record seven-year ban over doping offences",
+    "link": "https://www.bbc.co.uk/sport/tennis/articles/c3j44dgpv5p2o?at_medium=RSS&at_campaign=rss",
+    "published": "2026-12-23T07:40:33Z",
+    "used_text": "Japan's Akira Santillan receives a record seven-year suspension by the International Tennis Integrity Agency for doping offences."
+   }
+  ],
+  "created": "2026-12-23T09:53:28Z",
+  "url": "a/2026-12-23-tennis-player-akira-santillan-banned-for-seven-years-over-85f5.html"
+ },
+ {
+  "id": "4cac52cf6b4a1e5d",
+  "region": "international",
+  "category": "sports",
+  "title": "NBA Approves New Las Vegas Franchise Backed by $13 Billion Bid",
+  "summary": "The NBA has cleared a new Las Vegas team after accepting a reported $13 billion bid from Nancy Walton Laurie and Bill Laurie.",
+  "paragraphs": [
+   "The National Basketball Association has formally approved the creation of a new expansion franchise located in Las Vegas, BBC News reported. The decision expands the league's presence into the Nevada market.",
+   "BBC News stated that the NBA accepted a bid worth a reported $13bn. The investment group backing the successful expansion bid is led by Walmart heiress Nancy Walton Laurie and her husband Bill Laurie."
+  ],
+  "sources": [
+   {
+    "source": "BBC News",
+    "title": "NBA approves new franchise in Las Vegas",
+    "link": "https://www.bbc.co.uk/sport/basketball/articles/cm9qqvpyd8ydo?at_medium=RSS&at_campaign=rss",
+    "published": "2026-12-22T23:50:17Z",
+    "used_text": "The NBA approves a new Las Vegas based franchise after accepting a bid worth a reported $13bn from a group led by Walmart heiress Nancy Walton Laurie and her husband Bill Laurie."
+   }
+  ],
+  "created": "2026-12-23T09:53:28Z",
+  "url": "a/2026-12-23-nba-approves-new-las-vegas-franchise-backed-by-13-4cac.html"
+ },
+ {
   "id": "345968e11e477129",
   "region": "local",
   "category": "news",
@@ -3099,533 +3771,5 @@
   ],
   "created": "2026-12-20T19:18:11Z",
   "url": "a/2026-12-20-england-beat-south-africa-by-218-runs-in-first-8629.html"
- },
- {
-  "id": "530644e6983b441b",
-  "region": "local",
-  "category": "news",
-  "title": "Pakistan Lodges Diplomatic Protest With India Over Fatal Border Shooting",
-  "summary": "Pakistan has formally protested to Indian authorities following the fatal shooting of a Pakistani farmer along the border.",
-  "paragraphs": [
-   "Pakistan has lodged a strong diplomatic protest with India after an unarmed Pakistani farmer was killed by gunfire near the border, according to Dawn, Dunya News, and Express Tribune. Dawn reported that the Ministry of Foreign Affairs summoned New Delhi's deputy high commissioner on Sunday to present a formal objection regarding the unprovoked firing by India's Border Security Force on Dec 17.",
-   "The Express Tribune reported that the foreign ministry dismissed claims of infiltration by Indian forces, emphasizing that the victim was unarmed and posed no threat. While ARY News noted the protest concerned a martyrdom in the Sialkot sector, reports by Dawn, Dunya News, and Aaj News situated the incident along the Kasur border."
-  ],
-  "sources": [
-   {
-    "source": "ARY News",
-    "title": "Pakistan lodges strong protest with India over civilian's martyrdom in Sialkot sector",
-    "link": "https://arynews.tv/pakistan-lodges-protest-with-india-over-civilians-death-in-sialkot",
-    "published": "2026-12-20T08:52:37Z",
-    "used_text": "Pakistan lodges strong protest with India over civilian's martyrdom in Sialkot sector"
-   },
-   {
-    "source": "Dunya News",
-    "title": "Pakistan lodges strong protest with India over Pakistani farmer's killing near Kasur border",
-    "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOS24tNVZlRk8zNjB2dmtLSjFqTVpUS3d6V0ppTGZaZDFxMkc3bFM1VFJrWFRHSk9uUG9PcmZodXRHZlVTaVR1bU5GY2NMMHM0b3hXeTQ1VWRDTE1RLUxtN1A3d1hxWjY4WFFjcVdYSDlqMWUtcWVTQVhtTEpyT08xcGZiRUM4Y3lMUGk4MWZNYTFydGVhenBDZWY5a24zYnROdzBoYm15UjBtVHBickHSAVZBVV95cUxQM3BUdnJncnBuMXJ3WGRlUHdaVldOSDU0YlFQeGd4WURqM3NrVHFxMGg2alVMSlNWTENGTk5xVFFwdVA3cENsdm0xc0pTWHppbUkxaURTdw?oc=5",
-    "published": "2026-12-20T08:14:51Z",
-    "used_text": ""
-   },
-   {
-    "source": "Dawn",
-    "title": "FO summons New Delhi diplomat to lodge protest over Pakistani farmer's killing by Indian force",
-    "link": "https://www.dawn.com/news/2052559/fo-summons-new-delhi-diplomat-to-lodge-protest-over-pakistani-farmers-killing-by-indian-force",
-    "published": "2026-12-20T07:56:21Z",
-    "used_text": "The foreign ministry said on Sunday it summoned New Delhi’s deputy high commissioner to lodge Islamabad’s “strong protest over the unprovoked firing” by India’s Border Security Force (BSF) that claimed the life of a Pakistani farmer. The incident took place on Dec 17 along the international border…"
-   },
-   {
-    "source": "Aaj News",
-    "title": "Pakistan India Tensions | Kasur Border Incident | Foreign Office Protest",
-    "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQa0xGYXdVMVZjRkJMS05TZlQ5X3hYV19jX29fYURsampwanRMN2ZGR2dSVlpXMVdUYUtxMklDOWZSUzJoVmV1VW9zV1FWbjNZd2IyeEhTS29SdGx3a282OWRBOWd4YURDNjhHUTVWZ2QwWEdBLVR4OHNrTDR0cS1JdTBwSHBuUmRrVTNrU1l4NXhkazM4OXN4MXJuN3dTVUJKenRXYkFzMjZEUFlCOG5IN0hJMVRIUQ?oc=5",
-    "published": "2026-12-20T07:47:07Z",
-    "used_text": ""
-   },
-   {
-    "source": "Express Tribune",
-    "title": "Pakistan summons Indian envoy over civilian's killing near Kasur: MoFA",
-    "link": "https://tribune.com.pk/story/2646508/pakistan-summons-indian-envoy-over-civilians-killing-near-kasur-mofa",
-    "published": "2026-12-20T01:26:15Z",
-    "used_text": "Ministry rejects BSF's unsubstantiated claims of infiltration, deceased was unarmed, posed no imminent threat"
-   }
-  ],
-  "created": "2026-12-20T09:16:53Z",
-  "url": "a/2026-12-20-pakistan-lodges-diplomatic-protest-with-india-over-fatal-border-5306.html"
- },
- {
-  "id": "ce91591e9bcaeebe",
-  "region": "local",
-  "category": "news",
-  "title": "Prime Minister's Fuel Subsidy Scheme Officially Concludes",
-  "summary": "The Pakistani government has ended its fuel relief program following a drop in global oil pressures.",
-  "paragraphs": [
-   "The Prime Minister's fuel relief scheme has officially drawn to a close, according to reports by Dawn, Samaa, and Aaj News. Samaa reported confirmation from the IT ministry that the subsidy initiative ended on Sunday, while ARY News alerted citizens to review the final cut-off dates to redeem existing fuel tokens.",
-   "Dawn reported that the decision to wind down the program was finalized in a Dec 14 meeting as international petroleum markets stabilized. The petroleum relief effort distributed Rs80bn in support across 20m families, with an official denying to Dawn that pressure from the International Monetary Fund caused the rollback."
-  ],
-  "sources": [
-   {
-    "source": "Aaj News",
-    "title": "PM's fuel subsidy scheme to end tonight",
-    "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE5rSFd0eUFMRU9RdlpYbVo3QjA1am1tODBGUl9wTGMzc1JVWUwzM2dQcDI5R0pOSHJvT0o0amo0Y0hHblNqRTk4cFRKX0kxV3BOcG1V?oc=5",
-    "published": "2026-12-20T06:25:38Z",
-    "used_text": ""
-   },
-   {
-    "source": "ARY News",
-    "title": "Petrol relief scheme ends tonight: Check last dates to use existing tokens",
-    "link": "https://arynews.tv/pakistan-to-end-petrol-relief-scheme-tonight",
-    "published": "2026-12-20T05:42:45Z",
-    "used_text": "Petrol relief scheme ends tonight: Check last dates to use existing tokens"
-   },
-   {
-    "source": "Samaa",
-    "title": "PM’s fuel subsidy scheme to end today, confirms IT ministry",
-    "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPOUc4U21PSmtGd1BvZHM5NmFSemxjYVlDOUFIS1gyLVJsSld3NkZwWFBLZ3lmeWlVM3FiSzdkSVNWMk1rOGV5aWpyM1gxOWFZdVRFRFh1MTMzcG0wVTNDZUlUeUtuLURfZXlGd2NQNlplOUZ0SFFHZHBvTDlxa21GTkJTa01kelFZbVEzYjd2NDdIdU5I?oc=5",
-    "published": "2026-12-20T05:12:23Z",
-    "used_text": ""
-   },
-   {
-    "source": "Dawn",
-    "title": "Fuel subsidy ends today; funds held for future shocks",
-    "link": "https://www.dawn.com/news/2052509/fuel-subsidy-ends-today-funds-held-for-future-shocks",
-    "published": "2026-12-20T03:05:52Z",
-    "used_text": "• Decision taken at Dec 14 meeting as global oil markets ‘stabilise’ • Official denies IMF pressure behind rollback • Rs80bn relief provided to 20m families, ministry says ISLAMABAD: The prime minister’s fuel relief scheme , launched to cushion the impact of rising petroleum prices amid the Middle…"
-   }
-  ],
-  "created": "2026-12-20T09:16:53Z",
-  "url": "a/2026-12-20-prime-minister-s-fuel-subsidy-scheme-officially-concludes-ce91.html"
- },
- {
-  "id": "d6da393ad810ecca",
-  "region": "local",
-  "category": "news",
-  "title": "Pakistan and IMF Reach Accords on Asset Transparency and NAB Reforms",
-  "summary": "Pakistan has committed to anti-graft reforms and the publication of senior officials' assets under an agreement with the IMF.",
-  "paragraphs": [
-   "Under ongoing negotiations with the International Monetary Fund, Pakistan has agreed to adopt structural governance reforms, according to Dunya News, Geo News, and Samaa. Geo News reported that the government accepted legislative modifications intended to enhance the operational autonomy of the National Accountability Bureau.",
-   "At the same time, Samaa and Dunya News reported that Pakistan pledged greater transparency by agreeing to publicly disclose the assets of senior public officials. However, ARY News reported that the IMF remains concerned about lower than expected income tax collection from the country's agriculture sector."
-  ],
-  "sources": [
-   {
-    "source": "Geo News",
-    "title": "Pakistan agrees with IMF to enhance NAB's autonomy via legislative changes",
-    "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxObTJnWE9qWXgtbW1TSXpCVlhLY3loWlhweTJrVV8wYmIwZk9IMktnNFlESUVYSTQ0WVdiOVk3NW9kY1prS2ZHaGpwMEZXWjkzaFVVQm5rc1M5RGMybWRIX2NDcjJXRElCRU5DYzVwWC1Xc0k1d1prWnJ1TWxqZ1F6eDA0SFIxYzc3Nks1NzB0LWcwWm93WTFiOVQ5YWE3X25yZk5OMVNYZ3htUQ?oc=5",
-    "published": "2026-12-20T07:32:00Z",
-    "used_text": ""
-   },
-   {
-    "source": "Dunya News",
-    "title": "Pakistan pledges greater transparency in public officials' assets under IMF agreement",
-    "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPQ21RME9tbVRHWDdsblJGMnUza29Xc1ZDdGFPczZWVUJRenNmbjEtNHhKSFFBcGx2cWlFRkw3Zzk0Tmt1S3VvTmV5MU9DdDl0amQ1Nk5XWUxVVG4xbjF2Vjd1dkhHU19TWjVxUDJRbXo3aEhYaGFFRWFzSEpNV3hubE11eHQzVVVlSHUyWlNKaFBacWVleUxHZWZBQUhZYzl0aHowcEVHQVRUVHfSAVZBVV95cUxOdlNJQzZIZGdtS3B3ZHMwbGFHdXQ4dUZDb2RzUjNYcmlGRVFkb0puNWE5TkdxUy1jbk1vajU0QzBNU2V5WlJiSl9TMjlaUTItZFBxd3hmUQ?oc=5",
-    "published": "2026-12-20T07:24:41Z",
-    "used_text": ""
-   },
-   {
-    "source": "ARY News",
-    "title": "IMF apprehends lesser income tax collection from agriculture",
-    "link": "https://arynews.tv/imf-apprehends-lesser-income-tax-collection-agriculture",
-    "published": "2026-12-20T07:24:14Z",
-    "used_text": "IMF apprehends lesser income tax collection from agriculture"
-   },
-   {
-    "source": "Samaa",
-    "title": "IMF reforms: Pakistan to publish senior officials’ assets",
-    "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPNWg2UDNaZzN4dUdNdVRwZEx2d3RleU10T083dVV5anJxTFgxZG4tR2sxeG1JVFdvZzlLMWhKUzY2NjVhTzZlWFV0X2pqU0VuaXRWVGdfamZ0T2o5WEM5VjFpRlBadmhnX3lFUmxEc29ST0hneWM3ODNFMGZCMUdaYkZwZHl0dkRub283WWlKOFY?oc=5",
-    "published": "2026-12-20T06:47:29Z",
-    "used_text": ""
-   }
-  ],
-  "created": "2026-12-20T09:16:53Z",
-  "url": "a/2026-12-20-pakistan-and-imf-reach-accords-on-asset-transparency-and-d6da.html"
- },
- {
-  "id": "5e70c1d7ae0f97b2",
-  "region": "local",
-  "category": "news",
-  "title": "Lower Kohistan Markhor Hunt Generates Community Revenue",
-  "summary": "A trophy hunting expedition for a Kashmir markhor in Lower Kohistan has raised notable funds for local inhabitants.",
-  "paragraphs": [
-   "The maiden trophy hunt of a Kashmir markhor in Lower Kohistan has successfully generated substantial income, according to Dawn and ARY News. Dawn reported that the hunt in the Ganga Conservancy yielded around Rs3.33 million, noting that the animal possessed 42-inch horns. ARY News reported the figure as $11,550.",
-   "According to Khyber Pakhtunkhwa's wildlife department, as reported by Dawn, 80 per cent of the generated proceeds from the venture will be handed directly to local community members to assist the area."
-  ],
-  "sources": [
-   {
-    "source": "ARY News",
-    "title": "First Kashmir markhor trophy hunt in lower Kohistan generates $11,550",
-    "link": "https://arynews.tv/kashmir-markhor-trophy-hunt-in-lower-kohistan-generates-11550",
-    "published": "2026-12-20T07:48:02Z",
-    "used_text": "First Kashmir markhor trophy hunt in lower Kohistan generates $11,550"
-   },
-   {
-    "source": "Dawn",
-    "title": "First markhor trophy hunt in Lower Kohistan’s Ganga Conservancy generates Rs3.3m",
-    "link": "https://www.dawn.com/news/2052547/first-markhor-trophy-hunt-in-lower-kohistans-ganga-conservancy-generates-rs33m",
-    "published": "2026-12-20T07:12:25Z",
-    "used_text": "The first successful trophy hunt of a Kashmir markhor in Lower Kohistan’s Ganga Conservancy has generated around Rs3.33 million, with 80 per cent of the amount to be directly allocated to local communities, according to Khyber Pakhtunkhwa’s wildlife department. The department said the 42-inch…"
-   }
-  ],
-  "created": "2026-12-20T09:16:53Z",
-  "url": "a/2026-12-20-lower-kohistan-markhor-hunt-generates-community-revenue-5e70.html"
- },
- {
-  "id": "8998889e5e7a7773",
-  "region": "local",
-  "category": "news",
-  "title": "Pakistan Reaches Agreement on Sugarcane Prices to End Mill Standoff",
-  "summary": "A consensus on uniform sugarcane pricing has resolved a dispute between growers and sugar mills in Sindh.",
-  "paragraphs": [
-   "A prolonged dispute in the sugar industry has ended after growers and mill owners agreed on a nationwide sugarcane price, according to Dawn. Sindh Chief Minister Syed Murad Ali Shah stated on Saturday that all parties settled on a uniform minimum rate of Rs425 per 40kg, allowing the resumption of crushing operations across the province.",
-   "Dawn reported that the province had previously attempted to establish a price of Rs500 per 40kg before the reduction was accepted. In related trade updates, Dawn reported that Pakistan's sugar exports surged to 37,893 metric tonnes in November, rising up from 10,346 tonnes recorded in October."
-  ],
-  "sources": [
-   {
-    "source": "Dawn",
-    "title": "Standoff ends after Sindh govt cuts cane price to Rs425 per 40kg",
-    "link": "https://www.dawn.com/news/2052412/standoff-ends-after-sindh-govt-cuts-cane-price-to-rs425-per-40kg",
-    "published": "2026-12-20T03:47:28Z",
-    "used_text": "KARACHI: Chief Minister Syed Murad Ali Shah on Saturday announced that sugarcane growers and mill owners had agreed on a uniform minimum price of Rs425 per 40kg across the country, ending the standoff that had halted crushing across Sindh. Previously, the Sindh government had announced Rs500 per…"
-   },
-   {
-    "source": "Dawn",
-    "title": "Food exports surge 23.96pc",
-    "link": "https://www.dawn.com/news/2052501/food-exports-surge-2396pc",
-    "published": "2026-12-20T02:20:29Z",
-    "used_text": "ISLAMABAD: Pakistan’s sugar exports more than tripled to 37,893 metric tonnes in November from 10,346 tonnes in October, while wheat imports surged more than six-fold as the country sought to bridge domestic supply shortages and contain rising wheat prices. Overall food exports rose 23.96pc to…"
-   }
-  ],
-  "created": "2026-12-20T09:16:53Z",
-  "url": "a/2026-12-20-pakistan-reaches-agreement-on-sugarcane-prices-to-end-mill-8998.html"
- },
- {
-  "id": "0edc48e562f65fb1",
-  "region": "local",
-  "category": "news",
-  "title": "Pakistan Seeks Expanded Commercial Partnerships With Russia and Tatarstan",
-  "summary": "Prime Minister Shehbaz Sharif has signaled intentions to build closer business and trade links with Russia and Tatarstan.",
-  "paragraphs": [
-   "Pakistan is actively working to expand its bilateral business and economic links with Russia and the Republic of Tatarstan, according to reports by Dawn and Dunya News. Prime Minister Shehbaz Sharif highlighted this ambition on Saturday during an address in Lahore.",
-   "Dawn reported that the prime minister expressed optimism about an upcoming commercial mission, confirming that a delegation of Pakistani business representatives will travel to Kazan to foster deeper commercial ties."
-  ],
-  "sources": [
-   {
-    "source": "Dunya News",
-    "title": "Pakistan seeks to strengthen trade and business ties with Russia, Tatarstan",
-    "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQX0FHS2x3NW1UVnFvSzU2d24xZkJwT3dWOEJUUWFFckRNNjg4RTI3eFZNcGFiT0JUSDlCQ3V2OVdPT3lrUXFaYWV6blVWWUJ4OEtvQ2lsNlRqOEhOQy03UE10bWRTTTc0aWRZdm9RT3djODZxbnRVRDBlSWNDRWVZSFNmNWN3cHZjdXVZNzBOZHlQRU5OWGhCZkJTQkx3cENXTml0QWVxY1dNbUdMT3fSAVZBVV95cUxQemxXc2trd3RQZnZ0aUpQMEVFX01FVFVPSWMxdEtWUzJLR0pmZFNaWnQxYTdaeFFZQzRKZ3NvSUVRLUxBclpqM3FDZVBDazBkT3RLNnhmdw?oc=5",
-    "published": "2026-12-20T03:46:48Z",
-    "used_text": ""
-   },
-   {
-    "source": "Dawn",
-    "title": "Pakistan eyes stronger trade ties with Russia, Tatarstan",
-    "link": "https://www.dawn.com/news/2052503/pakistan-eyes-stronger-trade-ties-with-russia-tatarstan",
-    "published": "2026-12-20T02:58:29Z",
-    "used_text": "LAHORE: Prime Minister Shehbaz Sharif on Saturday said Pakistan was keen to expand trade and business relations with Russia and the Republic of Tatarstan, expressing confidence that an upcoming visit of a Pakistani business delegation to Kazan would further strengthen bilateral commercial ties.…"
-   }
-  ],
-  "created": "2026-12-20T09:16:53Z",
-  "url": "a/2026-12-20-pakistan-seeks-expanded-commercial-partnerships-with-russia-and-tatarstan-0edc.html"
- },
- {
-  "id": "93539b2c30edf8bf",
-  "region": "local",
-  "category": "news",
-  "title": "High Court Directs Equal Treatment for Afghan Students in Medical Colleges",
-  "summary": "The Lahore High Court has instructed authorities to end discrimination against Afghan medical students.",
-  "paragraphs": [
-   "The Lahore High Court has issued directives to protect Afghan medical students from discriminatory policies in Pakistan, according to Dawn. The court ordered the Pakistan Medical & Dental Council to instruct all private and public colleges to treat Afghan nationals equally during academic procedures and exam registration.",
-   "According to the ruling cited by Dawn, the University of Health Sciences is required to implement measures that guarantee equal educational conditions for these students."
-  ],
-  "sources": [
-   {
-    "source": "Dawn",
-    "title": "Medical colleges told not to discriminate against Afghan students",
-    "link": "https://www.dawn.com/news/2052453/medical-colleges-told-not-to-discriminate-against-afghan-students",
-    "published": "2026-12-19T23:54:42Z",
-    "used_text": "LAHORE: The Lahore High Court has directed the Pakistan Medical & Dental Council (PMDC) to instruct all public and private medical colleges not to treat Afghan students differently from others in exam registration or other academic matters. “The University of Health Sciences must ensure equal…"
-   }
-  ],
-  "created": "2026-12-20T09:16:53Z",
-  "url": "a/2026-12-20-high-court-directs-equal-treatment-for-afghan-students-in-9353.html"
- },
- {
-  "id": "53b5f58ed8cf65e0",
-  "region": "local",
-  "category": "sports",
-  "title": "Pakistani Cueists Secure Spots in World 6-Red Snooker Quarter-Finals",
-  "summary": "Pakistan's Mohammad Asif and Shahid Aftab advanced into the quarter-finals of the IBSF championship in Bangkok.",
-  "paragraphs": [
-   "Pakistan snooker players Mohammad Asif and Shahid Aftab secured places in the quarter-finals of the IBSF World 6-red Championship, Dawn reported. The tournament matches took place on Saturday at the S1 Signature Snooker Club located in Bangkok.",
-   "According to Dawn, Shahid endured a tougher contest to confirm his qualification round, while compatriot Hasnain Akhtar maintained a strong showing for Pakistan in the ongoing Under-21 championship."
-  ],
-  "sources": [
-   {
-    "source": "Dawn",
-    "title": "Asif, Shahid march into IBSF 6-red quarter-finals",
-    "link": "https://www.dawn.com/news/2052385/asif-shahid-march-into-ibsf-6-red-quarter-finals",
-    "published": "2026-12-19T23:56:05Z",
-    "used_text": "BANGKOK: Mohammad Asif and Shahid Aftab powered into the quarter-finals of the IBSF World 6-red Championship at the S1 Signature Snooker Club in Bangkok on Saturday, while young Hasnain Akhtar kept Pakistan’s flag flying high in the Under-21 event. Shahid had to work harder for his place in the…"
-   }
-  ],
-  "created": "2026-12-20T09:16:53Z",
-  "url": "a/2026-12-20-pakistani-cueists-secure-spots-in-world-6-red-snooker-53b5.html"
- },
- {
-  "id": "3de3a27758f28462",
-  "region": "international",
-  "category": "news",
-  "title": "US Intelligence Suspects Russian Role in Deadly Serbian Munitions Plant Blast",
-  "summary": "United States intelligence reportedly links Russian spies to a fatal blast at an explosives plant near Belgrade, an allegation dismissed by Moscow.",
-  "paragraphs": [
-   "United States intelligence agencies suspect that Russian military spies were behind the December 12 explosion at the Prva Iskra explosives plant situated near Belgrade, France 24 reported, citing The New York Times. The devastating incident left at least 16 people dead and more than 1,800 others injured.",
-   "Serbia, traditionally viewed as an ally of Moscow, announced that it has not ruled out any possible cause for the disaster and is seeking international assistance to investigate the explosion, according to BBC News. Local authorities had not previously stated what triggered the blast.",
-   "Russian officials rejected the allegations. Russian foreign ministry spokesperson Maria Zakharova stated during a Friday briefing that participating in speculation and unscrupulous political rhetoric amid human suffering is unacceptable, according to Euronews. NHK World also noted the report linking Russia to the blasts."
-  ],
-  "sources": [
-   {
-    "source": "NHK World",
-    "title": "NYT: US intelligence links Russia to Serbia blasts | NHK WORLD-JAPAN News",
-    "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTFBTNmFydHR0c3VMQVV6NUIxWC1Cdlc0SDJEWEpyUk5POVd0czdfXzg3TmdCRjFmLVYzcmZWWFhSUC1vd3J4Q2NxcEp0UDhDVlJkQ3dGRUJZcUpaRE15c2VMRmJWQQ?oc=5",
-    "published": "2026-12-20T07:59:56Z",
-    "used_text": ""
-   },
-   {
-    "source": "Euronews",
-    "title": "US intelligence believes Russia was behind deadly Serbia explosives factory blast: report",
-    "link": "https://www.euronews.com/2026/12/20/us-intelligence-believes-russia-was-behind-deadly-serbia-explosives-factory-blast-report",
-    "published": "2026-12-20T07:01:01Z",
-    "used_text": "\"We believe that engaging in speculation and unscrupulous political rhetoric against the backdrop of human suffering is unacceptable,\" Russian foreign ministry spokesperson Maria Zakharova said in a briefing on Friday."
-   },
-   {
-    "source": "France 24",
-    "title": "US suspects Russia was behind deadly Serbia factory explosion, NYT reports",
-    "link": "https://www.france24.com/en/europe/20261220-us-suspects-russia-was-behind-deadly-serbia-factory-explosion-nyt-reports",
-    "published": "2026-12-20T05:19:35Z",
-    "used_text": "US intelligence suspects Russian military spies were behind the December 12 explosion at the Prva Iskra plant near Belgrade, which left at least 16 people dead and over 1,800 injured, the The New York Times reported on Saturday. Serbia, a traditional Moscow ally, has yet to say what caused the…"
-   },
-   {
-    "source": "BBC News",
-    "title": "Serbia seeks international help to investigate factory explosion",
-    "link": "https://www.bbc.co.uk/news/articles/c8r4g4v691xgo?at_medium=RSS&at_campaign=rss",
-    "published": "2026-12-20T02:00:53Z",
-    "used_text": "Serbia says it is not ruling out any cause for the explosion that killed 16 people, while it is alleged that US officials blame Russian spies."
-   }
-  ],
-  "created": "2026-12-20T09:16:53Z",
-  "url": "a/2026-12-20-us-intelligence-suspects-russian-role-in-deadly-serbian-munitions-3de3.html"
- },
- {
-  "id": "06e985a002648bbc",
-  "region": "international",
-  "category": "news",
-  "title": "Australia's Home Affairs Department Targeted in Recent Cyberattack Wave",
-  "summary": "A cyber incident affecting non-core online services has struck Australia's Department of Home Affairs amid an ongoing series of nationwide digital intrusions.",
-  "paragraphs": [
-   "Australia's Department of Home Affairs, recognized as the nation's department for national security, has officially confirmed that it is responding to a cyber incident, according to DW and Sky News. The agency stated that the disruption specifically affected non-core online services.",
-   "The incident represents the latest development in a broader series of digital intrusions that have hit numerous organizations across Australia in recent weeks, BBC News reported. DW noted that this recent wave of cyberattacks has previously disrupted banking services and led to breaches of confidential information across the country.",
-   "Described by Al Jazeera as Australia's most powerful government department, Home Affairs is currently managing the breach as authorities confront the ongoing string of online security threats."
-  ],
-  "sources": [
-   {
-    "source": "DW",
-    "title": "Australia's Home Affairs department hit in latest cyberattack",
-    "link": "https://www.dw.com/en/australia-s-home-affairs-department-hit-in-latest-cyberattack/a-80267318?maca=en-rss-en-all-1573-rdf",
-    "published": "2026-12-20T07:13:00Z",
-    "used_text": "Australia's Home Affairs department has reported a \"cyber incident\" affecting \"non-core online services.\" The country has seen a recent wave of cyberattacks that have disrupted banking and breached confidential data."
-   },
-   {
-    "source": "BBC News",
-    "title": "Australia's Home Affairs department hit in latest wave of cyber-attacks",
-    "link": "https://www.bbc.co.uk/news/articles/cqp8686d0k52o?at_medium=RSS&at_campaign=rss",
-    "published": "2026-12-20T05:26:43Z",
-    "used_text": "A number of organisations have been impacted by a string of cyber-attacks across the country in recent weeks."
-   },
-   {
-    "source": "Sky News",
-    "title": "Australia's department for national security hit by cyber attack",
-    "link": "https://news.sky.com/story/australias-department-for-national-security-hit-by-cyber-attack-13625974",
-    "published": "2026-12-20T04:30:00Z",
-    "used_text": "Australia's Department of Home Affairs says it is responding to a cyber attack, marking the latest incident in a spate of online hacks in the country."
-   },
-   {
-    "source": "Al Jazeera",
-    "title": "Australia’s Department of Home Affairs hit by cyberattack",
-    "link": "https://www.aljazeera.com/video/newsfeed/2026/12/20/australias-department-of-home-affairs-hit-by-cyberattack?traffic_source=rss",
-    "published": "2026-12-20T03:55:02Z",
-    "used_text": "Australia’s most powerful government department has come under cyber attack."
-   }
-  ],
-  "created": "2026-12-20T09:16:53Z",
-  "url": "a/2026-12-20-australia-s-home-affairs-department-targeted-in-recent-cyberattack-06e9.html"
- },
- {
-  "id": "650b7b08f6c4dd59",
-  "region": "international",
-  "category": "news",
-  "title": "Widespread Pre-Christmas Cost-of-Living Protests Result in Hundreds of Arrests Across France",
-  "summary": "French authorities deployed 70,000 security personnel and arrested hundreds of demonstrators during nationwide demonstrations ahead of Christmas.",
-  "paragraphs": [
-   "Demonstrations addressing the cost of living swept across France on the final Saturday prior to Christmas, leading to major clashes between demonstrators and authorities, Fox News and CNBC reported. Police utilized tear gas to manage crowds as unrest flared in multiple locations, according to Al Jazeera.",
-   "The French Interior Ministry disclosed that an estimated 73,000 people took part in the nationwide protests, which prompted the deployment of 70,000 police officers and security personnel to maintain order, CNBC noted. Fox News reported that around 5,500 people gathered specifically in the capital city of Paris.",
-   "The large-scale police operation led to widespread detentions. Fox News reported that security forces arrested 662 protesters during the demonstrations, while CNBC and Al Jazeera similarly reported that hundreds of participants were taken into custody."
-  ],
-  "sources": [
-   {
-    "source": "Fox News",
-    "title": "France arrests hundreds of protesters as 70,000 officers deployed to manage pre-Christmas unrest",
-    "link": "https://www.foxnews.com/world/france-arrests-hundreds-protesters-70000-officers-deployed-manage-pre-christmas-unrest",
-    "published": "2026-12-20T01:48:46Z",
-    "used_text": "France arrested 662 protesters as 70,000 officers policed cost of living protests on the last Saturday before Christmas, with 5,500 gathering in Paris."
-   },
-   {
-    "source": "CNBC",
-    "title": "Police arrest hundreds as anti-government protests erupt across France amid Christmas rush",
-    "link": "https://www.cnbc.com/2026/12/19/france-anti-government-protests.html",
-    "published": "2026-12-19T23:05:22Z",
-    "used_text": "An estimated 73,000 people took to the streets, the Interior Ministry said, which earlier announced the deployment of 70,000 police and security forces."
-   },
-   {
-    "source": "Al Jazeera",
-    "title": "Police fire tear gas as anti-government protests sweep France",
-    "link": "https://www.aljazeera.com/video/newsfeed/2026/12/19/police-fire-tear-gas-as-anti-government-protests-sweep-france?traffic_source=rss",
-    "published": "2026-12-19T21:53:46Z",
-    "used_text": "Police fired tear gas and arrested hundreds as anti-government protests swept across France."
-   }
-  ],
-  "created": "2026-12-20T09:16:53Z",
-  "url": "a/2026-12-20-widespread-pre-christmas-cost-of-living-protests-result-in-650b.html"
- },
- {
-  "id": "78d816e3dcbbddd3",
-  "region": "international",
-  "category": "news",
-  "title": "US Vice President JD Vance Faces Heckling at Turning Point USA Convention",
-  "summary": "Vice President JD Vance encountered jeers and chants from attendees while addressing the AmericaFest conservative conference.",
-  "paragraphs": [
-   "United States Vice President JD Vance was met with boos and heckling as he addressed attendees at the AmericaFest convention in California, BBC News and Al Jazeera reported. The event was organized by Turning Point USA, a conservative organization formerly led by Charlie Kirk, who was shot and killed in 2025.",
-   "Upon taking the stage, Vance was targeted by young men in the audience chanting 'Never Vance' and 'End the war', prompting the vice president to call out the hecklers directly, according to Al Jazeera and BBC News. CNBC reported that Vance was pitching a populist platform to an audience of divided young conservatives.",
-   "During his remarks, Vance directed criticism at the Republican establishment, accusing traditional party figures of aligning with large corporations rather than prioritizing the needs of everyday Americans, CNBC added."
-  ],
-  "sources": [
-   {
-    "source": "BBC News",
-    "title": "Vance calls out hecklers as he's booed at conservative conference",
-    "link": "https://www.bbc.co.uk/news/articles/c933g3k08dd7o?at_medium=RSS&at_campaign=rss",
-    "published": "2026-12-20T04:15:07Z",
-    "used_text": "The vice-president was speaking at AmericaFest, put on by Turning Point USA, the organisation previously run by his close friend Charlie Kirk, who was shot and killed in 2025."
-   },
-   {
-    "source": "Al Jazeera",
-    "title": "US Vice President JD Vance jeered at conservative convention",
-    "link": "https://www.aljazeera.com/news/2026/12/20/us-vice-president-jd-vance-jeered-at-conservative-convention?traffic_source=rss",
-    "published": "2026-12-20T03:47:48Z",
-    "used_text": "When Vance takes the stage at the Turning Point event, young men in the crowd chant 'Never Vance' and 'End the war'."
-   },
-   {
-    "source": "CNBC",
-    "title": "Vance pitches populist message to divided young conservatives as 2028 race heats up",
-    "link": "https://www.cnbc.com/2026/12/19/vance-young-conservatives.html",
-    "published": "2026-12-19T21:56:50Z",
-    "used_text": "Vance once again criticized the Republican establishment for cozying up to big business at the expense of everyday Americans."
-   }
-  ],
-  "created": "2026-12-20T09:16:53Z",
-  "url": "a/2026-12-20-us-vice-president-jd-vance-faces-heckling-at-turning-78d8.html"
- },
- {
-  "id": "a8567852d2547202",
-  "region": "international",
-  "category": "news",
-  "title": "Second Grid Collapse in 48 Hours Plunges Nigeria into Darkness",
-  "summary": "Nigeria has suffered another major nationwide electrical blackout following a second collapse of its power grid in just two days.",
-  "paragraphs": [
-   "Nigeria has been plunged into widespread darkness after its national electrical grid suffered a total collapse, France 24 and Al Jazeera reported. The failure marks the second major power breakdown to strike the country within a 48-hour window.",
-   "The extensive power disruption has affected millions of residents across Africa's most populous nation and top oil-producing state, according to Al Jazeera. The sudden collapse left the vast majority of the country without access to electricity.",
-   "France 24 noted that the outages come alongside other regional crises in Africa, including severe war and drought driving millions toward famine in Sudan, as well as thousands fleeing unrest in Niger."
-  ],
-  "sources": [
-   {
-    "source": "Al Jazeera",
-    "title": "Why has Nigeria’s national power grid crashed again?",
-    "link": "https://www.aljazeera.com/video/inside-story/2026/12/19/why-has-nigerias-national-power-grid-crashed?traffic_source=rss",
-    "published": "2026-12-19T23:48:26Z",
-    "used_text": "Electricity cuts hit Africa's most populous nation and largest oil producer."
-   },
-   {
-    "source": "France 24",
-    "title": "Nigeria faces widespread electricity outage",
-    "link": "https://www.france24.com/en/nigeria-faces-widespread-electricity-outage",
-    "published": "2026-12-19T21:17:44Z",
-    "used_text": "In tonight's edition, Nigeria plunged again into darkness as a second national grid collapse in just 48 hours leaves much of the country without power. Also, war and drought are driving Sudan deeper into a food crisis, leaving millions at risk of famine. And forced to flee Niger, thousands of…"
-   }
-  ],
-  "created": "2026-12-20T09:16:53Z",
-  "url": "a/2026-12-20-second-grid-collapse-in-48-hours-plunges-nigeria-into-a856.html"
- },
- {
-  "id": "c2e2354dae3b9213",
-  "region": "international",
-  "category": "news",
-  "title": "Ukraine Launches Heavy Drone and Missile Strike Against Crimean Bridge",
-  "summary": "Moscow-installed officials reported a large-scale Ukrainian assault involving more than 200 drones and missiles against the bridge connecting Russia to Crimea.",
-  "paragraphs": [
-   "Ukraine launched a significant strike against the key bridge connecting mainland Russia to the annexed Crimean peninsula on Sunday, France 24 reported, citing the territory's Moscow-installed leader. The assault represented the second attack carried out against the infrastructure in a span of three days.",
-   "Russian officials stated that the Ukrainian military deployed a barrage consisting of more than 200 drones and missiles during the offensive. The intensive bombardment disrupted transit operations and brought train traffic across the critical transit link to a complete standstill.",
-   "The bridge serves as a vital supply route from Russia into the annexed peninsula and had already suffered previous damage prior to this latest aerial and missile assault, France 24 added."
-  ],
-  "sources": [
-   {
-    "source": "France 24",
-    "title": "Live: Ukraine launches new attack on key bridge to Crimea, Russia says",
-    "link": "https://www.france24.com/en/europe/20261220-live-ukraine-launches-new-attack-on-key-bridge-to-crimea-russia-says",
-    "published": "2026-12-20T06:45:19Z",
-    "used_text": "Ukraine has targeted the bridge from Russia to the annexed peninsula of Crimea for the second time in three days, the territory's Moscow-installed leader said on Sunday, reporting a barrage of more than 200 drones and missiles that brought trains to a halt. The key link to Russia was already…"
-   }
-  ],
-  "created": "2026-12-20T09:16:53Z",
-  "url": "a/2026-12-20-ukraine-launches-heavy-drone-and-missile-strike-against-crimean-c2e2.html"
- },
- {
-  "id": "365ff5ec95d00ffe",
-  "region": "international",
-  "category": "sports",
-  "title": "New Zealand Declares to Set Australia 351 Target on Final Day of Second Test",
-  "summary": "New Zealand set up a tense finish in Adelaide after declaring their innings to give Australia a 351-run target on the final day of the second Test.",
-  "paragraphs": [
-   "New Zealand declared their innings on the fifth and final day of the second Test match in Adelaide, establishing a 351-run target for Australia, according to BBC News.",
-   "The strategic declaration set the stage for a tense conclusion to the match, with New Zealand seeking to secure a historic away victory against the Australian hosts.",
-   "Australia entered the decisive final day facing the steep task of chasing down the 351-run fourth-innings total on home soil, BBC News reported."
-  ],
-  "sources": [
-   {
-    "source": "BBC News",
-    "title": "New Zealand declare to set up thrilling finish v Australia",
-    "link": "https://www.bbc.co.uk/sport/cricket/articles/cvkggjjg8304o?at_medium=RSS&at_campaign=rss",
-    "published": "2026-12-20T09:05:24Z",
-    "used_text": "New Zealand are eyeing a famous win against Australia in Adelaide after setting the hosts a target of 351 on the final day of the second Test."
-   }
-  ],
-  "created": "2026-12-20T09:16:53Z",
-  "url": "a/2026-12-20-new-zealand-declares-to-set-australia-351-target-on-365f.html"
- },
- {
-  "id": "0284f7428e9bb2e9",
-  "region": "international",
-  "category": "sports",
-  "title": "Devin Haney Defeats Liam Paro to Eye Welterweight Unification with Ryan Garcia",
-  "summary": "Devin Haney secured a unanimous decision victory over Liam Paro in California and declared his intention to pursue a unification fight with Ryan Garcia.",
-  "paragraphs": [
-   "Devin Haney earned a unanimous decision victory over Liam Paro following their bout in California, BBC News reported on Sunday.",
-   "Following the triumph, Haney turned his focus toward potential future matchups, calling a proposed welterweight unification clash against Ryan Garcia the biggest fight in boxing.",
-   "The victory advances Haney's standing in the welterweight division as discussions over a high-profile unification meeting with Garcia gain momentum, according to BBC News."
-  ],
-  "sources": [
-   {
-    "source": "BBC News",
-    "title": "Haney targets Garcia unification bout after Paro win",
-    "link": "https://www.bbc.co.uk/sport/boxing/articles/ckzddpp5g5jpo?at_medium=RSS&at_campaign=rss",
-    "published": "2026-12-20T07:20:44Z",
-    "used_text": "Devin Haney says a welterweight unification bout with Ryan Garcia is the \"biggest fight in boxing\" after beating Liam Paro by unanimous decision in California."
-   }
-  ],
-  "created": "2026-12-20T09:16:53Z",
-  "url": "a/2026-12-20-devin-haney-defeats-liam-paro-to-eye-welterweight-unification-0284.html"
  }
 ]
