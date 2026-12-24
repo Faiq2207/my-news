@@ -1,5 +1,788 @@
 [
  {
+  "id": "51f7480bbbb87fbd",
+  "region": "local",
+  "category": "news",
+  "title": "Government Raises Petrol Price by Rs2 per Litre",
+  "summary": "Pakistan has raised the price of petrol by Rs2 per litre while keeping diesel rates unchanged at Rs314 per litre.",
+  "paragraphs": [
+   "The Pakistani government has increased petrol prices across the country by Rs2 per litre, according to reports by Dawn, ARY News, and Samaa. The price adjustments leave the rate of high-speed diesel completely unchanged.",
+   "The Express Tribune reported that the Oil and Gas Regulatory Authority instituted the Rs2 increase, setting petrol at Rs305 per litre, while high-speed diesel remains at Rs314 per litre until Dec 28. Dawn similarly reported that the diesel rate was kept unchanged at Rs314."
+  ],
+  "sources": [
+   {
+    "source": "Dawn",
+    "title": "Govt raises petrol price by Rs2 per litre, keeps diesel rate unchanged at Rs314",
+    "link": "https://www.dawn.com/news/2053508/govt-raises-petrol-price-by-rs2-per-litre-keeps-diesel-rate-unchanged-at-rs314",
+    "published": "2026-12-24T17:34:31Z",
+    "used_text": "& · ● ●"
+   },
+   {
+    "source": "ARY News",
+    "title": "Pakistan hikes petrol price by Rs2 per litre",
+    "link": "https://arynews.tv/pakistan-hikes-petrol-price-by-rs2-per-litre-for-december-25",
+    "published": "2026-12-24T17:16:43Z",
+    "used_text": "Pakistan hikes petrol price by Rs2 per litre"
+   },
+   {
+    "source": "Samaa",
+    "title": "Petrol price rises by Rs2 per litre; diesel rate unchanged",
+    "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPdUYtczJVVUJCR3c0dGFrVzNpN2JndjhQRVNhWUFCTEVUekRsNEVzVzdqSlpjaFZjQzFTSE9LeVQ4a2UybExMN0ZtdmlLZEc5WjRIQ3dVNk1raUJHeUdLMzMxSlhGekNIZ3JlWkZBWXNoT0UwbWJzdzR4U3FxNEMybVhFWnJ3WERRa1JEMlhDUTg3bXhGSUxaV2FTd3E3VnlZYkFGd0hR?oc=5",
+    "published": "2026-12-24T16:52:24Z",
+    "used_text": ""
+   },
+   {
+    "source": "Express Tribune",
+    "title": "OGRA increases petrol price by Rs2 per litre, diesel rate unchanged until Dec 28",
+    "link": "https://tribune.com.pk/story/2647266/ogra-increases-petrol-price-by-re1-per-litre-diesel-rate-unchanged-until-dec-28",
+    "published": "2026-12-24T11:54:48Z",
+    "used_text": "Petrol will now cost Rs305 per litre, while high-speed diesel will continue to sell at Rs314 per litre"
+   }
+  ],
+  "created": "2026-12-24T20:37:47Z",
+  "url": "a/2026-12-24-government-raises-petrol-price-by-rs2-per-litre-51f7.html"
+ },
+ {
+  "id": "26fb2d2514485c3c",
+  "region": "local",
+  "category": "news",
+  "title": "Suicide Blast Targets Funeral Prayers in Khyber District",
+  "summary": "Dozens of people were killed and injured after a suicide bomber targeted funeral prayers in Khyber district.",
+  "paragraphs": [
+   "A devastating suicide bombing took place during funeral prayers in the Bara tehsil of Khyber district, Khyber Pakhtunkhwa. According to Dawn, at least 27 people were killed and 37 others suffered injuries in the blast.",
+   "Discrepancies emerged regarding the casualty figures during the initial response. Dawn reported that KP Governor's Adviser on Information and Public Relations Samar Haroon Bilour initially confirmed 13 deaths, while Area Development Secretariat's Adviser on Information Mehmood Jan Babar stated that 22 people lost their lives, bringing the toll to over 20 killed and 30 injured. Following the tragedy, Samaa reported that Rs10m in compensation was announced for the families of the Bara blast victims."
+  ],
+  "sources": [
+   {
+    "source": "Samaa",
+    "title": "Rs10m compensation announced for Bara blast victims’ families",
+    "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNMFFFMnRqd0tWNy14dUVpLURVVk5Ub0wtUHlHcUdwLWY3TWZnTzhvV1pTQWdpdVk2dGZ0ZDh1M2hkUGNOWlJtRFE2NDVpVVpHYkxoSUQtenVDeFZLTmU2Ui00UjdkN1Rnd3dsWW8tSUhEMFZZNTlTTC1LdllkX2p1c1VSUV9qQTFRMERjUURGOHZmai1mQ1dN?oc=5",
+    "published": "2026-12-24T16:18:45Z",
+    "used_text": ""
+   },
+   {
+    "source": "Dawn",
+    "title": "At least 27 killed, 37 injured in suicide attack during funeral prayers in KP's Khyber",
+    "link": "https://www.dawn.com/news/2053455/at-least-27-killed-37-injured-in-suicide-attack-during-funeral-prayers-in-kps-khyber",
+    "published": "2026-12-24T11:32:01Z",
+    "used_text": "PESHAWAR: At least 27 people were killed and 37 others injured in a suicide blast during funeral prayers in Bara tehsil of Khyber district on Thursday. KP Governor’s Adviser on Information and Public Relations Samar Haroon Bilour initially told Dawn that 13 deaths had been confirmed, adding that…"
+   },
+   {
+    "source": "Dawn",
+    "title": "Over 20 killed, 30 injured in suicide attack during funeral prayers in KP's Khyber",
+    "link": "https://www.dawn.com/news/2053455/over-20-killed-30-injured-in-suicide-attack-during-funeral-prayers-in-kps-khyber",
+    "published": "2026-12-24T18:45:03Z",
+    "used_text": "PESHAWAR: Over 20 people were killed and 30 injured in a suicide blast during funeral prayers in Bara tehsil of Khyber district on Thursday, officials said. Area Development Secretariat’s Adviser on Information Mehmood Jan Babar told Dawn that 22 people were killed in the suicide attack, and an…"
+   }
+  ],
+  "created": "2026-12-24T20:37:47Z",
+  "url": "a/2026-12-24-suicide-blast-targets-funeral-prayers-in-khyber-district-26fb.html"
+ },
+ {
+  "id": "0849780f9e0679c0",
+  "region": "local",
+  "category": "news",
+  "title": "Senate Approves Defence Industry Regulatory Authority Bill",
+  "summary": "Pakistan's Senate has passed a bill establishing a new regulator for the national defence industry.",
+  "paragraphs": [
+   "Legislation aimed at regulating Pakistan's defence sector successfully cleared the Senate on Thursday, according to reports from Dawn and Geo News. The move came just one day following the bill's formal passage through the National Assembly.",
+   "Dawn reported that the ruling coalition led by the PML-N managed to pass the measure, which creates the Defence Industrial Production and Regulatory Authority (DIRPA) to oversee and regulate the country's defence manufacturing and production sector."
+  ],
+  "sources": [
+   {
+    "source": "Dawn",
+    "title": "Defence production bill sails through Senate following passage by NA",
+    "link": "https://www.dawn.com/news/2053472/defence-production-bill-sails-through-senate-following-passage-by-na",
+    "published": "2026-12-24T15:03:42Z",
+    "used_text": "ISLAMABAD: A bill to establish a regulator for Pakistan’s defence industry sailed through the Senate on Thursday, a day after its passage by the National Assembly . On Wednesday, the PML-N-led ruling coalition managed to get the Defence Industrial Production and Regulatory Authority (DIRPA) of…"
+   },
+   {
+    "source": "Geo News",
+    "title": "Defence production bill sails through Senate after passage from National Assembly",
+    "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQTjlzQXBURFphQzJ3dGM4dUNFcExNQndBRXpHMXVrd3ByTlFKV2NqRTFVYkx3UlBaamZXcVpZaUV0ZEtYTmdKS1I1Wl82T3I4WkJMMTg0Z25ndUdqbW4xQV8tSFZNYjRKS1hIbllub0VrakJTTkN0YUxsODkzb214MzVtU1FYeUY5SHhxdkQ4ZVRaTGNia01oa3h2Y1FkNHh4bnVPemg0VmJRZ0FsLWhHTElLdlo?oc=5",
+    "published": "2026-12-24T14:38:00Z",
+    "used_text": ""
+   }
+  ],
+  "created": "2026-12-24T20:37:47Z",
+  "url": "a/2026-12-24-senate-approves-defence-industry-regulatory-authority-bill-0849.html"
+ },
+ {
+  "id": "881857a22cd14300",
+  "region": "local",
+  "category": "news",
+  "title": "Pakistan Rebuffs Indian Statements on Counterterrorism",
+  "summary": "Pakistan has strongly rejected remarks made by India regarding counterterrorism actions in Afghanistan.",
+  "paragraphs": [
+   "Pakistan has officially turned down statements issued by India regarding counterterrorism operations in Afghanistan, as reported by ARY News and Dunya News. Dunya News noted that Pakistani officials described India's commentary as misleading and unwarranted.",
+   "In a related development on border security and regional tensions, Dunya News also reported that Pakistan rejected claims made by the Afghan Taliban regarding airstrikes, dismissing them as completely baseless and fabricated."
+  ],
+  "sources": [
+   {
+    "source": "ARY News",
+    "title": "Pakistan rejects India’s statement on counterterrorism operations in Afghanistan",
+    "link": "https://arynews.tv/pakistan-rejects-indias-statement-on-counterterrorism-operations-in-afghanistan",
+    "published": "2026-12-24T11:53:41Z",
+    "used_text": "Pakistan rejects India’s statement on counterterrorism operations in Afghanistan"
+   },
+   {
+    "source": "Dunya News",
+    "title": "Pakistan calls India's statement on Afghanistan strikes 'misleading and unwarranted'",
+    "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPTnNTb2FXdURBWEh0WUlVQmkwNVlLVHBHTGN4WDM1MGhzMkNJWUMwWUNRUFBJQk5sX2JlRHJpSmlBbFNpUy1US3UxLU02amgxXy15alM3aWt4ekZHa0xGb2h1NG1xT05LenBJYVFPTWw0MExTX3pEZWt2SlNnbkJzRWZ4VUVqSmhKOU42bmxlVDlXSEdpLWFfT3EwckhNdkpBNENzSVcyVktSTWVm0gFWQVVfeXFMTUQ0b3hIUGJvcUNKWHhGeW14MGJzazVwQ3VXRk5LMW1WcDYtdlVDTmVObWJNLXdxbXVxVlRDRHFkUFo4eDRuOWpUbWQzdUxiVFpzMHNqdXc?oc=5",
+    "published": "2026-12-24T11:15:00Z",
+    "used_text": ""
+   },
+   {
+    "source": "Dunya News",
+    "title": "Pakistan rejects Afghan Taliban's airstrike claim as 'baseless and fabricated'",
+    "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxONmNMQTg4Y1ZKUERCcHBRUTFJUmxtcW1zMm1FcTdJREVMbENTdElSSTdzMUpHWVlSM1FzT18xdnFhaHNaWWx5UFU5cU4tYnk3Uk53c1A5a0hja04weGdaLW1pNnZDNzl5OU9DRWFGblVPaUVYeHVFYXdmdERFWkVyU0Fla2t2OTZIVXBhWFBvc2VqcHh5bTUwTU83dk9xWm1NZmc4SUdDV1B6RThj0gFWQVVfeXFMTXNIUVFfVnd2QWNuRG56WVI0eEFKMjF1cnBVSlExME9PX0V1M3d5MDZRVy05WUZSbnI5RllHbFFPNk5VMTJsZTBxV2JWOWNqVXZ1UENESWc?oc=5",
+    "published": "2026-12-24T11:13:54Z",
+    "used_text": ""
+   }
+  ],
+  "created": "2026-12-24T20:37:47Z",
+  "url": "a/2026-12-24-pakistan-rebuffs-indian-statements-on-counterterrorism-8818.html"
+ },
+ {
+  "id": "8c1c26633dfc3eb2",
+  "region": "local",
+  "category": "news",
+  "title": "Pakistan Marks 150th Birth Anniversary of Quaid-e-Azam",
+  "summary": "Tributes, commemorative events, and a special coin mark the 150th birth anniversary of Quaid-e-Azam Muhammad Ali Jinnah.",
+  "paragraphs": [
+   "Pakistan is marking the 150th birth anniversary of its founder, Quaid-e-Azam Muhammad Ali Jinnah, with national tributes, according to Aaj News and Dawn. Prime Minister Shehbaz Sharif delivered an address praising the country's progress in diplomacy, governance, and technology, declaring that the Quaid's Pakistan is shining, as reported by Dawn.",
+   "Additional coverage by ARY News, Dunya News, GNN, and Samaa highlighted Prime Minister Shehbaz Sharif urging citizens to embrace the founder's guiding principles of faith, unity, and discipline to achieve development and stability. To commemorate the milestone, ARY News reported that Pakistan has issued a special Rs150 commemorative coin."
+  ],
+  "sources": [
+   {
+    "source": "ARY News",
+    "title": "PM urges nation to follow guiding principles of Quaid-e-Azam to achieve progress, stability",
+    "link": "https://arynews.tv/pm-urges-nation-to-follow-guiding-principles-of-quaid-e-azam-to-achieve-progress-stability",
+    "published": "2026-12-24T19:32:58Z",
+    "used_text": "PM urges nation to follow guiding principles of Quaid-e-Azam to achieve progress, stability"
+   },
+   {
+    "source": "Aaj News",
+    "title": "Nation to celebrate Quaid-e-Azam's 150th birth anniversary tomorrow",
+    "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNUlRIVWYxaUVobFU2aUZIcnZaVE1yMktGbi1XRG1iRWJaUndsRzJURWd5cVpNOGd3c3ltQm8xQ0gwOWJoNGJfdGN3Z18ybF9NaTJiSU1FZFhiLU40QzAwZnNfajhoOUQ2clNTSFVIXy1tdU93VExvbkVTTzNQTFRpTmxiTmc3NkpEejBWVndHX2JQaUJ3RVhtUWJHQmZvdG5RR3FmcnZldw?oc=5",
+    "published": "2026-12-24T18:43:04Z",
+    "used_text": ""
+   },
+   {
+    "source": "GNN",
+    "title": "PM Shehbaz urges nation to forge unity for Pakistan's development",
+    "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNVURlWWhsN0cwZGl4TENNTHNiX3ZRREQwV0NWYnZRbjdRMmstVTVtajFKTkdNcmYtd3JSbXZpUTlXZWs5YzN6dlh1Q3IxREc3RUV1LWd5M05idEx1TmJxMS1GdHVwbi1kNWhQTVlIaGJEZVUwUnl0eF82NnloS2hhSGJsenBTeTZnSGl3dEZTOUZaY2hlNVVzag?oc=5",
+    "published": "2026-12-24T17:28:15Z",
+    "used_text": ""
+   },
+   {
+    "source": "ARY News",
+    "title": "Pakistan issues Rs150 commemorative coin to celebrate 150th birth anniversary of Quaid-i-Azam",
+    "link": "https://arynews.tv/pakistan-rs150-commemorative-coin-to-celebrate-quaid-anniversary",
+    "published": "2026-12-24T14:59:31Z",
+    "used_text": "Pakistan issues Rs150 commemorative coin to celebrate 150th birth anniversary of Quaid-i-Azam"
+   },
+   {
+    "source": "Dawn",
+    "title": "‘Quaid’s Pakistan is shining’: PM Shehbaz pays tribute to country’s founder ahead of his 150th birth anniversary",
+    "link": "https://www.dawn.com/news/2053488/quaids-pakistan-is-shining-pm-shehbaz-pays-tribute-to-countrys-founder-ahead-of-his-150th-birth-anniversary",
+    "published": "2026-12-24T14:55:14Z",
+    "used_text": "Prime Minister Shehbaz Sharif on Wednesday said that the “Quaid’s Pakistan is shining”, thanks to the country’s accomplishments in various fields such as diplomacy, technology and governance. The premier, Chief of Defence Forces and Chief of the Army Staff Field Marshal Asim Munir were among the…"
+   },
+   {
+    "source": "Dunya News",
+    "title": "PM Shehbaz urges nation to embrace Quaid-e-Azam's principles of faith, unity and discipline",
+    "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPSktORFh3QU9aODZfTDlqdlp1SEhuelVlaFhJc0llb292MVNDbEkzNVIyR0FzOG5HWGZlZnRZMEstZ1AxbDVRTTd2SkYxQ1VNd01sMHFaaEd6VmN6d3Q1VUJULWRIQXlzMFEtSTlOb0R2b2l0akRoc1NjbWRWUTd4UlBVdWtUaHRqYzBOTzFhZGJ0elJDQnVMRmZpQUNjaHZqcWdHOWpjUTjSAVZBVV95cUxQQVVVbHRxMzRCeHVnTlY0RWR4MHdabFJNVFBsb3FWYk5NWUhDZGQtakNhb2tMT1BQTHRxQk9XTGN0Nzl0Z21xSk5pUHhFVFZjVk4zWHI0Zw?oc=5",
+    "published": "2026-12-24T14:52:02Z",
+    "used_text": ""
+   },
+   {
+    "source": "Samaa",
+    "title": "PM emphasises national unity to steer country towards prosperity",
+    "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQNUlGbTdQRE5OMWtYMUgtN0VWdHFEYURKSlFxLXduSnNoLVVBelFtT25SVTJfdTZaYXMzMEV2Y1ZvTF9yd3VIRTFtdjluMlctZjAzQkpmbndNQ0ZHWUpnN1R1aWg4bHdQSE9qX0VLVU45NHlwLTM3bzFlYWhLNVExeXB4X3NKMm9NcHRBRFNOMjhzWDBJelNGN2xCeHI?oc=5",
+    "published": "2026-12-24T14:07:27Z",
+    "used_text": ""
+   }
+  ],
+  "created": "2026-12-24T20:37:47Z",
+  "url": "a/2026-12-24-pakistan-marks-150th-birth-anniversary-of-quaid-e-azam-8c1c.html"
+ },
+ {
+  "id": "83a35ac8ab9518ac",
+  "region": "local",
+  "category": "news",
+  "title": "Pakistan Advances Privatisation of Three Power Companies",
+  "summary": "Authorities have established a regulatory framework to accelerate the privatisation of three power distribution firms.",
+  "paragraphs": [
+   "Pakistan is moving forward with the privatisation of three key electricity distribution companies, according to reports from Aaj News and ARY News. Aaj News reported that three power distribution companies are set to undergo privatisation in 2027.",
+   "Reporting on the administrative steps being taken, ARY News stated that an agreed regulatory framework has been established to clear the path for the accelerated privatisation of FESCO, GEPCO, and IESCO."
+  ],
+  "sources": [
+   {
+    "source": "Aaj News",
+    "title": "Three power distribution companies set for privatisation in 2027",
+    "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE52cElhREpvOGZ4VVpNZFFCWmlsYVlhM3BxczA2NF9kaHhvcUxGemFwTW5YYnRUUUcxOGhWTTFFTmZnUFRMUXhCeEZsRlBua2p1NGR3?oc=5",
+    "published": "2026-12-24T19:01:18Z",
+    "used_text": ""
+   },
+   {
+    "source": "ARY News",
+    "title": "Regulatory framework agreed to pave way for accelerated privatisation of FESCO, GEPCO and IESCO",
+    "link": "https://arynews.tv/fesco-gepco-iesco-privatisation-framework-pakistan",
+    "published": "2026-12-24T13:10:46Z",
+    "used_text": "Regulatory framework agreed to pave way for accelerated privatisation of FESCO, GEPCO and IESCO"
+   }
+  ],
+  "created": "2026-12-24T20:37:47Z",
+  "url": "a/2026-12-24-pakistan-advances-privatisation-of-three-power-companies-83a3.html"
+ },
+ {
+  "id": "ae5209bea0fe000d",
+  "region": "local",
+  "category": "news",
+  "title": "Senate Passes Child Marriage Restraint Bill for Khyber Pakhtunkhwa",
+  "summary": "The Senate has approved new legislation setting the minimum age of marriage at 18 in Khyber Pakhtunkhwa.",
+  "paragraphs": [
+   "The Senate on Thursday passed the Khyber Pakhtunkhwa Child Marriage Restraint Bill, which establishes 18 as the legal minimum age for marriage across the province, according to Dawn.",
+   "Dawn reported that the bill was presented in the Upper House by Law Minister Azam Nazeer Tarar for immediate consideration. The newly passed legislation replaces the previous 1929 legal framework with much stricter rules governing child marriage within Khyber Pakhtunkhwa."
+  ],
+  "sources": [
+   {
+    "source": "Dawn",
+    "title": "Senate passes bill against child marriage in KP, sets 18 as minimum age",
+    "link": "https://www.dawn.com/news/2053487/senate-passes-bill-against-child-marriage-in-kp-sets-18-as-minimum-age",
+    "published": "2026-12-24T14:16:48Z",
+    "used_text": "ISLAMABAD: The Senate on Thursday passed the Khyber Pakhtunkhwa Child Marriage Restraint Bill, replacing the nearly century-old 1929 law with a much stricter legal framework for the province. The bill was moved in the House by Law Minister Azam Nazeer Tarar for immediate consideration and passage.…"
+   }
+  ],
+  "created": "2026-12-24T20:37:47Z",
+  "url": "a/2026-12-24-senate-passes-child-marriage-restraint-bill-for-khyber-pakhtunkhwa-ae52.html"
+ },
+ {
+  "id": "509df9c3ec18aab1",
+  "region": "local",
+  "category": "news",
+  "title": "Capital Safe City Authority Ordinance Introduced in Senate",
+  "summary": "A new ordinance establishing a centralised digital surveillance regime for Islamabad has landed in the Senate.",
+  "paragraphs": [
+   "A legislative measure to implement a single, unified digital surveillance system across Islamabad has been laid before the Upper House, Dawn reported on Thursday.",
+   "According to Dawn, State Minister for Interior Tallal Chaudhry introduced the Capital Safe City Authority Ordinance, 2026, in the Senate. The legal framework provides for the creation of an entirely new authority charged with overseeing Islamabad's centralised digital surveillance infrastructure."
+  ],
+  "sources": [
+   {
+    "source": "Dawn",
+    "title": "Ordinance placing Islamabad under digital surveillance regime lands in Senate",
+    "link": "https://www.dawn.com/news/2053493/ordinance-placing-islamabad-under-digital-surveillance-regime-lands-in-senate",
+    "published": "2026-12-24T16:13:53Z",
+    "used_text": "ISLAMABAD: An ordinance placing Islamabad under a single, centralised digital surveillance regime landed in the Senate on Thursday. State Minister for Interior Tallal Chaudhry laid the Capital Safe City Authority Ordinance, 2026, before the Upper House. Under the ordinance, a new authority led by…"
+   }
+  ],
+  "created": "2026-12-24T20:37:47Z",
+  "url": "a/2026-12-24-capital-safe-city-authority-ordinance-introduced-in-senate-509d.html"
+ },
+ {
+  "id": "c01239e315ff2870",
+  "region": "local",
+  "category": "sports",
+  "title": "David Warner Signs with Rawalpindiz for PSL 12",
+  "summary": "Former Australian opener David Warner has joined Rawalpindiz on a direct overseas deal for the 12th edition of the PSL.",
+  "paragraphs": [
+   "Former Australian opening batsman David Warner has officially joined the Rawalpindiz for the upcoming 12th edition of the Pakistan Super League, according to reports from Geo News, Dawn, and Samaa.",
+   "Dawn reported that Warner signed a one-year deal to become the third direct overseas signing for Rawalpindiz. His high-profile signing comes as part of a wave of overseas acquisitions by PSL franchises ahead of the tournament's 12th season."
+  ],
+  "sources": [
+   {
+    "source": "Geo News",
+    "title": "Pindiz sign Australia's David Warner for PSL 12 as third direct signing",
+    "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOaVUwR3ZfZm05LS1ZcGt0NTNNTFZOcE1rVVFUUExkUkhZSjNxRXNoNFdfSVBuUnhaVkxydGl5cTRMbW5WaGZ5SFg2ZTAxSzV6SWNpRGFKbmpuWndzMVA3NHp5VmMtN0dETjdyUlFCWGRJM2JJNjA4M3doOEZmR2ZOT19jQS1hVElLdjdIU2ctQmo3alN5OUhOQmNrX3IwMnR2LXlKVy1R?oc=5",
+    "published": "2026-12-24T16:42:00Z",
+    "used_text": ""
+   },
+   {
+    "source": "Dawn",
+    "title": "Warner joins Rawalpindiz as third direct overseas signing; Kings retain Hasan Ali",
+    "link": "https://www.dawn.com/news/2053483/warner-joins-rawalpindiz-as-third-direct-overseas-signing-kings-retain-hasan-ali",
+    "published": "2026-12-24T12:13:18Z",
+    "used_text": "The Rawalpindiz have completed their three direct overseas signings for the 12th edition of the HBL Pakistan Super League (PSL) by securing former Australia opener David Warner on a one-year deal, while the Karachi Kings have retained fast bowler Hasan Ali as their first pick for the upcoming…"
+   },
+   {
+    "source": "Samaa",
+    "title": "David Warner joins Rawalpindiz as third direct signing for PSL 12",
+    "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxON1ZQQThhdDc1b0Fsek02ZTkwX3dWcktYN0FQNWl1WnYwbk1HQ0RmaGlDdU5SdjZKeW9uQTdHck5yQzV1dmd0SFczR2hsUjRsX0dUS1lEUkZUQ3Y3WWdXN0NOTWYydjgtR05iZ2VGQjJBc0pNMVlWT1BPd3cxV0wtLWdFMFJoWVg4ZVNoaEtmdm1Yd19YclVPWnh1MnJhdw?oc=5",
+    "published": "2026-12-24T09:53:19Z",
+    "used_text": ""
+   }
+  ],
+  "created": "2026-12-24T20:37:47Z",
+  "url": "a/2026-12-24-david-warner-signs-with-rawalpindiz-for-psl-12-c012.html"
+ },
+ {
+  "id": "2402c53905b80a2d",
+  "region": "local",
+  "category": "sports",
+  "title": "Karachi Kings Retain Fast Bowler Hasan Ali for PSL",
+  "summary": "Karachi Kings have made fast bowler Hasan Ali their primary player retention ahead of the upcoming PSL season.",
+  "paragraphs": [
+   "Karachi Kings have confirmed the retention of fast bowler Hasan Ali for the upcoming Pakistan Super League tournament, according to reporting by ARY News, Dawn, and Samaa.",
+   "Dawn reported that Hasan Ali was secured as the franchise's first retention pick for the upcoming PSL 12 campaign. Samaa similarly reported that Hassan Ali became the first retention made by Karachi Kings for the PSL 2027 season."
+  ],
+  "sources": [
+   {
+    "source": "ARY News",
+    "title": "Karachi Kings retain Hasan Ali for PSL12",
+    "link": "https://arynews.tv/karachi-kings-retain-hasan-ali-for-psl12",
+    "published": "2026-12-24T13:20:54Z",
+    "used_text": "Karachi Kings retain Hasan Ali for PSL12"
+   },
+   {
+    "source": "Dawn",
+    "title": "Warner joins Rawalpindiz as third direct overseas signing; Kings retain Hasan Ali",
+    "link": "https://www.dawn.com/news/2053483/warner-joins-rawalpindiz-as-third-direct-overseas-signing-kings-retain-hasan-ali",
+    "published": "2026-12-24T12:13:18Z",
+    "used_text": "The Rawalpindiz have completed their three direct overseas signings for the 12th edition of the HBL Pakistan Super League (PSL) by securing former Australia opener David Warner on a one-year deal, while the Karachi Kings have retained fast bowler Hasan Ali as their first pick for the upcoming…"
+   },
+   {
+    "source": "Samaa",
+    "title": "Hassan Ali becomes Karachi Kings' first retention for PSL 2027",
+    "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQS09ocE5NUl84UHlsLWZNYmx0UDVrb0hZWENSUDVMWnBMYnpkYjBzblZ2NThuTkpIc2FsMmJ2NlNyWmhXYWU2MGktbWphOTZMWVRINVpGdTMydWF2VWd6ODUxdG9wMXhfYU1KOGRaQW9uNFZ3T2hqSENhX055cG1TUjJzWUk3alV3NVRZd1cxajk3MDR4ZFZ3RA?oc=5",
+    "published": "2026-12-24T12:06:54Z",
+    "used_text": ""
+   }
+  ],
+  "created": "2026-12-24T20:37:47Z",
+  "url": "a/2026-12-24-karachi-kings-retain-fast-bowler-hasan-ali-for-psl-2402.html"
+ },
+ {
+  "id": "84df5406c4515e16",
+  "region": "international",
+  "category": "news",
+  "title": "Holiday Ceasefire Begins Between Ukraine and Russia",
+  "summary": "A temporary 48-hour Christmas truce between Ukraine and Russia took effect amid allegations of violations from both sides.",
+  "paragraphs": [
+   "A 48-hour Christmas truce between Ukraine and Moscow has taken effect, representing the first of three planned holiday pauses. According to DW, the agreement was designed to precede further ceasefires coinciding with the New Year and Orthodox Christmas. France 24 reported that the truce was brokered by the United States, while Fox News described the deal as Trump-brokered. Both nations indicated the pause was broadly being observed, with Russian President Vladimir Putin stating the ceasefire was holding and Ukrainian President Volodymyr Zelenskyy citing calm along the front line.",
+   "Despite the quiet, both nations traded accusations of breaches along the front line. According to France 24, Ukrainian air forces detected Russian drones across the southeastern Zaporizhzhia region, alongside instances of small arms and artillery fire. France 24 and Al Jazeera also noted that the pause followed Russian strikes that killed at least a dozen to 20 people across Ukraine. Meanwhile, BBC News and France 24 reported that European allies, including France and the United Kingdom, joined Ukraine in urging an extension of the truce into January for a full two weeks."
+  ],
+  "sources": [
+   {
+    "source": "France 24",
+    "title": "Ukraine, Russia say Christmas truce largely holding despite violations reported by both sides",
+    "link": "https://www.france24.com/en/europe/20261224-ukraine-russia-christmas-truce-largely-holding-despite-violations-reported-both-sides",
+    "published": "2026-12-24T19:54:09Z",
+    "used_text": "A temporary US-brokered Christmas truce on Thursday was largely holding between Kyiv and Moscow, despite each accusing the other of violations along the front line. The 48-hour ceasefire is the first of three planned around the holidays, but negotiations to end the war remain deadlocked."
+   },
+   {
+    "source": "DW",
+    "title": "Ukraine: Zelenskyy, Putin say Christmas ceasefire is holding",
+    "link": "https://www.dw.com/en/ukraine-zelenskyy-putin-say-christmas-ceasefire-is-holding/live-80289926?maca=en-rss-en-all-1573-rdf",
+    "published": "2026-12-24T18:59:00Z",
+    "used_text": "Russia's Vladimir Putin said both sides were observing the truce, while Ukraine's Volodymyr Zelenskyy spoke of \"calm\" on the front line. Two other ceasefires will coincide with the New Year and Orthodox Christmas."
+   },
+   {
+    "source": "France 24",
+    "title": "Christmas: What do Ukrainians and Russians think about the truce?",
+    "link": "https://www.france24.com/en/video/20261224-christmas-what-do-ukrainians-and-russians-think-about-the-truce",
+    "published": "2026-12-24T17:15:11Z",
+    "used_text": "The Christmas ceasefire between Russia and Ukraine appears to be largely holding, despite reports of violations from both sides. Ukraine's air force says it detected Russian drones over the south-eastern region of Zaporizhzhia after the truce began late on Wednesday. And in the eastern city of…"
+   },
+   {
+    "source": "France 24",
+    "title": "Ukraine: Is there any chance of an extension to the ceasefire?",
+    "link": "https://www.france24.com/en/video/20261224-ukraine-is-there-any-chance-of-an-extension-to-the-ceasefire",
+    "published": "2026-12-24T17:01:11Z",
+    "used_text": "Five European powers and the EU said Thursday that a Christmas truce in Ukraine offered a \"unique\" opportunity to end the nearly five-year war with Russia, calling for the ceasefire to be extended for a full two weeks. We discuss this with France 24's Philip Turle and our correspondent in Kyiv,…"
+   },
+   {
+    "source": "France 24",
+    "title": "Ukraine and Russia trade blame over violations as Christmas truce begins",
+    "link": "https://www.france24.com/en/video/20261224-ukraine-and-russia-trade-blame-over-violations-as-christmas-truce-begins",
+    "published": "2026-12-24T15:54:34Z",
+    "used_text": "Ukraine and Russia began the first of three holiday ceasefires with no major assaults or strikes reported on Thursday, though each accused the other of violations, with Kyiv reporting Russian artillery, small arms and drone fire. Our correspondent Emmanuelle Chaze tells us more."
+   },
+   {
+    "source": "Fox News",
+    "title": "Zelenskyy reports ‘violations by the Russian side’ as Trump-brokered Ukraine ceasefire goes into effect",
+    "link": "https://www.foxnews.com/world/zelenskyy-reports-violations-russian-side-trump-brokered-ukraine-ceasefire-goes-effect",
+    "published": "2026-12-24T14:12:42Z",
+    "used_text": "Ukrainian President Volodymyr Zelenskyy says Russian violations, from drone strikes to shelling, have been recorded as the Trump-brokered ceasefire began."
+   },
+   {
+    "source": "Euronews",
+    "title": "Ukraine and allies call on Russia to extend Christmas truce into January",
+    "link": "https://www.euronews.com/2026/12/24/ukraine-and-allies-call-on-russia-to-extend-christmas-truce-into-january",
+    "published": "2026-12-24T12:47:15Z",
+    "used_text": "Ukraine and Russia have agreed to three separate 48-hour ceasefires between 24 December and Orthodox Christmas on 6 January."
+   },
+   {
+    "source": "BBC News",
+    "title": "'We wish it could last longer' - Ukrainians enjoy calm during ceasefire",
+    "link": "https://www.bbc.co.uk/news/videos/c8e33y26x5ezo?at_medium=RSS&at_campaign=rss",
+    "published": "2026-12-24T12:22:55Z",
+    "used_text": "Authorities say a two-day Christmas ceasefire between Russia and Ukraine appears to be holding."
+   },
+   {
+    "source": "France 24",
+    "title": "Ukraine: Christmas ceasefire begins after deadly Russian attacks",
+    "link": "https://www.france24.com/en/video/20261224-ukraine-christmas-ceasefire-begins-after-deadly-russian-attacks",
+    "published": "2026-12-24T11:03:44Z",
+    "used_text": "A fragile 48-hour ceasefire between Russia and Ukraine has come into effect, following a wave of Russian missile and drone attacks that killed at least a dozen people across Ukraine. The truce is due to last until Friday, December 25, although both sides remain wary of each other's intentions. US…"
+   },
+   {
+    "source": "BBC News",
+    "title": "Ukraine and European allies call for 48-hour truce to extend into January",
+    "link": "https://www.bbc.co.uk/news/articles/cmvggevxrdzno?at_medium=RSS&at_campaign=rss",
+    "published": "2026-12-24T10:53:36Z",
+    "used_text": "Kyiv, along with several nations including the UK and France, propose a current ceasefire is extended for two weeks - if not longer."
+   },
+   {
+    "source": "Al Jazeera",
+    "title": "Russia-Ukraine ceasefire begins. History suggests these deals rarely hold",
+    "link": "https://www.aljazeera.com/news/2026/12/24/russia-ukraine-ceasefire-begins-history-suggests-these-deals-rarely-hold?traffic_source=rss",
+    "published": "2026-12-24T10:34:32Z",
+    "used_text": "The 48-hour Christmas pause began hours after Russian attacks killed at least 20 people across Ukraine."
+   },
+   {
+    "source": "France 24",
+    "title": "Christmas truce takes effect in war-weary Ukraine",
+    "link": "https://www.france24.com/en/video/20261224-christmas-truce-takes-effect-in-war-weary-ukraine",
+    "published": "2026-12-24T09:53:20Z",
+    "used_text": "The first of ​three US-brokered holiday ceasefires in Ukraine's war with Russia appeared to be holding on Thursday, ​a day after Russian air strikes killed at least 20 people. Our correspondent Emmanuelle Chaze tells us more."
+   },
+   {
+    "source": "DW",
+    "title": "Ukraine war: Kyiv and European allies call for extending two-day truce",
+    "link": "https://www.dw.com/en/ukraine-war-kyiv-and-european-allies-call-for-extending-two-day-truce/live-80289926?maca=en-rss-en-all-1573-rdf",
+    "published": "2026-12-24T09:50:00Z",
+    "used_text": "Ukraine and European allies have called on Russia to prolong the two-day truce that took effect on Wednesday. Two more ceasefires are to coincide with the new year and Orthodox Christmas celebrations."
+   }
+  ],
+  "created": "2026-12-24T20:37:47Z",
+  "url": "a/2026-12-24-holiday-ceasefire-begins-between-ukraine-and-russia-84df.html"
+ },
+ {
+  "id": "d4c0499f8c3f4056",
+  "region": "international",
+  "category": "news",
+  "title": "Dutch Court Orders Meta to Halt Smart Glasses Sales Over Privacy Concerns",
+  "summary": "A court in the Netherlands has ordered Meta to halt smart glasses sales after concluding the devices threaten user privacy.",
+  "paragraphs": [
+   "A court in the Netherlands has issued an order requiring tech company Meta to immediately stop selling its smart glasses across the country. According to CNBC and DW, the legal decision stemmed from rulings that the AI-powered devices, which come equipped with built-in cameras, pose an unacceptable threat to personal privacy.",
+   "Al Jazeera reported that the Dutch court specifically concluded the glasses enable covert filming. In response to the ban, Meta announced that it plans to appeal the ruling. According to BBC News, Meta argued that the court's legal judgment was founded upon an incorrect assessment regarding its products and the privacy protections embedded in them."
+  ],
+  "sources": [
+   {
+    "source": "Al Jazeera",
+    "title": "Dutch court orders Meta to halt sales of smart glasses over privacy fears",
+    "link": "https://www.aljazeera.com/news/2026/12/24/dutch-court-orders-meta-to-halt-sales-of-smart-glasses-over-privacy-fears?traffic_source=rss",
+    "published": "2026-12-24T17:00:29Z",
+    "used_text": "Meta says it will appeal after court finds smart glasses enable covert filming."
+   },
+   {
+    "source": "BBC News",
+    "title": "Sale of Meta smart glasses banned in Netherlands",
+    "link": "https://www.bbc.co.uk/news/articles/cqdrrd642v36o?at_medium=RSS&at_campaign=rss",
+    "published": "2026-12-24T16:40:54Z",
+    "used_text": "Meta said it would appeal, saying the decision was based on \"an incorrect assessment\" of its products and privacy protections."
+   },
+   {
+    "source": "DW",
+    "title": "Meta ordered to stop selling smart glasses in the Netherlands",
+    "link": "https://www.dw.com/en/meta-ordered-to-stop-selling-smart-glasses-in-the-netherlands/a-80292881?maca=en-rss-en-all-1573-rdf",
+    "published": "2026-12-24T15:06:00Z",
+    "used_text": "A Dutch court ruled that the AI-powered, camera-equipped glasses threaten to violate people's privacy. The US tech giant says it will appeal."
+   },
+   {
+    "source": "CNBC",
+    "title": "Meta ordered to halt sales of smart glasses in the Netherlands",
+    "link": "https://www.cnbc.com/2026/12/24/dutch-court-meta-halt-sales-smart-glasses-netherlands.html",
+    "published": "2026-12-24T14:33:56Z",
+    "used_text": "A Dutch court on Thursday ordered Meta to immediately halt sales of its smart glasses in the Netherlands, ruling that the devices posed a threat to privacy."
+   }
+  ],
+  "created": "2026-12-24T20:37:47Z",
+  "url": "a/2026-12-24-dutch-court-orders-meta-to-halt-smart-glasses-sales-d4c0.html"
+ },
+ {
+  "id": "00849655bcd39641",
+  "region": "international",
+  "category": "news",
+  "title": "Deadly Taxi Blast Kills Three Near Damascus Checkpoint",
+  "summary": "A Christmas Eve explosion involving a taxi in Damascus left three people dead and seven others injured.",
+  "paragraphs": [
+   "A deadly explosion occurred on Christmas Eve in Damascus, Syria, leaving three people dead and seven others injured. According to Al Jazeera, the blast took place when a taxi exploded in the Mezzeh district near a security checkpoint.",
+   "Both Euronews and Al Jazeera reported that no group has immediately stepped forward to claim responsibility for the bombing. The explosion struck during a period when Syrian Christians have been observing scaled-back Christmas festivities, which Euronews reported follows ongoing concerns over insecurity in the region."
+  ],
+  "sources": [
+   {
+    "source": "Al Jazeera",
+    "title": "Three killed, several injured in Damascus taxi explosion",
+    "link": "https://www.aljazeera.com/video/newsfeed/2026/12/24/three-killed-several-injured-in-damascus-taxi-explosion?traffic_source=rss",
+    "published": "2026-12-24T19:28:18Z",
+    "used_text": "At least three people were killed and seven others injured when a taxi exploded near a security checkpoint."
+   },
+   {
+    "source": "Euronews",
+    "title": "Three dead, seven injured in Damascus taxi explosion",
+    "link": "https://www.euronews.com/2026/12/24/three-dead-seven-injured-in-damascus-taxi-explosion",
+    "published": "2026-12-24T16:29:22Z",
+    "used_text": "The bombing occurred on Christmas Eve, and no group has claimed responsibility for it so far."
+   },
+   {
+    "source": "Euronews",
+    "title": "Syrian Christians celebrate third Christmas after al-Assad's fall",
+    "link": "https://www.euronews.com/2026/12/24/syrian-christian-celebrate-third-christmas-after-assads-fall",
+    "published": "2026-12-24T16:11:33Z",
+    "used_text": "Some Damascus locals say the scaled-back celebrations come against the backdrop of the insecurity that Syrian Christians have faced in recent times."
+   },
+   {
+    "source": "Al Jazeera",
+    "title": "Three killed, seven injured in car explosion in Syria’s Damascus",
+    "link": "https://www.aljazeera.com/news/2026/12/24/several-injured-in-car-explosion-in-the-syrias-damascus?traffic_source=rss",
+    "published": "2026-12-24T15:00:34Z",
+    "used_text": "Syria's Internal Security Forces say blast took place 'in a taxi' in the Mezzeh district."
+   }
+  ],
+  "created": "2026-12-24T20:37:47Z",
+  "url": "a/2026-12-24-deadly-taxi-blast-kills-three-near-damascus-checkpoint-0084.html"
+ },
+ {
+  "id": "25cb75219ec7eed5",
+  "region": "international",
+  "category": "news",
+  "title": "Devastating Mudslide in Southeastern Peru Leaves Dozens Dead",
+  "summary": "Heavy rainfall linked to El Nino has triggered a severe mudslide in southeastern Peru, causing widespread fatalities and leaving dozens missing.",
+  "paragraphs": [
+   "A catastrophic mudslide triggered by heavy rainfall has battered San Gaban in the southeastern region of Puno, Peru. According to France 24 and Euronews, the disaster destroyed a two-kilometre section of highway. Official civil defence figures cited by France 24 and Euronews placed the confirmed death toll at 61, though NHK World earlier reported that 54 people had been killed.",
+   "Rescue teams, alongside victims' relatives, have been searching through debris, mud, boulders, and crushed vehicles to locate survivors. Euronews reported that 60 individuals remain unaccounted for following the slide. Both France 24 and NHK World noted that the heavy rains that caused the deadly disaster have been connected to the El Nino weather phenomenon."
+  ],
+  "sources": [
+   {
+    "source": "France 24",
+    "title": "Peru: Death toll rises to 61 in mudslide linked to El Nino",
+    "link": "https://www.france24.com/en/video/20261224-peru-death-toll-rises-to-61-in-mudslide-linked-to-el-nino",
+    "published": "2026-12-24T12:22:21Z",
+    "used_text": "In San Bagan, southeastern Peru, heavy rain triggered a mudslide that destroyed a two-kilometre stretch of highway. At least 61 people are confirmed dead, according to civil defence officials."
+   },
+   {
+    "source": "NHK World",
+    "title": "El Nino's impact cited as Peru landslide kills 54",
+    "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE03U2xSZTB3UVE1TEdTV0REVHh5Q3dQNHdFLURpbzlQSmV1R1FvbEpCMTM3RFc0S2VBeU1oUmJNa2VRckZtaVRiR3VDZGk0SmYtSFNaM3lUZS0zZ0FsYVJ6S1pjOA?oc=5",
+    "published": "2026-12-24T10:43:02Z",
+    "used_text": ""
+   },
+   {
+    "source": "Euronews",
+    "title": "Peru: Rescuers search for 60 missing after landslide kills 61",
+    "link": "https://www.euronews.com/video/2026/12/24/peru-rescuers-search-for-60-missing-after-landslide-kills-61",
+    "published": "2026-12-24T10:13:54Z",
+    "used_text": "The death toll from a devastating landslide near San Gabán, in the southeastern region of Puno, has risen to 61, with another 60 people missing, according to a civil defence report. Rescuers and relatives are searching through mud, rocks and crushed vehicles."
+   }
+  ],
+  "created": "2026-12-24T20:37:47Z",
+  "url": "a/2026-12-24-devastating-mudslide-in-southeastern-peru-leaves-dozens-dead-25cb.html"
+ },
+ {
+  "id": "032ec8d5cbb17618",
+  "region": "international",
+  "category": "news",
+  "title": "France Expands Early Access to Pancreatic Cancer Drug Rasonque",
+  "summary": "France will speed up availability of the pancreatic cancer therapy Rasonque after an agreement with its manufacturer.",
+  "paragraphs": [
+   "French President Emmanuel Macron announced on Thursday that France has secured accelerated access to the pancreatic cancer drug Rasonque. According to France 24, US-based startup Revolution Medicines agreed to expedite availability for French patients, with the medicine potentially arriving in the country as early as the near future.",
+   "Euronews reported that Rasonque was originally granted authorization within the European Union in November, but it had remained inaccessible to individuals under the French national health insurance framework. The barrier was resolved following public mobilization by Valerie Paecht, a patient diagnosed with pancreatic cancer. France 24 highlighted that the therapy represents the first significant medical breakthrough against the disease in decades."
+  ],
+  "sources": [
+   {
+    "source": "France 24",
+    "title": "France to get accelerated access to pancreatic cancer treatment Rasonque",
+    "link": "https://www.france24.com/en/health/20261224-france-accelerated-access-to-pancreatic-cancer-treatment-rasonque",
+    "published": "2026-12-24T18:59:47Z",
+    "used_text": "US startup Revolution Medicines has agreed to speed up access in France to the pancreatic cancer treatment Rasonque, President Emmanuel Macron said Thursday. The drug, which marked the first significant breakthrough against pancreatic cancer in decades, could be available in the country as early as…"
+   },
+   {
+    "source": "Euronews",
+    "title": "Emmanuel Macron secures accelerated access in France to new pancreatic cancer drug Rasonque",
+    "link": "https://www.euronews.com/2026/12/24/emmanuel-macron-secures-accelerated-access-in-france-to-new-pancreatic-cancer-drug-rasonqu",
+    "published": "2026-12-24T17:33:09Z",
+    "used_text": "The drug Rasonque, a new treatment authorised in the EU since November, was inaccessible to French patients under health insurance. After the mobilisation of Valérie Paecht, who has pancreatic cancer, the situation has now been resolved."
+   }
+  ],
+  "created": "2026-12-24T20:37:47Z",
+  "url": "a/2026-12-24-france-expands-early-access-to-pancreatic-cancer-drug-rasonque-032e.html"
+ },
+ {
+  "id": "036b9c5c8e3e12d1",
+  "region": "international",
+  "category": "news",
+  "title": "Astronauts Conduct Spacewalk Outside ISS to Repair Cooling System",
+  "summary": "Two astronauts ventured outside the International Space Station to replace a malfunctioning cooling pump.",
+  "paragraphs": [
+   "Astronauts stepped outside the International Space Station on Thursday to conduct a Christmas Eve spacewalk aimed at fixing the orbital laboratory's cooling system. According to Al Jazeera, the outing marked the first in a planned series of spacewalks to swap out a faulty pump located on one of the station's two active cooling networks.",
+   "France 24 reported that the operation was carried out by Canadian astronaut Joshua Kutryk alongside NASA astronaut Anil Menon. The pair worked to replace an external cooling pump that had failed, with France 24 adding that a follow-up spacewalk has been scheduled for Saturday."
+  ],
+  "sources": [
+   {
+    "source": "Al Jazeera",
+    "title": "Astronauts spacewalk to fix International Space Station cooling equipment",
+    "link": "https://www.aljazeera.com/news/2026/12/24/astronauts-spacewalk-to-fix-international-space-station-cooling-equipment?traffic_source=rss",
+    "published": "2026-12-24T18:51:14Z",
+    "used_text": "US, Canadian astronauts are on the first in series of spacewalks to replace a faulty pump on one of two cooling systems."
+   },
+   {
+    "source": "France 24",
+    "title": "ISS astronauts make Christmas Eve spacewalk to replace failed pump",
+    "link": "https://www.france24.com/en/science/20261224-iss-astronauts-make-christmas-eve-spacewalk-to-replace-cooling-pump",
+    "published": "2026-12-24T15:29:38Z",
+    "used_text": "Canadian astronaut Joshua Kutryk and NASA’s Anil Menon started a Christmas Eve spacewalk outside the International Space Station on Thursday to replace a failed external cooling pump. A follow-up spacewalk is scheduled for Saturday."
+   }
+  ],
+  "created": "2026-12-24T20:37:47Z",
+  "url": "a/2026-12-24-astronauts-conduct-spacewalk-outside-iss-to-repair-cooling-system-036b.html"
+ },
+ {
+  "id": "21274f3fd4b35d4c",
+  "region": "international",
+  "category": "news",
+  "title": "Bethlehem Gathers for Christmas Eve Amid Regional Tensions",
+  "summary": "Crowds assembled in Bethlehem to observe Christmas Eve amid ongoing strains across the wider Middle East.",
+  "paragraphs": [
+   "Thousands of people gathered in the occupied West Bank town of Bethlehem to mark Christmas Eve, according to reporting from Sky News. Euronews and Al Jazeera noted that Palestinian Christian scout bands paraded through Manger Square playing drums and bagpipes, carrying messages of solidarity and peace.",
+   "Celebrations proceeded under the shadow of broader regional conflicts. France 24 reported that local Christians expressed anxiety over their future following an uptick in violence across the West Bank, ongoing strikes in Gaza, and hostilities between Iran, Israel, and the United States. Al Jazeera reported that Jerusalem Latin Patriarch Cardinal Pierbattista Pizzaballa delivered a peace message and was scheduled to lead Midnight Mass."
+  ],
+  "sources": [
+   {
+    "source": "Al Jazeera",
+    "title": "Al Jazeera reporter shares Christmas Eve in her hometown Bethlehem",
+    "link": "https://www.aljazeera.com/video/newsfeed/2026/12/24/aje-onl-nf_inside-bethlehem-on-christmas-eve-with-nida-ibrahim-241226?traffic_source=rss",
+    "published": "2026-12-24T19:52:23Z",
+    "used_text": "Al Jazeera’s Nida Ibrahim reflects on Christmas Eve in her hometown of Bethlehem, in the occupied West Bank."
+   },
+   {
+    "source": "Al Jazeera",
+    "title": "Jerusalem Cardinal delivers peace message on Christmas Eve",
+    "link": "https://www.aljazeera.com/video/newsfeed/2026/12/24/jerusalem-cardinal-delivers-peace-message-on-christmas-eve?traffic_source=rss",
+    "published": "2026-12-24T15:55:10Z",
+    "used_text": "Jerusalem's Latin Patriarch Cardinal Pierbattista Pizzaballa called for peace ahead of Christmas celebrations."
+   },
+   {
+    "source": "Euronews",
+    "title": "Christmas traditions bring Bethlehem's Manger Square to life",
+    "link": "https://www.euronews.com/video/2026/12/24/christmas-traditions-bring-bethlehems-manger-square-to-life",
+    "published": "2026-12-24T15:21:07Z",
+    "used_text": "On Christmas Eve, Bethlehem’s Manger Square came alive with festive decorations, families and hundreds of Palestinian Christian scout bands playing bagpipes and drums, carrying a message of peace, hope and solidarity with the Palestinian people."
+   },
+   {
+    "source": "Sky News",
+    "title": "Thousands gather to mark Christmas Eve in Bethlehem",
+    "link": "https://news.sky.com/story/thousands-gather-to-mark-christmas-eve-in-bethlehem-as-region-still-reels-from-violence-and-war-13627306",
+    "published": "2026-12-24T15:13:00Z",
+    "used_text": "Thousands of people are gathering in Bethlehem for Christmas Eve celebrations, lifting spirits in the birthplace of Christ after years of war and conflict in the region."
+   },
+   {
+    "source": "Al Jazeera",
+    "title": "Hundreds of Palestinians gather in Bethlehem for Christmas Eve celebrations",
+    "link": "https://www.aljazeera.com/news/2026/12/24/hundreds-of-palestinians-gather-in-bethlehem-for-christmas-eve-celebrations?traffic_source=rss",
+    "published": "2026-12-24T13:35:54Z",
+    "used_text": "Scouts march in city centre before arrival of Cardinal Pierbattista Pizzaballa, who is due to lead Midnight Mass."
+   },
+   {
+    "source": "France 24",
+    "title": "Bethlehem celebrates Christmas with hope of better future for occupied West Bank",
+    "link": "https://www.france24.com/en/middle-east/20261224-bethlehem-celebrates-christmas-with-hopes-for-post-war-future-in-occupied-west-bank",
+    "published": "2026-12-24T13:07:40Z",
+    "used_text": "Bethlehem kicked off its Christmas celebrations Thursday with hopes for better days ahead, following a year marked by a resurgence of violence in the West Bank, ongoing Israeli strikes on Gaza and the US-Israeli war against Iran. The holiday comes two weeks after the creation of a new Israeli…"
+   },
+   {
+    "source": "France 24",
+    "title": "Bethlehem: Christians fear for their future amid regional tensions",
+    "link": "https://www.france24.com/en/video/20261224-bethlehem-christians-fear-for-their-future-amid-regional-tensions",
+    "published": "2026-12-24T09:55:54Z",
+    "used_text": "Bethlehem, in the occupied West Bank, is revered by Christians worldwide as the birthplace of Jesus Christ. But amid worsening security conditions across the Middle East, pilgrims remain scarce and many local Christians say they are considering leaving the city."
+   }
+  ],
+  "created": "2026-12-24T20:37:47Z",
+  "url": "a/2026-12-24-bethlehem-gathers-for-christmas-eve-amid-regional-tensions-2127.html"
+ },
+ {
+  "id": "74bf284272db2a40",
+  "region": "international",
+  "category": "news",
+  "title": "Fierce Winter Weather Causes Disruptions Across the United States",
+  "summary": "A major winter storm system brought severe rain, wind, and snow to parts of the United States ahead of Christmas.",
+  "paragraphs": [
+   "Millions of holiday travellers across the United States experienced widespread travel disruptions ahead of Christmas as a major weather system swept the nation. According to France 24, dangerous conditions consisting of severe snowstorms, heavy downpours, and fierce winds coincided with Wednesday, the year's busiest travel day at American airports.",
+   "Al Jazeera confirmed that severe winter storms brought substantial delays for travellers moving across multiple regions. France 24 further reported that the adverse conditions were anticipated to linger throughout Christmas Day, complicating airline schedules and road transit across the country."
+  ],
+  "sources": [
+   {
+    "source": "France 24",
+    "title": "US: Snowstorms, heavy rain and fierce winds sweep across the country, disrupting holiday travel",
+    "link": "https://www.france24.com/en/video/20261224-us-snowstorms-heavy-rain-and-fierce-winds-sweep-across-the-country-disrupting-holiday-travel",
+    "published": "2026-12-24T11:40:28Z",
+    "used_text": "Snowstorms, heavy rain and fierce winds sweeping across the United States were disrupting holiday travel for millions on Wednesday, the busiest day of the year at US airports, with dangerous conditions expected through Christmas Day."
+   },
+   {
+    "source": "Al Jazeera",
+    "title": "Holiday travellers face delays as storms sweep across US",
+    "link": "https://www.aljazeera.com/news/2026/12/24/holiday-travellers-face-delays-as-storms-sweep-across-us?traffic_source=rss",
+    "published": "2026-12-24T09:59:33Z",
+    "used_text": "Severe winter weather is disrupting travel across parts of the United States ahead of the Christmas holiday."
+   }
+  ],
+  "created": "2026-12-24T20:37:47Z",
+  "url": "a/2026-12-24-fierce-winter-weather-causes-disruptions-across-the-united-states-74bf.html"
+ },
+ {
+  "id": "edea3b41098c7cc7",
+  "region": "international",
+  "category": "sports",
+  "title": "India Secures T20 Series Victory Over Sri Lanka",
+  "summary": "India claimed a 30-run win against Sri Lanka in the second T20 international to clinch the series 2-0.",
+  "paragraphs": [
+   "India captured the T20 series against Sri Lanka with a 2-0 advantage following a 30-run victory in their second match. According to Al Jazeera, India set a challenging total of 191-8 during their innings before restricting the Sri Lankan side in their chase.",
+   "Al Jazeera reported that batter Ishan Kishan headlined India's batting effort by scoring 82 runs. Although Tharindu hit a half-century for Sri Lanka, the visiting team stumbled during their run pursuit, sealing the match and the series for the hosts."
+  ],
+  "sources": [
+   {
+    "source": "Al Jazeera",
+    "title": "Kishan hits 82 as India beat Sri Lanka by 30 runs to seal T20 series 2-0",
+    "link": "https://www.aljazeera.com/sports/2026/12/24/india-beat-sri-lanka-by-30-runs-to-seal-t20-series-2-0?traffic_source=rss",
+    "published": "2026-12-24T17:56:22Z",
+    "used_text": "Sri Lanka stumble in pursuit of India's 191-8 in second T20, as Tharindu and Kishan hit fifties respectively."
+   },
+   {
+    "source": "Al Jazeera",
+    "title": "India beat Sri Lanka by 30 runs LIVE: Second T20 cricket international",
+    "link": "https://www.aljazeera.com/sports/liveblog/2026/12/24/india-vs-sri-lanka-live-second-t20-international?traffic_source=rss",
+    "published": "2026-12-24T11:32:38Z",
+    "used_text": "Updates with reaction and interview coverage following our live text commentary stream as Ishan Kishan headlined."
+   }
+  ],
+  "created": "2026-12-24T20:37:47Z",
+  "url": "a/2026-12-24-india-secures-t20-series-victory-over-sri-lanka-edea.html"
+ },
+ {
+  "id": "84323d780551fe55",
+  "region": "international",
+  "category": "sports",
+  "title": "Richarlison Agrees £10m Transfer From Tottenham to Trabzonspor",
+  "summary": "Brazilian forward Richarlison is set to leave Tottenham Hotspur to join Turkish side Trabzonspor in a £10m agreement.",
+  "paragraphs": [
+   "Brazilian striker Richarlison is preparing to depart Tottenham Hotspur after agreeing to join Turkish club Trabzonspor. According to BBC News, the transfer deal is valued at up to £10m and is scheduled to become official on 1 January.",
+   "The move brings an end to a four-year spell with Tottenham that BBC News described as being filled with highs and lows, clearing the way for the forward to begin a new phase in Turkey."
+  ],
+  "sources": [
+   {
+    "source": "BBC News",
+    "title": "'Four years of highs and lows' - Richarlison leaves Spurs in £10m deal",
+    "link": "https://www.bbc.co.uk/sport/football/articles/cwd00g71kdk4o?at_medium=RSS&at_campaign=rss",
+    "published": "2026-12-24T16:25:39Z",
+    "used_text": "Brazil striker Richarlison will join Trabzonspor from Tottenham in a deal worth up to £10m on 1 January."
+   }
+  ],
+  "created": "2026-12-24T20:37:47Z",
+  "url": "a/2026-12-24-richarlison-agrees-10m-transfer-from-tottenham-to-trabzonspor-8432.html"
+ },
+ {
   "id": "894e73931c524dcf",
   "region": "local",
   "category": "news",
