@@ -1,5 +1,705 @@
 [
  {
+  "id": "894e73931c524dcf",
+  "region": "local",
+  "category": "news",
+  "title": "Deadly Suicide Bombing Hits Funeral in Khyber",
+  "summary": "A suicide blast during funeral prayers in Khyber has resulted in heavy casualties, with varying death tolls reported across media sources.",
+  "paragraphs": [
+   "A suicide bombing targeted funeral prayers in the Bara area of Khyber, Khyber Pakhtunkhwa. Samaa initially reported that 14 people were killed and 25 were injured, but later stated that the death toll had increased to 18, with 52 injured.",
+   "Other news outlets reported differing casualty numbers. Express Tribune stated that at least 18 people were killed and several injured, noting that a medical emergency was declared at Dogra Hospital and ambulances across Bara were put on high alert. Dawn reported that at least 14 people were killed and 32 injured in the explosion, while Aaj News initially recorded 12 deaths and several injuries."
+  ],
+  "sources": [
+   {
+    "source": "Samaa",
+    "title": "Khyber funeral suicide blast: Death toll in Bara rises to 18; 52 injured",
+    "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOWXgxMWVxWnJnTU9tbzROYXRxaElOam0xd2Nnc2k5b0F4OFlia2VKX0t6ZUpQYnRiWmk3UkU2OU5wTzkyaU5tek5BU25mUzIyWTNvN2tOSG11ZVotWFlBRE1JY05wTTExUEpQTWQ0ZzJiY1J3VjdCNWtCOGU4c1VBc1ZBUmlfVWp6a3p4M1NJLXJJQTFWN3VWdWN3?oc=5",
+    "published": "2026-12-24T09:17:35Z",
+    "used_text": ""
+   },
+   {
+    "source": "Dawn",
+    "title": "At least 14 killed, 32 injured in suicide attack during funeral prayers in KP's Khyber",
+    "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxOak1RNWRvNG4xcG5HVzN6ZFVBR0RaWmUzV0hrRVRzSExNNm42bGFhWUJZOUhHR0FnVDBvTkdtQ09HYVFZTjFUejV6NTBwazNqb3JGS1g1MmJDa0pmSU1hZWlyX0dpOGFDS0FfLWRsZGRVT25GTTE5WDJPczZBWk9tWlR4anFyMTBEdWJGSXFCNEtGSHFlUW9vUS1PemlDRVQ4M2VnRU9OTC1mWkJybEEzclZZYzNzV29nWmc?oc=5",
+    "published": "2026-12-24T08:50:27Z",
+    "used_text": ""
+   },
+   {
+    "source": "Aaj News",
+    "title": "Blast during funeral prayer in Khyber kills 12, several injured",
+    "link": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE05cXRJaEt0bjBxU1pXTmY0LXFfTGVJdjhaRjRMRW54aEREYldqTWwwdGpITnhDdzhqT0xTYngtMExnbmdlYWhfVjBiV2lmUQ?oc=5",
+    "published": "2026-12-24T07:36:54Z",
+    "used_text": ""
+   },
+   {
+    "source": "Samaa",
+    "title": "Khyber funeral blast: 14 killed, 25 injured in Bara",
+    "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPUFVPZzJ5bVFGMnF1WEFOUHVBcTRvbFVRckltOElHMzhhUG9QYUNFYTMxZkRLT3BMYTFjemhBTXJzRjJHVXhPcDZxV0pEaGpvR0Y4YXE2OFZyLVhQVGl2b0JWeDd3cEd3cEVfR3c5X1RTYzlqNl9BaDhyYWtZSklsWWJiOWlwQkhCdVFOTFoxcGxVSjM5cVE?oc=5",
+    "published": "2026-12-24T07:29:43Z",
+    "used_text": ""
+   },
+   {
+    "source": "Express Tribune",
+    "title": "At least 18 killed, several injured in suicide attack during funeral prayer in Khyber",
+    "link": "https://tribune.com.pk/story/2647202/12-killed-several-injured-in-explosion-during-funeral-prayer-in-khyber-dpo",
+    "published": "2026-12-24T02:05:21Z",
+    "used_text": "Medical emergency declared at Dogra Hospital, all ambulances across Bara placed on high alert"
+   }
+  ],
+  "created": "2026-12-24T10:14:31Z",
+  "url": "a/2026-12-24-deadly-suicide-bombing-hits-funeral-in-khyber-894e.html"
+ },
+ {
+  "id": "ded6e9cc5f78ff08",
+  "region": "local",
+  "category": "news",
+  "title": "Pakistan Rejects Afghan Claims Over North Waziristan Airstrikes",
+  "summary": "Pakistan has firmly dismissed claims by the Afghan Taliban regarding alleged airstrikes inside North Waziristan.",
+  "paragraphs": [
+   "Pakistan has dismissed assertions made by the Afghan Taliban alleging that airstrikes took place in North Waziristan, labeling the allegations completely baseless, according to ARY News and Samaa.",
+   "Dawn reported that Pakistan shrugged off what it characterized as hilarious claims of airstrikes in the region. Meanwhile, Geo News noted that Pakistan spurned the assertions made by the Afghan regime, referring to them as claims coming from a make-believe Taliban Air Force."
+  ],
+  "sources": [
+   {
+    "source": "ARY News",
+    "title": "Pakistan rejects Afghan Taliban’s claim of airstrikes in N. Waziristan as baseless",
+    "link": "https://arynews.tv/pakistan-rejects-afghan-talibans-claim-of-airstrikes-in-n-waziristan-as-baseless",
+    "published": "2026-12-24T09:25:33Z",
+    "used_text": "Pakistan rejects Afghan Taliban’s claim of airstrikes in N. Waziristan as baseless"
+   },
+   {
+    "source": "Geo News",
+    "title": "Pakistan spurns Afghan regime's airstrike claims 'by a make-believe Taliban Air Force'",
+    "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNQXZQakNZeE5BUmlPRW4zaUppcGlZMndPdXJCVXEwVzdhazZ2NjZlbER3WkgxZ3BMUG1DbFBfZFliUHBJZ1d6OFVuVFdwTThYQlQ4azNZZVJxNWxld3MyeW9WbUtPdXRySmx0M1lBT1hkSVZ6V05aWUpFQ2p3VnRWZVlKZDJWdy1hdjlSSWpIN3FGUGNTZWxUSkhtejRXNE9iMzcxcVZkc2xqLTJ5a29nNUpJT191ekk?oc=5",
+    "published": "2026-12-24T08:05:00Z",
+    "used_text": ""
+   },
+   {
+    "source": "Samaa",
+    "title": "Pakistan rejects Afghan Taliban claim of North Waziristan airstrikes",
+    "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNcFFrbmpNelBBNjRKLUxxOEx6LWFGYkhkTHpNbzlocTZlV1BHYnlXOVdRY1RUa00zUlRGVGZ2akhxSWJVWFc5dEh3cGtTY0p0bWNJWGJ6LXQ2cG5NZXZ5cGYxSmhoWWM0aXU3Y29XTVpFM3BhU2Y1NHFrVWVvSFBtUXpZN1AxbHFkS0x1Q2p2U1pDS2U0WXJIck9Zcm1TNWFtc2c?oc=5",
+    "published": "2026-12-24T07:14:24Z",
+    "used_text": ""
+   },
+   {
+    "source": "Dawn",
+    "title": "Pakistan shrugs off Afghan Taliban's 'hilarious' claims of airstrikes in North Waziristan",
+    "link": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE9OV0VZenQ3ZWk1U2h0Y1hTaXhwaWsycnowY053UEs2NFJ3MnBubV8zcFRQa0l2Y0Rhbk00SHJrckZMYno1ejMwQQ?oc=5",
+    "published": "2026-12-24T06:40:16Z",
+    "used_text": ""
+   }
+  ],
+  "created": "2026-12-24T10:14:31Z",
+  "url": "a/2026-12-24-pakistan-rejects-afghan-claims-over-north-waziristan-airstrikes-ded6.html"
+ },
+ {
+  "id": "ec6c0cf12aeeea98",
+  "region": "local",
+  "category": "news",
+  "title": "Mohsin Naqvi Defends Arrest of Maulana Abdul Ghafoor Haideri",
+  "summary": "Interior minister Mohsin Naqvi has defended the detention of Abdul Ghafoor Haideri over protest calls.",
+  "paragraphs": [
+   "Mohsin Naqvi has defended the detention of Abdul Ghafoor Haideri, explaining that authorities cannot permit road blockades, according to Samaa.",
+   "Dunya News additionally reported Naqvi stating that Abdul Ghafoor Haideri was detained specifically for calling a protest."
+  ],
+  "sources": [
+   {
+    "source": "Samaa",
+    "title": "Naqvi defends Ghafoor Haideri’s arrest, says road blockades can't be allowed",
+    "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNT1hjOXFuYWhWM0RTeUpiUlItZnREbzNqeFNNRmtmTTBhMlFzUExMZ0MxcV9JY0k5WHdDV2hwbGl2U0pTa3Vyc1U0N0JPSHNNaWNlb0xCMjJadzdYTHVDcDhzZVJndnNONXhmNkxMWGdvS1hJWURQS0U2Mk5WM19CSGVVY251a1JSQTZkWHJnZnlyOFFoelRYQW92dzdlZUo2OEZEN1h6U1F5a3c?oc=5",
+    "published": "2026-12-24T09:27:18Z",
+    "used_text": ""
+   },
+   {
+    "source": "Dunya News",
+    "title": "Abdul Ghafoor Haideri detained for calling protest, says Mohsin Naqvi",
+    "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQeXMydVQ0OTJSZzhPaEltOWVoU3h0U0l5NlBhNjhUazlneW5zQTlmamIyOGpnWEgwUkVTRS1HSTJiMjNMa05EcUlOWkgzOTVGXzJVeFUwVUtRUjQ4eXRkWmhMOXpaSVpnd3h1ZmtGQ2JXQm45dXNOY2ttaGs4Si16ZlNDT2NGX1Jkd3RvRmgyZGVQLWgzb2hkT1RXR3B6U2JQUG9LQW8xSUtJcHRh0gFWQVVfeXFMTUZYWHl1Ulg3dElxWkhrcmg2d1F4ZUhncWR6ZUFkalg3S2QyaE5TWlVwcWwzVzB5bWk3aVk2UTNUMDZ6RnN3MHVUcjlsTVJZckx6M3dhLVE?oc=5",
+    "published": "2026-12-24T08:02:56Z",
+    "used_text": ""
+   }
+  ],
+  "created": "2026-12-24T10:14:31Z",
+  "url": "a/2026-12-24-mohsin-naqvi-defends-arrest-of-maulana-abdul-ghafoor-haideri-ec6c.html"
+ },
+ {
+  "id": "cacc31c0c77daed4",
+  "region": "local",
+  "category": "news",
+  "title": "Islamabad High Court Rejects Plea Over Maulana Fazlur Rehman's House",
+  "summary": "The Islamabad High Court has thrown out a petition opposing the sealing of Maulana Fazlur Rehman's residence.",
+  "paragraphs": [
+   "The Islamabad High Court has dismissed a petition filed against the sealing of Maulana Fazlur Rehman's house, according to ARY News.",
+   "Dunya News also reported on the judicial decision, confirming that the high court threw out the plea seeking to unseal the residence."
+  ],
+  "sources": [
+   {
+    "source": "ARY News",
+    "title": "IHC dismisses plea against sealing of Maulana Fazlur Rehman’s house",
+    "link": "https://arynews.tv/ihc-dismisses-plea-against-sealing-of-maulana-fazlur-rehmans-house",
+    "published": "2026-12-24T09:22:38Z",
+    "used_text": "IHC dismisses plea against sealing of Maulana Fazlur Rehman’s house"
+   },
+   {
+    "source": "Dunya News",
+    "title": "IHC dismisses plea to unseal Maulana Fazlur Rehman's house",
+    "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxQX0VrdWFHTnRvTUhYYkM0bzJMQW5IbzhKcWx5S2ZZQWVQV0dLeHlCdFFpOWJCY1BiVC1JQm4zR3Q5VFNZeUQ3emFOTERYaHNJQ25JWEQ2MFRZWmJkRmw2Wm5TUk4zYXRwUk00TWRFUWt4RjFyYjk2dkNSNUJPcF81VkxZZE1WYU95Y3hqbV9GWkNPYmxFX051NFdYY1pYQdIBVkFVX3lxTE45T2R3Q3RhT2tQMFlHeVpwZW1EYzIwMng5UC1XUWtkXzREZFN0XzAtMkp3dXVLQUs0UkUtYzJqbVZDZVVZY1IzT3EwRVprWktYSGlVNkV3?oc=5",
+    "published": "2026-12-24T06:11:15Z",
+    "used_text": ""
+   }
+  ],
+  "created": "2026-12-24T10:14:31Z",
+  "url": "a/2026-12-24-islamabad-high-court-rejects-plea-over-maulana-fazlur-rehman-cacc.html"
+ },
+ {
+  "id": "d8081ecab397acba",
+  "region": "local",
+  "category": "news",
+  "title": "Government Officials Question PTI Over Party Founder's Social Media Account",
+  "summary": "Ministers have raised concerns regarding Pakistan Tehreek-e-Insaf's public stance on Imran Khan's official X account.",
+  "paragraphs": [
+   "Federal minister Rana Sanaullah stated that Pakistan Tehreek-e-Insaf should have properly denied any link with the PTI founder's account, according to ARY News.",
+   "In a similar development reported by Dunya News, a government minister raised questions regarding PTI's claims regarding Imran Khan's personal X account."
+  ],
+  "sources": [
+   {
+    "source": "ARY News",
+    "title": "PTI should have properly denied link with PTI Founder’s account: Sanaullah",
+    "link": "https://arynews.tv/pti-properly-deny-link-pti-founders-account-sanaullah",
+    "published": "2026-12-24T07:44:18Z",
+    "used_text": "PTI should have properly denied link with PTI Founder’s account: Sanaullah"
+   },
+   {
+    "source": "Dunya News",
+    "title": "Minister questions PTI's claim about Imran Khan's personal X account",
+    "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQY09yWjZuME96QVduSUU0UFVJeG1IVHpNNi1sOHphZVZsZnlJTzlIU1lNQTVpYWR3a1ZxdHRFU05fY3NCVEVsUjhSLTJ5a3FBRFZ0MXpZX3V3d1ZUUnJEZUlYWFNoTWV6bnIwRDBwcmFwdXNqelhRMlZnam80elEzdEN0NHhiX1l2Q0liUGh2VHc5RU11RWpNYmw0WnIwYXRwa2d2Z09wUkJCQdIBVkFVX3lxTFA1ajdUR2ttMk81MU5Xb3lxMGpsQ0tHdFMxTHZPN2JKRDhZQ09KOUNGMVJQT3V2MXp3WG5icjFQVXZyaERoRnFLdGxqUjlDeEJrZGh0MEVR?oc=5",
+    "published": "2026-12-24T02:16:32Z",
+    "used_text": ""
+   }
+  ],
+  "created": "2026-12-24T10:14:31Z",
+  "url": "a/2026-12-24-government-officials-question-pti-over-party-founder-s-social-d808.html"
+ },
+ {
+  "id": "dabd37c3e0179de8",
+  "region": "local",
+  "category": "news",
+  "title": "Singer Naseebo Lal Dismisses Police Station Singing Rumours",
+  "summary": "Renowned singer Naseebo Lal has addressed allegations regarding a video of her singing at a police station in Lahore.",
+  "paragraphs": [
+   "Naseebo Lal has denied being under any pressure to sing at a police station in Lahore, according to a report by ARY News.",
+   "Samaa also covered the incident, stating that the singer broke her silence over the circulating video showing her singing inside the police facility."
+  ],
+  "sources": [
+   {
+    "source": "ARY News",
+    "title": "Naseebo Lal denies being pressured to sing at Lahore police station",
+    "link": "https://arynews.tv/naseebo-lal-denies-being-pressured-to-sing-at-lahore-police-station",
+    "published": "2026-12-24T07:41:26Z",
+    "used_text": "Naseebo Lal denies being pressured to sing at Lahore police station"
+   },
+   {
+    "source": "Samaa",
+    "title": "Naseebo Lal breaks silence over police station singing video",
+    "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNX21kQlJ5SmhBV3FLSFV3eW9EXzZpbnY5U0poTWRuNERiajQzRWNyOTNJUVZjcDEyNUE5VHhIUUNtQ1BaRzNuN0dTOUlTeGV6TWpoa2pVVzBnRWxPVzhDdnZnTW1wOFRCLUFybGxZVTU5WHE0cWJoRWV1dnAtWFJFbUxXT2hibW5VNnhtZG4tRmx4Z09wQ3pN?oc=5",
+    "published": "2026-12-24T05:20:02Z",
+    "used_text": ""
+   }
+  ],
+  "created": "2026-12-24T10:14:31Z",
+  "url": "a/2026-12-24-singer-naseebo-lal-dismisses-police-station-singing-rumours-dabd.html"
+ },
+ {
+  "id": "a893bb2a5a1df44c",
+  "region": "local",
+  "category": "news",
+  "title": "Severe Weather and Heavy Fog Disrupt Traffic Across Punjab",
+  "summary": "Dense fog and cold conditions have caused travel disruptions and closures on major roadways in Punjab.",
+  "paragraphs": [
+   "Dense fog enveloped Lahore alongside various other cities across Punjab, causing widespread disruptions to vehicular traffic, according to Dunya News.",
+   "Aaj News reported that thick fog across Punjab led to motorway closures for traffic. The broadcaster also noted updates on severe cold conditions, rain, and snowfall in the region."
+  ],
+  "sources": [
+   {
+    "source": "Aaj News",
+    "title": "Pakistan Weather Update: Rain, Snowfall and New Cold Wave -12PM Headlines",
+    "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQdjdnd2Y0SDIxTjhmM05WR2tBcnpXNFcxV3NFOWt4SDM3YnZ1czNpcjNSaWdDdzdyQjdkZTEyQjZlSGlCOUJ1RGJfTVh0d2FVcjVPRXFfaGZxdGU5LXhOMVVNMXpqc2hQWnBXc0VGeFJIZEszTy05Y1ZvbVBfb19qRk1DeElRT3BObVZpTlUxOTZSbVJIQm9EV3RERXRBUHJkUXQya0tabGRuY3JS?oc=5",
+    "published": "2026-12-24T08:02:05Z",
+    "used_text": ""
+   },
+   {
+    "source": "Aaj News",
+    "title": "Dense Fog in Punjab, Motorways Closed for Traffic | 10 AM Headlines 11 Dec 2026",
+    "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTFBqXzZ5cnAzUXhBR0kyemMtN1I2VEMxdmZQcWdEajMyeXhjdHhqU21YYVE5cGtCMTFqcC01QldjbEtxZFpmRExBbW5qRXVkbUYxUXMw?oc=5",
+    "published": "2026-12-24T05:52:05Z",
+    "used_text": ""
+   },
+   {
+    "source": "Dunya News",
+    "title": "Fog blankets Lahore, other Punjab cities, disrupts traffic",
+    "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNRzhjSldTZ0V4X1hmbFNuV0Nscms3cUhkWlVXUjNfWkF4S2hra1NNOU1OUi0wS1Z2TkZQZk9CRU5VUFhoeUotVTNic0xQS1VYQlV3Qnl5Nm5RRkhlbTluMFNPVkd6REhDVmJtZDdwQXY2WUx1UjVsUE83YTFIODF4ci1PWDd0bWRSZm1WdzZlYU1xWlpTVzhKT0R1aUpjU01yemfSAVZBVV95cUxOb25jVEtYS2ZxRm95em5NR1R2VHVyZ0VDd1B2dVE5WEtMT2ZZSlpBZ1Y3V3RoamlBSDFRbTRvOHVPNVFIZTkwQ0NvWEdvRmplaWRlenlnUQ?oc=5",
+    "published": "2026-12-24T03:24:06Z",
+    "used_text": ""
+   }
+  ],
+  "created": "2026-12-24T10:14:31Z",
+  "url": "a/2026-12-24-severe-weather-and-heavy-fog-disrupt-traffic-across-punjab-a893.html"
+ },
+ {
+  "id": "87eb3dffffe45e18",
+  "region": "local",
+  "category": "news",
+  "title": "Actor Feroze Khan Celebrates Birth of Baby Girl",
+  "summary": "Pakistani actor Feroze Khan and his wife Zainab have welcomed a newborn daughter.",
+  "paragraphs": [
+   "Actor Feroze Khan has welcomed a baby girl with his wife Zainab, according to ARY News, which noted that a first glimpse of the newborn was revealed.",
+   "Samaa also reported that Khan welcomed a daughter and disclosed the newborn girl's name."
+  ],
+  "sources": [
+   {
+    "source": "Samaa",
+    "title": "Feroze Khan welcomes baby girl, reveals daughter’s name",
+    "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPcXkzd1ZPb0Y1WVgtOEVCc0JvSEd6SHdYX3VzU1k2YkFaa2FiSnZKdXNtWFZvQVhtOWFKRUVtNFM1cUZrRF9RWWtCTkxoQkJWMlVFaUFjbFlHVFhLR2xrSlhrbHJyaUc2bWZJMmdPeFJDSGZubkVWRFpKemNKNVo0ZW96ZDBVUzBKRmlPRXQ1MA?oc=5",
+    "published": "2026-12-24T05:37:08Z",
+    "used_text": ""
+   },
+   {
+    "source": "ARY News",
+    "title": "Feroze Khan welcome baby girl with wife Zainab: See first glimpse of newborn",
+    "link": "https://arynews.tv/feroze-khan-welcome-baby-girl-with-wife-zainab-see-first-glimpse-of-newborn",
+    "published": "2026-12-24T04:59:27Z",
+    "used_text": "Feroze Khan welcome baby girl with wife Zainab: See first glimpse of newborn"
+   }
+  ],
+  "created": "2026-12-24T10:14:31Z",
+  "url": "a/2026-12-24-actor-feroze-khan-celebrates-birth-of-baby-girl-87eb.html"
+ },
+ {
+  "id": "2ee5514d46eab93c",
+  "region": "local",
+  "category": "sports",
+  "title": "David Warner Signs with Rawalpindiz for PSL 12",
+  "summary": "Rawalpindiz have confirmed the direct signing of Australian cricketer David Warner for the upcoming PSL 12 season.",
+  "paragraphs": [
+   "David Warner has officially joined the Pakistan Super League franchise Rawalpindiz ahead of PSL 12, according to Samaa.",
+   "The report indicated that Warner has come on board as the third direct signing for the Rawalpindiz team."
+  ],
+  "sources": [
+   {
+    "source": "Samaa",
+    "title": "David Warner joins Rawalpindiz as third direct signing for PSL 12",
+    "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxON1ZQQThhdDc1b0Fsek02ZTkwX3dWcktYN0FQNWl1WnYwbk1HQ0RmaGlDdU5SdjZKeW9uQTdHck5yQzV1dmd0SFczR2hsUjRsX0dUS1lEUkZUQ3Y3WWdXN0NOTWYydjgtR05iZ2VGQjJBc0pNMVlWT1BPd3cxV0wtLWdFMFJoWVg4ZVNoaEtmdm1Yd19YclVPWnh1MnJhdw?oc=5",
+    "published": "2026-12-24T09:53:19Z",
+    "used_text": ""
+   }
+  ],
+  "created": "2026-12-24T10:14:31Z",
+  "url": "a/2026-12-24-david-warner-signs-with-rawalpindiz-for-psl-12-2ee5.html"
+ },
+ {
+  "id": "06cd1e5322100387",
+  "region": "local",
+  "category": "sports",
+  "title": "Peshawar Panthers Cruise to Victory in National T20 Cup Silver",
+  "summary": "Rizwan and Sadaqat led Peshawar Panthers to a commanding triumph in the National T20 Cup Silver tournament.",
+  "paragraphs": [
+   "Peshawar Panthers recorded a dominant victory in the National T20 Cup Silver, according to ARY News.",
+   "The outlet reported that Rizwan and Sadaqat both delivered standout performances to secure the decisive win for their team."
+  ],
+  "sources": [
+   {
+    "source": "ARY News",
+    "title": "National T20 Cup Silver: Rizwan, Sadaqat shine in Peshawar Panthers’ dominant victory",
+    "link": "https://arynews.tv/national-t20-cup-silver-rizwan-sadaqat-shine-in-peshawar-panthers-dominant-victory",
+    "published": "2026-12-24T06:41:20Z",
+    "used_text": "National T20 Cup Silver: Rizwan, Sadaqat shine in Peshawar Panthers’ dominant victory"
+   }
+  ],
+  "created": "2026-12-24T10:14:31Z",
+  "url": "a/2026-12-24-peshawar-panthers-cruise-to-victory-in-national-t20-cup-06cd.html"
+ },
+ {
+  "id": "9f256451386b0034",
+  "region": "international",
+  "category": "news",
+  "title": "Christmas Ceasefire Takes Effect in Ukraine Amid Calls for Extension",
+  "summary": "A 48-hour Christmas truce between Russia and Ukraine has begun after intense strikes, prompting European leaders to push for a two-week extension.",
+  "paragraphs": [
+   "A 48-hour Christmas ceasefire between Russia and Ukraine went into effect following heavy barrages of air strikes, according to BBC News, France 24, and Euronews. France 24 reported that Russian strikes killed at least 20 people in one instance, while another France 24 report stated that at least 12 people died across the country. Euronews noted that strikes killed at least 17 people and left more than 330,000 without power in Kyiv. Both sides have threatened to respond immediately if the truce is broken, according to France 24 and Sky News.",
+   "President Donald Trump hailed the US-brokered pause as a step toward peace and stated it is the first of three planned holiday ceasefires, running through Dec. 26 before planned pauses for New Year's and Orthodox Christmas, according to Al Jazeera, Fox News, and France 24.",
+   "Meanwhile, Ukraine and several European powers have called on Russia to prolong the truce. DW and France 24 reported that five European nations and the European Union have urged the ceasefire to be extended for two full weeks until January 8, after Orthodox Christmas."
+  ],
+  "sources": [
+   {
+    "source": "France 24",
+    "title": "Christmas truce takes effect in war-weary Ukraine",
+    "link": "https://www.france24.com/en/video/20261224-christmas-truce-takes-effect-in-war-weary-ukraine",
+    "published": "2026-12-24T09:53:20Z",
+    "used_text": "The first of ​three US-brokered holiday ceasefires in Ukraine's war with Russia appeared to be holding on Thursday, ​a day after Russian air strikes killed at least 20 people. Our correspondent Emmanuelle Chaze tells us more."
+   },
+   {
+    "source": "DW",
+    "title": "Ukraine war: Kyiv, Europe call on Russia to extend ceasefire",
+    "link": "https://www.dw.com/en/ukraine-war-kyiv-europe-call-on-russia-to-extend-ceasefire/live-80289926?maca=en-rss-en-all-1573-rdf",
+    "published": "2026-12-24T09:50:00Z",
+    "used_text": "Ukraine and several European countries want the ceasefire to be extended for two weeks, until after Orthodox Christmas. DW has more."
+   },
+   {
+    "source": "BBC News",
+    "title": "Two-day Christmas ceasefire between Ukraine and Russia in force after heavy bombardment",
+    "link": "https://www.bbc.co.uk/news/articles/c9m228j70d4go?at_medium=RSS&at_campaign=rss",
+    "published": "2026-12-24T08:44:03Z",
+    "used_text": "Ukrainians are hoping the first nationwide truce since the spring will bring some relief at the end of another year of war."
+   },
+   {
+    "source": "NHK World",
+    "title": "Russia-Ukraine Christmas ceasefire goes into effect | NHK WORLD-JAPAN News",
+    "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE9qeFo0S1RXa1VDTDFobDFsWUg1clZNbzdfQjAtb1NLWDROX3Z5U01TTUpXMFJXaU1NVDNibFpRUTl6QzgyNzRUeHJNT3pOekMtZG5IS3FXYlp1RHFHbWhwWmhhQQ?oc=5",
+    "published": "2026-12-24T08:43:43Z",
+    "used_text": ""
+   },
+   {
+    "source": "France 24",
+    "title": "Live: EU, European leaders back Ukraine's call for continuous truce until January 8",
+    "link": "https://www.france24.com/en/europe/20261224-live-ukrainian-drone-strikes-kill-two-people-in-russia-overnight-say-governors",
+    "published": "2026-12-24T06:56:59Z",
+    "used_text": "Five European powers and the EU said Thursday that a Christmas truce in Ukraine offered a \"unique opportunity\" to reach \"permanent peace\" and called for it to be extended for a full two weeks. The statement followed a call for peace from Ukrainian President Volodymyr Zelensky, who earlier said it…"
+   },
+   {
+    "source": "Al Jazeera",
+    "title": "Russia, Ukraine begin Christmas ceasefire after a day of deadly strikes",
+    "link": "https://www.aljazeera.com/news/2026/12/24/russia-ukraine-begin-christmas-ceasefire-after-a-day-of-deadly-strikes?traffic_source=rss",
+    "published": "2026-12-24T05:45:04Z",
+    "used_text": "Trump calls the 48-hour truce a step towards peace and urges both sides to 'fully honour their commitments'."
+   },
+   {
+    "source": "Fox News",
+    "title": "Trump says Russia-Ukraine Christmas ceasefire is 'in effect NOW,' calls it 'step forward toward PEACE'",
+    "link": "https://www.foxnews.com/world/trump-says-russia-ukraine-christmas-ceasefire-in-effect-now-calls-step-forward-toward-peace",
+    "published": "2026-12-24T01:07:52Z",
+    "used_text": "President Donald Trump says the Christmas ceasefire between Russia and Ukraine is in effect through Dec. 26, with New Year's and Orthodox Christmas pauses ahead."
+   },
+   {
+    "source": "France 24",
+    "title": "Fragile Christmas truce begins in Ukraine after deadly Russian strikes",
+    "link": "https://www.france24.com/en/europe/20261223-fragile-christmas-truce-begins-in-ukraine-after-deadly-russian-strikes",
+    "published": "2026-12-23T23:38:15Z",
+    "used_text": "A 48-hour Christmas ceasefire between Russia and Ukraine took effect late Wednesday, following a wave of Russian missile and drone attacks that killed at least 12 people across the country. Both sides have threatened immediate retaliation if the truce is breached."
+   },
+   {
+    "source": "Sky News",
+    "title": "Two-day Ukraine-Russia ceasefire begins - as both sides warn they will 'respond' to violations",
+    "link": "https://news.sky.com/story/two-day-ukraine-russia-ceasefire-begins-as-both-sides-warn-they-will-respond-to-violations-13627170",
+    "published": "2026-12-23T22:56:00Z",
+    "used_text": "A two-day ceasefire between Russia and Ukraine has begun, with both sides warning they would \"respond\" if the other side violated the terms."
+   },
+   {
+    "source": "Euronews",
+    "title": "Ukraine: Firefighters battle blaze at ICRC offices in Kyiv after Russian attack",
+    "link": "https://www.euronews.com/video/2026/12/23/ukraine-firefighters-battle-blaze-at-icrc-offices-in-kyiv-after-russian-attack",
+    "published": "2026-12-23T22:23:27Z",
+    "used_text": "Russian strikes killed at least 17 people across Ukraine and left more than 330,000 without power in Kyiv on Wednesday, hours before a US-brokered Christmas ceasefire. A Russian drone also struck the Red Cross offices in the capital, sparking a fire and slightly injuring one employee."
+   }
+  ],
+  "created": "2026-12-24T10:14:31Z",
+  "url": "a/2026-12-24-christmas-ceasefire-takes-effect-in-ukraine-amid-calls-for-9f25.html"
+ },
+ {
+  "id": "e6ca434a9155fd94",
+  "region": "international",
+  "category": "news",
+  "title": "United States and China Extend Trade Truce for Six Months",
+  "summary": "The United States and China have reached an agreement to prolong their bilateral trade truce by six months, maintaining current tariff levels.",
+  "paragraphs": [
+   "The United States and China have agreed to prolong their bilateral trade truce for an additional six months, freezing import tariffs at their existing rates until July 10, according to France 24 and Al Jazeera. The announcement, confirmed by US President Donald Trump, averts an immediate escalation between the world's two largest national economies.",
+   "US Treasury Secretary Scott Bessent and US Trade Representative Jamieson Greer confirmed the pause will last until July 10, 2027, Al Jazeera reported. DW and BBC News noted that the extension comes amid persistent friction, as Washington considers tightening restrictions on Beijing's access to advanced artificial intelligence chips."
+  ],
+  "sources": [
+   {
+    "source": "DW",
+    "title": "US, China extend trade truce by six months amid AI chip tensions",
+    "link": "https://www.dw.com/en/us-china-extend-trade-truce-by-six-months-amid-ai-chip-tensions/a-80290366?maca=en-rss-en-all-1573-rdf",
+    "published": "2026-12-24T03:37:00Z",
+    "used_text": "Trump has welcomed the extension of a fragile US-China trade truce. But with Washington seeking to restrict Beijing's access to advanced AI chips, the reprieve hangs by a thin thread."
+   },
+   {
+    "source": "NHK World",
+    "title": "US officials: US, China extend trade truce for 6 months",
+    "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE5Hb2l1S2J4WkRpWWFiRC1ZOUx5YmlzVklFXzhRVkV2cFJtZzVtQ0g4NGJqWTFSdTFvbkRmNUdTWWxlU0JpTDBTamdjbS1NY3FHN0ZDVUFzdXlsNXNYM0d0czFYMA?oc=5",
+    "published": "2026-12-24T02:48:25Z",
+    "used_text": ""
+   },
+   {
+    "source": "France 24",
+    "title": "US and China extend trade truce by six months, freezing tariffs until July",
+    "link": "https://www.france24.com/en/americas/20261224-us-and-china-extend-trade-truce-by-six-months-freezing-tariffs-until-july",
+    "published": "2026-12-24T00:54:09Z",
+    "used_text": "The United States and China have agreed to extend their trade truce by six months, keeping tariffs at current levels until 10 July and averting a fresh escalation between the world's two largest economies, US President Donald Trump said Wednesday."
+   },
+   {
+    "source": "BBC News",
+    "title": "US and China agree to extend trade truce by six months",
+    "link": "https://www.bbc.co.uk/news/articles/cwr55m6j35r9o?at_medium=RSS&at_campaign=rss",
+    "published": "2026-12-24T00:39:29Z",
+    "used_text": "The move comes as Trump considers tighter US chip restrictions, a move criticised by Beijing."
+   },
+   {
+    "source": "Al Jazeera",
+    "title": "US and China extend trade truce by 6 months, Trump administration says",
+    "link": "https://www.aljazeera.com/economy/2026/12/24/us-and-china-extend-trade-truce-by-6-months-trump-administration-says?traffic_source=rss",
+    "published": "2026-12-24T00:30:20Z",
+    "used_text": "US Treasury Secretary Scott Bessent and US Trade Representative Jamieson Greer say pause will extend to July 10, 2027."
+   },
+   {
+    "source": "CNBC",
+    "title": "Stock futures higher as chips stocks, trade deal extension bolster year-end rally: Live updates",
+    "link": "https://www.cnbc.com/2026/12/23/stock-market-today-live-updates.html",
+    "published": "2026-12-24T00:23:53Z",
+    "used_text": "Investors were encouraged by the extended truce, which is a small thaw in increasingly chilly conditions in the U.S.-China chip trade."
+   }
+  ],
+  "created": "2026-12-24T10:14:31Z",
+  "url": "a/2026-12-24-united-states-and-china-extend-trade-truce-for-six-e6ca.html"
+ },
+ {
+  "id": "b0ab37832edeeb64",
+  "region": "international",
+  "category": "news",
+  "title": "Catherine Pollard Appointed as First Interim Female Head of United Nations",
+  "summary": "The United Nations General Assembly has chosen Catherine Pollard of Guyana to serve as the organisation's first female caretaker leader.",
+  "paragraphs": [
+   "The United Nations has appointed Catherine Pollard of Guyana as its caretaker secretary-general, making her the first woman to hold the top leadership role on an interim basis, according to reports from Al Jazeera, Fox News, and DW.",
+   "Pollard was unanimously approved by the UN General Assembly to lead the international organization from Jan. 1 through Feb. 28, 2027, Fox News and Al Jazeera stated. The temporary appointment follows months of diplomatic gridlock and negotiations in which the UN Security Council failed to reach an agreement on a permanent successor."
+  ],
+  "sources": [
+   {
+    "source": "Al Jazeera",
+    "title": "Catherine Pollard becomes first woman to lead UN on interim basis",
+    "link": "https://www.aljazeera.com/video/newsfeed/2026/12/24/24-12-msv-catherine-pollard-first-woman-un-leader?traffic_source=rss",
+    "published": "2026-12-24T00:40:39Z",
+    "used_text": "The United Nations has appointed Catherine Pollard of Guyana as caretaker secretary-general."
+   },
+   {
+    "source": "Fox News",
+    "title": "UN appoints first woman to lead global body after months of deadlock leave permanent leadership in limbo",
+    "link": "https://www.foxnews.com/world/un-appoints-first-woman-lead-global-body-months-deadlock-leave-permanent-leadership-limbo",
+    "published": "2026-12-24T00:16:57Z",
+    "used_text": "Catherine Pollard becomes the United Nations' first woman caretaker secretary-general, from Jan. 1 through Feb. 28, 2027, amid a deadlock over a successor."
+   },
+   {
+    "source": "DW",
+    "title": "Catherine Pollard sworn in as UN's first female interim leader",
+    "link": "https://www.dw.com/en/catherine-pollard-sworn-in-as-un-s-first-female-interim-leader/a-80290283?maca=en-rss-en-all-1573-rdf",
+    "published": "2026-12-24T00:11:00Z",
+    "used_text": "The temporary appointment came after the world's most powerful nations failed to agree on a UN chief ⁠despite months ⁠of diplomatic negotiations."
+   },
+   {
+    "source": "Al Jazeera",
+    "title": "Catherine Pollard sworn in as interim UN chief amid leadership deadlock",
+    "link": "https://www.aljazeera.com/news/2026/12/23/catherine-pollard-sworn-in-as-interim-un-chief-amid-leadership-deadlock?traffic_source=rss",
+    "published": "2026-12-23T23:36:16Z",
+    "used_text": "General Assembly unanimously approves Pollard as caretaker UN chief while Security Council remains split on successor."
+   }
+  ],
+  "created": "2026-12-24T10:14:31Z",
+  "url": "a/2026-12-24-catherine-pollard-appointed-as-first-interim-female-head-of-b0ab.html"
+ },
+ {
+  "id": "64c7f77a49d9a617",
+  "region": "international",
+  "category": "news",
+  "title": "Severe Storms Spark Extensive Holiday Travel Disruptions Across US",
+  "summary": "Winter weather, heavy rain, and blizzards have caused major disruptions for holiday travellers across wide sections of the United States.",
+  "paragraphs": [
+   "Widespread winter storms swept across large parts of the United States ahead of the Christmas holiday, causing major travel delays, Al Jazeera and France 24 reported. A stormy Christmas Eve followed days of accumulating nationwide flight cancellations and slowdowns.",
+   "BBC News reported that blizzard warnings were issued across central parts of the country, while southern areas faced threats of tornadoes and flash floods. Heavy rain starting overnight Thursday threatened flooding from New York to Maine, France 24 added, creating obstacles during one of the year's busiest travel periods."
+  ],
+  "sources": [
+   {
+    "source": "Al Jazeera",
+    "title": "Holiday travellers face delays as storms sweep across US",
+    "link": "https://www.aljazeera.com/news/2026/12/24/holiday-travellers-face-delays-as-storms-sweep-across-us?traffic_source=rss",
+    "published": "2026-12-24T09:59:33Z",
+    "used_text": "Severe winter weather is disrupting travel across parts of the United States ahead of the Christmas holiday."
+   },
+   {
+    "source": "France 24",
+    "title": "Heavy rain and snow disrupt holiday air travel across the eastern US",
+    "link": "https://www.france24.com/en/americas/20261224-heavy-rain-and-snow-distrupts-holiday-air-travel-across-the-eastern-us",
+    "published": "2026-12-24T07:39:57Z",
+    "used_text": "Travelers in central and eastern US woke up to a stormy Christmas Eve a day after flight delays piled up nationwide. Heavy rain starting overnight Thursday could cause flooding from New York to Maine during one of the busiest travel seasons of the year, while severe winds and thunderstorms are…"
+   },
+   {
+    "source": "BBC News",
+    "title": "Severe weather sweeps across US on busiest travel day before Christmas",
+    "link": "https://www.bbc.co.uk/news/articles/ckgjj77x61neo?at_medium=RSS&at_campaign=rss",
+    "published": "2026-12-23T22:16:20Z",
+    "used_text": "Blizzard warnings are in place across large parts of the central US, with the threat of flash flooding and tornadoes in the south."
+   }
+  ],
+  "created": "2026-12-24T10:14:31Z",
+  "url": "a/2026-12-24-severe-storms-spark-extensive-holiday-travel-disruptions-across-us-64c7.html"
+ },
+ {
+  "id": "a5bf15b16bed9150",
+  "region": "international",
+  "category": "news",
+  "title": "Deadly Mudslide Sweeps Away Homes and Vehicles in Southeastern Peru",
+  "summary": "Scores of people were killed and dozens remain missing after an El Niño-driven landslide struck a highway and community in Peru.",
+  "paragraphs": [
+   "Severe rainfall linked to the El Niño climate phenomenon triggered a devastating mud-and-rock avalanche in southeastern Peru, leaving at least 54 people dead and 60 missing, according to France 24.",
+   "BBC News and France 24 reported that the landslide wiped out a section of a highway, buried vehicles under rocks and mud, and flattened residential homes. Emergency rescue teams and family members continue to comb through the debris in an ongoing search for survivors."
+  ],
+  "sources": [
+   {
+    "source": "BBC News",
+    "title": "Peru landslide death toll jumps as rescue efforts continue",
+    "link": "https://www.bbc.co.uk/news/articles/c84gg2pgvzgzo?at_medium=RSS&at_campaign=rss",
+    "published": "2026-12-24T03:38:18Z",
+    "used_text": "Heavy rains caused a landslide that destroyed homes, wiped out part of a highway and buried vehicles under mud and rock."
+   },
+   {
+    "source": "France 24",
+    "title": "Dozens killed by El Niño-fueled heavy rain in Peru",
+    "link": "https://www.france24.com/en/americas/20261224-dozens-killed-by-el-ni%C3%B1o-fueled-heavy-rain-in-peru",
+    "published": "2026-12-24T03:31:05Z",
+    "used_text": "At least 54 people were killed and 60 remain missing after a mud-and-rock avalanche swept across a highway in southeastern Peru, burying vehicles and destroying homes amid heavy rains linked to the El Niño weather phenomenon. Rescue teams and relatives are searching the debris for survivors."
+   }
+  ],
+  "created": "2026-12-24T10:14:31Z",
+  "url": "a/2026-12-24-deadly-mudslide-sweeps-away-homes-and-vehicles-in-southeastern-a5bf.html"
+ },
+ {
+  "id": "f64fd39e32666cba",
+  "region": "international",
+  "category": "news",
+  "title": "Iran Claims Four Oil Tankers Struck by Mines in Strait of Hormuz",
+  "summary": "Iranian authorities reported that four oil tankers caught fire after striking sea mines in the Strait of Hormuz.",
+  "paragraphs": [
+   "Iran announced that four commercial oil tankers caught fire after hitting sea mines in the Strait of Hormuz, according to reports from Euronews and Al Jazeera.",
+   "In addition, Iran's Revolutionary Guards claimed they achieved the destruction of a fourth unmanned US vessel in the strategic waterway during the early morning hours on Thursday, Euronews reported. Al Jazeera also noted that a Saudi-led coalition downed four Houthi drones directed toward Riyadh."
+  ],
+  "sources": [
+   {
+    "source": "Euronews",
+    "title": "Iran says four oil tankers hit sea mines and caught fire in Strait of Hormuz",
+    "link": "https://www.euronews.com/2026/12/24/iran-says-four-oil-tankers-hit-sea-mines-and-caught-fire-in-strait-of-hormuz",
+    "published": "2026-12-24T09:28:07Z",
+    "used_text": "Iran's Revolutionary Guards also announced in the early hours of Thursday the \"destruction of the fourth unmanned US vessel\" in the Strait of Hormuz."
+   },
+   {
+    "source": "Al Jazeera",
+    "title": "Iran war live: Houthi drones target Riyadh; 4 tankers ablaze in Hormuz",
+    "link": "https://www.aljazeera.com/news/liveblog/2026/12/24/iran-war-live-houthi-drones-target-riyadh-four-tankers-ablaze-in-hormuz?traffic_source=rss",
+    "published": "2026-12-24T00:00:00Z",
+    "used_text": "Saudi-led coalition downs four Houthi drones launched at Riyadh as Iran says four oil tankers hit sea mines in Hormuz."
+   }
+  ],
+  "created": "2026-12-24T10:14:31Z",
+  "url": "a/2026-12-24-iran-claims-four-oil-tankers-struck-by-mines-in-f64f.html"
+ },
+ {
+  "id": "d6ad130a4e6b155e",
+  "region": "international",
+  "category": "news",
+  "title": "SpaceX Restricts Ukrainian Starlink Access Over Unauthorised Drone Operations",
+  "summary": "Elon Musk's SpaceX has curtailed Starlink satellite services in Ukraine, alleging unauthorized use for military drone flights.",
+  "paragraphs": [
+   "SpaceX has curbed Starlink connectivity speeds and operations in Ukraine, citing violations involving unauthorized drone activity, according to reports from Al Jazeera and BBC News. The company owned by Elon Musk stated that Ukraine had engaged in extensive unauthorized use contrary to contractual rules.",
+   "Ukrainian authorities in Kyiv contested the claims, stating they were never warned about any improper use of the satellite network, Al Jazeera noted."
+  ],
+  "sources": [
+   {
+    "source": "Al Jazeera",
+    "title": "SpaceX says it slowed Starlink in Ukraine over ‘unauthorized drone use’",
+    "link": "https://www.aljazeera.com/news/2026/12/24/spacex-says-it-slowed-starlink-in-ukraine-over-unauthorized-drone-use?traffic_source=rss",
+    "published": "2026-12-24T02:10:17Z",
+    "used_text": "Elon Musk's company says Ukraine violated contractual terms, but Kyiv says it was never told it misused the service."
+   },
+   {
+    "source": "BBC News",
+    "title": "Musk's SpaceX says it restricted Starlink in Ukraine over drone use",
+    "link": "https://www.bbc.co.uk/news/articles/cxyvv777r1rdo?at_medium=RSS&at_campaign=rss",
+    "published": "2026-12-23T23:54:02Z",
+    "used_text": "In a statement, the company justified its decision by claiming Ukraine had engaged in \"extensive\" unauthorised drone activity."
+   }
+  ],
+  "created": "2026-12-24T10:14:31Z",
+  "url": "a/2026-12-24-spacex-restricts-ukrainian-starlink-access-over-unauthorised-drone-operations-d6ad.html"
+ },
+ {
+  "id": "c10a2521e15cfe22",
+  "region": "international",
+  "category": "news",
+  "title": "President Donald Trump Enacts 1.4 Trillion Dollar United States Farm Bill",
+  "summary": "United States President Donald Trump has officially signed into law a major farm bill valued at nearly 1.4 trillion dollars.",
+  "paragraphs": [
+   "US President Donald Trump has signed a federal farm bill valued at nearly $1.4 trillion into law, according to reports from Al Jazeera and CNBC.",
+   "CNBC reported that the measure represents the first national farm bill passed since 2018. The legislation bolsters agricultural safety nets, postpones reductions to SNAP food assistance benefits, and benefits ethanol producers as well as US beef operations."
+  ],
+  "sources": [
+   {
+    "source": "Al Jazeera",
+    "title": "Trump signs $1.4 trillion farm bill into law",
+    "link": "https://www.aljazeera.com/video/newsfeed/2026/12/24/trump-signs-1-4-trillion-farm-bill-into-law?traffic_source=rss",
+    "published": "2026-12-24T03:43:41Z",
+    "used_text": "US President Donald Trump signed a nearly $1.4 trillion farm bill into law."
+   },
+   {
+    "source": "CNBC",
+    "title": "Trump signs farm bill into law, shoring up ag safety net and delaying SNAP cuts",
+    "link": "https://www.cnbc.com/2026/12/23/trump-farm-bill.html",
+    "published": "2026-12-23T22:19:53Z",
+    "used_text": "Winners in the first farm bill since 2018 include ethanol, U.S. beef producers and SNAP food assistance recipients."
+   }
+  ],
+  "created": "2026-12-24T10:14:31Z",
+  "url": "a/2026-12-24-president-donald-trump-enacts-1-4-trillion-dollar-united-c10a.html"
+ },
+ {
+  "id": "4049c794f60447e0",
+  "region": "international",
+  "category": "sports",
+  "title": "Cameron and Mayer Set for Christmas Day Rematch in Dubai",
+  "summary": "Chantelle Cameron is set to meet Mikaela Mayer in a high-profile boxing rematch on Christmas Day in Dubai.",
+  "paragraphs": [
+   "British world champion boxer Chantelle Cameron will forgo traditional Christmas festivities to step into the ring for a rematch with American Mikaela Mayer, BBC News reported.",
+   "The anticipated bout is scheduled to take place on Christmas Day in Dubai, according to the British broadcaster."
+  ],
+  "sources": [
+   {
+    "source": "BBC News",
+    "title": "'Fighting on Christmas Day' - Cameron on Mayer rematch",
+    "link": "https://www.bbc.co.uk/sport/boxing/articles/cwkgr4v3kz3go?at_medium=RSS&at_campaign=rss",
+    "published": "2026-12-24T09:29:45Z",
+    "used_text": "British world champion Chantelle Cameron will swap festive traditions for a Christmas Day rematch with American Mikaela Mayer in Dubai."
+   }
+  ],
+  "created": "2026-12-24T10:14:31Z",
+  "url": "a/2026-12-24-cameron-and-mayer-set-for-christmas-day-rematch-in-4049.html"
+ },
+ {
+  "id": "8d9dc76b71e9eab3",
+  "region": "international",
+  "category": "sports",
+  "title": "Cristiano Ronaldo Scores 992nd Goal as Al-Nassr Lift Saudi Super Cup",
+  "summary": "Cristiano Ronaldo scored his 992nd career goal to guide Al-Nassr to victory in the Saudi Super Cup final.",
+  "paragraphs": [
+   "Cristiano Ronaldo registered his 992nd career goal while leading his club, Al-Nassr, to victory in the Saudi Super Cup final, France 24 reported.",
+   "Following the triumph, the Portuguese star is only eight goals away from achieving the career milestone of 1,000 goals, according to the network."
+  ],
+  "sources": [
+   {
+    "source": "France 24",
+    "title": "Cristiano Ronaldo scores 992nd goal as Al-Nassr win Super Cup",
+    "link": "https://www.france24.com/en/tv-shows/sports/20261224-cristiano-ronaldo-scores-992nd-goal-as-al-nassr-win-super-cup",
+    "published": "2026-12-24T06:29:03Z",
+    "used_text": "After scoring in the Saudi Super Cup final for his club, Al-Nassr, Cristiano Ronaldo is now just eight goals away from reaching the historic and symbolic milestone of 1,000 career goals."
+   }
+  ],
+  "created": "2026-12-24T10:14:31Z",
+  "url": "a/2026-12-24-cristiano-ronaldo-scores-992nd-goal-as-al-nassr-lift-8d9d.html"
+ },
+ {
   "id": "013b433e030d9279",
   "region": "local",
   "category": "news",
