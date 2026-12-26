@@ -1,5 +1,667 @@
 [
  {
+  "id": "38bee22bc5c3fe80",
+  "region": "local",
+  "category": "news",
+  "title": "Severe Snowfall Paralyzes Life and Blocks Highways in Gilgit-Baltistan",
+  "summary": "Record snowfall in Gilgit-Baltistan has shut down major routes, prompting the regional government to enact emergency measures.",
+  "paragraphs": [
+   "Unprecedented heavy snowfall brought daily routines to a standstill across Gilgit-Baltistan on Saturday. Dawn reported that regional authorities shut down road networks, leaving residents in upper areas completely stranded. Obstructions occurred along the Karakoram Highway and several other thoroughfares due to widespread landslides and snow accumulation.",
+   "In response to the travel disruptions and blocked routes, the local administration intervened. Dawn stated that the Gilgit-Baltistan government decided to roll out emergency steps to address the conditions, while its Health Department declared an emergency to manage the fallout."
+  ],
+  "sources": [
+   {
+    "source": "Dawn",
+    "title": "GB govt orders 'emergency' measures as heavy snowfall blocks roads, leaves people stranded",
+    "link": "https://www.dawn.com/news/2053917/gb-govt-orders-emergency-measures-as-heavy-snowfall-blocks-roads-leaves-people-stranded",
+    "published": "2026-12-26T18:41:44Z",
+    "used_text": "GILGIT: Unprecedented heavy snowfall brought life to a standstill in Gilgit-Baltistan on Saturday as local authorities closed roads, leaving people in the upper areas stranded. The GB government decided to take emergency steps to deal with the situation, and its Health Department declared an…"
+   },
+   {
+    "source": "Dawn",
+    "title": "Heavy snowfall brings GB to a standstill, leaving roads blocked and locals stranded",
+    "link": "https://www.dawn.com/news/2053917/heavy-snowfall-brings-gb-to-a-standstill-leaving-roads-blocked-and-locals-stranded",
+    "published": "2026-12-26T11:38:41Z",
+    "used_text": "GILGIT: Unprecedented heavy snowfall brought life to a standstill in Gilgit-Baltistan on Saturday as local authorities closed roads, leaving people in the upper areas stranded. The Karakoram Highway (KKH) and other roads were blocked by landslides and snowfall at multiple locations. Inter-province…"
+   }
+  ],
+  "created": "2026-12-26T19:24:15Z",
+  "url": "a/2026-12-26-severe-snowfall-paralyzes-life-and-blocks-highways-in-gilgit-38be.html"
+ },
+ {
+  "id": "4d8eee4a41ad7855",
+  "region": "local",
+  "category": "news",
+  "title": "Pakistan Denounces Houthi Missile Strike on Riyadh",
+  "summary": "Pakistan has condemned a Houthi missile attack on Riyadh after falling debris caused casualties in Saudi Arabia.",
+  "paragraphs": [
+   "According to ARY News, Pakistan strongly condemned a missile attack launched by the Houthis toward Riyadh. The condemnation followed an incident in which Saudi defenses intercepted a cruise missile directed toward the region.",
+   "Reporting on the attack's aftermath, Dawn, Samaa, and Aaj News noted that falling debris from the intercepted missile claimed the lives of 2 women and left 24 people injured. Dawn cited a statement from the Saudi Civil Defence spokesperson indicating that the victims were a Syrian woman and an Egyptian woman."
+  ],
+  "sources": [
+   {
+    "source": "ARY News",
+    "title": "Pakistan strongly condemns Houthi missile attack on Riyadh",
+    "link": "https://arynews.tv/pakistan-strongly-condemns-houthi-missile-attack-on-riyadh",
+    "published": "2026-12-26T19:21:19Z",
+    "used_text": "Pakistan strongly condemns Houthi missile attack on Riyadh"
+   },
+   {
+    "source": "Dawn",
+    "title": "2 women killed, 24 injured in Riyadh by debris from intercepted Houthi missile",
+    "link": "https://www.dawn.com/news/2053952/2-women-killed-24-injured-in-riyadh-by-debris-from-intercepted-houthi-missile",
+    "published": "2026-12-26T18:03:39Z",
+    "used_text": "Two women were killed and 24 people were injured on Saturday by falling debris from a Houthi cruise missile intercepted over Saudi Arabia’s Riyadh region, authorities said. In a statement, the Saudi Civil Defence’s spokesperson said the deceased were an Egyptian woman and a Syrian woman. Meanwhile,…"
+   },
+   {
+    "source": "Aaj News",
+    "title": "Missile interception debris kills two women in Riyadh",
+    "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE5OVXFtNjVnTnd6YzVFSTVGZ1VoWkhfY1lZbUdIOW5seDJGSEtnQXl3bTdxYTJodVlRbEZCMmZXQjF2WEJkSnZjSnVReWlGOWZEbU5z?oc=5",
+    "published": "2026-12-26T17:42:36Z",
+    "used_text": ""
+   },
+   {
+    "source": "Samaa",
+    "title": "Two women killed as intercepted Houthi missile debris falls in Riyadh",
+    "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxOU0hPRS00bkphalRnTkJrSkFJX2c2QU1WaVFxQmdVRnlxak1JcUI4N2xNajNFU3ljQWhvWi01U3pVVlBaTUc2Z2lFbnhZWUJ2WE8tRkkwd0l0MFFELXF1TVBPRlR4Q0hsUnRYcHZocGUtbzBOd2J1dnBfcDFIckI4WFZMWEVyOWxWTXlVT0xwbTNqNlFoOW1Bb0Vsai1Wd3VkNW1R?oc=5",
+    "published": "2026-12-26T16:10:08Z",
+    "used_text": ""
+   }
+  ],
+  "created": "2026-12-26T19:24:15Z",
+  "url": "a/2026-12-26-pakistan-denounces-houthi-missile-strike-on-riyadh-4d8e.html"
+ },
+ {
+  "id": "771bdfa70ed6e097",
+  "region": "local",
+  "category": "news",
+  "title": "Historic Deep-Draft Container Vessel Berths at Karachi Port",
+  "summary": "Karachi Port reached a milestone as the deepest-draft vessel in its history docked at South Asia Pakistan Terminal.",
+  "paragraphs": [
+   "The South Asia Pakistan Terminal at Karachi Port accommodated the deepest-draft vessel in the port's history on Saturday, Dawn reported. Junaid Anwar Chaudhry hailed the berthing of the container vessel as a historic milestone, according to ARY News.",
+   "Details provided by Dawn show that the vessel, named the MSC Micol, measures almost 400 metres in length, 61.30m in width, and has a draft of 15.90m. The ship possesses the capacity to carry 24,070 twenty-foot equivalent units of cargo."
+  ],
+  "sources": [
+   {
+    "source": "Dawn",
+    "title": "Deepest-draft vessel in Karachi Port's history berths at South Asia Pakistan Terminal",
+    "link": "https://www.dawn.com/news/2053913/deepest-draft-vessel-in-karachi-ports-history-berths-at-south-asia-pakistan-terminal",
+    "published": "2026-12-26T16:02:58Z",
+    "used_text": "ISLAMABAD: The deepest-draft vessel in the history of Karachi Port successfully berthed at the South Asia Pakistan Terminal (SAPT) on Saturday. The MSC Micol — almost 400 metres long and 61.30m wide, with a draft of 15.90m — has the capacity to carry 24,070 twenty-foot equivalent units (TEU) of…"
+   },
+   {
+    "source": "ARY News",
+    "title": "Karachi port accommodates deepest-draft container vessel in historic milestone: Junaid Anwar Chaudhry",
+    "link": "https://arynews.tv/karachi-port-accommodates-deepest-draft-container-vessel-in-historic-milestone-junaid-anwar-chaudhry",
+    "published": "2026-12-26T15:16:41Z",
+    "used_text": "Karachi port accommodates deepest-draft container vessel in historic milestone: Junaid Anwar Chaudhry"
+   }
+  ],
+  "created": "2026-12-26T19:24:15Z",
+  "url": "a/2026-12-26-historic-deep-draft-container-vessel-berths-at-karachi-port-771b.html"
+ },
+ {
+  "id": "42eba41b3689881b",
+  "region": "local",
+  "category": "news",
+  "title": "President Zardari Enacts Law to Manage Federal Properties Alongside Other Bills",
+  "summary": "President Asif Ali Zardari has approved 4 bills, establishing an authority to develop and monetise surplus federal properties.",
+  "paragraphs": [
+   "President Asif Ali Zardari approved 4 bills and authorized amendments to the Federal Shariat Court Service Rules, ARY News reported. Dawn confirmed that the bills were signed into law on Saturday.",
+   "Among the newly enacted legislation is a framework aimed at monetising surplus federal real estate through private investment, according to Dawn. The legislation establishes an authority endowed with official powers to lease, mortgage, develop, and remove illegal occupants from state-owned land and buildings across the country."
+  ],
+  "sources": [
+   {
+    "source": "ARY News",
+    "title": "President Zardari approves 4 bills, amendments to Federal Shariat Court Service Rules",
+    "link": "https://arynews.tv/president-zardari-approves-4-bills-amendments-to-federal-shariat-court-service-rules",
+    "published": "2026-12-26T14:26:54Z",
+    "used_text": "President Zardari approves 4 bills, amendments to Federal Shariat Court Service Rules"
+   },
+   {
+    "source": "Dawn",
+    "title": "President signs 4 bills into law, including one creating authority to develop federal properties",
+    "link": "https://www.dawn.com/news/2053923/president-signs-4-bills-into-law-including-one-creating-authority-to-develop-federal-properties",
+    "published": "2026-12-26T13:17:06Z",
+    "used_text": "ISLAMABAD: President Asif Ali Zardari on Saturday signed into law a sweeping new framework to monetise surplus federal property through private investment, creating an authority with powers to lease, mortgage, develop and eject illegal occupants from government land and buildings across the…"
+   },
+   {
+    "source": "Dawn",
+    "title": "President Zardari signs law creating authority to lease, develop federal properties",
+    "link": "https://www.dawn.com/news/2053923/president-zardari-signs-law-creating-authority-to-lease-develop-federal-properties",
+    "published": "2026-12-26T13:08:58Z",
+    "used_text": "ISLAMABAD: President Asif Ali Zardari on Saturday signed into law a sweeping new framework to monetise surplus federal property through private investment, creating an authority with powers to lease, mortgage, develop and eject illegal occupants from government land and buildings across the…"
+   }
+  ],
+  "created": "2026-12-26T19:24:15Z",
+  "url": "a/2026-12-26-president-zardari-enacts-law-to-manage-federal-properties-alongside-42eb.html"
+ },
+ {
+  "id": "5ebf7e60cc074d65",
+  "region": "local",
+  "category": "news",
+  "title": "Pakistan Customs Thwarts Foreign Currency Smuggling Attempt at Islamabad Airport",
+  "summary": "Customs officials at Islamabad airport foiled an attempt to smuggle $148,000 in foreign currency.",
+  "paragraphs": [
+   "Pakistan Customs successfully intercepted an operation attempting to smuggle foreign currency through Islamabad airport, GNN and ARY News reported.",
+   "According to ARY News, the smuggled currency seized by authorities amounted to $148,000 in foreign funds. The broadcaster added that members of the ground staff were arrested in connection with the smuggling bid at the airport."
+  ],
+  "sources": [
+   {
+    "source": "GNN",
+    "title": "Pakistan Customs foils attempt to smuggle foreign currency worth $148,000",
+    "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQdGR2d2tqM0RkMThiNTNEQTkzU1BpUEVuczFfMW4yOGZDOC1rTzgxQkl3alljcGpWV1dsZnBLNGVkam1iOU1jaXhlYzBSTFVqb3ZldkdWdUR2RlZJaFVPNTl5UTJtd3lCNWgwcW9CZ3I3SVg0VU1DNjMtOE5IdHQ0UzM2MjRYcmRYUTJFdXowczlmV19TZG54NUItNERTaTdZSWc?oc=5",
+    "published": "2026-12-26T17:18:32Z",
+    "used_text": ""
+   },
+   {
+    "source": "ARY News",
+    "title": "Customs foils $148,000 foreign currency smuggling bid at Islamabad airport, ground staff arrested",
+    "link": "https://arynews.tv/customs-foils-148000-foreign-currency-smuggling-bid-at-islamabad-airport-ground-staff-arrested",
+    "published": "2026-12-26T12:26:09Z",
+    "used_text": "Customs foils $148,000 foreign currency smuggling bid at Islamabad airport, ground staff arrested"
+   }
+  ],
+  "created": "2026-12-26T19:24:15Z",
+  "url": "a/2026-12-26-pakistan-customs-thwarts-foreign-currency-smuggling-attempt-at-islamabad-5ebf.html"
+ },
+ {
+  "id": "a8a66a7b3b3e7656",
+  "region": "local",
+  "category": "news",
+  "title": "Rising Electricity and Flour Costs Push Weekly Inflation to 9.29 Per Cent",
+  "summary": "Short-term inflation in Pakistan rebounded to 9.29 per cent due to increasing costs of flour and electricity.",
+  "paragraphs": [
+   "Short-term inflation measured by the Sensitive Price Index reversed its previous downward trend and accelerated to 9.29 per cent year-on-year for the week ending Dec 24, according to official data reported by Dawn. The rate was up from 8.78pc in the prior week.",
+   "The upward movement was largely driven by rising prices of electricity and wheat flour, Dawn detailed. Alongside this national trend, ARY News reported a substantial hike in flour prices across markets in Karachi, while wheat prices climbed in Lahore amid persistent flour shortages."
+  ],
+  "sources": [
+   {
+    "source": "ARY News",
+    "title": "Substantial hike hits flour prices across Karachi markets",
+    "link": "https://arynews.tv/substantial-hike-hits-flour-prices-across-karachi-markets",
+    "published": "2026-12-26T18:14:44Z",
+    "used_text": "Substantial hike hits flour prices across Karachi markets"
+   },
+   {
+    "source": "Dawn",
+    "title": "Costly electricity, flour reverse weekly inflation's declining trend",
+    "link": "https://www.dawn.com/news/2053942/costly-electricity-flour-reverse-weekly-inflations-declining-trend",
+    "published": "2026-12-26T16:44:09Z",
+    "used_text": "ISLAMABAD: Short-term inflation, measured by the Sensitive Price Index (SPI), accelerated to 9.29 per cent year-on-year in the week ending Dec 24 from 8.78pc in the preceding week , driven primarily by higher prices of wheat flour and electricity, official data showed. The SPI, which is used to…"
+   },
+   {
+    "source": "ARY News",
+    "title": "Wheat prices surge in Lahore as flour shortage persists",
+    "link": "https://arynews.tv/wheat-prices-surge-in-lahore-as-flour-shortage-persists",
+    "published": "2026-12-26T14:59:35Z",
+    "used_text": "Wheat prices surge in Lahore as flour shortage persists"
+   }
+  ],
+  "created": "2026-12-26T19:24:15Z",
+  "url": "a/2026-12-26-rising-electricity-and-flour-costs-push-weekly-inflation-to-a8a6.html"
+ },
+ {
+  "id": "abd559421094bda5",
+  "region": "local",
+  "category": "news",
+  "title": "PMD Corrects Karachi Freezing Temperature Report Caused by Technical Glitch",
+  "summary": "The Pakistan Meteorological Department clarified that Karachi experienced an 11-degree minimum temperature following an error on its website.",
+  "paragraphs": [
+   "The Pakistan Meteorological Department clarified on Saturday that Karachi's overnight minimum temperature was 11 degrees Celsius rather than 0°C, Dawn reported.",
+   "The department stated in a message on X at 4pm that a technical glitch had caused its website to mistakenly display a reading of 0°C earlier in the day. Dawn noted the Met Office confirmed the freezing figure was incorrect."
+  ],
+  "sources": [
+   {
+    "source": "Dawn",
+    "title": "Karachi did not record freezing temperature, PMD clarifies after 'technical glitch'",
+    "link": "https://www.dawn.com/news/2053939/karachi-did-not-record-freezing-temperature-pmd-clarifies-after-technical-glitch",
+    "published": "2026-12-26T15:07:29Z",
+    "used_text": "The Pakistan Meteorological Department (PMD) on Saturday clarified that the minimum temperature recorded in Karachi last night was 11 degrees Celsius, not 0°C. In a post on X at 4pm, the PMD said that due to a technical glitch, its website had displayed 0°C earlier in the day. The Met Office added…"
+   }
+  ],
+  "created": "2026-12-26T19:24:15Z",
+  "url": "a/2026-12-26-pmd-corrects-karachi-freezing-temperature-report-caused-by-technical-abd5.html"
+ },
+ {
+  "id": "51a21ff89b3588a0",
+  "region": "local",
+  "category": "news",
+  "title": "LHC Confirms Public Office Disqualification for Plea Bargain Beneficiaries",
+  "summary": "The Lahore High Court ruled that individuals availing plea bargains are considered convicts and barred from holding public office.",
+  "paragraphs": [
+   "The Lahore High Court announced a ruling concerning individuals who conclude plea bargains, ARY News reported. The court ruled that any person who avails a plea bargain is deemed a convict under the law.",
+   "Consequently, the high court determined that such individuals remain disqualified from holding any public office, according to ARY News."
+  ],
+  "sources": [
+   {
+    "source": "ARY News",
+    "title": "Person avails plea bargain, deemed convict, disqualified from public office: LHC",
+    "link": "https://arynews.tv/person-plea-bargain-deemed-convict-disqualified-public-office-lhc",
+    "published": "2026-12-26T12:03:14Z",
+    "used_text": "Person avails plea bargain, deemed convict, disqualified from public office: LHC"
+   }
+  ],
+  "created": "2026-12-26T19:24:15Z",
+  "url": "a/2026-12-26-lhc-confirms-public-office-disqualification-for-plea-bargain-beneficiaries-51a2.html"
+ },
+ {
+  "id": "5f83f07f4e343016",
+  "region": "local",
+  "category": "sports",
+  "title": "Multan Sultans Owner Responds to ECB Criticism Over PSL Spending",
+  "summary": "Multan Sultans owner Gohar Shah defended PSL's player acquisitions following remarks by ECB chief Richard Gould.",
+  "paragraphs": [
+   "England and Wales Cricket Board chief executive Richard Gould questioned the financial sustainability behind the Pakistan Super League's high-profile player signings, according to Dawn. Multan Sultans owner and chief executive Gohar Shah responded firmly, describing the ECB chief's comments as colonial and racist.",
+   "Shah explained that the league's spending on overseas players reflects prevailing market dynamics, Dawn and The Express Tribune reported. Talking to Reuters, Shah stated that local cricketers have no reason to feel slighted by the valuations. Separately, Samaa reported that Arafat praised the league's lucrative deals, calling them a game-changer for franchise cricket."
+  ],
+  "sources": [
+   {
+    "source": "Dawn",
+    "title": "ECB chief questions PSL spending; Multan Sultans owner terms remarks ‘colonial and racist’",
+    "link": "https://www.dawn.com/news/2053953/ecb-chief-questions-psl-spending-multan-sultans-owner-terms-remarks-colonial-and-racist",
+    "published": "2026-12-26T19:06:14Z",
+    "used_text": "England and Wales Cricket Board (ECB) chief executive Richard Gould has questioned the financial sustainability of the Pakistan Super League’s (PSL) recent big-money player signings , prompting a strong response from Multan Sultans owner and chief executive Gohar Shah, who described the remarks as…"
+   },
+   {
+    "source": "Samaa",
+    "title": "Arafat hails PSL’s lucrative offers as ‘game-changer’ for franchise cricket",
+    "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQNWJuVGhLWkgyUkx4YXJMbTliY3Q3VUI2Uk01ckxPbHc0NFZoVG9jTGdFcUdCLUpiOW1jUTNnblpWYzdTbUZoZXpHeVBzX1VmNkZTWTdZZEF4dk5QVjFtakVBR2w1dHk0WGpEbDFaVFVZR1JUTTdDS3hVeER2UTFxcHk4Ylh2cERiZE1oRXVPM2pYSjI2T01NcXFWVmpwLVdXWnRKLUdJcUJETGEtMlZBZ3ByQUJkTVVDaUlj?oc=5",
+    "published": "2026-12-26T14:38:04Z",
+    "used_text": ""
+   },
+   {
+    "source": "Dawn",
+    "title": "PSL's overseas splurge driven by market reality, says Multan Sultans owner",
+    "link": "https://www.dawn.com/news/2053922/psls-overseas-splurge-driven-by-market-reality-says-multan-sultans-owner",
+    "published": "2026-12-26T11:45:45Z",
+    "used_text": "The Pakistan Super League’s (PSL) splurge on top overseas players is driven by market realities, and local players have no reason to feel slighted, Multan Sultans owner and chief executive Gohar Shah told Reuters . The PSL has rocked franchise cricket with a recent buying spree that includes…"
+   },
+   {
+    "source": "Express Tribune",
+    "title": "Shah defends PSL spending spree",
+    "link": "https://tribune.com.pk/story/2647515/shah-defends-psl-spending-spree",
+    "published": "2026-12-26T08:39:55Z",
+    "used_text": "Multan Sultans owner explains overseas player valuations"
+   }
+  ],
+  "created": "2026-12-26T19:24:15Z",
+  "url": "a/2026-12-26-multan-sultans-owner-responds-to-ecb-criticism-over-psl-5f83.html"
+ },
+ {
+  "id": "22741e3df428cd80",
+  "region": "local",
+  "category": "sports",
+  "title": "Asif and Irfan Secure Asian Snooker Championship Semi-Final Spot for Pakistan",
+  "summary": "Pakistan advanced to the Asian Snooker semi-finals following a victory over Iraq by Asif and Irfan.",
+  "paragraphs": [
+   "Pakistan earned a place in the semi-finals of the Asian Snooker tournament, The Express Tribune reported.",
+   "Representing Pakistan's first team, the duo of Asif and Irfan conquered opponents from Iraq during the quarter-finals to secure their place in the tournament's next round."
+  ],
+  "sources": [
+   {
+    "source": "Express Tribune",
+    "title": "Asif, Irfan power Pakistan into semis",
+    "link": "https://tribune.com.pk/story/2647518/asif-irfan-power-pakistan-into-semis",
+    "published": "2026-12-26T09:34:13Z",
+    "used_text": "The duo, representing first team, conquer Iraq in Asian Snooker quarter-finals"
+   }
+  ],
+  "created": "2026-12-26T19:24:15Z",
+  "url": "a/2026-12-26-asif-and-irfan-secure-asian-snooker-championship-semi-final-2274.html"
+ },
+ {
+  "id": "fd86005a0d513785",
+  "region": "international",
+  "category": "news",
+  "title": "Deadly Stampedes Hit Holiday Food Distributions in Nigeria",
+  "summary": "Crowd crushes during Christmas food drives in Nigeria have left dozens dead in two consecutive days.",
+  "paragraphs": [
+   "Deadly crowd surges have struck food distributions in Nigeria during the Christmas period. According to DW, at least 20 women died during an aid event in Bauchi State, following an earlier incident in Calabar that killed 19 people. Al Jazeera also reported that at least 20 people died after a crowd pushed through a gate in Bauchi state, marking the second fatal crush in two days. Sky News noted that almost 40 people have lost their lives across the country in both events.",
+   "Figures reported by BBC News placed the death toll from the latest food and gift distribution slightly higher at 21 people, while confirming that at least 19 individuals died in a southern Nigeria crush the day before."
+  ],
+  "sources": [
+   {
+    "source": "DW",
+    "title": "Nigeria: At least 20 women killed in second Christmas stampede",
+    "link": "https://www.dw.com/en/nigeria-at-least-20-women-killed-in-second-christmas-stampede/a-80298943?maca=en-rss-en-all-1573-rdf",
+    "published": "2026-12-26T19:00:00Z",
+    "used_text": "At least 20 women were killed in a stampede during a Christmas food distribution in Nigeria's Bauchi State. This is the second deadly incident in Nigeria in two days, following the death of 19 people in Calabar."
+   },
+   {
+    "source": "BBC News",
+    "title": "Crowd crush kills 21 people waiting for food and Christmas gifts in Nigeria",
+    "link": "https://www.bbc.co.uk/news/articles/cwp883p2qeg5o?at_medium=RSS&at_campaign=rss",
+    "published": "2026-12-26T18:18:43Z",
+    "used_text": "The incident comes a day after at least 19 people died in a similar crush in southern Nigeria."
+   },
+   {
+    "source": "Sky News",
+    "title": "Almost 40 people killed in crushes in Nigeria",
+    "link": "https://news.sky.com/story/almost-40-people-killed-in-crushes-in-nigeria-13627546",
+    "published": "2026-12-26T16:32:00Z",
+    "used_text": "Almost 40 people have been killed in two crushes in Nigeria over the Christmas period."
+   },
+   {
+    "source": "Al Jazeera",
+    "title": "At least 20 dead as Nigeria suffers second Christmas crush in two days",
+    "link": "https://www.aljazeera.com/news/2026/12/26/at-least-20-dead-as-nigeria-suffers-second-christmas-crush-in-two-days?traffic_source=rss",
+    "published": "2026-12-26T15:43:43Z",
+    "used_text": "A crowd surged through a gate at an event in Bauchi state, a day after 19 people are killed in a crush in Calabar."
+   }
+  ],
+  "created": "2026-12-26T19:24:15Z",
+  "url": "a/2026-12-26-deadly-stampedes-hit-holiday-food-distributions-in-nigeria-fd86.html"
+ },
+ {
+  "id": "42c64976df1f99ee",
+  "region": "international",
+  "category": "news",
+  "title": "Strikes Hit Kyiv Following Christmas Ceasefire Expiration",
+  "summary": "Renewed Russian missile attacks struck Ukraine's capital shortly after a temporary Christmas truce expired.",
+  "paragraphs": [
+   "Fresh missile strikes hit Kyiv shortly after a 48-hour Christmas ceasefire expired. France 24 and Fox News reported that Russian ballistic missiles struck the capital approximately one hour after the truce ended, leaving at least one person dead and 13 wounded. Kyiv Mayor Vitali Klitschko stated that blasts rocked the city and urged citizens to take shelter. Fox News noted the ceasefire had been Trump-brokered, while CNBC reported the pause in fighting concluded at 2101 GMT on Friday.",
+   "Ukrainian officials warned of further attacks. According to DW and Fox News, Ukrainian President Volodymyr Zelenskyy cautioned that Russia could stage a massive assault before New Year's Eve, as strikes cut off heating to 3,000 apartment buildings in Kyiv. Al Jazeera reported Ukrainian accusations that North Korean missiles were aimed at a Kyiv power facility."
+  ],
+  "sources": [
+   {
+    "source": "Fox News",
+    "title": "Ukraine's Zelenskyy warns Russia could launch 'massive attack a few days before New Year’s'",
+    "link": "https://www.foxnews.com/world/ukraine-zelenskyy-warns-russia-massive-attack-days-before-new-years",
+    "published": "2026-12-26T18:57:04Z",
+    "used_text": "Volodymyr Zelenskyy warns Russia could launch a massive attack days before New Year's, as strikes on Kyiv leave 3,000 apartment buildings without heating."
+   },
+   {
+    "source": "Al Jazeera",
+    "title": "Ukraine accuses Russia of firing North Korean missiles at Kyiv power plant",
+    "link": "https://www.aljazeera.com/news/2026/12/26/ukraine-accuses-russia-of-firing-north-korean-missiles-at-kyiv-power-plant?traffic_source=rss",
+    "published": "2026-12-26T18:44:12Z",
+    "used_text": "Zelenskyy warns that Moscow is stockpiling missiles for a new 'massive' strike before the end of the year."
+   },
+   {
+    "source": "DW",
+    "title": "Ukraine: Zelenskyy warns of large Russian strikes before New Year",
+    "link": "https://www.dw.com/en/ukraine-zelenskyy-warns-of-large-russian-strikes-before-new-year/live-80297150?maca=en-rss-en-all-1573-rdf",
+    "published": "2026-12-26T17:10:00Z",
+    "used_text": "The Ukrainian president warned that \"massive\" Russian strikes are possible before New Year's Eve. Overnight missile strikes have cut off the heating supply to more than 3,000 apartment buildings in Kyiv. DW has more."
+   },
+   {
+    "source": "France 24",
+    "title": "Ukraine: One killed, 13 wounded in Kyiv as Christmas ceasefire ends",
+    "link": "https://www.france24.com/en/ukraine-one-killed-13-wounded-in-kyiv-as-christmas-ceasefire-ends",
+    "published": "2026-12-26T16:58:49Z",
+    "used_text": "Russian ballistic missiles struck Kyiv about an hour after the 48-hour Christmas ceasefire expired, killing at least one and wounding 13 people. Explosions rocked the Ukrainian capital and residents were urged to take shelter, Kyiv Mayor Vitali Klitschko said. Jack Pownall reports."
+   },
+   {
+    "source": "France 24",
+    "title": "Russia restarts strikes across Ukraine",
+    "link": "https://www.france24.com/en/russia-restarts-strikes-across-ukraine",
+    "published": "2026-12-26T14:18:37Z",
+    "used_text": "The brief Christmas ceasefire between Russia and Ukraine has come to an end, with fresh Russian attacks reported on Kyiv. Ukrainian authorities say at least one person has been killed and 13 wounded in overnight strikes on the capital. The 48-hour truce had raised hopes of a temporary pause in the…"
+   },
+   {
+    "source": "Fox News",
+    "title": "Russia launches deadly ballistic missile attack on Ukraine immediately after Christmas ceasefire ends",
+    "link": "https://www.foxnews.com/world/russia-launches-deadly-ballistic-missile-attack-ukraine-immediately-after-christmas-ceasefire-ends",
+    "published": "2026-12-26T13:06:43Z",
+    "used_text": "Kyiv Mayor Vitali Klitschko says a deadly Russian ballistic missile attack struck the capital an hour after the Trump-brokered Christmas ceasefire ended."
+   },
+   {
+    "source": "France 24",
+    "title": "Ukraine: Several Russian strikes reported after Christmas truce ends",
+    "link": "https://www.france24.com/en/ukraine-several-russian-strikes-reported-after-christmas-truce-ends",
+    "published": "2026-12-26T12:55:31Z",
+    "used_text": "Russian ballistic missiles struck Kyiv about an hour after the 48-hour Christmas ceasefire expired, killing at least one and wounding 13 people. Explosions rocked the Ukrainian capital and residents were urged to take shelter, Kyiv Mayor Vitali Klitschko said. Ukraine's former ambassador to France…"
+   },
+   {
+    "source": "CNBC",
+    "title": "Russia attacks Kyiv after Christmas ceasefire, one person killed",
+    "link": "https://www.cnbc.com/2026/12/26/russia-kyiv-ukraine-christmas-ceasefire-ends.html",
+    "published": "2026-12-26T11:13:29Z",
+    "used_text": "The first of three planned pauses in fighting for the holidays ended at 2101 GMT on Friday, just over an hour before the attack was reported."
+   },
+   {
+    "source": "DW",
+    "title": "Ukraine: Russian missiles hit Kyiv as Christmas truce ends",
+    "link": "https://www.dw.com/en/ukraine-russian-missiles-hit-kyiv-as-christmas-truce-ends/live-80297150?maca=en-rss-en-all-1573-rdf",
+    "published": "2026-12-26T07:40:00Z",
+    "used_text": "Russia has launched renewed missile attacks on Kyiv after ignoring calls to extend a truce beyond Christmas. Two more ceasefires are planned in the next weeks. DW has more."
+   }
+  ],
+  "created": "2026-12-26T19:24:15Z",
+  "url": "a/2026-12-26-strikes-hit-kyiv-following-christmas-ceasefire-expiration-42c6.html"
+ },
+ {
+  "id": "a6b493584f77728e",
+  "region": "international",
+  "category": "news",
+  "title": "Dozens of Chadian Soldiers Killed in Boko Haram Assault",
+  "summary": "Dozens of troops were killed after suspected Boko Haram militants attacked a patrol near Lake Chad.",
+  "paragraphs": [
+   "A deadly assault blamed on Boko Haram has left dozens of Chadian soldiers dead in the Lake Chad basin. According to France 24 and DW, 56 Chadian soldiers were killed and 145 were wounded during the attack on an army patrol near Lake Chad. Euronews and BBC News also reported the death of 56 soldiers, with Euronews noting that four senior officers were among the casualties.",
+   "Reports indicated heavy losses among the insurgent forces. Euronews and Al Jazeera reported that more than 200 Boko Haram fighters were killed in the clash, while dozens sustained injuries. France 24 added that hundreds of assailants were reportedly killed during the confrontation."
+  ],
+  "sources": [
+   {
+    "source": "France 24",
+    "title": "Boko Haram attacks kill 56 in Chad",
+    "link": "https://www.france24.com/en/boko-haram-attacks-kill-56-in-chad",
+    "published": "2026-12-26T16:56:53Z",
+    "used_text": "Chad says 56 of its soldiers have been killed and another 145 wounded in an assault blamed on Boko Haram. Hundreds of attackers were also reportedly killed. The latest violence underscores the continued threat posed by jihadist groups operating around the Lake Chad basin, despite years of joint…"
+   },
+   {
+    "source": "Euronews",
+    "title": "Boko Haram attack killed 56 Chadian soldiers, 145 wounded",
+    "link": "https://www.euronews.com/2026/12/26/boko-haram-attack-killed-56-chadian-soldiers-145-wounded",
+    "published": "2026-12-26T13:09:31Z",
+    "used_text": "More than 200 Boko Haram fighters were killed in the clash, including four senior officers, and dozens were wounded."
+   },
+   {
+    "source": "DW",
+    "title": "Boko Haram attack kills 56 Chadian soldiers, army says",
+    "link": "https://www.dw.com/en/boko-haram-attack-kills-56-chadian-soldiers-army-says/a-80297108?maca=en-rss-en-all-1573-rdf",
+    "published": "2026-12-26T09:45:00Z",
+    "used_text": "Boko Haram insurgents attacked a Chadian military patrol near Lake Chad on Friday, killing 56 soldiers."
+   },
+   {
+    "source": "Al Jazeera",
+    "title": "Chad says 56 soldiers killed in Boko Haram attack",
+    "link": "https://www.aljazeera.com/news/2026/12/26/chad-says-56-soldiers-killed-in-boko-haram-attack?traffic_source=rss",
+    "published": "2026-12-26T09:08:28Z",
+    "used_text": "The army says 200 Boko Haram fighters also killed during attack on soldiers on patrol."
+   },
+   {
+    "source": "BBC News",
+    "title": "Boko Haram kills 56 Chad soldiers near Niger border, army says",
+    "link": "https://www.bbc.co.uk/news/articles/cm700e9dg8xwo?at_medium=RSS&at_campaign=rss",
+    "published": "2026-12-26T08:34:20Z",
+    "used_text": "The attack, in the Lake Chad region, comes amid a resurgence of jihadist violence affecting several West African nations."
+   }
+  ],
+  "created": "2026-12-26T19:24:15Z",
+  "url": "a/2026-12-26-dozens-of-chadian-soldiers-killed-in-boko-haram-assault-a6b4.html"
+ },
+ {
+  "id": "95ac524598c4381d",
+  "region": "international",
+  "category": "news",
+  "title": "Ebola Outbreak Death Toll Exceeds 7,000 in DR Congo",
+  "summary": "Government data indicates that more than 7,000 people have died in the Democratic Republic of Congo's Ebola outbreak.",
+  "paragraphs": [
+   "The Ebola outbreak in the Democratic Republic of Congo has claimed thousands of lives, according to recent official figures. Sky News, DW, and France 24 reported that government data shows more than 7,000 people have died. France 24 stated this is the country's 17th outbreak, which was declared on May 15 and is the worst so far, noting it involves an Ebola species without an approved vaccine or treatment.",
+   "Health authorities face severe challenges in controlling the disease. According to Al Jazeera, the fatality ratio has exceeded 50 percent, with the World Health Organization warning that ongoing conflict in the east obstructs containment efforts. DW noted that medical experts are particularly concerned by inadequate surveillance and limited access to care in North Kivu province."
+  ],
+  "sources": [
+   {
+    "source": "Al Jazeera",
+    "title": "Ebola death toll surpasses 7,000 in DR Congo",
+    "link": "https://www.aljazeera.com/news/2026/12/26/ebola-death-toll-surpasses-7000-in-dr-congo?traffic_source=rss",
+    "published": "2026-12-26T11:35:49Z",
+    "used_text": "Fatality ratio tops 50 percent as WHO warns ongoing fighting in the east is hampering Ebola containment efforts."
+   },
+   {
+    "source": "DW",
+    "title": "DR Congo: Ebola outbreak death toll tops 7,000",
+    "link": "https://www.dw.com/en/dr-congo-ebola-outbreak-death-toll-tops-7-000/a-80297642?maca=en-rss-en-all-1573-rdf",
+    "published": "2026-12-26T10:48:00Z",
+    "used_text": "Medical experts are concerned about a lack of surveillance and access to care in North Kivu province."
+   },
+   {
+    "source": "Sky News",
+    "title": "More than 7,000 dead in DR Congo Ebola outbreak, government data shows",
+    "link": "https://news.sky.com/story/more-than-7000-dead-in-dr-congo-ebola-outbreak-government-data-shows-13627472",
+    "published": "2026-12-26T10:42:00Z",
+    "used_text": "Congo's Ebola outbreak has killed more than 7,000 people, according to government data"
+   },
+   {
+    "source": "France 24",
+    "title": "Ebola death toll tops 7,000 in record outbreak, government data shows",
+    "link": "https://www.france24.com/en/africa/20261226-ebola-death-toll-tops-7-000-in-record-outbreak-government-data-shows",
+    "published": "2026-12-26T10:12:49Z",
+    "used_text": "Ebola has killed more than 7,000 people in DR Congo according to government data released on Saturday, despite containment efforts. Congo's 17th outbreak, the worst so far, was declared on May 15 and is caused by a species of Ebola for which there is as yet no approved vaccine or treatment."
+   }
+  ],
+  "created": "2026-12-26T19:24:15Z",
+  "url": "a/2026-12-26-ebola-outbreak-death-toll-exceeds-7-000-in-dr-95ac.html"
+ },
+ {
+  "id": "1a42b3ce49f08763",
+  "region": "international",
+  "category": "news",
+  "title": "El Niño Weather Triggers Fatal Landslides in South America",
+  "summary": "Severe weather driven by El Niño has caused fatal mudslides and flooding across Ecuador and Peru.",
+  "paragraphs": [
+   "Torrential rainfall connected to the El Niño weather phenomenon has produced deadly landslides in South America. France 24 and Euronews reported that at least 17 people were killed by floods and landslides in Ecuador, with France 24 specifying that the disaster hit the northwestern Esmeraldas region. Euronews added that operations at Ecuador's largest refinery were suspended due to the heavy rains.",
+   "The weather system has also wrought devastation in nearby nations. France 24 reported that a mudslide in southeastern Peru buried and overturned vehicles on a highway roughly 1,400 kilometres southeast of Lima, leaving 73 people dead and dozens missing. Additionally, France 24 noted that the Paraguay River reached record levels in the capital."
+  ],
+  "sources": [
+   {
+    "source": "France 24",
+    "title": "South America is grappling with El Niño weather phenomenon",
+    "link": "https://www.france24.com/en/video/20261226-south-america-is-grappling-with-el-ni%C3%B1o-weather-phenomenon",
+    "published": "2026-12-26T14:17:16Z",
+    "used_text": "Ecuadorian officials say at least 17 people have been killed in landslides triggered by torrential rain linked to the El Niño weather phenomenon. The disaster comes as a mudslide in neighbouring Peru has claimed more than 70 lives, while the Paraguay River has reached record levels in the capital,…"
+   },
+   {
+    "source": "Euronews",
+    "title": "Ecuador floods and landslides linked to El Niño leave at least 17 dead",
+    "link": "https://www.euronews.com/2026/12/26/ecuador-floods-and-landslides-linked-to-el-nino-leave-at-least-17-dead",
+    "published": "2026-12-26T11:16:16Z",
+    "used_text": "Heavy rains force the suspension of operations at the country's largest refinery, while Peru and Paraguay also suffer severe, widespread flooding."
+   },
+   {
+    "source": "France 24",
+    "title": "Peru mudslide death toll rises to 73",
+    "link": "https://www.france24.com/en/peru-mudslide-death-toll-rises-to-73",
+    "published": "2026-12-26T09:37:55Z",
+    "used_text": "The death toll from a mudslide linked to the El Niño weather phenomenon in southeastern Peru has risen to 73, with dozens still missing. The disaster struck on Monday night, crushing, overturning and burying vehicles along a highway around 1,400 kilometres southeast of Lima. According to official…"
+   },
+   {
+    "source": "France 24",
+    "title": "El Nino-linked landslides kill at least 17 in Ecuador",
+    "link": "https://www.france24.com/en/americas/20261226-el-nino-linked-landslides-kill-at-least-17-in-ecuador",
+    "published": "2026-12-26T08:25:23Z",
+    "used_text": "Floods and landslides have killed at least 17 people in Ecuador’s northwestern Esmeraldas region after torrential rains linked to the El Nino weather phenomenon, government officials said on Friday."
+   },
+   {
+    "source": "Sky News",
+    "title": "Landslides in South America kill dozens",
+    "link": "https://news.sky.com/story/dozens-killed-as-peru-and-ecuador-hit-by-landslides-13627444",
+    "published": "2026-12-26T07:45:00Z",
+    "used_text": "Dozens of people have died following landslides in Peru and Ecuador."
+   }
+  ],
+  "created": "2026-12-26T19:24:15Z",
+  "url": "a/2026-12-26-el-ni-o-weather-triggers-fatal-landslides-in-south-1a42.html"
+ },
+ {
+  "id": "a7be22c3a93c274c",
+  "region": "international",
+  "category": "news",
+  "title": "Finland Investigates Suspected Russian Airspace Violation",
+  "summary": "Finnish authorities have initiated an investigation into an alleged airspace breach by a Russian aircraft.",
+  "paragraphs": [
+   "Finland has accused Russia of violating its sovereign airspace. BBC News, Euronews, and France 24 reported that the Finnish defence ministry is investigating a suspected territorial breach, which France 24 described as the second violation in a week.",
+   "France 24 and Euronews stated that a Russian military aircraft was tracked over the Gulf of Finland near the southern city of Porvoo. According to BBC News and France 24, the incident occurred shortly after Finland downed a suspected missile and Finnish President Alexander Stubb addressed the issue."
+  ],
+  "sources": [
+   {
+    "source": "BBC News",
+    "title": "Finland accuses Russia of new airspace violation, days after shooting down suspected missile",
+    "link": "https://www.bbc.co.uk/news/articles/cmq55l7xl5qpo?at_medium=RSS&at_campaign=rss",
+    "published": "2026-12-26T16:48:08Z",
+    "used_text": "Finland's defence minister said it took the \"suspected territorial violation\" seriously and an investigation has been launched."
+   },
+   {
+    "source": "France 24",
+    "title": "Suspected Russian plane near Porvoo",
+    "link": "https://www.france24.com/en/suspected-russian-plane-near-porvoo",
+    "published": "2026-12-26T09:31:29Z",
+    "used_text": "Finland has accused Russia of violating its airspace for the second time in a week. The Finnish Defence Ministry said a Russian military aircraft was detected over the Gulf of Finland, near the southern city of Porvoo. The incident came hours after President Alexander Stubb said an object shot down…"
+   },
+   {
+    "source": "Euronews",
+    "title": "Finland reports new suspected Russian plane violation after protest over downed missile",
+    "link": "https://www.euronews.com/2026/12/26/finland-reports-new-suspected-russian-plane-violation-after-protest-over-downed-missile",
+    "published": "2026-12-26T07:46:15Z",
+    "used_text": "Finland's defence ministry said a plane was monitored over the Gulf of Finland near the southern city of Porvoo."
+   }
+  ],
+  "created": "2026-12-26T19:24:15Z",
+  "url": "a/2026-12-26-finland-investigates-suspected-russian-airspace-violation-a7be.html"
+ },
+ {
+  "id": "51ab9fe19dada723",
+  "region": "international",
+  "category": "sports",
+  "title": "England Dismiss South Africa as Bavuma Fights at Centurion",
+  "summary": "South Africa were bowled out for 247 on the opening day of the second Test against England.",
+  "paragraphs": [
+   "South Africa captain Temba Bavuma offered determined resistance on the opening day of the Boxing Day Test against England at Centurion Park. BBC News reported that Bavuma battled through a fluctuating first day before the English bowling attack dismissed South Africa for a total of 247 runs.",
+   "Off the pitch, safety adjustments were required at the venue. BBC News reported that boundary pegs that caused an injury to England player Joe Root will be removed before the start of the second day of the second Test match."
+  ],
+  "sources": [
+   {
+    "source": "BBC News",
+    "title": "Boundary pegs removed after injury to Root",
+    "link": "https://www.bbc.co.uk/sport/cricket/articles/cx244n8z0m82o?at_medium=RSS&at_campaign=rss",
+    "published": "2026-12-26T17:39:04Z",
+    "used_text": "Boundary pegs that caused an injury to Joe Root will be removed before the second day of England's second Test against South Africa at Centurion Park."
+   },
+   {
+    "source": "BBC News",
+    "title": "Bavuma battles before England dismiss South Africa for 247",
+    "link": "https://www.bbc.co.uk/sport/cricket/articles/cqkgg1wm9ry3o?at_medium=RSS&at_campaign=rss",
+    "published": "2026-12-26T16:04:16Z",
+    "used_text": "England are held up by the grit of South Africa captain Temba Bavuma on a fluctuating first day of the Boxing Day Test at Centurion Park."
+   }
+  ],
+  "created": "2026-12-26T19:24:15Z",
+  "url": "a/2026-12-26-england-dismiss-south-africa-as-bavuma-fights-at-centurion-51ab.html"
+ },
+ {
+  "id": "8727e2a541b8e353",
+  "region": "international",
+  "category": "sports",
+  "title": "LeBron and Bronny James Make NBA Father-Son History",
+  "summary": "LeBron and Bronny James have become the first father and son to face each other in an NBA match.",
+  "paragraphs": [
+   "A historic milestone was reached in professional basketball as LeBron James and Bronny James faced each other on the court. According to BBC News, the pair became the first father-son duo to play against each other in an NBA game.",
+   "Reflecting on the unique matchup against his son, LeBron remarked that the contest felt like the backyard, BBC News reported."
+  ],
+  "sources": [
+   {
+    "source": "BBC News",
+    "title": "'It felt like the backyard' - LeBron and Bronny make father-son history",
+    "link": "https://www.bbc.co.uk/sport/basketball/articles/c98rrj3zy816o?at_medium=RSS&at_campaign=rss",
+    "published": "2026-12-26T08:53:15Z",
+    "used_text": "LeBron and Bronny James make history as the first father-son duo to play against each other in an NBA game."
+   }
+  ],
+  "created": "2026-12-26T19:24:15Z",
+  "url": "a/2026-12-26-lebron-and-bronny-james-make-nba-father-son-history-8727.html"
+ },
+ {
   "id": "0d5175d825fb6d04",
   "region": "local",
   "category": "news",
