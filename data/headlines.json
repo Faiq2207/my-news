@@ -1,5 +1,610 @@
 [
  {
+  "id": "9f92ca6717abf94a",
+  "source": "BBC News",
+  "region": "international",
+  "category": "news",
+  "title": "Hezbollah's top military commander targeted in air strike, Israel says",
+  "summary": "It marks the most significant Israeli attack on Hezbollah since Gadi Eisenkot became prime minister earlier this month.",
+  "link": "https://www.bbc.co.uk/news/articles/cw5yy4l24873o?at_medium=RSS&at_campaign=rss",
+  "published": "2026-12-26T21:38:10Z",
+  "fetched": "2026-12-26T21:55:11Z"
+ },
+ {
+  "id": "b87fb1f27573e6ad",
+  "source": "Al Jazeera",
+  "region": "international",
+  "category": "news",
+  "title": "Poland and Finland report new Russian military airspace violations",
+  "summary": "The latest incidents raise more concerns that Russia’s war in Ukraine could spread to NATO countries",
+  "link": "https://www.aljazeera.com/news/2026/12/26/poland-and-finland-report-new-russian-military-airspace-violations?traffic_source=rss",
+  "published": "2026-12-26T21:25:48Z",
+  "fetched": "2026-12-26T21:55:12Z"
+ },
+ {
+  "id": "aeb9972c44454d72",
+  "source": "Geo News",
+  "region": "local",
+  "category": "news",
+  "title": "Is their new beef brewing between Jennifer Lawrence, Kim Kardashian?",
+  "summary": "",
+  "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOaUVqRHBiWk9RaXlsTWlzVkR0VmF0aTJlV0JubWxqR3ItN1JmUUhsSi1oaWFmcWFlWUcxcFFjR3B0cHA2d0FJanNINHMyVHVqM2F2QlV3NnZZMmJ5bTU1SjZaNVp3bWc3MmdLMFpLVDJZdW1xQzJlWkRnUDh4eHdDYXdxTXpGcjYzdnU2MlQyZ29oSG9vUGRqNVJQYzNVWHE5?oc=5",
+  "published": "2026-12-26T21:22:00Z",
+  "fetched": "2026-12-26T21:55:13Z"
+ },
+ {
+  "id": "cde8b4fdb9d69af1",
+  "source": "Al Jazeera",
+  "region": "international",
+  "category": "news",
+  "title": "Hand signal saves pregnant domestic abuse victim in the UK",
+  "summary": "A pregnant domestic abuse victim in Slough, UK, escaped her abuser after discreetly flashing a hand signal to a stranger",
+  "link": "https://www.aljazeera.com/video/newsfeed/2026/12/26/aje-onl-nf_hand-signal-saves-domestic-abuse-victim-in-the-uk-261226?traffic_source=rss",
+  "published": "2026-12-26T21:21:51Z",
+  "fetched": "2026-12-26T21:55:12Z"
+ },
+ {
+  "id": "9cfb210832b41a9d",
+  "source": "Fox News",
+  "region": "international",
+  "category": "news",
+  "title": "Fire rips through retirement home killing 14 on Christmas Day: report",
+  "summary": "A Christmas Day fire tore through a Porto Belo retirement home in southern Brazil, killing 14 people as oxygen cylinders for oxygen therapy fueled the spread.",
+  "link": "https://www.foxnews.com/world/fire-rips-through-retirement-home-killing-14-christmas-day",
+  "published": "2026-12-26T21:17:32Z",
+  "fetched": "2026-12-26T21:55:12Z"
+ },
+ {
+  "id": "d8aba4fec458a228",
+  "source": "BBC News",
+  "region": "international",
+  "category": "sports",
+  "title": "Referee made 'lot of mistakes in a row' - Liverpool angry at Hull goal",
+  "summary": "Andoni Iraola says referee Darren England made \"a lot of mistakes in a row\" leading up to Hull's equaliser against Liverpool.",
+  "link": "https://www.bbc.co.uk/sport/football/articles/cxj00r620qvjo?at_medium=RSS&at_campaign=rss",
+  "published": "2026-12-26T21:16:32Z",
+  "fetched": "2026-12-26T21:55:11Z"
+ },
+ {
+  "id": "d4f0c66d80d1bb35",
+  "source": "France 24",
+  "region": "international",
+  "category": "news",
+  "title": "Russian strikes on Kyiv kill 1, wound 13 after Christmas ceasefire ends",
+  "summary": "Russian missile attacks on Kyiv killed one person and wounded 13 after a 48-hour US-backed Christmas ceasefire ended late Friday, Ukrainian authorities said. Two more holiday truces are planned, although President Volodymyr Zelensky claimed Saturday that Moscow is preparing a \"massive\" new strike.",
+  "link": "https://www.france24.com/en/europe/20261226-russian-strikes-on-kyiv-kill-1-wound-13-after-christmas-ceasefire-ends",
+  "published": "2026-12-26T21:11:33Z",
+  "fetched": "2026-12-26T21:55:12Z"
+ },
+ {
+  "id": "f619a61ada3cb740",
+  "source": "Al Jazeera",
+  "region": "international",
+  "category": "news",
+  "title": "Mexico announces seizure of 1.2 tonnes of cocaine off Pacific coast",
+  "summary": "Mexican government has stepped up drug enforcement operations as Trump administration pushes for militarised approach.",
+  "link": "https://www.aljazeera.com/news/2026/12/26/mexico-announces-seizure-of-1-2-tonnes-of-cocaine-off-pacific-coast?traffic_source=rss",
+  "published": "2026-12-26T20:47:28Z",
+  "fetched": "2026-12-26T21:55:12Z"
+ },
+ {
+  "id": "cc276c3a5525d447",
+  "source": "BBC News",
+  "region": "international",
+  "category": "news",
+  "title": "Crowd crush kills 21 people waiting for food and Christmas gifts in Nigeria",
+  "summary": "The incident comes a day after at least 19 people died in similar incidents in southern Nigeria.",
+  "link": "https://www.bbc.co.uk/news/articles/cwp883p2qeg5o?at_medium=RSS&at_campaign=rss",
+  "published": "2026-12-26T20:45:16Z",
+  "fetched": "2026-12-26T21:55:11Z"
+ },
+ {
+  "id": "98abf65f285f261b",
+  "source": "BBC News",
+  "region": "international",
+  "category": "news",
+  "title": "Watch: Landslide captured on CCTV in Indonesia",
+  "summary": "The landslide in the Mandeh area caused power outages and damage to roads and vehicles.",
+  "link": "https://www.bbc.co.uk/news/videos/c32lldq57wppo?at_medium=RSS&at_campaign=rss",
+  "published": "2026-12-26T20:33:37Z",
+  "fetched": "2026-12-26T21:55:11Z"
+ },
+ {
+  "id": "88dd95769e2a031a",
+  "source": "DW",
+  "region": "international",
+  "category": "news",
+  "title": "Syrian mother and toddler daughter deported from Germany",
+  "summary": "A woman and her four-year-old daughter had been detained at Munich Airport since November. The case has attracted national attention and even an intervention from a UN committee.",
+  "link": "https://www.dw.com/en/syrian-mother-and-toddler-daughter-deported-from-germany/a-80298655?maca=en-rss-en-all-1573-rdf",
+  "published": "2026-12-26T20:30:00Z",
+  "fetched": "2026-12-26T21:55:13Z"
+ },
+ {
+  "id": "e7622979c9bca21b",
+  "source": "Al Jazeera",
+  "region": "international",
+  "category": "news",
+  "title": "Iraq on high alert after Kataib Hezbollah threatens US embassy",
+  "summary": "Iraq on high alert after Kataib Hezbollah threatens US embassy",
+  "link": "https://www.aljazeera.com/video/newsfeed/2026/12/26/iraq-on-high-alert-after-kataib-hezbollah-threatens-us-embassy?traffic_source=rss",
+  "published": "2026-12-26T20:22:46Z",
+  "fetched": "2026-12-26T21:55:12Z"
+ },
+ {
+  "id": "5099a82077aff56c",
+  "source": "BBC News",
+  "region": "international",
+  "category": "sports",
+  "title": "The referee 'panicked' - Iraola critical over Hull equaliser",
+  "summary": "Andoni Iraola is unhappy with a decision to force Joe Gomez off the pitch after play was stopped when the Liverpool defender was fouled - with Hull then equalising as the visitors were down to 10 men.",
+  "link": "https://www.bbc.co.uk/sport/football/videos/c3ewwx9d49nlo?at_medium=RSS&at_campaign=rss",
+  "published": "2026-12-26T20:22:07Z",
+  "fetched": "2026-12-26T21:55:11Z"
+ },
+ {
+  "id": "006c45e2fa909686",
+  "source": "BBC News",
+  "region": "international",
+  "category": "sports",
+  "title": "Man Utd and Barcelona eye Mateta - Sunday's gossip",
+  "summary": "Manchester United and Barcelona are interested in Crystal Palace's Jean-Philippe Mateta, Barcelona left-back Alejandro Balde is keen joining Liverpool, Newcastle eye strikers in Germany and Croatia, plus more.",
+  "link": "https://www.bbc.co.uk/sport/football/articles/c5m22errnkdxo?at_medium=RSS&at_campaign=rss",
+  "published": "2026-12-26T20:21:21Z",
+  "fetched": "2026-12-26T21:55:11Z"
+ },
+ {
+  "id": "16ea59ef6afc1bd9",
+  "source": "BBC News",
+  "region": "international",
+  "category": "sports",
+  "title": "Gomez unsure why he was asked to leave pitch",
+  "summary": "Joe Gomez says he was confused as to why told to leave the pitch after play was stopped over an injury concern, which resulted in Liverpool being without him when Hull scored their equalising goal.",
+  "link": "https://www.bbc.co.uk/sport/football/videos/c6dxx90npvvdo?at_medium=RSS&at_campaign=rss",
+  "published": "2026-12-26T20:19:36Z",
+  "fetched": "2026-12-26T21:55:11Z"
+ },
+ {
+  "id": "d5707ee2a61cc2ce",
+  "source": "Geo News",
+  "region": "local",
+  "category": "news",
+  "title": "Prince Harry shares emotional message as he returns to US",
+  "summary": "",
+  "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOQVFLWWlWaXFaZzJIeU4wWERyektfZWJzd3F2TnVsWEVGbG9FUEFzWkZFcERDUUxaa1lMTm5ndl9NS3lMRm9JOHFpOUFFMmFZT1luY1V1WS1RbDR1Zm8wUTdOa0dTTW91d1NuekcxeHpvZHA2d3N6NWRLS2M0SmNLaUNGenBTNld5aHp4blRtd3czUFdM?oc=5",
+  "published": "2026-12-26T20:12:00Z",
+  "fetched": "2026-12-26T21:55:13Z"
+ },
+ {
+  "id": "d9ca8cdb2df6328c",
+  "source": "ARY News",
+  "region": "local",
+  "category": "news",
+  "title": "Brighton move second after crushing Fulham 4-0",
+  "summary": "Brighton move second after crushing Fulham 4-0",
+  "link": "https://arynews.tv/brighton-move-second-after-crushing-fulham-4-0",
+  "published": "2026-12-26T20:05:30Z",
+  "fetched": "2026-12-26T21:55:14Z"
+ },
+ {
+  "id": "991d8224106e3690",
+  "source": "ARY News",
+  "region": "local",
+  "category": "news",
+  "title": "Sophie Cunningham wows fans with offseason shooting skills",
+  "summary": "Sophie Cunningham wows fans with offseason shooting skills",
+  "link": "https://arynews.tv/sophie-cunningham-wows-fans-with-offseason-shooting-skills",
+  "published": "2026-12-26T20:01:18Z",
+  "fetched": "2026-12-26T21:55:14Z"
+ },
+ {
+  "id": "623b5b125d0391b7",
+  "source": "Geo News",
+  "region": "local",
+  "category": "news",
+  "title": "KP governor Kundi says ex-CM Afridi remains in safe custody, trial underway in May 9 case",
+  "summary": "",
+  "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxOX29QLUtZSEkzV2ppcGpsdGRFeHpTSnRsUFZ1Y2pGMGZ2VEtZNkVqMzJmTG05aXYtMEQ5QVRhRkpVajRfN3pGVFBoNnd2TEg3eTZIOXUzUS1QRm1pVXhLTk5STU5GOEQtX1Z2V213aFNjcDJWTzRBbkR1NXZuWFJBVmQtc1pfQmdPczhXc3IxNG02ckFGUUZVcDZRZDJlN1k3R3VoWGgxYURTYW5UaWxCY2ExT0ljV3FoVVFzTGNTYzVPdw?oc=5",
+  "published": "2026-12-26T20:00:25Z",
+  "fetched": "2026-12-26T21:55:13Z"
+ },
+ {
+  "id": "fdf59b0911718805",
+  "source": "ARY News",
+  "region": "local",
+  "category": "news",
+  "title": "Viral video shows police stop wounded citizen from crossing VIP protocol",
+  "summary": "Viral video shows police stop wounded citizen from crossing VIP protocol",
+  "link": "https://arynews.tv/viral-video-shows-police-stop-wounded-citizen-from-crossing-vip-protocol-in-landhi",
+  "published": "2026-12-26T19:58:11Z",
+  "fetched": "2026-12-26T21:55:14Z"
+ },
+ {
+  "id": "2a2fc38fe792a616",
+  "source": "BBC News",
+  "region": "international",
+  "category": "sports",
+  "title": "Gloucester go third after edging to win at Sale",
+  "summary": "Gloucester edge to victory against Sale to beat the Sharks at home in the league for the first time since October 2019.",
+  "link": "https://www.bbc.co.uk/sport/rugby-union/articles/cw20x3xljnx8o?at_medium=RSS&at_campaign=rss",
+  "published": "2026-12-26T19:57:59Z",
+  "fetched": "2026-12-26T21:55:11Z"
+ },
+ {
+  "id": "68294aa38383d9a7",
+  "source": "Dawn",
+  "region": "local",
+  "category": "news",
+  "title": "GB govt orders 'emergency' measures as heavy snowfall blocks roads, leaves people stranded",
+  "summary": "GILGIT: Unprecedented heavy snowfall brought life to a standstill in Gilgit-Baltistan on Saturday as local authorities closed roads, leaving people in the upper areas stranded. The GB government decided to take emergency steps to deal with the situation, and its Health Department declared an…",
+  "link": "https://www.dawn.com/news/2053917/gb-govt-orders-emergency-measures-as-heavy-snowfall-blocks-roads-leaves-people-stranded",
+  "published": "2026-12-26T19:44:36Z",
+  "fetched": "2026-12-26T21:55:18Z"
+ },
+ {
+  "id": "227c5c80574083fa",
+  "source": "NHK World",
+  "region": "international",
+  "category": "news",
+  "title": "Sheep tablet maker getting flock ready for New Year",
+  "summary": "",
+  "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE9kVXVrN3NvSkIzcnA1NjdtSm9icVJ1ejdKVzZXQWI0MmdRRDc3ZlZXa056NERmdEJRd3pEOGQ2R2gtaGY2dUVPeEZpQmlnN3Utc2RjN3ZJVWg4WTk4S2hfU2RWTQ?oc=5",
+  "published": "2026-12-26T19:36:46Z",
+  "fetched": "2026-12-26T21:55:13Z"
+ },
+ {
+  "id": "d6d03e5e580d19fd",
+  "source": "Euronews",
+  "region": "international",
+  "category": "news",
+  "title": "French candidate Teddy Riner holds first major rally in Guadeloupe amid poll struggles",
+  "summary": "Polled at under 2% for the 2027 presidential election, the independent candidate holds his first rally in Guadeloupe. In November, he caused controversy by saying that Ukraine \"is not our war\".",
+  "link": "https://www.euronews.com/2026/12/26/french-candidate-teddy-riner-holds-first-major-rally-in-guadeloupe-amid-poll-struggles",
+  "published": "2026-12-26T19:36:14Z",
+  "fetched": "2026-12-26T21:55:13Z"
+ },
+ {
+  "id": "b76f39a3635e59a4",
+  "source": "France 24",
+  "region": "international",
+  "category": "news",
+  "title": "Hezbollah supporters keep up Beirut airport roads blockade in fresh protests",
+  "summary": "Hezbollah supporters blocked roads to Beirut's airport Saturday as the group demanded the release of people detained over seized explosives and the reversal of a March ban on its military and security activities. The blockade is the longest demonstration yet in weeks of protests against Lebanese…",
+  "link": "https://www.france24.com/en/middle-east/20261226-hezbollah-supporters-keep-up-beirut-airport-roads-blockade-in-fresh-protests",
+  "published": "2026-12-26T19:35:39Z",
+  "fetched": "2026-12-26T21:55:12Z"
+ },
+ {
+  "id": "7b0d17aee9d8a47a",
+  "source": "BBC News",
+  "region": "international",
+  "category": "sports",
+  "title": "Parry hat-trick inspires Ospreys win against Scarlets",
+  "summary": "Ospreys co-captain Sam Parry scores a hat-trick of tries as his side routed Scarlets in the United Rugby Championship west Wales derby in Swansea.",
+  "link": "https://www.bbc.co.uk/sport/rugby-union/articles/cw777jm6xjjjo?at_medium=RSS&at_campaign=rss",
+  "published": "2026-12-26T19:35:10Z",
+  "fetched": "2026-12-26T21:55:11Z"
+ },
+ {
+  "id": "35f00b05bfa57184",
+  "source": "BBC News",
+  "region": "international",
+  "category": "sports",
+  "title": "Ngumoha shines but Isak poor - player ratings for Hull v Liverpool",
+  "summary": "How Hull and Liverpool players rated after they played out a 1-1 draw in the Premier League.",
+  "link": "https://www.bbc.co.uk/sport/football/articles/cm7886yxy2qpo?at_medium=RSS&at_campaign=rss",
+  "published": "2026-12-26T19:34:43Z",
+  "fetched": "2026-12-26T21:55:11Z"
+ },
+ {
+  "id": "2afc317a85c4a6a8",
+  "source": "Al Jazeera",
+  "region": "international",
+  "category": "news",
+  "title": "Paraguay announces evacuation of town before anticipated El Nino flooding",
+  "summary": "Voluntary evacuation comes as powerful El Nino continues to fuel extreme weather and flooding across Latin America.",
+  "link": "https://www.aljazeera.com/news/2026/12/26/paraguay-announces-evacuation-of-town-before-anticipated-el-nino-flooding?traffic_source=rss",
+  "published": "2026-12-26T19:31:34Z",
+  "fetched": "2026-12-26T21:55:12Z"
+ },
+ {
+  "id": "f9251cd6355f451b",
+  "source": "BBC News",
+  "region": "international",
+  "category": "sports",
+  "title": "Rotherham apologise after music played as fan treated",
+  "summary": "Rotherham apologise after Christmas music is played over the tannoy during a medical emergency in Boxing Day's defeat by Rochdale.",
+  "link": "https://www.bbc.co.uk/sport/football/articles/c6vgg70ejvjlo?at_medium=RSS&at_campaign=rss",
+  "published": "2026-12-26T19:27:08Z",
+  "fetched": "2026-12-26T21:55:11Z"
+ },
+ {
+  "id": "095027490f3d44f3",
+  "source": "Dunya News",
+  "region": "local",
+  "category": "news",
+  "title": "Deaf cat sets world record for loudest 'meow' by a domestic cat",
+  "summary": "",
+  "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNSjFZS2Y0S1pYSk5YYWFndFdpeExiQy1ZRFlDUzdkYUlGVnF3ZjlrZmwwMEdWRFJPSkNmenczZzJoaEpkaFdHQXgtRDhPVENEbDNBRnEzZzhocmlpdUQ3MXp1RVZ0dDVtQXo1YUctM05MUzBVUDF3RjdVdmtsN2ZZeW5IdDlnQXBUOWRQT3FLbEFGZ09fQm8wLTQtNXNQcHA1ZVZPQdIBVkFVX3lxTE05UGZuREVRZTlCS2J2MkVlX3k0dUpueXBpeE1PN2h4SXhkOG01N2t5c242Qnd0akwtM3lkalFlTjMybGVxcGNnZk5UWVpCYnBxWmJoaXRB?oc=5",
+  "published": "2026-12-26T19:24:39Z",
+  "fetched": "2026-12-26T21:55:15Z"
+ },
+ {
+  "id": "54734e8086a9a8ac",
+  "source": "BBC News",
+  "region": "international",
+  "category": "sports",
+  "title": "Rooney says Moyes criticism is unfair, but can he survive latest slump?",
+  "summary": "Boos greeted the final whistle at Everton as they lost to Sunderland, extending their winless run to seven games, but can David Moyes turn things around?",
+  "link": "https://www.bbc.co.uk/sport/football/articles/cw8rrj268mdpo?at_medium=RSS&at_campaign=rss",
+  "published": "2026-12-26T19:22:15Z",
+  "fetched": "2026-12-26T21:55:11Z"
+ },
+ {
+  "id": "a5ba515fb34e6aa6",
+  "source": "ARY News",
+  "region": "local",
+  "category": "news",
+  "title": "Pakistan strongly condemns Houthi missile attack on Riyadh",
+  "summary": "Pakistan strongly condemns Houthi missile attack on Riyadh",
+  "link": "https://arynews.tv/pakistan-strongly-condemns-houthi-missile-attack-on-riyadh",
+  "published": "2026-12-26T19:21:19Z",
+  "fetched": "2026-12-26T21:55:14Z"
+ },
+ {
+  "id": "4e0d2fd15de9c5be",
+  "source": "ARY News",
+  "region": "local",
+  "category": "news",
+  "title": "Brazil retirement home fire kills at least 14 on Christmas Day",
+  "summary": "Brazil retirement home fire kills at least 14 on Christmas Day",
+  "link": "https://arynews.tv/brazil-retirement-home-fire-kills-at-least-14-on-christmas-day",
+  "published": "2026-12-26T19:17:05Z",
+  "fetched": "2026-12-26T21:55:14Z"
+ },
+ {
+  "id": "ee2de179fc5f1798",
+  "source": "Dawn",
+  "region": "local",
+  "category": "news",
+  "title": "Avalanche, falling boulder kill 7 in India-occupied Kashmir after heavy snowfall",
+  "summary": "An avalanche killed at least three people in India-occupied Kashmir on Saturday, while a falling boulder struck a vehicle and killed four others, as heavy snowfall disrupted highway and airport operations in the region. The region experienced its heaviest rain and snowfall in December compared with…",
+  "link": "https://www.dawn.com/news/2053956/avalanche-falling-boulder-kill-7-in-india-occupied-kashmir-after-heavy-snowfall",
+  "published": "2026-12-26T19:16:20Z",
+  "fetched": "2026-12-26T21:55:18Z"
+ },
+ {
+  "id": "5e11accc3d41d1e0",
+  "source": "Dawn",
+  "region": "local",
+  "category": "news",
+  "title": "Hasina's supporters take to streets in Bangladesh as ex-PM reaffirms plan to return from exile",
+  "summary": "Thousands of supporters of Bangladesh’s ousted prime minister Sheikh Hasina took to the streets on Saturday and some threw Molotov cocktails, police said, days before her planned return home from exile in India. Hasina said she would not be deterred by a death warrant ‌and would return home on…",
+  "link": "https://www.dawn.com/news/2053919/hasinas-supporters-take-to-streets-in-bangladesh-as-ex-pm-reaffirms-plan-to-return-from-exile",
+  "published": "2026-12-26T19:09:51Z",
+  "fetched": "2026-12-26T21:55:18Z"
+ },
+ {
+  "id": "9883c375cb7922e3",
+  "source": "Dawn",
+  "region": "local",
+  "category": "sports",
+  "title": "ECB chief questions PSL spending; Multan Sultans owner terms remarks ‘colonial and racist’",
+  "summary": "England and Wales Cricket Board (ECB) chief executive Richard Gould has questioned the financial sustainability of the Pakistan Super League’s (PSL) recent big-money player signings , prompting a strong response from Multan Sultans owner and chief executive Gohar Shah, who described the remarks as…",
+  "link": "https://www.dawn.com/news/2053953/ecb-chief-questions-psl-spending-multan-sultans-owner-terms-remarks-colonial-and-racist",
+  "published": "2026-12-26T19:06:14Z",
+  "fetched": "2026-12-26T21:55:18Z"
+ },
+ {
+  "id": "264e820c382a9255",
+  "source": "Al Jazeera",
+  "region": "international",
+  "category": "news",
+  "title": "Can the US block China’s access to AI chips?",
+  "summary": "Trump says he will sign a bill tightening export controls.",
+  "link": "https://www.aljazeera.com/video/inside-story/2026/12/26/can-the-us-block-chinas-access-to-ai-chips?traffic_source=rss",
+  "published": "2026-12-26T19:04:00Z",
+  "fetched": "2026-12-26T21:55:12Z"
+ },
+ {
+  "id": "48bf71ab2064bc6b",
+  "source": "BBC News",
+  "region": "international",
+  "category": "news",
+  "title": "Turkey put Hamas chief under protection over Israel assassination fears, Palestinian official tells BBC",
+  "summary": "The official claims Turkey told Khalil al-Hayya they had tracked secret messages indicating an Israeli plot to kill Hamas leaders there.",
+  "link": "https://www.bbc.co.uk/news/articles/crz99gl7dpdzo?at_medium=RSS&at_campaign=rss",
+  "published": "2026-12-26T19:03:59Z",
+  "fetched": "2026-12-26T21:55:11Z"
+ },
+ {
+  "id": "3fa22327eb997ee5",
+  "source": "Aaj News",
+  "region": "local",
+  "category": "news",
+  "title": "Rain and Snow Bring Tourists to Murree, Kaghan and Naran",
+  "summary": "",
+  "link": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE1Zc0pXWGx2LVFTc2lJQ1BKbGpoZE4zNDM3a2pkbDM3LXRBVzNFeFZIRDRoSXROdDdYUTFwUlNrVkRUU1RXM2Zwb19fOEU?oc=5",
+  "published": "2026-12-26T19:02:08Z",
+  "fetched": "2026-12-26T21:55:17Z"
+ },
+ {
+  "id": "5d45a8f36b45d58a",
+  "source": "Samaa",
+  "region": "local",
+  "category": "news",
+  "title": "Iran must end state of neither war nor peace urgently: Ghalibaf",
+  "summary": "",
+  "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPVGZNalJGNHRlZFR5SjM2TXpkaFlhUXpjdzhsa0tmRFh5dlhXZFlxS0huWTNTTlRvNXUtd2ZSZHlMeWFadnY3LTZieE4wWmI0dE5pSXc4X1JLYkpNelItRWJudGNNRTNYUGhteTlsUVZGaDFoOF90TDROSXgxbVp5VnZsendvM1lEMUZlTzNJMmFIRW41ZGhfMEJR?oc=5",
+  "published": "2026-12-26T19:00:54Z",
+  "fetched": "2026-12-26T21:55:16Z"
+ },
+ {
+  "id": "a767df622cbfea55",
+  "source": "DW",
+  "region": "international",
+  "category": "news",
+  "title": "Nigeria: At least 20 women killed in second Christmas stampede",
+  "summary": "At least 20 women were killed in a stampede during a Christmas food distribution in Nigeria's Bauchi State. This is the second deadly incident in Nigeria in two days, following the death of 19 people in Calabar.",
+  "link": "https://www.dw.com/en/nigeria-at-least-20-women-killed-in-second-christmas-stampede/a-80298943?maca=en-rss-en-all-1573-rdf",
+  "published": "2026-12-26T19:00:00Z",
+  "fetched": "2026-12-26T21:55:13Z"
+ },
+ {
+  "id": "5e2f9cfe2d8d9f78",
+  "source": "DW",
+  "region": "international",
+  "category": "news",
+  "title": "Mada Masr case puts press freedom on trial in Egypt",
+  "summary": "A prison sentence for Lina Attalah, a court order to shut down the news portal Mada Masr and terrorism charges against an entire newsroom: Egyptian authorities are stepping up their clampdown on independent media.",
+  "link": "https://www.dw.com/en/mada-masr-case-puts-press-freedom-on-trial-in-egypt/a-80285705?maca=en-rss-en-all-1573-rdf",
+  "published": "2026-12-26T18:59:00Z",
+  "fetched": "2026-12-26T21:55:13Z"
+ },
+ {
+  "id": "60e2472c8ce989fd",
+  "source": "Fox News",
+  "region": "international",
+  "category": "news",
+  "title": "Ukraine's Zelenskyy warns Russia could launch 'massive attack a few days before New Year’s'",
+  "summary": "Volodymyr Zelenskyy warns Russia could launch a massive attack days before New Year's, as strikes on Kyiv leave 3,000 apartment buildings without heating.",
+  "link": "https://www.foxnews.com/world/ukraine-zelenskyy-warns-russia-massive-attack-days-before-new-years",
+  "published": "2026-12-26T18:57:04Z",
+  "fetched": "2026-12-26T21:55:12Z"
+ },
+ {
+  "id": "5e70c709fc973cb7",
+  "source": "Euronews",
+  "region": "international",
+  "category": "news",
+  "title": "Judoka Dayyan Boulemtafes and his brother save two skiers in Alps avalanche",
+  "summary": "Witnessing an avalanche, the two brothers located and freed the two victims, one of whom was buried under two metres of snow. Their swift action saved their lives.",
+  "link": "https://www.euronews.com/2026/12/26/judoka-dayyan-boulemtafes-and-his-brother-save-two-skiers-in-alps-avalanche",
+  "published": "2026-12-26T18:56:32Z",
+  "fetched": "2026-12-26T21:55:13Z"
+ },
+ {
+  "id": "a712a11c5d25e137",
+  "source": "Samaa",
+  "region": "local",
+  "category": "news",
+  "title": "Iran says its nuclear policy remains unchanged",
+  "summary": "",
+  "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNeFNLNnN4MVFJV1J1OURadF9DRW81eXpKV2ZLYUxtbTJaUVFHZDJMcUxWanh6RnA2RmlFZVNIVXVvZkgxX2dJRU5XZjVodE9zbEc2SXpwX09DNzg3WWt4MUxicDFMbVdGU3RyLVNzNm01S3oyamlhWlM3a19RRHFUMk4wbnU?oc=5",
+  "published": "2026-12-26T18:51:17Z",
+  "fetched": "2026-12-26T21:55:16Z"
+ },
+ {
+  "id": "914a6acc6f118148",
+  "source": "Al Jazeera",
+  "region": "international",
+  "category": "news",
+  "title": "Ukraine accuses Russia of firing North Korean missiles at Kyiv power plant",
+  "summary": "Zelenskyy warns that Moscow is stockpiling missiles for a new 'massive' strike before the end of the year.",
+  "link": "https://www.aljazeera.com/news/2026/12/26/ukraine-accuses-russia-of-firing-north-korean-missiles-at-kyiv-power-plant?traffic_source=rss",
+  "published": "2026-12-26T18:44:12Z",
+  "fetched": "2026-12-26T21:55:12Z"
+ },
+ {
+  "id": "4b91c3ea6a5515d7",
+  "source": "ARY News",
+  "region": "local",
+  "category": "news",
+  "title": "Harry Potter reboot sparks fresh mystery over Voldemort’s role",
+  "summary": "Harry Potter reboot sparks fresh mystery over Voldemort’s role",
+  "link": "https://arynews.tv/harry-potter-reboot-sparks-fresh-mystery-over-voldemorts-role",
+  "published": "2026-12-26T18:35:42Z",
+  "fetched": "2026-12-26T21:55:14Z"
+ },
+ {
+  "id": "6cdadc00aee01e98",
+  "source": "Geo News",
+  "region": "local",
+  "category": "news",
+  "title": "Zhang Linghe faces threat as rivals fight for his top spot",
+  "summary": "",
+  "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxORm1tM1BBZ0tEQXlmVG92ZHhIeWxsczJudWdvTzl0TzJEMk5hbmhHYzA5Q1VfdTk5TG9TcmVsei1Eek1oX1E0T09iUzNxcm9OWEJyQ21JNURhYjVuM3JjX1haN3U0ekMwdFNQZFJsQ2Z1cFlWS2NHWEVJSnVrRmtlZERPbkduNWxuYnczLWt1X2JQeDNjSEE?oc=5",
+  "published": "2026-12-26T18:35:00Z",
+  "fetched": "2026-12-26T21:55:13Z"
+ },
+ {
+  "id": "0a78022c5e19a024",
+  "source": "Aaj News",
+  "region": "local",
+  "category": "news",
+  "title": "Snow Avalanche Blocks Leepa Road in AJK, Rescue Operation Underway",
+  "summary": "",
+  "link": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE15N3FBZ3ljb0N6SkhkTEEwMm0xUTdodGVDTHRibHM0VW5Nd0JDakkxN25uYlFORGYtOWJFbXoxTWsxNkZoZ01CTmNxNTk?oc=5",
+  "published": "2026-12-26T18:32:07Z",
+  "fetched": "2026-12-26T21:55:17Z"
+ },
+ {
+  "id": "836ed3c6ec27a5c3",
+  "source": "BBC News",
+  "region": "international",
+  "category": "news",
+  "title": "Hezbollah protests hit airport again after Christmas pause in Beirut",
+  "summary": "Travellers once again have to drag their cases as roads are blocked in the worst showdown between Hezbollah and the government in years.",
+  "link": "https://www.bbc.co.uk/news/articles/c6y44ped40gzo?at_medium=RSS&at_campaign=rss",
+  "published": "2026-12-26T18:27:47Z",
+  "fetched": "2026-12-26T21:55:11Z"
+ },
+ {
+  "id": "cbd3f65d6902d8fd",
+  "source": "NHK World",
+  "region": "international",
+  "category": "news",
+  "title": "9 Chinese arrested over alleged Tokyo store points fraud",
+  "summary": "",
+  "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE1SNkgxVXd6WUtYZE5WQVRtd0diYTBwNTBEOFliLUZ2Vi1xQVg1UFNJUUpWSXo5Zm1NU3puU0tINm9UeHFVLW1FZTdxekZFUkw0U3VGWERGVDBXTWhPOVF6N1JpSQ?oc=5",
+  "published": "2026-12-26T18:21:38Z",
+  "fetched": "2026-12-26T21:55:13Z"
+ },
+ {
+  "id": "81a98a3a0a059ffd",
+  "source": "France 24",
+  "region": "international",
+  "category": "news",
+  "title": "Israeli strikes on Gaza kill at least 11, including child",
+  "summary": "Israeli strikes in Gaza on Saturday killed at least 11 people, including a child, bringing to at least 78 the number of Palestinians killed since Gadi Eisenkot's new government took office on December 10, according to the territory's health ministry.",
+  "link": "https://www.france24.com/en/middle-east/20261226-israeli-forces-kill-11-including-child-in-gaza-civil-defence",
+  "published": "2026-12-26T18:17:40Z",
+  "fetched": "2026-12-26T21:55:12Z"
+ },
+ {
+  "id": "f8e1a819dee341d9",
+  "source": "Samaa",
+  "region": "local",
+  "category": "news",
+  "title": "Govt decides to import wheat to meet national demand",
+  "summary": "",
+  "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPaEY5MFo5NGYzR1FGeWpfaVE3bl9QbXNtcV9VWkR4U19TTEc5V2lpWndsS1gyaWk0MzVQZzdCRHBQYlNNRVJTQ1VXbi1lRzlCcG1Lb0pHYjRsM3NjaDZwLTU0TUNLUzBWeEtBNndiLUdJa0dvQ2JqU3RmUGhCaWJmWlVMYUt2Ym43bzBwNnlPYnoyS0ZuOTZhYTlRdzFRUWc?oc=5",
+  "published": "2026-12-26T18:15:46Z",
+  "fetched": "2026-12-26T21:55:16Z"
+ },
+ {
+  "id": "ad3924770d74f8c4",
+  "source": "ARY News",
+  "region": "local",
+  "category": "news",
+  "title": "Substantial hike hits flour prices across Karachi markets",
+  "summary": "Substantial hike hits flour prices across Karachi markets",
+  "link": "https://arynews.tv/substantial-hike-hits-flour-prices-across-karachi-markets",
+  "published": "2026-12-26T18:14:44Z",
+  "fetched": "2026-12-26T21:55:14Z"
+ },
+ {
+  "id": "b5625c1c9e4cbaa2",
+  "source": "Dawn",
+  "region": "local",
+  "category": "sports",
+  "title": "Bavuma hits 84 but England bowlers on top in second Test",
+  "summary": "South Africa captain Temba Bavuma hit 84 but England’s bowlers held sway on the first day of the second Test at SuperSport Park on Saturday. South Africa were bowled out for 247 after Bavuma won the toss and decided to bat. England were eight for no wicket at the close. South Africa never fully…",
+  "link": "https://www.dawn.com/news/2053954/bavuma-hits-84-but-england-bowlers-on-top-in-second-test",
+  "published": "2026-12-26T18:11:19Z",
+  "fetched": "2026-12-26T21:55:18Z"
+ },
+ {
   "id": "bb8e8daf6b5f6caf",
   "source": "Dawn",
   "region": "local",
@@ -9,6 +614,28 @@
   "link": "https://www.dawn.com/news/2053952/2-women-killed-24-injured-in-riyadh-by-debris-from-intercepted-houthi-missile",
   "published": "2026-12-26T18:03:39Z",
   "fetched": "2026-12-26T18:10:23Z"
+ },
+ {
+  "id": "f679b550746ca00c",
+  "source": "Aaj News",
+  "region": "local",
+  "category": "news",
+  "title": "Pakistan’s 2026 Diplomacy US-Iran Mediation and Defence Ties",
+  "summary": "",
+  "link": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE9BVXJHZjVqN0pBNjRXa3o4bldFY2x0dDgxRkpIT1FNYkNFUG91R0Ytc0pjTUh6S0tkMWhwVGxIdV9hYnExZW5pTHhPdUw?oc=5",
+  "published": "2026-12-26T18:02:07Z",
+  "fetched": "2026-12-26T21:55:17Z"
+ },
+ {
+  "id": "e176a11169c006b5",
+  "source": "GNN",
+  "region": "local",
+  "category": "news",
+  "title": "Punjab’s new front in child malnutrition battle!",
+  "summary": "",
+  "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQamliTWRDMzl6THk5N0JoaHVDMW1VNE5WLTVKWkNJNHRNR2JUd2Y2LTF2cjNicUtkTC01d3hlM05YR1F3b3Vhenk0NlRZaVdBVFBJTWk3RFo0YjNlNzlzaHNqaEN4VTVLTy1IbTNQTTFHQU1lNDJnWVJ4S01pZy1YYQ?oc=5",
+  "published": "2026-12-26T18:00:00Z",
+  "fetched": "2026-12-26T21:55:17Z"
  },
  {
   "id": "cc2ffbba484873e0",
@@ -55,6 +682,39 @@
   "fetched": "2026-12-26T18:10:19Z"
  },
  {
+  "id": "8e5a2f565699ef53",
+  "source": "Aaj News",
+  "region": "local",
+  "category": "news",
+  "title": "Missile interception debris kills two women in Riyadh",
+  "summary": "",
+  "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE5OVXFtNjVnTnd6YzVFSTVGZ1VoWkhfY1lZbUdIOW5seDJGSEtnQXl3bTdxYTJodVlRbEZCMmZXQjF2WEJkSnZjSnVReWlGOWZEbU5z?oc=5",
+  "published": "2026-12-26T17:42:36Z",
+  "fetched": "2026-12-26T21:55:17Z"
+ },
+ {
+  "id": "4abe00c2cc574bfb",
+  "source": "Aaj News",
+  "region": "local",
+  "category": "news",
+  "title": "Trends - Sharda Bridge Collapse",
+  "summary": "",
+  "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE9WVWxPT3ZQNGR5alNFUHphU0lEakZNS2xsTk5fVVREblZtbmp1cExBT281b2o5Mk02Y1FNMkNIMFRSd05PVE5CdHVjYUx1S2dob1l6bWJKMlZBMGk5?oc=5",
+  "published": "2026-12-26T17:42:22Z",
+  "fetched": "2026-12-26T21:55:17Z"
+ },
+ {
+  "id": "6f7be2e073af1a21",
+  "source": "Aaj News",
+  "region": "local",
+  "category": "news",
+  "title": "Trends - Bridge Accident",
+  "summary": "",
+  "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE5vcXpiMGEwSno0WmFmYmRGakYwYzRmYktZd2FJOVRQTnJSWVBVcV85QjQ5M2hWeXV1Ri01OU52cGdGQ1lnVENYb3ZDSHcwQWI3Z21z?oc=5",
+  "published": "2026-12-26T17:42:22Z",
+  "fetched": "2026-12-26T21:55:17Z"
+ },
+ {
   "id": "cc103a7f5ae5a1c6",
   "source": "ARY News",
   "region": "local",
@@ -64,6 +724,17 @@
   "link": "https://arynews.tv/guy-ritchies-young-sherlock-takes-streaming-by-storm",
   "published": "2026-12-26T17:42:13Z",
   "fetched": "2026-12-26T18:10:20Z"
+ },
+ {
+  "id": "196d3d2ccbfa873f",
+  "source": "Aaj News",
+  "region": "local",
+  "category": "news",
+  "title": "PTI’s Political Decisions and Resistance Strategy What Has It Achieved? | News Insight with Amir Zia",
+  "summary": "",
+  "link": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE1tZ3pIOS02YTdWa29tZ01nNUJkbzRGU3RfRkk4N212SzhYOGlhLVVGXzBUM09XdF9ySHhGUkZtSXQyRDFqRHFtQVhuNXg?oc=5",
+  "published": "2026-12-26T17:42:04Z",
+  "fetched": "2026-12-26T21:55:17Z"
  },
  {
   "id": "514f391650548309",
@@ -143,6 +814,28 @@
   "fetched": "2026-12-26T18:10:18Z"
  },
  {
+  "id": "a171c6c7b3d1325c",
+  "source": "GNN",
+  "region": "local",
+  "category": "news",
+  "title": "Berke Khan, the unsung savior of the Muslim civilization",
+  "summary": "",
+  "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxQQmtoaGI5QnFCbkg5cE05ZEVxLUh1eVJQSFZUUUE4c1N1WGNNT1FfVDNaYnYzNUZPaFBJMm56RXRQVzRlM0x4bGtlTFNPT0FHSVNOOVVfcjBlZlJLUW9sY080MTh5SGtnb2hsUmFqTXNPT3dtbmxTMFRoY215Q2NFX0NocTFPNWEzZXR3?oc=5",
+  "published": "2026-12-26T17:18:52Z",
+  "fetched": "2026-12-26T21:55:17Z"
+ },
+ {
+  "id": "8c3ff93de6420986",
+  "source": "GNN",
+  "region": "local",
+  "category": "news",
+  "title": "Pakistan Customs foils attempt to smuggle foreign currency worth $148,000",
+  "summary": "",
+  "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQdGR2d2tqM0RkMThiNTNEQTkzU1BpUEVuczFfMW4yOGZDOC1rTzgxQkl3alljcGpWV1dsZnBLNGVkam1iOU1jaXhlYzBSTFVqb3ZldkdWdUR2RlZJaFVPNTl5UTJtd3lCNWgwcW9CZ3I3SVg0VU1DNjMtOE5IdHQ0UzM2MjRYcmRYUTJFdXowczlmV19TZG54NUItNERTaTdZSWc?oc=5",
+  "published": "2026-12-26T17:18:32Z",
+  "fetched": "2026-12-26T21:55:17Z"
+ },
+ {
   "id": "219f7678c64ed94d",
   "source": "CNBC",
   "region": "international",
@@ -185,6 +878,17 @@
   "link": "https://www.dw.com/en/ukraine-zelenskyy-warns-of-large-russian-strikes-before-new-year/live-80297150?maca=en-rss-en-all-1573-rdf",
   "published": "2026-12-26T17:10:00Z",
   "fetched": "2026-12-26T18:10:18Z"
+ },
+ {
+  "id": "7357658f7990acb3",
+  "source": "Geo News",
+  "region": "local",
+  "category": "news",
+  "title": "Taylor Swift melts hearts with generous contribution to music",
+  "summary": "",
+  "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPRnhLdEZJWnhkalhhQnZKci1VRHMyeXFVQjJZcXZHSnF5RnI4MVZYOXdXOXFCbE44Ni02ZkJxQ2lnempIYUdCX3BpWkFYQ0RrSXB0ZGhsN0Z0V2pPQl8tQTRyVFBMR19WZklCSEJHOHRLNktnN3Q2bjFPaFRYZFFidnpoVDhzYnZoY3lpeUFBOW1uNFZEVm90S3dn?oc=5",
+  "published": "2026-12-26T17:10:00Z",
+  "fetched": "2026-12-26T21:55:13Z"
  },
  {
   "id": "f7e8b9034db95174",
@@ -275,6 +979,17 @@
   "fetched": "2026-12-26T18:10:15Z"
  },
  {
+  "id": "acc247b1a7e13416",
+  "source": "Dunya News",
+  "region": "local",
+  "category": "news",
+  "title": "Sindh High Court Declares FBR Sales Tax Illegal | Major Relief for Taxpayers? | Dunya News",
+  "summary": "",
+  "link": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxOZlp2aVU5UXdaRnJHR1Exd2k2bmREWWRJOUp0NWVIV0RuakxtRTFWX2NoZlFkNHVrMFhkNzBuSDNTbjZuLVpZVFA4UVA0LTNvdUhveGlfRDN5ZzRxZ3R1SGlfcHhHbnlnNkJiNUp6T3NlOWV2bGpJdzFBcE5QcGNVdllrdEtKTENvTDJkbGRGLUtueGM1bS1venREQkJBSkhjeTVCdWtXQmtTdmdrYjV2cU1mVUZWNURiSlNWS0g0akljb1FIVTVpUjJVX0hiMDZrOWxTenlsOGo4WVlqdUw5TVZHcw?oc=5",
+  "published": "2026-12-26T16:53:07Z",
+  "fetched": "2026-12-26T21:55:15Z"
+ },
+ {
   "id": "c67e8f5517f40f6f",
   "source": "BBC News",
   "region": "international",
@@ -319,6 +1034,17 @@
   "fetched": "2026-12-26T18:10:23Z"
  },
  {
+  "id": "c2a77b3629cf6775",
+  "source": "Geo News",
+  "region": "local",
+  "category": "news",
+  "title": "Japan agrees to pay more to keep American troops on its soil? Here's how much",
+  "summary": "",
+  "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNWV92LUh4X2gwYUpaQ2gySTNoXzV1UUZGNHlSN3hPd0FBYjBtYWZLb3VZQm04TlVRNmNVYXZCeFpFQ3NITVJlRGI0RzV6Y0lxQmQwU2FwZW95R2dpbXZZNXZ6amVCMUdqSzRIT29QaFBuQ2ZfRFB1UVdnX1A1VDRhWm5zOXZnc2lWSUptd1FkcUFuaGxqcUhNT2FKdjJUdGF1d2JtRTN3NFk0MlhN?oc=5",
+  "published": "2026-12-26T16:45:00Z",
+  "fetched": "2026-12-26T21:55:13Z"
+ },
+ {
   "id": "a0a39ac48eed37ad",
   "source": "Dawn",
   "region": "local",
@@ -328,6 +1054,17 @@
   "link": "https://www.dawn.com/news/2053942/costly-electricity-flour-reverse-weekly-inflations-declining-trend",
   "published": "2026-12-26T16:44:09Z",
   "fetched": "2026-12-26T18:10:23Z"
+ },
+ {
+  "id": "462da6bf34f1f978",
+  "source": "Aaj News",
+  "region": "local",
+  "category": "news",
+  "title": "Trends - Tourism Pakistan",
+  "summary": "",
+  "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE1TSnpGX3kxbmljRXJQcVNnMVM1N204WUVOYjAzOHJ0QmxtS1g0Zkl6cEtncV9xcE1PcTI0d0VUSGRYY2RPVmZMLUZOd3REMFl4Vk1NWQ?oc=5",
+  "published": "2026-12-26T16:44:07Z",
+  "fetched": "2026-12-26T21:55:17Z"
  },
  {
   "id": "42bfeb0dfa466c06",
@@ -449,6 +1186,17 @@
   "link": "https://www.dawn.com/news/2053936/the-mississippi-and-the-indus-what-two-rivers-can-teach-us-about-cooperation",
   "published": "2026-12-26T16:20:09Z",
   "fetched": "2026-12-26T18:10:23Z"
+ },
+ {
+  "id": "48ddef1da11e08dd",
+  "source": "Aaj News",
+  "region": "local",
+  "category": "news",
+  "title": "Lahore High Court | Muhammad Khalil Acquitted in Case",
+  "summary": "",
+  "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE1kWlVOWm1KUXlSYzl6NzZPc0pQVjJTNFBtSzhwLWJsVmhwUllYYmtfNHB1SlpxR3pJaGcxOEZjdTY5ejJkNHI2MlVlWW11S1R1TVFv?oc=5",
+  "published": "2026-12-26T16:17:06Z",
+  "fetched": "2026-12-26T21:55:17Z"
  },
  {
   "id": "c01ece5839ee7ebe",
@@ -671,6 +1419,17 @@
   "fetched": "2026-12-26T18:10:20Z"
  },
  {
+  "id": "ec3c78cae15cf691",
+  "source": "Geo News",
+  "region": "local",
+  "category": "news",
+  "title": "Andrew Garfield, Monica Barbaro holiday plans laid bare",
+  "summary": "",
+  "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxOSTA0ck9hOERUeEh2UVQ3ZjZ3QXo0VXBmRHBRZS1BSVdQTDZfX2FsU2xRQUtfRG1tQlRaWE5aODNVSkd5X0U4T3VGWXBhZDRiNUkya0t0Vm12dGZzMGgxNm1jaGdqNnV5OHZjbTZoOVJjYjR6WWw4SGtHejg2SnA2N2tReGdycnhlTWlQQk5NTUY?oc=5",
+  "published": "2026-12-26T15:41:00Z",
+  "fetched": "2026-12-26T21:55:13Z"
+ },
+ {
   "id": "7e6f44a499869f0d",
   "source": "Geo News",
   "region": "local",
@@ -702,6 +1461,39 @@
   "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE8wUEtpM3AtWUNOQmVTamFHbTJ5bnN4MHg0T3N2UlNFRzJLQnk5UW5VbnFyWV9VM1ljR3pBT3BCWFY5bTBDcnkxU2xlUkUzWDlVUTBpY2R1YUstWHJyQ0E?oc=5",
   "published": "2026-12-26T15:34:00Z",
   "fetched": "2026-12-26T18:10:19Z"
+ },
+ {
+  "id": "fd4e4807c6bced28",
+  "source": "Express Tribune",
+  "region": "local",
+  "category": "news",
+  "title": "BRI trade surges to 25.5tr yuan",
+  "summary": "Growing commerce highlights key role of emerging economies in global network",
+  "link": "https://tribune.com.pk/story/2647542/bri-trade-surges-to-255tr-yuan",
+  "published": "2026-12-26T15:28:24Z",
+  "fetched": "2026-12-26T21:55:16Z"
+ },
+ {
+  "id": "91cb5a5e84d40464",
+  "source": "Express Tribune",
+  "region": "local",
+  "category": "news",
+  "title": "Deepest-draft container vessel berthed at Karachi Port",
+  "summary": "Minister terms it major milestone that allows Pakistan to accommodate larger ships",
+  "link": "https://tribune.com.pk/story/2647539/deepest-draft-container-vessel-berthed-at-karachi-port",
+  "published": "2026-12-26T15:28:24Z",
+  "fetched": "2026-12-26T21:55:16Z"
+ },
+ {
+  "id": "aab41d2c4b72906c",
+  "source": "Express Tribune",
+  "region": "local",
+  "category": "news",
+  "title": "FBR set to miss target by Rs3.5tr",
+  "summary": "Collection may fall below 10% of GDP against aspirational Rs18.1tr",
+  "link": "https://tribune.com.pk/story/2647538/fbr-set-to-miss-target-by-rs35tr",
+  "published": "2026-12-26T15:28:24Z",
+  "fetched": "2026-12-26T21:55:16Z"
  },
  {
   "id": "df10fb4b1c4a07cf",
@@ -825,6 +1617,17 @@
   "fetched": "2026-12-26T18:10:23Z"
  },
  {
+  "id": "5544648ef534341c",
+  "source": "Aaj News",
+  "region": "local",
+  "category": "news",
+  "title": "Severe Cold Grips Pakistan as Snowfall, Fog Disrupt Travel",
+  "summary": "",
+  "link": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE5UYUdIZEVkcmhLSnlCYV96TGtUcmFSZkNwdENEZDdfUW94X25TNVJNVmZCbElFTkZrc1oxR2lDOUdpREZuZ3JITXUtLWs?oc=5",
+  "published": "2026-12-26T15:07:05Z",
+  "fetched": "2026-12-26T21:55:17Z"
+ },
+ {
   "id": "fcf0cc5157e7de6a",
   "source": "Euronews",
   "region": "international",
@@ -891,6 +1694,17 @@
   "fetched": "2026-12-26T18:10:18Z"
  },
  {
+  "id": "a26b2d43b5908705",
+  "source": "Aaj News",
+  "region": "local",
+  "category": "news",
+  "title": "President Zardari Approves Four Bills and Key Reforms | 07PM HEADLINES 26 DEC 2026",
+  "summary": "",
+  "link": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE50dWpaMDl0THY1Y25pWWlwSzhSRzlYUWpRZ3hUbnFRUVRZemR5UXFkYkcxMnNPWmlZRXlXazlvZ3VFTXc3dUZydXNNcW0?oc=5",
+  "published": "2026-12-26T14:57:04Z",
+  "fetched": "2026-12-26T21:55:17Z"
+ },
+ {
   "id": "cf1a8eee0ff1baa3",
   "source": "Geo News",
   "region": "local",
@@ -933,6 +1747,17 @@
   "link": "https://arynews.tv/king-shahrukh-khan-film-cuts-runtime-after-audience-feedback",
   "published": "2026-12-26T14:47:41Z",
   "fetched": "2026-12-26T18:10:20Z"
+ },
+ {
+  "id": "3e14121578db5d24",
+  "source": "Geo News",
+  "region": "local",
+  "category": "news",
+  "title": "Geo Headlines 6 PM | 26th Dec 2026",
+  "summary": "",
+  "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxPWjJ1aGdxeGR3cDByRk4wNm9FZlpzaUhnRENkaldDNF9MNHlTbDhPTFBNWU1OS2c2R2xTb3I5bVdzcGRSZFB3OC1QMHBIVWtFbXF6MXJ3cC1IQmFsaURaeUtPRk51UHBZQUN5ZjBZWExOa0pycUswV19HakItQmQwSkZaenM?oc=5",
+  "published": "2026-12-26T14:42:53Z",
+  "fetched": "2026-12-26T21:55:13Z"
  },
  {
   "id": "7ae8472c3a387ac1",
@@ -988,6 +1813,17 @@
   "link": "https://arynews.tv/kuwait-launches-digital-service-to-appeal-traffic-fines",
   "published": "2026-12-26T14:37:07Z",
   "fetched": "2026-12-26T18:10:20Z"
+ },
+ {
+  "id": "e2069c11d7b9e841",
+  "source": "NHK World",
+  "region": "international",
+  "category": "news",
+  "title": "Royalty Returns – King Penguin, South America - Darwin's Amazing Animals | NHK WORLD-JAPAN",
+  "summary": "",
+  "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE1jY0UteDRUSThreThUa0NQbXNfWmhRQk5hVUFhc2ZTazJDLUFZbkxjZkxna2RHeTI2enh5N29QNTd3dWJqRUd1VnFXLXNDZXBxczMxT29oODdxT2plMGc?oc=5",
+  "published": "2026-12-26T14:35:00Z",
+  "fetched": "2026-12-26T21:55:13Z"
  },
  {
   "id": "96d9adf428277e6c",
@@ -1078,6 +1914,17 @@
   "fetched": "2026-12-26T18:10:15Z"
  },
  {
+  "id": "6aef8a5deca70e76",
+  "source": "Aaj News",
+  "region": "local",
+  "category": "news",
+  "title": "President Zardari Approves 4 Bills, Paving Way for Two New Authorities",
+  "summary": "",
+  "link": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE9HbUVUeXU3NnJtNGVGMVpCM19NVG9xTlhNbW40a0stRU5CeTc4RnBwTU1NUHJqeDNTZ0dpU29aOE9Tc29FbjhWeUgta08?oc=5",
+  "published": "2026-12-26T14:17:08Z",
+  "fetched": "2026-12-26T21:55:17Z"
+ },
+ {
   "id": "85bafdc843b475d3",
   "source": "CNBC",
   "region": "international",
@@ -1109,6 +1956,17 @@
   "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQcHJaMTdBa0ptdTJrLU1xYjhrN1l6V1kyVzMybTZGdXpsck45N1c2c0hwZVd5ZERNVzBWdDQ3R190bmtCMkQwbE9xR3RIekVTVkFtQk9YU29WcDNjUnBXUnlFUnI1RThObjVfVUJORlFfSjR4UkxkUzlaS3hsa2k4Ym1mN2Rpbmc0MnlZNw?oc=5",
   "published": "2026-12-26T13:59:52Z",
   "fetched": "2026-12-26T18:10:21Z"
+ },
+ {
+  "id": "d9dc0b3f6b3c8e34",
+  "source": "Dunya News",
+  "region": "local",
+  "category": "news",
+  "title": "KP govt plans modern surveillance system to protect forests from wildfires",
+  "summary": "",
+  "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPbmxsRktIbGVIa0tseC1NZWk1UEVONVJybnU4YThWdDNfVC1SVlJUTkFvQ3NBcjhJYVFVbC0weGVvTmlkMGRBRk9UdmFCWmpMaC14ZVpaTDRDSHpkQVRZVE95NUNxQXFhX0JydlhRZlp1M2daMEJoS3U5THE5TDU0LW5Gb1U4QkdtV1d3dnR4NXh4c2dxZ3RwLVpfMlZ4ZXZEcHNsRy0yaXVTX2xoeEhCaVBqcUJrNGdsd1HSAVZBVV95cUxOVnZKaUZJb21CN1lyRUV1c1RhVUdtUk81dGFZVzN4WjhhLVF4MGl2S3pJZ0tqQWdzbUVaSG40ZWc1TFR1MGZPVWNpa2VscGdlZVg2ckdUdw?oc=5",
+  "published": "2026-12-26T13:58:47Z",
+  "fetched": "2026-12-26T21:55:15Z"
  },
  {
   "id": "b639c10fb15cab24",
@@ -1309,6 +2167,17 @@
   "fetched": "2026-12-26T13:13:52Z"
  },
  {
+  "id": "c8db835e13f2d4e3",
+  "source": "GNN",
+  "region": "local",
+  "category": "news",
+  "title": "Meta Muses can now talk to each other",
+  "summary": "",
+  "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE40WXZtTU1WWXBjM2wtNklMYzhLSnhnZ1BVNHdUS3NPcVRIUlNRQjBmNFlMZ0tHM2U4dFJuMElpRHBKdmJzQ2R0RzJUZGY1dVFZRzJBRGZkREZiOEF3SHZHOEtCX0c1NTNuVlY5cTU0RkhDczA?oc=5",
+  "published": "2026-12-26T13:07:30Z",
+  "fetched": "2026-12-26T21:55:17Z"
+ },
+ {
   "id": "6e3f6ae7985bad5c",
   "source": "Fox News",
   "region": "international",
@@ -1417,6 +2286,17 @@
   "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE41RFlJMXU0Q0h6aU1hMmlYM2NKMm4wV2dSb0c0dkozY0M1MHZiNGZpaTlCZjNsRGloSTRnRnFEOENrTk5UZk1ydGNheElUdTNkd01ITTNB?oc=5",
   "published": "2026-12-26T12:43:50Z",
   "fetched": "2026-12-26T18:10:23Z"
+ },
+ {
+  "id": "ac4f8bd4fae8eeb5",
+  "source": "Express Tribune",
+  "region": "local",
+  "category": "news",
+  "title": "IAF officer denied bail after disobeying orders, not ensuring 'operational readiness' during May 2025 Pak-India conflict",
+  "summary": "Squadron leader Saharsh Sandesh is currently being held in 'close arrest' at an IAF unit in Amritsar",
+  "link": "https://tribune.com.pk/story/2647525/iaf-officer-denied-bail-after-disobeying-orders-not-ensuring-readiness-during-pak-india-conflict",
+  "published": "2026-12-26T12:43:28Z",
+  "fetched": "2026-12-26T21:55:16Z"
  },
  {
   "id": "0699974c014689b9",
@@ -2099,6 +2979,17 @@
   "link": "https://news.sky.com/story/more-than-7000-dead-in-dr-congo-ebola-outbreak-government-data-shows-13627472",
   "published": "2026-12-26T10:42:00Z",
   "fetched": "2026-12-26T13:13:47Z"
+ },
+ {
+  "id": "94b3fe4ce6ca8a6b",
+  "source": "92 News",
+  "region": "local",
+  "category": "news",
+  "title": "Gold price drops by Rs1,000 per tola",
+  "summary": "",
+  "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTE0xMjJmUGt0a3pwTURsZ0RVN1VMTDN1Z04zeFE2VzFjMi1CeFFWMFRJQVctbTlSNk5LSDEzbkMwY1pyM0hqR3ZSSFI3QXE1eVFFNHFscDlhU1BBZkhyV19TaXlqUDJUMFJMZG5YSHJyeW9CdWdXMmxxaw?oc=5",
+  "published": "2026-12-26T10:40:19Z",
+  "fetched": "2026-12-26T21:55:17Z"
  },
  {
   "id": "5a7bb74d4216ee11",
@@ -5016,6 +5907,17 @@
   "fetched": "2026-12-26T05:59:04Z"
  },
  {
+  "id": "06c2e770db4abf6e",
+  "source": "GNN",
+  "region": "local",
+  "category": "news",
+  "title": "Watch: Abbas Aragchi Clear Statement | Breaking News",
+  "summary": "",
+  "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE9ERXgtVzB5bFJZVk1iT21paE9HRjZMOUVQc2RLQWY1MXU3NC1oNWRqNUJwQVRVOERZWGhmV0N0TFdabXI0aS1fdldnMU5acHhZUEVVdkhn?oc=5",
+  "published": "2026-12-26T01:00:05Z",
+  "fetched": "2026-12-26T21:55:17Z"
+ },
+ {
   "id": "b0fb3e28fcf69575",
   "source": "Express Tribune",
   "region": "local",
@@ -5190,6 +6092,28 @@
   "link": "https://www.aljazeera.com/news/2026/12/25/brazil-swelters-on-christmas-day-as-rio-hits-its-highest-heat-alert?traffic_source=rss",
   "published": "2026-12-25T23:08:46Z",
   "fetched": "2026-12-26T00:05:13Z"
+ },
+ {
+  "id": "4696d6b207b0d51c",
+  "source": "GNN",
+  "region": "local",
+  "category": "news",
+  "title": "Watch: EU Issues Statement On Khyber Explosion | Breaking News",
+  "summary": "",
+  "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE93YlloZW1sVnFpakpOMTllZnkzaGhPMmQ0WU1zRWtpMWtUZ0RQMWVKdUJ5MUpfSVExTThwblpvMnpGNDljVEpsR3Jhb3dVQ1VvdkV0SVdR?oc=5",
+  "published": "2026-12-25T23:00:09Z",
+  "fetched": "2026-12-26T21:55:17Z"
+ },
+ {
+  "id": "a5d1709875b4159d",
+  "source": "GNN",
+  "region": "local",
+  "category": "news",
+  "title": "Watch: Cold Weather Intensifies As Rain Hits Different Areas | Breaking News",
+  "summary": "",
+  "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFB4dlczZ19hOXIwbGtOVnpzSnRuT1ZQVXZjX01PQ3FWNTFGV2RQcjl5eGNXR05hRGpsMEp4cnhjWUFULWtKdDdtdjVQMHVQRmxqZTFldllR?oc=5",
+  "published": "2026-12-25T23:00:05Z",
+  "fetched": "2026-12-26T21:55:17Z"
  },
  {
   "id": "9ba7f867bb6623c3",
@@ -19347,973 +20271,5 @@
   "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPWkRDMFkyNlJXZGdqNk9Dc1Bpc3RaNnNoMGRnaXVZaVJnYWx4eEgzcmlhbV85VGxNcHZSQ2dtZTZ1b1NDTmx4Z2VWemk3VGp3bG45VUZMNThtVm5zSG9xQkR0YVFzZ3R5d3AyRkZvQjZDYWF5RXdId1VBY245X2pBLXVXMEl0ZUVMal9DaGFDQUpoRHRwWlFj?oc=5",
   "published": "2026-12-23T21:56:00Z",
   "fetched": "2026-12-23T23:02:27Z"
- },
- {
-  "id": "26538d01f9f07939",
-  "source": "CNBC",
-  "region": "international",
-  "category": "news",
-  "title": "SpaceX says it found ‘extensive’ unauthorized drone use by Ukraine after Starlink speed limits",
-  "summary": "SpaceX said it found unauthorized drone use by Ukraine on its Starlink network after Elon Musk's company throttled speed limits for the service.",
-  "link": "https://www.cnbc.com/2026/12/23/spacex-starlink-ukraine-drone-use.html",
-  "published": "2026-12-23T21:55:01Z",
-  "fetched": "2026-12-23T23:02:26Z"
- },
- {
-  "id": "60d66873b44d60d4",
-  "source": "Al Jazeera",
-  "region": "international",
-  "category": "news",
-  "title": "Why are Democrats calling out Trump’s $25m Red Cross building deal?",
-  "summary": "The Trump administration agreed to sell the American Red Cross’s historic headquarters to a private foundation.",
-  "link": "https://www.aljazeera.com/video/newsfeed/2026/12/23/why-are-democrats-calling-out-trumps-25m-red-cross-building-deal?traffic_source=rss",
-  "published": "2026-12-23T21:54:24Z",
-  "fetched": "2026-12-23T23:02:26Z"
- },
- {
-  "id": "6ee90131d11a963d",
-  "source": "Al Jazeera",
-  "region": "international",
-  "category": "news",
-  "title": "South Korean students protest ousting of Supreme Court chief justice",
-  "summary": "Thousands of South Korean students protest the government's push to oust the Supreme Court chief justice.",
-  "link": "https://www.aljazeera.com/video/newsfeed/2026/12/23/south-korean-students-protest-ousting-of-supreme-court-chief-justice?traffic_source=rss",
-  "published": "2026-12-23T21:43:40Z",
-  "fetched": "2026-12-23T23:02:26Z"
- },
- {
-  "id": "8d4007c9125d0d38",
-  "source": "Euronews",
-  "region": "international",
-  "category": "news",
-  "title": "UN appoints Catherine Pollard as interim secretary-general",
-  "summary": "The last time the UN was unable to agree on a new secretary-general was in 1961, following the death of Swedish diplomat Dag Hammarskjold in a plane crash.",
-  "link": "https://www.euronews.com/2026/12/23/un-appoints-catherine-pollard-as-interim-secretary-general",
-  "published": "2026-12-23T21:43:40Z",
-  "fetched": "2026-12-23T23:02:26Z"
- },
- {
-  "id": "c5391001fba17df7",
-  "source": "Al Jazeera",
-  "region": "international",
-  "category": "news",
-  "title": "International force to deploy to Gaza by February: Board of Peace official",
-  "summary": "Board of Peace senior adviser Gruenbaum says Hamas must demilitarise, diplomatic pathway has 'concrete timeline'.",
-  "link": "https://www.aljazeera.com/news/2026/12/23/international-force-to-deploy-to-gaza-by-february-board-of-peace-official?traffic_source=rss",
-  "published": "2026-12-23T21:43:13Z",
-  "fetched": "2026-12-23T23:02:26Z"
- },
- {
-  "id": "1257f45e45cfcabc",
-  "source": "BBC News",
-  "region": "international",
-  "category": "sports",
-  "title": "Morgan Rogers 'grateful' to receive civic honour",
-  "summary": "Dudley Borough Council awards its highest honour to Halesowen-born footballer Morgan Rogers.",
-  "link": "https://www.bbc.co.uk/news/articles/cx988e1vrjreo?at_medium=RSS&at_campaign=rss",
-  "published": "2026-12-23T21:40:37Z",
-  "fetched": "2026-12-24T03:20:25Z"
- },
- {
-  "id": "64e72b6a44c92bfe",
-  "source": "BBC News",
-  "region": "international",
-  "category": "sports",
-  "title": "Man Utd push for January Nunez deal - Thursday's gossip",
-  "summary": "Manchester United boss Mauricio Pochettino pushing to sign Darwin Nunez, Everton not prepared to sell Michael Keane despite Crystal Palace interest, Liverpool closely monitoring Lamine Camara, plus more.",
-  "link": "https://www.bbc.co.uk/sport/football/articles/c6x22ywd0p9mo?at_medium=RSS&at_campaign=rss",
-  "published": "2026-12-23T21:39:20Z",
-  "fetched": "2026-12-23T23:02:25Z"
- },
- {
-  "id": "df208f251aef2f62",
-  "source": "CNBC",
-  "region": "international",
-  "category": "news",
-  "title": "Altimeter’s Gerstner got back into buying Nvidia and CoreWeave after stocks got ‘too cheap to ignore’",
-  "summary": "After pulling down his firm's exposure to the AI buildout in May, Brad Gerstner said the steep selloff in Nvidia and CoreWeave made the stocks cheap.",
-  "link": "https://www.cnbc.com/2026/12/23/nvidia-and-coreweave-too-cheap-to-ignore-says-altimeters-gerstner.html",
-  "published": "2026-12-23T21:37:12Z",
-  "fetched": "2026-12-23T23:02:26Z"
- },
- {
-  "id": "09225b13872b264a",
-  "source": "Al Jazeera",
-  "region": "international",
-  "category": "news",
-  "title": "Borrowing to eat: How Yemeni families are surviving on credit",
-  "summary": "Grocery shop owners in Yemen grapple with unpaid debts, forcing tough choices between helping others and staying afloat.",
-  "link": "https://www.aljazeera.com/news/2026/12/23/borrowing-to-eat-how-yemeni-families-are-surviving-on-credit?traffic_source=rss",
-  "published": "2026-12-23T21:34:45Z",
-  "fetched": "2026-12-23T23:02:26Z"
- },
- {
-  "id": "e093e3533be0e3b9",
-  "source": "Al Jazeera",
-  "region": "international",
-  "category": "news",
-  "title": "Beirut port blast: Are victims’ families closer to justice?",
-  "summary": "A Lebanese judge has indicted more than 50 people, but the families could still wait years for a verdict.",
-  "link": "https://www.aljazeera.com/news/2026/12/23/beirut-port-blast-are-victims-families-closer-to-justice?traffic_source=rss",
-  "published": "2026-12-23T21:33:30Z",
-  "fetched": "2026-12-23T23:02:26Z"
- },
- {
-  "id": "62261359f4fde22a",
-  "source": "Al Jazeera",
-  "region": "international",
-  "category": "news",
-  "title": "Is Trump planning to invade Cuba? What we know",
-  "summary": "US military drills near Guantanamo Bay raise tensions as Cuba's top envoy in Washington says Havana is 'not a threat'.",
-  "link": "https://www.aljazeera.com/news/2026/12/23/is-trump-planning-to-invade-cuba-what-we-know?traffic_source=rss",
-  "published": "2026-12-23T21:33:27Z",
-  "fetched": "2026-12-23T23:02:26Z"
- },
- {
-  "id": "6bc00d1112e655b2",
-  "source": "Al Jazeera",
-  "region": "international",
-  "category": "news",
-  "title": "Record El Nino unleashes deadly South American floods ahead of holidays",
-  "summary": "Torrential rain inundates the region, leaving 34 Bolivian miners trapped, thousands displaced across Paraguay and Peru.",
-  "link": "https://www.aljazeera.com/news/2026/12/23/record-el-nino-unleashes-deadly-south-american-floods-ahead-of-holidays?traffic_source=rss",
-  "published": "2026-12-23T21:32:01Z",
-  "fetched": "2026-12-23T23:02:26Z"
- },
- {
-  "id": "bb88f71fd45636e3",
-  "source": "France 24",
-  "region": "international",
-  "category": "news",
-  "title": "Death toll from Peru mudslide linked to El Nino rises to 61",
-  "summary": "The death toll from a mud-and-rock avalanche on a road in southeastern Peru rose to 61 on Wednesday, after the disaster triggered by rains linked to the El Nino weather phenomenon. There are now 61 confirmed deaths and 60 people missing from Monday's mudslide, civil defence officials said in a…",
-  "link": "https://www.france24.com/en/americas/20261223-death-toll-rises-to-61-in-peru-mudslide-linked-to-el-nino",
-  "published": "2026-12-23T21:29:40Z",
-  "fetched": "2026-12-24T11:33:52Z"
- },
- {
-  "id": "489a18d8cd30ec78",
-  "source": "BBC News",
-  "region": "international",
-  "category": "sports",
-  "title": "Woods to use career money exemption to play on 2027 Tour",
-  "summary": "Tiger Woods choses to activate his top-25 career money list exemption to compete on the 2027 PGA Tour before the deadline on Wednesday.",
-  "link": "https://www.bbc.co.uk/sport/golf/articles/c5n442ze87xdo?at_medium=RSS&at_campaign=rss",
-  "published": "2026-12-23T21:25:13Z",
-  "fetched": "2026-12-23T23:02:25Z"
- },
- {
-  "id": "febf575c110f3a9e",
-  "source": "NHK World",
-  "region": "international",
-  "category": "news",
-  "title": "Man robbed of over $700,000 in Nagoya",
-  "summary": "",
-  "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE9xVTd2NVpaQ1dsWVVyUGgwZVMyQVVURU9DZGp0QVlvZXJkc0JiWENCV3gtbUgxbzVad0oyX0tLUGNtbHV2R2Vwa3B1elB0akRmd1lCRDhqM3N0RFY4bW5ZTVdpOA?oc=5",
-  "published": "2026-12-23T21:25:10Z",
-  "fetched": "2026-12-23T23:02:27Z"
- },
- {
-  "id": "bffd38c518a7f2ce",
-  "source": "DW",
-  "region": "international",
-  "category": "news",
-  "title": "Ukraine: Christmas holiday ceasefire goes into effect",
-  "summary": "A much-awaited Christmas ceasefire has gone into effect in Ukraine. The hours leading up to the break were anything but peaceful, however, with Russia pummeling the capital, Kyiv.",
-  "link": "https://www.dw.com/en/ukraine-christmas-holiday-ceasefire-goes-into-effect/live-80289926?maca=en-rss-en-all-1573-rdf",
-  "published": "2026-12-23T21:24:00Z",
-  "fetched": "2026-12-23T23:02:26Z"
- },
- {
-  "id": "9a2dafbe031e8f31",
-  "source": "BBC News",
-  "region": "international",
-  "category": "sports",
-  "title": "West Brom 'great escape' hero Hoult dies aged 54",
-  "summary": "West Bromwich Albion confirm that former goalkeeper Russell Hoult - who starred in their 'great escape' season - has died at the age of 54.",
-  "link": "https://www.bbc.co.uk/sport/football/articles/cwm22zzy3yj8o?at_medium=RSS&at_campaign=rss",
-  "published": "2026-12-23T21:14:42Z",
-  "fetched": "2026-12-23T23:02:25Z"
- },
- {
-  "id": "c62fb9c8c60c7a99",
-  "source": "France 24",
-  "region": "international",
-  "category": "news",
-  "title": "UN gives final approval to Catherine Pollard as caretaker secretary-general",
-  "summary": "Guyanese diplomat Catherine Pollard was sworn in as the United Nations' interim leader Wednesday after the world body's General Assembly ratified her to fill in as secretary-general from January 1 to February 28. Her appointment as caretaker follows a two-month deadlock that saw UN members fail to…",
-  "link": "https://www.france24.com/en/americas/20261223-un-gives-final-approval-to-catherine-pollard-as-caretaker-secretary-general",
-  "published": "2026-12-23T21:05:23Z",
-  "fetched": "2026-12-23T23:02:26Z"
- },
- {
-  "id": "b97a5ce36082db36",
-  "source": "Geo News",
-  "region": "local",
-  "category": "news",
-  "title": "Jessica Biel laid bare moments where she felt ‘devastated' in marriage",
-  "summary": "",
-  "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQMUdXbWl5RHVYODBDZ2VEZmx6R3U0UnVjcjBhWG1GWEpSeWJYYWFPa3JDTXI2SE9zZ3NXNUhVODc2WXhScHNFQ1ZqVmJkRzNnM3BwaU9sWi1WYUc2QjZPc3FYUjQ2cnUtSWN2aUVjM21fUGVoTTZLWGpVamV0WkR0SS03YXY3WFJQM3NXbmVVR3ZLODhnamtDd3AwLWZsWU1rdVhj?oc=5",
-  "published": "2026-12-23T21:04:00Z",
-  "fetched": "2026-12-23T23:02:27Z"
- },
- {
-  "id": "95eab91e87a2f63e",
-  "source": "CNBC",
-  "region": "international",
-  "category": "news",
-  "title": "Bitcoin's four-year cycle faces a major test in 2027 as rate hikes, quantum concerns challenge institutional demand",
-  "summary": "Bitcoin’s four-year cycle faces a test in 2027 as investors weigh a possible rebound, bets on Fed rate hikes and concerns about quantum computing.",
-  "link": "https://www.cnbc.com/2026/12/23/bitcoin-four-year-cycle-2027-outlook.html",
-  "published": "2026-12-23T21:02:02Z",
-  "fetched": "2026-12-23T23:02:26Z"
- },
- {
-  "id": "f27a216340e5378b",
-  "source": "Fox News",
-  "region": "international",
-  "category": "news",
-  "title": "Mysterious killing of Iranian scientist puts Tehran’s suspected chemical weapons program in spotlight",
-  "summary": "Donald Trump and Gadi Eisenkot reportedly agreed to expand their Iran strategy beyond nuclear weapons, and Eisenkot vowed chemical weapons use will pay a price.",
-  "link": "https://www.foxnews.com/world/mysterious-killing-iranian-scientist-puts-tehrans-suspected-chemical-weapons-program-spotlight",
-  "published": "2026-12-23T20:56:53Z",
-  "fetched": "2026-12-23T23:02:26Z"
- },
- {
-  "id": "3213e42523a88f0d",
-  "source": "Aaj News",
-  "region": "local",
-  "category": "news",
-  "title": "News Archives for Videos - 2026-12-23",
-  "summary": "",
-  "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE5BLU1GUWZSSXlzNHdPaDJ2LWM4Q0VNclZJdU1qQ2ZFa2ljU1VWazN3Yl9ieWlnN2N4VjRUMGVRenNhR3JJMW9KWUk0U0V5eVowLVNPbzN3Wk10NTRVUEE?oc=5",
-  "published": "2026-12-23T20:53:28Z",
-  "fetched": "2026-12-24T18:48:57Z"
- },
- {
-  "id": "35c9c9284856b9bb",
-  "source": "Geo News",
-  "region": "local",
-  "category": "news",
-  "title": "Jon Hamm needed vocal cord surgery after years on 'Mad Men', why?",
-  "summary": "",
-  "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOdHNMX1IyTFBrN05mSi1fYmRHWWZCV2tHU19HaWxySVJIYlVyTFlidTcyQWZ4YXp3eXlLNUdTcGFmSzNPbERsTzRYeDVaLXhiR3hfMTRyaTVtZVFrMHRYVzd6WXVOSzFSSlgzc1JRQmFoR0NNSTg0T2U1eW9UWjI5bkVldGlXNGNabzNlWHFRX181Rl9oak4xaF93?oc=5",
-  "published": "2026-12-23T20:47:00Z",
-  "fetched": "2026-12-23T23:02:27Z"
- },
- {
-  "id": "af21fb0ade82ea3b",
-  "source": "Al Jazeera",
-  "region": "international",
-  "category": "news",
-  "title": "Russia refuses to compromise ahead of Ukraine Christmas ceasefire",
-  "summary": "Russia launched a series of ballistic missiles into Ukraine ahead of the 48-hour Christmas ceasefire",
-  "link": "https://www.aljazeera.com/video/newsfeed/2026/12/23/russia-refuses-to-compromise-ahead-of-ukraine-christmas-ceasefire?traffic_source=rss",
-  "published": "2026-12-23T20:45:07Z",
-  "fetched": "2026-12-23T23:02:26Z"
- },
- {
-  "id": "680d4a7c6e6ed04c",
-  "source": "Geo News",
-  "region": "local",
-  "category": "news",
-  "title": "Zoe Sugg YouTube return explained: What she said about her 12-month hiatus",
-  "summary": "",
-  "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPOXpqb1d2WXd5am4tYzEtS1JZS1BSbnI3U3Ffa20xN05GM3BxcXJrd3d5dmttZnZfSE1uV29pRkdhblJPNUhDN2dnRVNENkt6Qk1Qdy1acFduR2lzWlNWVDJYUTFuSHdZQm5KR1NXalNVcHJnam9UdDBuRGkxVEhlVkYweElOZFRxQzJtUjV3Nkx2NXZrV1lTYzVzR251bTFHYVFQS25MdkNPdw?oc=5",
-  "published": "2026-12-23T20:44:00Z",
-  "fetched": "2026-12-23T23:02:27Z"
- },
- {
-  "id": "212924ad6ff61e54",
-  "source": "Al Jazeera",
-  "region": "international",
-  "category": "news",
-  "title": "Russian strikes kill at least 20 across Ukraine before Christmas ceasefire",
-  "summary": "Canada summons Moscow's ambassador after a Russian drone hit a Canadian diplomatic residential building in Kyiv.",
-  "link": "https://www.aljazeera.com/news/2026/12/23/russian-strikes-kill-at-least-7-in-kyiv-hours-before-christmas-ceasefire?traffic_source=rss",
-  "published": "2026-12-23T20:42:49Z",
-  "fetched": "2026-12-23T23:02:26Z"
- },
- {
-  "id": "e492dd59e17fae27",
-  "source": "Euronews",
-  "region": "international",
-  "category": "news",
-  "title": "COVID-19 vaccines remain effective against severe illness and death",
-  "summary": "The WHO's technical advisory group on COVID-19 vaccine composition monitors changes in circulating variants, immune responses to infection and vaccination, and how well existing vaccines protect against the virus.",
-  "link": "https://www.euronews.com/2026/12/23/covid-19-vaccines-remain-effective-against-severe-illness-and-death",
-  "published": "2026-12-23T20:41:54Z",
-  "fetched": "2026-12-23T23:02:26Z"
- },
- {
-  "id": "5918408b40b83817",
-  "source": "Aaj News",
-  "region": "local",
-  "category": "news",
-  "title": "News Archives for Crime - 2026-12-23",
-  "summary": "",
-  "link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE9XMUR4ZnBtUVl4d1oyamEtV3daeXhtUVp0UnpoNzJuT1k0RXUwUThfUzJGRjhmTHVZaWg4TmpLMEZfMWhGLTc3VkxaOA?oc=5",
-  "published": "2026-12-23T20:41:26Z",
-  "fetched": "2026-12-24T11:33:58Z"
- },
- {
-  "id": "5aa02b8243faff29",
-  "source": "Geo News",
-  "region": "local",
-  "category": "news",
-  "title": "Clint Eastwood died of natural causes, family confirms",
-  "summary": "",
-  "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPZ21lNkxiT0Z3NVZpQ2R3eS1CS1ZKbmkta1htYmRnMHhIUEt2SUpUODV4V3E1R05IOERfNlJ4LVdHNEJlZTM5V1JSaUJNLUd1NEE5bV9ITWlId2ZqZXRvTFV1NzNuNmxDbGdLMzJEcTZJNHNuWjI5emVPemc3S3hER3h3ekJDVGJDSFVweGtKUQ?oc=5",
-  "published": "2026-12-23T20:40:00Z",
-  "fetched": "2026-12-23T23:02:27Z"
- },
- {
-  "id": "4e50123f01ab3005",
-  "source": "Geo News",
-  "region": "local",
-  "category": "news",
-  "title": "Lily-Rose Depp opens up about wanting children while promoting 'Werwulf'",
-  "summary": "",
-  "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQQmc0T1M2SmdBMXc2Wnl4eW54NTIzMnE5VmFoZlhVOG5ybG1xb3lrbmNJVzdXOGtYblJZNFFGZlBsYVJkazZkQVZiV0hMTmhKYjdXSFp5TExCeDA0S0gwT2Q3ZFEyb2wtVHFxUWdEa1RJWEVYOUdBM2lMQU9pSURpSERTUE5nU2c4UGRHbWM1UnItR0RLWnppbVRiVUw5WDktcDZ5LWdn?oc=5",
-  "published": "2026-12-23T20:36:00Z",
-  "fetched": "2026-12-23T23:02:27Z"
- },
- {
-  "id": "d382ace9aa88214b",
-  "source": "DW",
-  "region": "international",
-  "category": "news",
-  "title": "El Nino fueled mudslides kill dozens in Peru",
-  "summary": "Authorities in Peru say at least 54 people have been killed in mudslides that began Monday. The weather forecast offers little hope of relief as El Niño patterns turbocharge rains in the area.",
-  "link": "https://www.dw.com/en/el-nino-fueled-mudslides-kill-dozens-in-peru/a-80289829?maca=en-rss-en-all-1573-rdf",
-  "published": "2026-12-23T20:33:00Z",
-  "fetched": "2026-12-23T23:02:26Z"
- },
- {
-  "id": "13e1fd402bc6e96a",
-  "source": "Al Jazeera",
-  "region": "international",
-  "category": "news",
-  "title": "Is Iran’s influence in the Middle East waning?",
-  "summary": "Drone strike near Baghdad kills commander of an Iran-aligned Iraqi armed group.",
-  "link": "https://www.aljazeera.com/video/inside-story/2026/12/23/is-irans-influence-in-the-middle-east-waning?traffic_source=rss",
-  "published": "2026-12-23T20:29:35Z",
-  "fetched": "2026-12-23T23:02:26Z"
- },
- {
-  "id": "f108ad452595cbf4",
-  "source": "Geo News",
-  "region": "local",
-  "category": "sports",
-  "title": "Haris Rauf calls for better opportunities for Pakistani players amid PSL expansion",
-  "summary": "",
-  "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPNmR3VUZSal9rVTFfV1RaeVlaUzZPRW84c0J6Ymk5Zk1KeFFfdmg3c0pjZ2ZKRDdqdTZvZEJNaFZVR0VUcFlTcW1vUk1UbFYyWFZPVklwU2RiWnJOczZQZEEyVElPeTBMYnpWMFY2bnIyR1dDT0Vrd1VEZkFQcmFTRmpnaGVmMFM1SmFsblc3UTN6U2F0eEYyYXpTY21rRU8xMTlFeC1iTW43ak0yYzFUeEUtTlY5QQ?oc=5",
-  "published": "2026-12-23T20:20:03Z",
-  "fetched": "2026-12-23T23:02:27Z"
- },
- {
-  "id": "47fd31200800cfd5",
-  "source": "Aaj News",
-  "region": "local",
-  "category": "news",
-  "title": "Shazia Marri Rejects Sindh Division, Calls for Respecting Public Mandate - Aaj News",
-  "summary": "",
-  "link": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE1LZ1lmd1hEeU9ZMVVKemZsQ19za3R6TGhfel9PcEIwZVdtT1U2dnozQjBsenFkUTBPRGd0czZtbmJ6MlRRdEhqLUEteTc?oc=5",
-  "published": "2026-12-23T20:17:03Z",
-  "fetched": "2026-12-24T18:48:57Z"
- },
- {
-  "id": "14e11e333784282b",
-  "source": "GNN",
-  "region": "local",
-  "category": "news",
-  "title": "Pakistan stood resolute in face of formidable challenges: PM Shehbaz",
-  "summary": "",
-  "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQak1CRjhIS1dEM3NjZ2FxekNra3VNazNhUVRSTGMxM1ItWVh5WFVXY3YwMHF6Q012QUZVVERiS2RuTDdpMzEtNDJXRmZqcEdGUzF4Tl9rTnQ2RkFrUmRJOUg0NTh2cjA1RWNOdHAzSFpjVDM3NE9vSTE3V2VhTmZ0MG1GdlYxaWpqMGlSbGEzUkMyRVBkTUJZRHp2MA?oc=5",
-  "published": "2026-12-23T20:09:30Z",
-  "fetched": "2026-12-24T11:33:59Z"
- },
- {
-  "id": "ebd01f8e547f9d11",
-  "source": "Dawn",
-  "region": "local",
-  "category": "news",
-  "title": "2027: The year of unfinished wars?",
-  "summary": "",
-  "link": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE5KeVJVazJ0a3FjUUFvR2NkNFYyVkp4RDkxeHRfOTZFZjRtaldGMHVIWFBHQlFqeHR0ZmdjOEpmaFhnNDVfdWtmRA?oc=5",
-  "published": "2026-12-23T20:06:31Z",
-  "fetched": "2026-12-23T23:02:31Z"
- },
- {
-  "id": "dce79e59566d53ee",
-  "source": "Dawn",
-  "region": "local",
-  "category": "news",
-  "title": "2027: The year of unfinished wars?",
-  "summary": "The world enters 2027 with wars unfinished, ceasefires fragile and adversaries still standing, exposing the inability of the United States, its ally Israel or Russia to turn military dominance into lasting political gains. Iran is battered but defiant; Hamas and Hezbollah continue to defy Israel’s…",
-  "link": "https://www.dawn.com/news/2053293/2027-the-year-of-unfinished-wars",
-  "published": "2026-12-23T20:06:31Z",
-  "fetched": "2026-12-24T03:20:33Z"
- },
- {
-  "id": "f5abb042436d2c77",
-  "source": "NHK World",
-  "region": "international",
-  "category": "news",
-  "title": "Fushimi: Local Water and the Wisdom of Life - Core Kyoto | NHK WORLD-JAPAN",
-  "summary": "",
-  "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE1vZW42WTFqeUwyNlNlNW9pWkdKMmhqRklwbnVTM0hKZHZrcnpNRF9USk83VE5kQkdEbkxXM1BRZk8yZnNSeGxOdFNQZlZBTnBZRUlKMHc1dWVDYmJjSGc?oc=5",
-  "published": "2026-12-23T20:02:51Z",
-  "fetched": "2026-12-24T11:33:54Z"
- },
- {
-  "id": "3c0fd56f8d6d3c41",
-  "source": "Al Jazeera",
-  "region": "international",
-  "category": "news",
-  "title": "‘Toyflation’ hits Christmas gift prices in US",
-  "summary": "Toy prices in the US have risen 13% since the war on Iran began, driven by tariffs and higher shipping costs.",
-  "link": "https://www.aljazeera.com/video/newsfeed/2026/12/23/toyflation-hits-christmas-gift-prices-in-us?traffic_source=rss",
-  "published": "2026-12-23T20:01:07Z",
-  "fetched": "2026-12-23T23:02:26Z"
- },
- {
-  "id": "ca2e1bdc3c6ca632",
-  "source": "ARY News",
-  "region": "local",
-  "category": "news",
-  "title": "Sophie Cunningham catches Netflix Star’s attention",
-  "summary": "Sophie Cunningham catches Netflix Star’s attention",
-  "link": "https://arynews.tv/sophie-cunningham-catches-netflix-stars-attention",
-  "published": "2026-12-23T20:00:35Z",
-  "fetched": "2026-12-23T23:02:28Z"
- },
- {
-  "id": "7200e2e981ea7494",
-  "source": "Dawn",
-  "region": "local",
-  "category": "news",
-  "title": "In pictures: Festive decor lights up major cities of Pakistan ahead of Christmas",
-  "summary": "As Christmas nears, churches and public squares in major cities are draped in hues of green and red as the country gears up for the annual celebration. Soaring trees adorned with sparkly ornaments and colourful signage fill the winter air with festivity, while members of the Christian community…",
-  "link": "https://www.dawn.com/news/2053298/in-pictures-festive-decor-lights-up-major-cities-of-pakistan-ahead-of-christmas",
-  "published": "2026-12-23T19:59:20Z",
-  "fetched": "2026-12-24T03:20:33Z"
- },
- {
-  "id": "3896893a22d5d8ec",
-  "source": "Euronews",
-  "region": "international",
-  "category": "news",
-  "title": "Nvidia to keep ownership of AI chips in doubtful deals, Huang says",
-  "summary": "Nvidia's chief executive says the company will rent rather than sell its AI chips where it has doubts about a customer, as Washington moves to tighten export controls.",
-  "link": "https://www.euronews.com/2026/12/23/nvidia-to-keep-ownership-of-ai-chips-in-doubtful-deals-huang-says",
-  "published": "2026-12-23T19:55:27Z",
-  "fetched": "2026-12-23T23:02:26Z"
- },
- {
-  "id": "e77713ca8bc1b6c7",
-  "source": "BBC News",
-  "region": "international",
-  "category": "news",
-  "title": "'Mass urinal': Sydney councils are fed up with backpackers' rowdy Christmas beach parties",
-  "summary": "Tension over the alcohol-fuelled parties and the mountains of litter left behind has been building for years.",
-  "link": "https://www.bbc.co.uk/news/articles/cmx22ln4xq17o?at_medium=RSS&at_campaign=rss",
-  "published": "2026-12-23T19:55:03Z",
-  "fetched": "2026-12-24T03:20:25Z"
- },
- {
-  "id": "846c8d8bec9865a0",
-  "source": "Al Jazeera",
-  "region": "international",
-  "category": "news",
-  "title": "Drone attacks target three oil tankers near Basra, Iraq halts oil exports",
-  "summary": "A security official tells Al Jazeera Iraq is unable to export oil as drone attacks escalate near the port of Basra.",
-  "link": "https://www.aljazeera.com/news/2026/12/23/drone-attacks-target-three-oil-tankers-near-basra-iraq-halts-oil-exports?traffic_source=rss",
-  "published": "2026-12-23T19:50:40Z",
-  "fetched": "2026-12-23T23:02:26Z"
- },
- {
-  "id": "0dfcb71a00b0c62a",
-  "source": "Samaa",
-  "region": "local",
-  "category": "news",
-  "title": "Aamina Sheikh thanks fans after Sanam Saeed apologises over ‘farishta’ remark",
-  "summary": "",
-  "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxOaUVoeFhkd3A0ZDVJcG5VZVpWbDN4NUxpWVV0WVVKS3puaTlMY3czZ2dNVjhldXNTV3B4RWpxLXFvWllrMDNUanRfamtxODF2Mm5pei01ZG5ZcVUtNFJNa21GLTBQblZYckVtTzlGRWw3dFRDUk1mcVRtTnVHVGdBZ0tQTFk1SS1CTk9IQ3RyaV9BbTBpcFg1cGFWVnpnUERqY2I5WHFEN1RFdlNkS2dJWk5Ib0NTc1dVWUUwM0xB?oc=5",
-  "published": "2026-12-23T19:50:25Z",
-  "fetched": "2026-12-23T23:02:29Z"
- },
- {
-  "id": "ab7328a45c997ef0",
-  "source": "Samaa",
-  "region": "local",
-  "category": "news",
-  "title": "Pakistan, Brunei discuss strategic energy partnership @Official_PetDiv",
-  "summary": "",
-  "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNbExLTEgxTDI3YUhXOVpZSE1DZUp6bV96a1Y1TXpjUTN2S1BiVExEei1rUTlRMVVrb3VvMGw0elUtaWQ3UlRSd0VBTk1UanhyNTdIZUllWEFscWJYVGxPTEN2dVJYRVdaT0IxSm9Pc21TU0x4MWs3Y3Y1OUVLTTBxQzRYelpjb2FibGdMdTlJTmRBd1k0WTlTNmZLZldGQWs?oc=5",
-  "published": "2026-12-23T19:49:02Z",
-  "fetched": "2026-12-23T23:02:29Z"
- },
- {
-  "id": "55afc4912fc52da4",
-  "source": "Al Jazeera",
-  "region": "international",
-  "category": "news",
-  "title": "Dozens dead in second landslide to hit Peru in a week",
-  "summary": "At least 34 people were killed and more than 100 others were injured after a landslide struck southern Peru’s San Gaban.",
-  "link": "https://www.aljazeera.com/video/newsfeed/2026/12/23/aje-onl-nf_dozens-dead-in-second-landslide-to-hit-peru-231226?traffic_source=rss",
-  "published": "2026-12-23T19:48:32Z",
-  "fetched": "2026-12-23T23:02:26Z"
- },
- {
-  "id": "61656003b0277df7",
-  "source": "ARY News",
-  "region": "local",
-  "category": "news",
-  "title": "Applications open for the 5th International student arbitration competition in Russia",
-  "summary": "Applications open for the 5th International student arbitration competition in Russia",
-  "link": "https://arynews.tv/applications-open-for-the-5th-international-student-arbitration-competition-in-russia",
-  "published": "2026-12-23T19:42:11Z",
-  "fetched": "2026-12-23T23:02:28Z"
- },
- {
-  "id": "34169620f78c0beb",
-  "source": "Al Jazeera",
-  "region": "international",
-  "category": "news",
-  "title": "US confirms death of Mahmood Habibi after more than four years missing",
-  "summary": "Washington says it is working to bring Habibi’s remains home after confirming his death earlier this week.",
-  "link": "https://www.aljazeera.com/news/2026/12/23/us-confirms-death-of-mahmood-habibi-after-more-than-four-years-missing?traffic_source=rss",
-  "published": "2026-12-23T19:40:49Z",
-  "fetched": "2026-12-23T23:02:26Z"
- },
- {
-  "id": "6cf9f7e0974ee5ed",
-  "source": "Geo News",
-  "region": "local",
-  "category": "news",
-  "title": "Supermarket loyalty cards help trace UK salmonella outbreak to pre-cut mango",
-  "summary": "",
-  "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOSXNEOWhuNGtHUG8xenFCRUlHM0tvSFhMTnFiN3ZYUXRLeEt5b3hiSjJsZkRBeC1EdVVfbHpDVjJFVkRtRkNEWjBaQlFSajRiNl9Hcy13SEloMnRKSDVtUE01OFpCZmtYb05mY3RBUmRRRmxtNnVYNDZSTmxvQUJVQ1NBekhfNlRHd3FjSFhCY3h2cXJ2cnFObmxZZXJFN19TY0xiMEU4ajBXc0lmWlE?oc=5",
-  "published": "2026-12-23T19:36:00Z",
-  "fetched": "2026-12-23T23:02:27Z"
- },
- {
-  "id": "fd54150e4613731a",
-  "source": "Al Jazeera",
-  "region": "international",
-  "category": "news",
-  "title": "Q&A: Cuba’s top diplomat in Washington discusses US threats",
-  "summary": "Charge d'affaires Lianys Torres Rivera says Cuba is looking for dialogue, despite blockade and military threats.",
-  "link": "https://www.aljazeera.com/news/2026/12/23/qa-cubas-top-diplomat-in-washington-discusses-us-threats?traffic_source=rss",
-  "published": "2026-12-23T19:34:01Z",
-  "fetched": "2026-12-23T23:02:26Z"
- },
- {
-  "id": "c829b654de68e0cf",
-  "source": "Al Jazeera",
-  "region": "international",
-  "category": "sports",
-  "title": "Cristiano Ronaldo goal helps Al-Nassr beat Al-Ahli to win Saudi Super Cup",
-  "summary": "Al-Nassr beat Al-Ahli 3-1 in Saudi Super Cup final as former Manchester United and Real Madrid star nears 1,000 goals.",
-  "link": "https://www.aljazeera.com/sports/2026/12/23/cristiano-ronaldo-goal-helps-al-nassr-beat-al-ahli-to-win-saudi-super-cup?traffic_source=rss",
-  "published": "2026-12-23T19:33:44Z",
-  "fetched": "2026-12-23T23:02:26Z"
- },
- {
-  "id": "e93a0a40733a020d",
-  "source": "Aaj News",
-  "region": "local",
-  "category": "news",
-  "title": "Petrol Price Increased in Pakistan | New Petrol and Diesel Prices | 12AM Headlines 24 DEC 2026",
-  "summary": "",
-  "link": "https://news.google.com/rss/articles/CBMiTEFVX3lxTFBPNHl3YjAwSTBKNXVrQmZnTG5ZV21ScEJUMDhpNGtScFNKdkZPbGJPUy1EcjI1a0ZFaThUYUJHWVZzVUNOSDRRUjQwOGw?oc=5",
-  "published": "2026-12-23T19:32:04Z",
-  "fetched": "2026-12-24T18:48:57Z"
- },
- {
-  "id": "4df38c87edb10bef",
-  "source": "Express Tribune",
-  "region": "local",
-  "category": "news",
-  "title": "England's Robinson says rise to top of test bowling ranking is surreal",
-  "summary": "The paceman says he considered retirement after losing his place in the side in 2024",
-  "link": "https://tribune.com.pk/story/2647158/englands-robinson-says-rise-to-top-of-test-bowling-ranking-is-surreal",
-  "published": "2026-12-23T19:24:18Z",
-  "fetched": "2026-12-24T03:20:30Z"
- },
- {
-  "id": "6bd18ac14bb33405",
-  "source": "ARY News",
-  "region": "local",
-  "category": "news",
-  "title": "Katy Perry, Justin Trudeau disagree on one important thing",
-  "summary": "Katy Perry, Justin Trudeau disagree on one important thing",
-  "link": "https://arynews.tv/katy-perry-justin-trudeau-disagree-on-one-important-thing",
-  "published": "2026-12-23T19:23:55Z",
-  "fetched": "2026-12-23T23:02:28Z"
- },
- {
-  "id": "b0f11175644a3252",
-  "source": "BBC News",
-  "region": "international",
-  "category": "sports",
-  "title": "Only eight to go... Ronaldo nears historic landmark with cup final goal",
-  "summary": "Cristiano Ronaldo scores his 992nd goal to close in on 1,000 competitive goals as Al-Nassr beat Al-Ahli 3–1 in the final of the Saudi Super Cup.",
-  "link": "https://www.bbc.co.uk/sport/football/articles/cwdrrdlv1z56o?at_medium=RSS&at_campaign=rss",
-  "published": "2026-12-23T19:20:34Z",
-  "fetched": "2026-12-23T23:02:25Z"
- },
- {
-  "id": "7e1d957d4b3f5d18",
-  "source": "Al Jazeera",
-  "region": "international",
-  "category": "sports",
-  "title": "Six killed in South Africa by lightning strike during football match",
-  "summary": "The tragedy occurred at a sports ground in Raphahlelo village, in Limpopo province, northeast of Johannesburg.",
-  "link": "https://www.aljazeera.com/sports/2026/12/23/six-killed-in-south-africa-by-lightening-strike-during-football-match?traffic_source=rss",
-  "published": "2026-12-23T19:19:48Z",
-  "fetched": "2026-12-23T23:02:26Z"
- },
- {
-  "id": "02afc7bc2497e8d2",
-  "source": "Fox News",
-  "region": "international",
-  "category": "news",
-  "title": "Eisenkot advisor reveals new strategy to counter Iran beyond military strikes",
-  "summary": "Lianne Pollak-David says Gadi Eisenkot will press Iran with economic leverage and trade routes that reduce the Strait of Hormuz's importance.",
-  "link": "https://www.foxnews.com/world/eisenkot-advisor-reveals-new-strategy-counter-iran-beyond-military-strikes",
-  "published": "2026-12-23T19:18:36Z",
-  "fetched": "2026-12-23T23:02:26Z"
- },
- {
-  "id": "eded83277387bf2c",
-  "source": "DW",
-  "region": "international",
-  "category": "news",
-  "title": "AfD remigration plans in Saxony-Anhalt: How far can they go?",
-  "summary": "In the German state of Saxony-Anhalt, the new far-right AfD government plans to set up a \"remigration coordination office.\" Not all of its proposals are feasible, but challenging them in court could be a problem.",
-  "link": "https://www.dw.com/en/afd-remigration-plans-in-saxony-anhalt-how-far-can-they-go/a-80287642?maca=en-rss-en-all-1573-rdf",
-  "published": "2026-12-23T19:18:00Z",
-  "fetched": "2026-12-23T23:02:26Z"
- },
- {
-  "id": "13d1e2f04801ac86",
-  "source": "Euronews",
-  "region": "international",
-  "category": "news",
-  "title": "Fragile Christmas truce begins after deadly Russian strikes on Ukraine",
-  "summary": "The attacks also hit the Red Cross's main office in the Ukrainian capital, drawing international condemnation ahead of a planned Christmas ceasefire.",
-  "link": "https://www.euronews.com/2026/12/23/canada-summons-russian-ambassador-after-kyiv-strike-damages-diplomatic-building",
-  "published": "2026-12-23T19:15:12Z",
-  "fetched": "2026-12-23T23:02:26Z"
- },
- {
-  "id": "0e22580c4e5082cb",
-  "source": "ARY News",
-  "region": "local",
-  "category": "news",
-  "title": "Karachi man shot seconds after greeting attacker; CCTV released",
-  "summary": "Karachi man shot seconds after greeting attacker; CCTV released",
-  "link": "https://arynews.tv/man-shot-dead-after-greeting-attacker-in-karachi",
-  "published": "2026-12-23T19:14:33Z",
-  "fetched": "2026-12-23T23:02:28Z"
- },
- {
-  "id": "4f54b77ce96a6726",
-  "source": "Express Tribune",
-  "region": "local",
-  "category": "sports",
-  "title": "Ronaldo strikes as Al Nassr win Saudi Super Cup",
-  "summary": "Ronaldo and Mane score to claim a 3-1 win over Al Ahli",
-  "link": "https://tribune.com.pk/story/2647150/ronaldo-strikes-as-al-nassr-win-saudi-super-cup",
-  "published": "2026-12-23T19:13:29Z",
-  "fetched": "2026-12-24T03:20:30Z"
- },
- {
-  "id": "c7b3e02366253ede",
-  "source": "Geo News",
-  "region": "local",
-  "category": "news",
-  "title": "UK blocks 1.3 million popular Christmas toys over safety fears",
-  "summary": "",
-  "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOY0RCSFhHcjBVNWJJSXF6REZsY2Mwb2JobU9MdTVVMWQzNmh0Tml5blhvMWQ5MlREd2FQZmxSZzBEc3hhanhObnlXQ2Nzb2xCSm9vMWhFcFdvLVB3Wm9zLTlHU3l5aWlnMExFc1piZGk0MzBxN25vZE1COFFfOTR3blByYTZsY2xKZkdfbWZPT0w1UWZ3Y1hmYV9n?oc=5",
-  "published": "2026-12-23T19:12:00Z",
-  "fetched": "2026-12-23T23:02:27Z"
- },
- {
-  "id": "d7fa49f51fc52223",
-  "source": "ARY News",
-  "region": "local",
-  "category": "news",
-  "title": "KP govt registers FIR over rowdiness, disrespect to Quaid-e-Azam at ceremony",
-  "summary": "KP govt registers FIR over rowdiness, disrespect to Quaid-e-Azam at ceremony",
-  "link": "https://arynews.tv/kp-govt-registers-fir-over-rowdiness-disrespect-to-quaid-e-azam-at-ceremony",
-  "published": "2026-12-23T19:11:19Z",
-  "fetched": "2026-12-23T23:02:28Z"
- },
- {
-  "id": "a00064fdf49d0400",
-  "source": "Al Jazeera",
-  "region": "international",
-  "category": "news",
-  "title": "The ‘Arab Hunt’: Palestinians targeted amid pro-Netanyahu protests",
-  "summary": "Palestinian citizens of Israel face racist attacks, threats and intimidation by pro-Netanyahu protesters.",
-  "link": "https://www.aljazeera.com/video/newsfeed/2026/12/23/the-arab-hunt-palestinians-targeted-amid-pro-netanyahu-protests?traffic_source=rss",
-  "published": "2026-12-23T19:10:14Z",
-  "fetched": "2026-12-23T23:02:26Z"
- },
- {
-  "id": "5c6e2fbef564e951",
-  "source": "Express Tribune",
-  "region": "local",
-  "category": "sports",
-  "title": "England bowler Carse reprimanded by regulator",
-  "summary": "He admits misconduct but avoids a ban or fine after missing England's international summer",
-  "link": "https://tribune.com.pk/story/2647148/england-bowler-carse-reprimanded-by-regulator",
-  "published": "2026-12-23T19:08:07Z",
-  "fetched": "2026-12-24T03:20:31Z"
- },
- {
-  "id": "83c7b5d7f6f47dd9",
-  "source": "Aaj News",
-  "region": "local",
-  "category": "news",
-  "title": "Huzefa Rehman in Trouble: What Went Wrong? | News Insight with Amir Zia",
-  "summary": "",
-  "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE1CbUR2ZFJybU1jdFItS0k2eUYxX0FiXzZMNXNJLXplcElQODJHdTVpZ3pBX1lkMmtjYmYxQm5IME41bUswSHlLR2ZOdVZVR3VEd3RN?oc=5",
-  "published": "2026-12-23T19:02:05Z",
-  "fetched": "2026-12-24T03:20:32Z"
- },
- {
-  "id": "ef7afb8b5cad991b",
-  "source": "Geo News",
-  "region": "local",
-  "category": "news",
-  "title": "Disney+ Marvel series after Doomsday: What is Marvel recap, where to watch it",
-  "summary": "",
-  "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOUDVtazZEbVo3U0c4QzFIcmVka2p2dVhqWU95MWc2S1BjLVRoMmJrTm5BdXAyWGxFTERrUnEtNWl0MjVQVFFzcC1GQVBIbmtxTG5fSmVzN1RGT2JZY2dmRUxlcXk4OW15MUlxVFh0TU5lck9ZWWxSTnlScFBzTmZZcWFOcFFiRVFySnhKcGNOX004ZVBZMVRRc2pHSTNIZEE2M2IyODMwYmdsUFE?oc=5",
-  "published": "2026-12-23T19:02:00Z",
-  "fetched": "2026-12-23T23:02:27Z"
- },
- {
-  "id": "8190ffbf19050654",
-  "source": "Al Jazeera",
-  "region": "international",
-  "category": "sports",
-  "title": "England’s Ollie Robinson named cricket’s world number one Test bowler",
-  "summary": "England seamer Ollie Robinson says his rise to top of Test bowling ranking, replacing Mitchell Starc, is 'surreal'.",
-  "link": "https://www.aljazeera.com/sports/2026/12/23/englands-ollie-robinson-named-crickets-world-number-one-test-bowler?traffic_source=rss",
-  "published": "2026-12-23T19:01:05Z",
-  "fetched": "2026-12-23T23:02:26Z"
- },
- {
-  "id": "9fbce89da4f8d0ae",
-  "source": "France 24",
-  "region": "international",
-  "category": "news",
-  "title": "Spain's conservatives take control of new parliament with support from far right",
-  "summary": "Spain's conservative Popular Party took control of both chambers in Spain's newly elected parliament on Wednesday thanks to support from far-right Vox lawmakers, cementing its control over budgets and bills. Cayetana Alvarez de Toledo, a Spanish-French-Argentine marchioness known for her…",
-  "link": "https://www.france24.com/en/europe/20261223-spain-conservatives-take-control-of-new-parliament-with-support-from-far-right",
-  "published": "2026-12-23T19:00:10Z",
-  "fetched": "2026-12-23T23:02:26Z"
- },
- {
-  "id": "ea0c90f924cfa2db",
-  "source": "CNBC",
-  "region": "international",
-  "category": "news",
-  "title": "Why the S&P 500 and Nvidia could be headed for new lows",
-  "summary": "Recent rallies in the S&P 500 and Nvidia could be short-lived, with further downside ahead in early 2027, says investor Todd Gordon.",
-  "link": "https://www.cnbc.com/2026/12/23/why-the-sp-500-and-nvidia-could-be-headed-for-new-lows.html",
-  "published": "2026-12-23T19:00:01Z",
-  "fetched": "2026-12-23T23:02:26Z"
- },
- {
-  "id": "8a85cca4eeba27cf",
-  "source": "92 News",
-  "region": "local",
-  "category": "news",
-  "title": "PM Shehbaz calls for national unity to counter security challenges",
-  "summary": "",
-  "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPenVoNFhDWnVNbmpEbmxHanNqUG1YTjFmOGlnQ25yNk4wYUNacE9DSXdnTk9qM09MTU9JZktvbWhHUXlTaHg2R3lxNHdTcnpudC1IUFZyTG1vaEgwOWdaNjJBczJrbkhSVVBaMFV5eVBLUnpIN2hmTFZKMXdsLURnT09XOGpKVUJKbFNpMFpZRXNTOV8wLVdRVTl6d0xOTGM?oc=5",
-  "published": "2026-12-23T18:56:43Z",
-  "fetched": "2026-12-23T23:02:29Z"
- },
- {
-  "id": "71d2569987c9614b",
-  "source": "Al Jazeera",
-  "region": "international",
-  "category": "news",
-  "title": "World’s richest man Elon Musk increases his wealth by $203bn in 2026",
-  "summary": "The SpaceX CEO's net worth now stands at about $930bn as global wealth inequality continues to rise.",
-  "link": "https://www.aljazeera.com/news/2026/12/23/worlds-richest-man-elon-musk-increases-his-wealth-by-203bn-in-2026?traffic_source=rss",
-  "published": "2026-12-23T18:55:34Z",
-  "fetched": "2026-12-23T23:02:26Z"
- },
- {
-  "id": "a2ea64b69f5809fc",
-  "source": "Al Jazeera",
-  "region": "international",
-  "category": "news",
-  "title": "US new home sales hit four-year low amid mortgage rate spike",
-  "summary": "There are regional disparities in US housing market as sales tumble in Northeast, West and South but rise in Midwest.",
-  "link": "https://www.aljazeera.com/economy/2026/12/23/us-new-home-sales-hit-four-year-low-amid-mortgage-rate-spike?traffic_source=rss",
-  "published": "2026-12-23T18:53:07Z",
-  "fetched": "2026-12-23T23:02:26Z"
- },
- {
-  "id": "11bdbc2a8cd86b6d",
-  "source": "France 24",
-  "region": "international",
-  "category": "news",
-  "title": "How the ‘pink city’ of Toulouse became France’s third largest",
-  "summary": "Since 1901, France's three largest cities haven’t changed: Paris on top, then Marseilles with the Mediterranean at its doorstep and finally Lyon, the former Roman capital. But this year, Toulouse, which once had a fraction of the population of the other cities, has moved into the third spot,…",
-  "link": "https://www.france24.com/en/france/20261223-you-have-heard-of-paris-but-what-about-france-new-third-most-popular-city-toulouse",
-  "published": "2026-12-23T18:49:29Z",
-  "fetched": "2026-12-23T23:02:26Z"
- },
- {
-  "id": "3c883baf023dc9de",
-  "source": "Euronews",
-  "region": "international",
-  "category": "news",
-  "title": "US to decide on first psychedelic depression treatment in 2027",
-  "summary": "The FDA has set a July target date for its decision on a psilocybin-based drug, as research into psychedelic therapies also gains momentum in Europe.",
-  "link": "https://www.euronews.com/2026/12/23/us-to-decide-on-first-psychedelic-depression-treatment-in-2027",
-  "published": "2026-12-23T18:48:06Z",
-  "fetched": "2026-12-23T23:02:26Z"
- },
- {
-  "id": "839d45f8123eec57",
-  "source": "Aaj News",
-  "region": "local",
-  "category": "news",
-  "title": "Govt vs JUI-F Will Political Tensions Escalate? | News Insight with Amir Zia",
-  "summary": "",
-  "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPMzNDaWN0ZEVJbC03MDJEUFJjaU1tV25Tbkdia21oY1ROT1JoOHdjRkRFR2NVcG95bHVkVEVsa2xLcGtIZWMzeXI3dUV5QVpOazZwMXJwNXlkY1d5dnY4ci14RGJDWXQ3VERpcTRkcmwzWUxrdVc3aWhpdzRqUUJKNDhBLWFhR3NTbGVVSzY3ZURFdFdrOEpMeTFMM0ZDNEFFTXh6OTJ0RnhJczdnb1FoaQ?oc=5",
-  "published": "2026-12-23T18:42:07Z",
-  "fetched": "2026-12-23T23:02:30Z"
- },
- {
-  "id": "ee0a3a895ba7af25",
-  "source": "Al Jazeera",
-  "region": "international",
-  "category": "news",
-  "title": "IBU ban on Russian athletes remains in place after CAS ruling",
-  "summary": "Russian biathlon federation fails in Court of Arbitration for Sport challenge over ban during war on Ukraine.",
-  "link": "https://www.aljazeera.com/sports/2026/12/23/ibu-ban-on-russian-athletes-remains-in-place-after-cas-ruling?traffic_source=rss",
-  "published": "2026-12-23T18:39:31Z",
-  "fetched": "2026-12-23T23:02:26Z"
- },
- {
-  "id": "41270a3fd429b073",
-  "source": "Geo News",
-  "region": "local",
-  "category": "news",
-  "title": "SpaceX catches both stages of Starship in mid-air on same mission for first time",
-  "summary": "",
-  "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQeVZocGgxTm12YU0wWk0za29pRlZlTDg1d0l5TndKcWFGUl92Sl9GZmlpdHlFMXVlZ01FTllPUWNpZzFEbV8xNVpReDI2UGd2cWFLUWZBRGZuVFBzX1F4Ym5YaVNVMFlFLV9RcWdwNGFNR3puSDM1UUpENnN2WWNuQ0thTUpaMlo0ZHFydFAzSUlKMW5vUXZ6dVQ3QTlJeHNiZnN3anh4S2JSU09TbzZtQktTSQ?oc=5",
-  "published": "2026-12-23T18:36:00Z",
-  "fetched": "2026-12-24T11:33:54Z"
- },
- {
-  "id": "dac66f31da404826",
-  "source": "Aaj News",
-  "region": "local",
-  "category": "news",
-  "title": "Trends - UAE Royal Family",
-  "summary": "",
-  "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE51WDRFcXlONWRoSDZwQVJDTkpnbG02alUyNkQ4ZzBoU2NTTlFHQTRSOGZ4VGF1NkhxZ1pnYll4ZTF3NkdTRGpmbXd6Y3F6SmVLNWM0aA?oc=5",
-  "published": "2026-12-23T18:33:42Z",
-  "fetched": "2026-12-23T23:02:30Z"
- },
- {
-  "id": "2f9186cd0913c9fe",
-  "source": "Dunya News",
-  "region": "local",
-  "category": "news",
-  "title": "Heavy traffic entry into Islamabad banned from December 24 until further orders",
-  "summary": "",
-  "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNR2RpZWY0MHNlZVlRejZkWEhzcGtXWlNiRFVCb1lrOFhsaTU0Y2xBSU93bURsZ0R2Z1ZvaWVlUkdHYzliSnp6d2psWXZoTW8yUVdXYlp2WmxtcXBaM1lLSC14ZEhPMFFNOGRzQ0lmQ1c3c184UU16aVdRdG5STUNhbjA0TmZrQmwzMUp1Yjc3WkRxQ2RsSG83MXhlZGR0ZGFfZ3pfSzlfeVpWVG5TUmtn0gFWQVVfeXFMT3R4NXRNbURiOVl6WUdkMDJwelJvWUtQaWZMbzZXaDFDb25YdWhEZFVOR2VpLWtKbTF3MWg3N0t4MGVCMndDTmI4VVp3NFZKV1JZN3pyQUE?oc=5",
-  "published": "2026-12-23T18:32:02Z",
-  "fetched": "2026-12-24T11:33:56Z"
- },
- {
-  "id": "1b359672077fd75b",
-  "source": "Samaa",
-  "region": "local",
-  "category": "news",
-  "title": "Sheikh Hasina expected to return to Bangladesh by land on Saturday",
-  "summary": "",
-  "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQLUUzV2hHX1NEYXpxNS1saDYxSDRaNzF5WnA4Q01oWDNVckcxTjFBMTg1WFJ1aEU0Ri1LM04zQTVJY2NjZ1dQRVhMWEJLV2E3WVc2QnV2WEhla1RpX3lCN25aREVid3JLZ2xxSWJCTUpkWVhOS0xTeVVGS0lDcnlERVlHT3Y5eGZGRGE2anBCcmtJWXdtelVUYUEzd1hVN28?oc=5",
-  "published": "2026-12-23T18:30:35Z",
-  "fetched": "2026-12-23T23:02:29Z"
- },
- {
-  "id": "21fe4a110e024bb7",
-  "source": "Al Jazeera",
-  "region": "international",
-  "category": "news",
-  "title": "Did Anglo American bosses hide the cause of Chile’s toxic river spill?",
-  "summary": "Two managers face a criminal complaint after a spill seeped into a river supplying water to 500,00 people in Santiago.",
-  "link": "https://www.aljazeera.com/news/2026/12/23/did-anglo-american-bosses-hide-the-cause-of-chiles-toxic-river-spill?traffic_source=rss",
-  "published": "2026-12-23T18:27:32Z",
-  "fetched": "2026-12-23T23:02:26Z"
- },
- {
-  "id": "5788cbc33102c329",
-  "source": "Express Tribune",
-  "region": "local",
-  "category": "news",
-  "title": "Govt narrows options to redraw administrative map",
-  "summary": "Options include new provinces, regional administrative units and greater district autonomy",
-  "link": "https://tribune.com.pk/story/2647146/govt-narrows-options-to-redraw-administrative-map",
-  "published": "2026-12-23T18:25:51Z",
-  "fetched": "2026-12-24T11:33:57Z"
- },
- {
-  "id": "ca761729633aad30",
-  "source": "ARY News",
-  "region": "local",
-  "category": "news",
-  "title": "Tini Stoessel, Rodrigo De Paul share special moments from wedding",
-  "summary": "Tini Stoessel, Rodrigo De Paul share special moments from wedding",
-  "link": "https://arynews.tv/tini-stoessel-rodrigo-de-paul-share-wedding-special-moments",
-  "published": "2026-12-23T18:25:35Z",
-  "fetched": "2026-12-23T23:02:28Z"
- },
- {
-  "id": "c5f6415b3d913255",
-  "source": "CNBC",
-  "region": "international",
-  "category": "news",
-  "title": "Stocks making the biggest moves midday: Hub Group, Disney, Anthropic, FTAI Aviation & more",
-  "summary": "Follow along as CNBC highlights the biggest moves of the day.",
-  "link": "https://www.cnbc.com/2026/12/23/stocks-making-the-biggest-moves-wednesday-rare-earth-miners-ai-chipmakers-anthropic-more.html",
-  "published": "2026-12-23T18:21:09Z",
-  "fetched": "2026-12-23T23:02:26Z"
- },
- {
-  "id": "f9b3021db3b27a08",
-  "source": "Euronews",
-  "region": "international",
-  "category": "news",
-  "title": "Hezbollah plans further escalation amid Israeli warnings, sources tell Euronews",
-  "summary": "Sources close to Hezbollah told Euronews that the group launched its mobilisation against the Lebanese authorities on 1 December after receiving assurances from Iran that Tehran would not stand idly by in the event of Israeli military intervention.",
-  "link": "https://www.euronews.com/2026/12/23/hezbollah-plans-further-escalation-amid-israeli-warnings-sources-tell-euronews",
-  "published": "2026-12-23T18:15:12Z",
-  "fetched": "2026-12-23T23:02:26Z"
- },
- {
-  "id": "c2a825839c6e8226",
-  "source": "Samaa",
-  "region": "local",
-  "category": "news",
-  "title": "Trump heaps praise on Hollywood legend Clint Eastwood",
-  "summary": "",
-  "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPaFkzU0ZQckxfMGlrQXJ0eU9STFMzRmFuNFNBMGhvcDVoLXJFa0F6NzNKY09FOG0yWW5FdkFxd2QtaEs3R1VvbmtnU2QxY0FyR0wxWXZxOUE5ZVBxNk1hdmI3V04tMm1INVVjV21ySE9QeHJwOEtTWmlyeENrSWdFZmdNSS1UWDYzLW1ITGVB?oc=5",
-  "published": "2026-12-23T18:14:40Z",
-  "fetched": "2026-12-23T23:02:29Z"
  }
 ]
