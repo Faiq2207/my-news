@@ -1,5 +1,729 @@
 [
  {
+  "id": "b8649e4cb3cd8ac5",
+  "region": "local",
+  "category": "news",
+  "title": "President Zardari and Bilawal Reject Karachi Division",
+  "summary": "President Asif Ali Zardari and PPP Chairman Bilawal Bhutto-Zardari have strongly opposed the separation of Karachi from Sindh.",
+  "paragraphs": [
+   "According to Dawn and Aaj News, President Asif Ali Zardari stated that Karachi is the jugular vein and lifeline of Sindh and cannot be separated. Addressing a public gathering, Zardari vowed to stand firm against any division and declared he would never sign against Sindh, with 92 News reporting his remark that he would rather face execution or poison than allow a new province.",
+   "Dawn and ARY News reported that PPP Chairman Bilawal Bhutto-Zardari echoed these sentiments at Garhi Khuda Bakhsh, asserting that his party will not allow the restructuring of Sindh. Meanwhile, Information Minister Attaullah Tarar criticized PPP leaders for emotional speeches regarding the potential creation of a Karachi province, as noted by Dawn."
+  ],
+  "sources": [
+   {
+    "source": "Dawn",
+    "title": "Tarar takes exception to 'emotional' PPP speeches against possible Karachi province",
+    "link": "https://www.dawn.com/news/2054183/tarar-takes-exception-to-emotional-ppp-speeches-against-possible-karachi-province",
+    "published": "2026-12-27T19:26:04Z",
+    "used_text": "Information Minister Attaullah Tarar on Sunday took exception to PPP leaders’ “emotional speeches” after they reiterated their firm opposition to the separation of Karachi from Sindh. Tarar’s statement came shortly after President Asif Ali Zardari and PPP Chairman Bilawal Bhutto-Zardari wrapped up…"
+   },
+   {
+    "source": "Aaj News",
+    "title": "President Zardari Rejects Division of Karachi | 10PM HEADLINES 27 DEC 2026",
+    "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE1KVXlNWjlWN1lJYy1FVmpDUDVJU0Y2VnBRM1NtY1YzcXg0QWVLZW1sT3hGRVFYbzVEMHlQc1djZk96aTc4RkFGQjd2UnI0MWJuNUpn?oc=5",
+    "published": "2026-12-27T17:57:07Z",
+    "used_text": ""
+   },
+   {
+    "source": "Aaj News",
+    "title": "Karachi Is Sindh's Lifeline, Says President Zardari",
+    "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTFBEWVF4Skh5T1h3aGpDZFFkLWNVRXdjQUVSWGNLa0dZaVR1VWdiVHdlY1hOWDBFYndoSlotYVdnSUgxdkRRVWszQ1FPMU5FQ3J5MlhJ?oc=5",
+    "published": "2026-12-27T17:57:07Z",
+    "used_text": ""
+   },
+   {
+    "source": "Dawn",
+    "title": "'Karachi jugular vein of Sindh': President Zardari breaks silence on ongoing provinces debate",
+    "link": "https://www.dawn.com/news/2054154/karachi-jugular-vein-of-sindh-president-zardari-breaks-silence-on-ongoing-provinces-debate",
+    "published": "2026-12-27T17:02:32Z",
+    "used_text": "Key takeaways: President Zardari vows to stand firm against Karachi’s separation from Sindh, favours dialogue Bilawal says ‘ will not allow ’ Sindh’s restructuring come what may President, PPP chairman ‘ ready ’ for devolution of powers to local bodies Bilawal backs calls for giving GB provincial…"
+   },
+   {
+    "source": "Dawn",
+    "title": "President Zardari terms Karachi ‘jugular vein’ of Sindh, says cannot be separated",
+    "link": "https://www.dawn.com/news/2054154/president-zardari-terms-karachi-jugular-vein-of-sindh-says-cannot-be-separated",
+    "published": "2026-12-27T16:13:43Z",
+    "used_text": "In his first public remarks on the ongoing debate on new administrative units, President Asif Ali Zardari voiced his opposition to the possible creation of a Karachi province by separating it from Sindh. President Zardari and his son, PPP Chairman Bilawal Bhutto-Zardari, addressed a public rally in…"
+   },
+   {
+    "source": "92 News",
+    "title": "Karachi is Sindh’s jugular vein, can’t be separated: Zardari",
+    "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPcjhvb2h3WTFSWDJ4NWM4UWVvUjAzUE4xUVRUMndrSWEtRkU5OVJVUFJLN015X21JbThMVmJuVnVPbnJrRmN1MS1maUVQQmtwV0FCN3RRdS0xOFl6MlZXQ1A4TDRLVGhCY2hVQTZxdmIwX29MSkZhUnAyT2lEaU5iUWpoTmphaDNwVTRFWXppbWhVZw?oc=5",
+    "published": "2026-12-27T15:54:44Z",
+    "used_text": ""
+   },
+   {
+    "source": "92 News",
+    "title": "Send me to gallows or poison me, but we won’t allow new province in Sindh: Bilawal",
+    "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOLXB4QlJEOWRRTTYwLTVBdmNkVzA2TWhyelQtYkJjQWRrN3JtN1liUnNaV1RMU0tpb01RQXZla0trQmNQanlJX0t5Qm9VNThtU2xDUi01bGpuTmdsMWFLQW5sMG5IUXRheWtKZ3gtcUdBbVhEQm00LWJ0ZU5PV1plb1p1S19RTkQ4VkQ0UVBPTUM4M0J5RnpFa2VlMURqTmlVUkdhWm50U0dvYUs2ZTE0RA?oc=5",
+    "published": "2026-12-27T15:36:35Z",
+    "used_text": ""
+   },
+   {
+    "source": "ARY News",
+    "title": "President Zardari opposes separate Karachi province, vows never to sign against Sindh",
+    "link": "https://arynews.tv/president-zardari-opposes-separate-karachi-province-vows-never-to-sign-against-sindh",
+    "published": "2026-12-27T15:35:29Z",
+    "used_text": "President Zardari opposes separate Karachi province, vows never to sign against Sindh"
+   },
+   {
+    "source": "ARY News",
+    "title": "PPP won’t allow creation of new provinces in Sindh, Says Bilawal at Garhi Khuda Bakhsh",
+    "link": "https://arynews.tv/ppp-wont-allow-creation-of-new-provinces-in-sindh-says-bilawal-at-garhi-khuda-bakhsh",
+    "published": "2026-12-27T15:14:08Z",
+    "used_text": "PPP won’t allow creation of new provinces in Sindh, Says Bilawal at Garhi Khuda Bakhsh"
+   }
+  ],
+  "created": "2026-12-27T19:41:56Z",
+  "url": "a/2026-12-27-president-zardari-and-bilawal-reject-karachi-division-b864.html"
+ },
+ {
+  "id": "39a8d5a5b11f9881",
+  "region": "local",
+  "category": "news",
+  "title": "Chenab River in Low Flood Following Rains and Indian Water Release",
+  "summary": "The Chenab river reached low flood levels at multiple Punjab headworks following rainfall and water release from India.",
+  "paragraphs": [
+   "According to Dawn, the Chenab river at Marala, Khanki, and Qadirabad headworks entered a low flood stage on Sunday. The rise in water level was attributed to rainfall in catchment areas across Pakistan and India, alongside the release of water from India's Salal Dam.",
+   "A senior official of the Punjab Irrigation Department confirmed the low flood status at the Marala and Khanki headworks, while Samaa reported that the Provincial Disaster Management Authority (PDMA) issued an alert to relevant Punjab districts regarding the situation."
+  ],
+  "sources": [
+   {
+    "source": "Dawn",
+    "title": "Chenab in low flood at Punjab headworks after rains, release of water from India",
+    "link": "https://www.dawn.com/news/2054143/chenab-in-low-flood-at-punjab-headworks-after-rains-release-of-water-from-india",
+    "published": "2026-12-27T17:15:40Z",
+    "used_text": "LAHORE: The Chenab river at Marala, Khanki and Qadirabad headworks was in low flood on Sunday following an increase in its water level due to rainfall in the catchment areas of Pakistan and India and the release of water from India’s Salal Dam. According to the Flood Forecasting Division’s website…"
+   },
+   {
+    "source": "Dawn",
+    "title": "Chenab at Punjab's Marala and Khanki in low flood after rains, release of water from India",
+    "link": "https://www.dawn.com/news/2054143/chenab-at-punjabs-marala-and-khanki-in-low-flood-after-rains-release-of-water-from-india",
+    "published": "2026-12-27T12:12:10Z",
+    "used_text": "LAHORE: The Chenab river at Marala and Khanki headworks was in low flood on Sunday following an increase in its water level due to rainfall in the catchment areas of Pakistan and India and the release of water from India’s Salal Dam. A senior official of the Punjab Irrigation Department confirmed…"
+   },
+   {
+    "source": "Samaa",
+    "title": "Chenab at low flood level; PDMA issues alert to Punjab districts",
+    "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQZGNEdDVTbFpXd2h0NXM4OFI3M2pNSmVEaElVaWwwaUl4T2lKbF9TSTlpQnYyWW0wczZ5aTdUTDFfNHlfNmo1Q3Q1YzdUV0o0STQ1VkZOVTNPRkRpQ3ZmcHZONGhYQVVuNlJUV2prODNjdmlHa3kyaWQyTkpxQ3lsWEYyOVBaUGx3RE13RTJyYThKUW0ycmhkMnFnVQ?oc=5",
+    "published": "2026-12-27T09:44:51Z",
+    "used_text": ""
+   }
+  ],
+  "created": "2026-12-27T19:41:56Z",
+  "url": "a/2026-12-27-chenab-river-in-low-flood-following-rains-and-indian-39a8.html"
+ },
+ {
+  "id": "3ec274e11d199b9b",
+  "region": "local",
+  "category": "news",
+  "title": "Privatisation Commission Unveils Framework for Power Distribution Companies",
+  "summary": "The Privatisation Commission has detailed post-privatisation regulatory reforms for three power distribution companies.",
+  "paragraphs": [
+   "Ahead of the planned privatisation of three power distribution companies before the end of the 2026-27 fiscal year, the Privatisation Commission released details of a proposed post-privatisation regulatory framework, according to Dawn.",
+   "Samaa reported that the government officially approved key power sector reforms following the decision to advance the privatisation of these distribution companies, aiming to transform the country's power distribution system."
+  ],
+  "sources": [
+   {
+    "source": "Dawn",
+    "title": "Commission proposes post-privatisation reforms to alleviate power distribution issues",
+    "link": "https://www.dawn.com/news/2054165/commission-proposes-post-privatisation-reforms-to-alleviate-power-distribution-issues",
+    "published": "2026-12-27T15:59:17Z",
+    "used_text": "ISLAMABAD: Ahead of the privatisation of three power distribution companies (Discos) before the end of fiscal year 2026-27, the Privatisation Commission on Sunday unveiled details of the proposed post-privatisation regulatory framework, which aims to transform the country’s ailing power…"
+   },
+   {
+    "source": "Samaa",
+    "title": "Govt approves key power sector reforms after distribution companies' privatisation",
+    "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxOT2VpYm9LQi1wb3Nkb0hqdTE4c0NzZTlfZFB6ZzhGQzJ1TEJkdGdXNWthREdZS1JTdkFGWnY1cmY2M1VzUEljOV9JSmV0LURYZWpBcl9MVzZPNXhHNzkydFAxWmtvNVNadDU1RHBvOE42aTBtdlpfb3g3ZXY1RGJVY1c5c0hmZXE1VkVWNWxQbER5Wnc1YVFYeFNKZ2hkSnFMekg4cHpIQ3lHVWhaR0wzZlUtX3RoT0FMbjdoSlRhMUVYLXM5Wnc?oc=5",
+    "published": "2026-12-27T10:23:34Z",
+    "used_text": ""
+   }
+  ],
+  "created": "2026-12-27T19:41:56Z",
+  "url": "a/2026-12-27-privatisation-commission-unveils-framework-for-power-distribution-companies-3ec2.html"
+ },
+ {
+  "id": "ec7c31088e9db52b",
+  "region": "local",
+  "category": "news",
+  "title": "TikToker Nadeem Mubarak Booked Over Misinformation and NCCIA Team Assault",
+  "summary": "The NCCIA booked a prominent TikToker and a social media user over misleading content and assaulting officials.",
+  "paragraphs": [
+   "According to Dawn, the National Cyber Crime Investigation Agency (NCCIA) in Lahore registered a case against TikToker Nadeem Mubarak, known as Nadeem Naniwala, alongside an unidentified user of the X account 'Balochistan Facts'.",
+   "Dawn reported that the individuals were booked for allegedly disseminating misleading information and anti-state content on social media, as well as assaulting an NCCIA team in Lahore."
+  ],
+  "sources": [
+   {
+    "source": "Dawn",
+    "title": "TikToker booked over 'disseminating misinformation' on social media, assaulting NCCIA Lahore team",
+    "link": "https://www.dawn.com/news/2054150/tiktoker-booked-over-disseminating-misinformation-on-social-media-assaulting-nccia-lahore-team",
+    "published": "2026-12-27T12:47:08Z",
+    "used_text": "LAHORE: The National Cyber Crime Investigation Agency (NCCIA) on Sunday booked TikToker Nadeem Mubarak, known as Nadeem Naniwala, and an unidentified user of the X account ‘Balochistan Facts’ over allegedly disseminating misleading information and anti-state content on social media. However, the…"
+   }
+  ],
+  "created": "2026-12-27T19:41:56Z",
+  "url": "a/2026-12-27-tiktoker-nadeem-mubarak-booked-over-misinformation-and-nccia-team-ec7c.html"
+ },
+ {
+  "id": "e6bdcfb83af7befc",
+  "region": "local",
+  "category": "news",
+  "title": "Pakistan and Muslim Nations Raise Alarm Over Border Situation with Sudan",
+  "summary": "Pakistan and several other Muslim nations have expressed deep concern regarding border security issues involving Sudan.",
+  "paragraphs": [
+   "According to Samaa and the Express Tribune, Pakistan alongside five other Muslim countries raised serious alarm concerning the security situation along Sudan's borders.",
+   "The Express Tribune noted that a joint statement specifically highlighted concerns over Rapid Support Forces (RSF) fighters crossing from Ethiopia into Sudan, calling for strict border security, non-interference, and full respect for Sudan's sovereignty."
+  ],
+  "sources": [
+   {
+    "source": "Samaa",
+    "title": "Pakistan, five other Muslim countries raise alarm over Sudan border situation",
+    "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQWGZ3djRTN2lxLUNITFhHSnhZSWJXSktXUDZPUW5xWGd6TEY0b2RTNnZBNEl4dF85Vy1QUFhkMUtRVV93NVZ6Z0NVc1NSYWQ5ZF9ldXBvQVBfemhKQzF3WEhYYTVBdVp6UGdyQUZpUmlaSUlIdUN2bXNDOHdaemQ2NlFINDVFdnVndUh1RU9aYjJRTXVkd3I2M2J0LVhnRmtuLXVmZUN3MmVabXJT?oc=5",
+    "published": "2026-12-27T16:44:16Z",
+    "used_text": ""
+   },
+   {
+    "source": "Express Tribune",
+    "title": "Pakistan, five countries express concern over RSF fighters crossing from Ethiopia into Sudan",
+    "link": "https://tribune.com.pk/story/2647677/pakistan-five-other-muslim-countries-warn-against-escalation-after-reported-rsf-entry-into-sudan",
+    "published": "2026-12-27T11:56:20Z",
+    "used_text": "Joint statement calls for border security, non-interference and respect for Sudan's sovereignty"
+   }
+  ],
+  "created": "2026-12-27T19:41:56Z",
+  "url": "a/2026-12-27-pakistan-and-muslim-nations-raise-alarm-over-border-situation-e6bd.html"
+ },
+ {
+  "id": "d6f763868f85a139",
+  "region": "local",
+  "category": "news",
+  "title": "Petroleum Minister Announces Transparent Public LPG Bidding for January",
+  "summary": "The petroleum ministry will initiate a transparent bidding process for liquefied petroleum gas next month.",
+  "paragraphs": [
+   "According to Dawn, Petroleum Minister Ali Pervaiz Malik announced during a media briefing on Sunday that the bidding process for liquefied petroleum gas (LPG) is scheduled to begin in January.",
+   "Dawn reported that this upcoming auction follows earlier directives issued this month by Prime Minister Shehbaz Sharif instructing the petroleum ministry to restart the process to ensure a transparent public auction for the entire supply."
+  ],
+  "sources": [
+   {
+    "source": "Dawn",
+    "title": "'Transparent' LPG bidding process to begin next month, petroleum minister says",
+    "link": "https://www.dawn.com/news/2054141/transparent-lpg-bidding-process-to-begin-next-month-petroleum-minister-says",
+    "published": "2026-12-27T10:07:11Z",
+    "used_text": "The bid­­d­ing process for liquefied petro­leum gas (LPG) would begin in January, Petroleum Minister Ali Pervaiz Malik told the media on Sunday. Earlier this month, Prime Minister Shehbaz Sharif directed the petroleum ministry to restart the process for a transparent public auction of the entire…"
+   }
+  ],
+  "created": "2026-12-27T19:41:56Z",
+  "url": "a/2026-12-27-petroleum-minister-announces-transparent-public-lpg-bidding-for-january-d6f7.html"
+ },
+ {
+  "id": "7ce3453ad869b8c8",
+  "region": "local",
+  "category": "news",
+  "title": "Undocumented Afghan Nationals Arrested in Pindi and Security Focus Highlighted",
+  "summary": "Law enforcement continues actions against undocumented individuals while officials stress anti-terrorism efforts.",
+  "paragraphs": [
+   "According to Samaa, local authorities arrested seven more undocumented Afghan nationals from Rawalpindi during ongoing security operations.",
+   "In a related development regarding regional security and governance, ARY News reported that Khyber Pakhtunkhwa Governor emphasized that the ongoing fight against terrorism remains the sole and primary objective for the province."
+  ],
+  "sources": [
+   {
+    "source": "Samaa",
+    "title": "Seven more undocumented Afghans arrested from Pindi",
+    "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPTU1TaXNpSW8yeXNKMnZheWlyV3FPa29lMkM2Ml9kRnFlZkExcE9mSGJtUDBldTY0NzJrWUktcE1MQlpWTjJwdF8wRExwRVhrRTl3YmdLQ0cxbExLVjU4QnFBaGVRcGwtMkdrU2hvNHBkdDlRSW1hMTMzNktrT2NIcVhnNjZjdXBlcm5v?oc=5",
+    "published": "2026-12-27T18:54:51Z",
+    "used_text": ""
+   },
+   {
+    "source": "ARY News",
+    "title": "Fight against terrorism is only objective, says Governor KP",
+    "link": "https://arynews.tv/fight-against-terrorism-only-objective-governor-kp",
+    "published": "2026-12-27T10:49:20Z",
+    "used_text": "Fight against terrorism is only objective, says Governor KP"
+   }
+  ],
+  "created": "2026-12-27T19:41:56Z",
+  "url": "a/2026-12-27-undocumented-afghan-nationals-arrested-in-pindi-and-security-focus-7ce3.html"
+ },
+ {
+  "id": "6d1f2c13b538f084",
+  "region": "local",
+  "category": "sports",
+  "title": "Pakistan's Test Cricket Challenges Highlighted Amid PSL Spotlight",
+  "summary": "Commentary points to Pakistan's need to address Test cricket struggles while Twenty20 leagues dominate attention.",
+  "paragraphs": [
+   "According to Dawn, Pakistan faces a pressing need to resolve its ongoing Test cricket struggles even as attention shifts heavily toward Twenty20 league cricket.",
+   "Dawn reported that media discussions have focused on international players joining the Pakistan Super League, with franchises offering exceptionally lucrative deals to prominent professionals while the national team's red-ball form remains in flux."
+  ],
+  "sources": [
+   {
+    "source": "ARY News",
+    "title": "Jessica Biel gets honest feedback from her two sons",
+    "link": "https://arynews.tv/jessica-biel-gets-honest-feedback-from-her-two-sons",
+    "published": "2026-12-27T19:36:30Z",
+    "used_text": "Jessica Biel gets honest feedback from her two sons"
+   },
+   {
+    "source": "Dawn",
+    "title": "Pakistan needs to fix its Test cricket woes amid PSL spotlight",
+    "link": "https://www.dawn.com/news/2054167/pakistan-needs-to-fix-its-test-cricket-woes-amid-psl-spotlight",
+    "published": "2026-12-27T15:30:44Z",
+    "used_text": ""
+   },
+   {
+    "source": "Dawn",
+    "title": "COMMENT: Pakistan needs to fix Test cricket woes amid PSL spotlight",
+    "link": "https://www.dawn.com/news/2053993/comment-pakistan-needs-to-fix-test-cricket-woes-amid-psl-spotlight",
+    "published": "2026-12-27T15:22:22Z",
+    "used_text": "Twenty20 league cricket is in flux these days. Media organisations are churning out story after story on international Twenty20 players joining the Pakistan Super League (PSL) whose franchises in a jaw-dropping stance are offering ultra-lucrative deals to prominent professionals. Keeping in view…"
+   }
+  ],
+  "created": "2026-12-27T19:41:56Z",
+  "url": "a/2026-12-27-pakistan-s-test-cricket-challenges-highlighted-amid-psl-spotlight-6d1f.html"
+ },
+ {
+  "id": "7acf035fb862aaed",
+  "region": "international",
+  "category": "news",
+  "title": "Serbia Concludes Presidential Election as Student-Backed Candidate Leads",
+  "summary": "Serbia has finished voting in a presidential election where student-supported chemistry professor Radomir Saicic is viewed as the frontrunner.",
+  "paragraphs": [
+   "Voting wrapped up and ballot counting began on Sunday in Serbia's presidential race, according to France 24 and DW. Chemistry professor Radomir Saicic, who is backed by a student-led movement, is widely regarded as the leading contender. DW reported that the three-way contest also features former Prime Minister Ivica Dacic and businessman Bogoljub Karic.",
+   "The vote occurred two months after the student movement won against long-ruling nationalists in parliamentary elections, France 24 noted. Euronews and France 24 also reported that the election followed a December 12 blast at an arms and explosives factory in Baric that left at least 20 people dead and injured over 1,700 others."
+  ],
+  "sources": [
+   {
+    "source": "France 24",
+    "title": "Polls close in Serbia's presidential election with student-backed candidate seen as favorite",
+    "link": "https://www.france24.com/en/europe/20261227-polls-close-in-serbia-s-presidential-election-with-student-backed-candidate-seen-as-favorite",
+    "published": "2026-12-27T19:33:40Z",
+    "used_text": "Serbia began counting votes Sunday in a presidential election in which Radomir Saicic, a chemistry professor backed by a student-led movement, is widely seen as the front-runner two months after the movement's victory over long-ruling nationalists in parliamentary elections. The three-way race was…"
+   },
+   {
+    "source": "DW",
+    "title": "Serbia: Voting wraps up as country awaits new president",
+    "link": "https://www.dw.com/en/serbia-voting-wraps-up-as-country-awaits-new-president/a-80299723?maca=en-rss-en-all-1573-rdf",
+    "published": "2026-12-27T19:13:00Z",
+    "used_text": "Polls have closed in Serbia's presidential vote, with chemistry professor Radomir Saicic being the favorite to claim the post in a three-way race between him, ex-PM Ivica Dacic and businessman Bogoljub Karic."
+   },
+   {
+    "source": "France 24",
+    "title": "Inside the student movement reshaping Serbia",
+    "link": "https://www.france24.com/en/video/20261227-inside-the-student-movement-reshaping-serbia",
+    "published": "2026-12-27T19:06:15Z",
+    "used_text": "Serbians voted for a new president this Sunday, two months after a student-backed movement swept to victory in parliamentary elections. What is it that made their campaign work? For more, FRANCE 24 spoke to political consultant Dušan Milenković."
+   },
+   {
+    "source": "France 24",
+    "title": "Voting underway in Serbia",
+    "link": "https://www.france24.com/en/voting-underway-in-serbia",
+    "published": "2026-12-27T13:16:36Z",
+    "used_text": "Serbians are heading to the polls this Sunday to elect a new president, two months after a student-backed movement swept to victory in parliamentary elections. Its candidate, chemistry professor Radomir Saičić, is the frontrunner in a three-way race, which former leader Aleksandar Vučić’s party is…"
+   },
+   {
+    "source": "France 24",
+    "title": "Serbia to choose a president",
+    "link": "https://www.france24.com/en/serbia-to-choose-a-president",
+    "published": "2026-12-27T11:16:30Z",
+    "used_text": "Serbians are heading to the polls this Sunday to elect their next president, as a student-led movement seeks to build on its historic victory over the long-ruling nationalist party in October’s parliamentary elections. Radomir Saicic, backed by the Student List movement, is the frontrunner for the…"
+   },
+   {
+    "source": "Euronews",
+    "title": "Serbians head to the polls as voting gets underway in presidential election",
+    "link": "https://www.euronews.com/2026/12/27/serbians-head-to-the-polls-as-voting-gets-underway-in-presidential-election",
+    "published": "2026-12-27T10:36:35Z",
+    "used_text": "The vote comes two weeks after a deadly blast at an explosives factory killed at least 20 people and injured more than 1,700 others."
+   },
+   {
+    "source": "DW",
+    "title": "Serbia votes for president in shadow of factory blasts",
+    "link": "https://www.dw.com/en/serbia-votes-for-president-in-shadow-of-factory-blasts/a-80299723?maca=en-rss-en-all-1573-rdf",
+    "published": "2026-12-27T09:46:00Z",
+    "used_text": "Radomir Saicic, a prominent figure in the student protest movement, is widely seen as the frontrunner for the presidency."
+   },
+   {
+    "source": "France 24",
+    "title": "Serbia votes for new president in wake of deadly arms factory blast",
+    "link": "https://www.france24.com/en/europe/20261227-polls-open-in-serbian-presidential-vote-after-deadly-factory-blasts-overshadow-campaign",
+    "published": "2026-12-27T07:54:49Z",
+    "used_text": "Polls opened on Sunday in Serbia for a presidential election with a student-led movement seeking to cement its historic October electoral victory over the long-ruling nationalist party. The race has seen little visible campaigning since the December 12 blast in the town of Baric that killed at…"
+   }
+  ],
+  "created": "2026-12-27T19:41:56Z",
+  "url": "a/2026-12-27-serbia-concludes-presidential-election-as-student-backed-candidate-leads-7acf.html"
+ },
+ {
+  "id": "60f8a5ca905aec3c",
+  "region": "international",
+  "category": "news",
+  "title": "Ebola Epidemic Surges Past 14,000 Cases in DR Congo",
+  "summary": "The Democratic Republic of the Congo faces its deadliest Ebola epidemic as reported cases approach 14,000 with more than 7,000 deaths.",
+  "paragraphs": [
+   "The Democratic Republic of the Congo is confronting the deadliest Ebola epidemic in its history, with Euronews reporting that the virus has claimed over 7,000 lives from nearly 14,000 cases. Al Jazeera separately noted that Ebola cases climbed sharply to 14,000, calling it the country's fastest-growing outbreak.",
+   "Containment efforts in the eastern portion of the country have been severely complicated by fighting and ongoing insecurity, according to Euronews. Demonstrating the dangers faced by healthcare providers, Al Jazeera reported that a nurse recently survived an attack on a DR Congo clinic where they were nearly burned alive."
+  ],
+  "sources": [
+   {
+    "source": "Al Jazeera",
+    "title": "Ebola cases soar to 14,000 in DR Congo",
+    "link": "https://www.aljazeera.com/news/2026/12/27/ebola-cases-soar-to-14000-in-dr-congo?traffic_source=rss",
+    "published": "2026-12-27T18:01:45Z",
+    "used_text": "A sharp surge from the previous day's numbers and the latest in the country's fastest-growing Ebola outbreak."
+   },
+   {
+    "source": "Euronews",
+    "title": "Ebola epidemic claims over 7,000 lives from nearly 14,000 cases in DR Congo",
+    "link": "https://www.euronews.com/2026/12/27/ebola-epidemic-claims-over-7000-lives-from-nearly-14000-cases-in-dr-congo",
+    "published": "2026-12-27T17:22:03Z",
+    "used_text": "The epidemic is the deadliest in the country's history, with fighting and insecurity complicating efforts to contain the virus in the east."
+   },
+   {
+    "source": "Al Jazeera",
+    "title": "Nurse survives DR Congo clinic attack as Ebola cases soar",
+    "link": "https://www.aljazeera.com/video/newsfeed/2026/12/27/nurse-survives-dr-congo-clinic-attack-as-ebola-cases-soar?traffic_source=rss",
+    "published": "2026-12-27T11:34:26Z",
+    "used_text": "A nurse survived almost being burnt alive, in an attack on a clinic in DR Congo."
+   }
+  ],
+  "created": "2026-12-27T19:41:56Z",
+  "url": "a/2026-12-27-ebola-epidemic-surges-past-14-000-cases-in-dr-60f8.html"
+ },
+ {
+  "id": "fdc507d0c7f1d1e2",
+  "region": "international",
+  "category": "news",
+  "title": "Hezbollah Mourns Top Military Commander Killed in Israeli Strike",
+  "summary": "Hezbollah has held a funeral procession for its military chief of staff following an Israeli air strike south of Beirut.",
+  "paragraphs": [
+   "Crowds assembled south of Beirut for the funeral procession of Hezbollah's top military commander, following his death in an Israeli strike, BBC News and Al Jazeera reported. France 24, CNBC, and other sources identified the slain military chief of staff as Bilal Abu Issa, with CNBC giving his full name as Mohammed Ali Sharf.",
+   "The Israeli military stated that it targeted Abu Issa at a hideout in Mount Lebanon because he posed an immediate threat, France 24 reported. Following the killing, Israel launched airstrikes across eastern Lebanon's Bekaa Valley after ordering residents to evacuate, according to DW and Al Jazeera. Lebanese President Joseph Aoun denounced the actions as a dangerous escalation and sovereignty violation, Al Jazeera reported."
+  ],
+  "sources": [
+   {
+    "source": "BBC News",
+    "title": "'This is a show of defiance': Crowds gather for Hezbollah commander's funeral procession",
+    "link": "https://www.bbc.co.uk/news/videos/cmjrr8nyyrjyo?at_medium=RSS&at_campaign=rss",
+    "published": "2026-12-27T16:40:24Z",
+    "used_text": "The funeral comes after Israel's military assassinated Hezbollah's top military commander in an air strike to the south of Beirut."
+   },
+   {
+    "source": "Al Jazeera",
+    "title": "Hezbollah holds funeral for commander killed in Israeli strike",
+    "link": "https://www.aljazeera.com/video/newsfeed/2026/12/27/hezbollah-holds-funeral-for-commander-killed-in-israeli-strike?traffic_source=rss",
+    "published": "2026-12-27T16:17:30Z",
+    "used_text": "Hezbollah supporters gathered for the funeral of the military chief of staff killed in an Israeli strike."
+   },
+   {
+    "source": "France 24",
+    "title": "Hezbollah commander killed near Beirut",
+    "link": "https://www.france24.com/en/hezbollah-commander-killed-near-beirut",
+    "published": "2026-12-27T13:36:18Z",
+    "used_text": "The Israeli military says it has killed Hezbollah’s top military commander in an air strike south of Beirut. The IDF said it targeted Bilal Abu Issa, the Iran-backed group’s chief of staff, at a hideout in the Mount Lebanon area, describing him as an immediate threat. Hezbollah confirmed the death…"
+   },
+   {
+    "source": "NHK World",
+    "title": "Israel kills Hezbollah's military chief | NHK WORLD-JAPAN News",
+    "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE5jR1N6dm9kSHdHblA2ckxCcll1bXAwVi1JemVrczlGYU11cC1hekdUMWE5X2s5OG9MSGZVZndqYW1SWmJmcktWY2xYcUxBaElXUk1PbnQwUmlRU0dOenRET0t6WQ?oc=5",
+    "published": "2026-12-27T13:29:21Z",
+    "used_text": ""
+   },
+   {
+    "source": "Al Jazeera",
+    "title": "Israel pounds Lebanon’s Bekaa after killing top Hezbollah commander",
+    "link": "https://www.aljazeera.com/news/2026/12/27/israel-pounds-lebanons-bekaa-after-killing-top-hezbollah-commander?traffic_source=rss",
+    "published": "2026-12-27T11:24:35Z",
+    "used_text": "President Joseph Aoun condemns attacks as a 'dangerous escalation and a flagrant violation of Lebanon's sovereignty'."
+   },
+   {
+    "source": "Al Jazeera",
+    "title": "Israel launches wave of attacks on eastern Lebanon’s Bekaa Valley",
+    "link": "https://www.aljazeera.com/video/newsfeed/2026/12/27/israel-launches-wave-of-attacks-on-eastern-lebanons-bekaa-valley?traffic_source=rss",
+    "published": "2026-12-27T11:16:44Z",
+    "used_text": "Video captured the moment Israeli air strikes hit a building in the village of Nabi Chit in eastern Lebanon."
+   },
+   {
+    "source": "DW",
+    "title": "Israel hits east Lebanon after strike kills Hezbollah leader",
+    "link": "https://www.dw.com/en/israel-hits-east-lebanon-after-strike-kills-hezbollah-leader/a-80300556?maca=en-rss-en-all-1573-rdf",
+    "published": "2026-12-27T10:53:00Z",
+    "used_text": "Israel has carried out airstrikes in Lebanon's eastern Bekaa Valley after telling residents to evacuate. The attacks come a day after an Israeli strike killed a senior Hezbollah commander near Beirut."
+   },
+   {
+    "source": "France 24",
+    "title": "Hezbollah confirms death of chief of staff in Israeli strike",
+    "link": "https://www.france24.com/en/hezbollah-confirms-death-of-chief-of-staff-in-israeli-strike",
+    "published": "2026-12-27T09:31:58Z",
+    "used_text": "The Israeli military says it has killed Hezbollah’s top military commander in an air strike south of Beirut. The IDF said it targeted Bilal Abu Issa, the Iran-backed group’s chief of staff, at a hideout in the Mount Lebanon area, describing him as an immediate threat. Hezbollah confirmed the death…"
+   },
+   {
+    "source": "Al Jazeera",
+    "title": "Israel kills Hezbollah commander, Lebanon protests suspended: What we know",
+    "link": "https://www.aljazeera.com/news/2026/12/27/israel-kills-hezbollah-commander-lebanon-protests-suspended-what-we-know?traffic_source=rss",
+    "published": "2026-12-27T09:15:20Z",
+    "used_text": "The killing of Hajj Abu Issa comes amid the group's widespread protests against the Lebanese government."
+   },
+   {
+    "source": "CNBC",
+    "title": "Israeli military kills Hezbollah commander, group says",
+    "link": "https://www.cnbc.com/2026/12/27/israeli-military-kills-hezbollah-commander-group-says.html",
+    "published": "2026-12-27T07:53:10Z",
+    "used_text": "Hezbollah said its military commander Abu Issa, whose full name was Mohammed Ali Sharf, was killed in an Israeli strike on Mount Lebanon."
+   }
+  ],
+  "created": "2026-12-27T19:41:56Z",
+  "url": "a/2026-12-27-hezbollah-mourns-top-military-commander-killed-in-israeli-strike-fdc5.html"
+ },
+ {
+  "id": "04dceb94027e9767",
+  "region": "international",
+  "category": "news",
+  "title": "Tensions Mount Over Sheikh Hasina's Planned Return to Bangladesh",
+  "summary": "Rival protests have erupted as Bangladesh warns that former Prime Minister Sheikh Hasina will face arrest upon returning from India.",
+  "paragraphs": [
+   "Rival groups of demonstrators have mobilized across Bangladesh over plans by ousted Prime Minister Sheikh Hasina to return from her exile in India, Al Jazeera reported. Her political party announced that she intends to cross the border on Monday, France 24 reported.",
+   "Bangladeshi authorities have warned that Hasina faces immediate arrest if she attempts to enter the nation, according to France 24. France 24 further reported that the former leader has already been sentenced to death in absentia for crimes against humanity linked to a deadly crackdown."
+  ],
+  "sources": [
+   {
+    "source": "Al Jazeera",
+    "title": "Rival protests erupt in Bangladesh over Hasina’s return plans",
+    "link": "https://www.aljazeera.com/video/newsfeed/2026/12/27/rival-protests-erupt-in-bangladesh-over-hasinas-return-plans?traffic_source=rss",
+    "published": "2026-12-27T18:46:51Z",
+    "used_text": "Rival protesters have mobilised in Bangladesh as Sheikh Hasina plans to return from exile in India."
+   },
+   {
+    "source": "France 24",
+    "title": "Hasina faces arrest threat from Bangladeshi government",
+    "link": "https://www.france24.com/en/hasina-faces-arrest-threat-from-bangladeshi-government",
+    "published": "2026-12-27T15:59:07Z",
+    "used_text": "Bangladesh is warning that ousted Prime Minister Sheikh Hasina will be arrested immediately if she attempts to return from exile in India. Her party says she plans to cross the border on Monday, despite having been sentenced to death in absentia for crimes against humanity over a deadly crackdown…"
+   },
+   {
+    "source": "France 24",
+    "title": "Ex PM Hasina to return to Bangladesh",
+    "link": "https://www.france24.com/en/ex-pm-hasina-to-return-to-bangladesh",
+    "published": "2026-12-27T13:17:31Z",
+    "used_text": "Bangladesh is warning that ousted Prime Minister Sheikh Hasina will be arrested immediately if she attempts to return from exile in India. Her party says she plans to cross the border on Monday, despite having been sentenced to death in absentia for crimes against humanity over a deadly crackdown…"
+   }
+  ],
+  "created": "2026-12-27T19:41:56Z",
+  "url": "a/2026-12-27-tensions-mount-over-sheikh-hasina-s-planned-return-to-04dc.html"
+ },
+ {
+  "id": "6fb4ef46d8a4d263",
+  "region": "international",
+  "category": "news",
+  "title": "Cuba Pledges Not to Surrender Amid Rising US Military Tensions",
+  "summary": "Cuban President Miguel Diaz-Canel has declared Cuba will resist potential US military aggression amid naval activity off its coast.",
+  "paragraphs": [
+   "Cuban President Miguel Diaz-Canel stated that his nation will not surrender against potential military aggression from Washington, Euronews and France 24 reported. Speaking to state newspaper Granma, Diaz-Canel acknowledged that Havana is fully aware of incoming challenges as speculation grows over possible American military intervention, France 24 added.",
+   "Regional tensions have increased with recent American military manoeuvres and the arrival of 22 tanker aircraft in Florida, Euronews reported. Al Jazeera reported tracking the US warship USS Hershel 'Woody' Williams near the Cuban coastline on December 24 and 25. Meanwhile, BBC News reported that US UN Ambassador Mike Waltz labelled Cuba's regime shaky, as Al Jazeera noted US lawmakers warned against unconstitutional military action without congressional approval."
+  ],
+  "sources": [
+   {
+    "source": "Euronews",
+    "title": "Díaz-Canel says Cuba will not surrender to possible US military aggression",
+    "link": "https://www.euronews.com/2026/12/27/diaz-canel-says-cuba-will-not-surrender-to-possible-us-military-aggression",
+    "published": "2026-12-27T15:10:04Z",
+    "used_text": "The Cuban leader has responded to mounting pressure from Washington and reports of possible military intervention. The arrival of 22 tanker aircraft in Florida and recent US manoeuvres are further heightening tensions between the two countries."
+   },
+   {
+    "source": "Al Jazeera",
+    "title": "Tracking the US warship spotted off Cuba",
+    "link": "https://www.aljazeera.com/news/2026/12/27/tracking-the-us-warship-spotted-off-cuba?traffic_source=rss",
+    "published": "2026-12-27T14:02:39Z",
+    "used_text": "On December 24 and 25, Al Jazeera tracked the USS Hershel 'Woody' Williams as it approached the Cuban coast."
+   },
+   {
+    "source": "France 24",
+    "title": "US warship spotted off Cuba, Cuban president promises he will not surrender",
+    "link": "https://www.france24.com/en/us-warship-spotted-off-cuba-cuban-president-promeses-he-will-not-surrender",
+    "published": "2026-12-27T13:15:52Z",
+    "used_text": "Cuban President Miguel Díaz-Canel says his country will not surrender in the face of US aggression, amid growing speculation over a possible American military intervention on the island. Speaking to state-run newspaper Granma, Díaz-Canel said Havana was “fully aware of the challenges” it faces.…"
+   },
+   {
+    "source": "Al Jazeera",
+    "title": "Why have US lawmakers warned Trump over attacking Cuba?",
+    "link": "https://www.aljazeera.com/news/2026/12/27/why-have-us-lawmakers-warned-trump-over-attacking-cuba?traffic_source=rss",
+    "published": "2026-12-27T12:13:07Z",
+    "used_text": "Trump's threat draws backlash as lawmakers warn of potential unconstitutional actions without Congress approval."
+   },
+   {
+    "source": "BBC News",
+    "title": "US ambassador says Cuba's regime is 'shaky' as military activity draws attention",
+    "link": "https://www.bbc.co.uk/news/articles/cmn44xd9ndxzo?at_medium=RSS&at_campaign=rss",
+    "published": "2026-12-27T08:33:11Z",
+    "used_text": "UN ambassador Mike Waltz's remarks come as speculation grows that the US is considering taking military action against its Caribbean neighbour."
+   }
+  ],
+  "created": "2026-12-27T19:41:56Z",
+  "url": "a/2026-12-27-cuba-pledges-not-to-surrender-amid-rising-us-military-6fb4.html"
+ },
+ {
+  "id": "41027e3212207acb",
+  "region": "international",
+  "category": "news",
+  "title": "El Niño Climate Extremes Trigger Fatalities and Displacements Across South America",
+  "summary": "Severe El Niño weather patterns have triggered deadly heatwaves in Bolivia and massive flooding across several South American nations.",
+  "paragraphs": [
+   "An extreme heatwave linked to the El Niño phenomenon has killed 13 people in southern Bolivia over three days, with temperatures reaching 40C, according to Bolivian President Rodrigo Paz as cited by BBC News and France 24. Euronews noted that over 200 deaths across Latin America and thousands of displacements have been connected to El Niño.",
+   "In contrast to the scorching heat, other parts of the continent are experiencing torrential downpours. Al Jazeera and Euronews reported that families in Paraguay, Brazil, and Ecuador have been evacuated from their towns due to severe floods. France 24 added that the El Niño climate phenomenon is anticipated to continue well into 2027."
+  ],
+  "sources": [
+   {
+    "source": "Euronews",
+    "title": "El Niño-linked heat leaves 13 dead in Bolivia as Paraguay town evacuates amid floods",
+    "link": "https://www.euronews.com/2026/12/27/el-nino-linked-heat-leaves-13-dead-in-bolivia-as-paraguay-town-evacuates-amid-floods",
+    "published": "2026-12-27T15:26:28Z",
+    "used_text": "The climate phenomenon has seemingly caused over 200 deaths in Latin America and thousands of displaced people, with uneven impacts ranging from torrential rains to droughts and record temperatures."
+   },
+   {
+    "source": "Al Jazeera",
+    "title": "El Nino floods cause destruction across Paraguay, Brazil and Ecuador",
+    "link": "https://www.aljazeera.com/video/newsfeed/2026/12/27/el-nino-floods-cause-destruction-across-paraguay-brazil-and-ecuador?traffic_source=rss",
+    "published": "2026-12-27T15:23:21Z",
+    "used_text": "Families in Paraguay, Brazil and Ecuador have been evacuating their towns due to severe El Nino-linked floods."
+   },
+   {
+    "source": "BBC News",
+    "title": "El Niño-linked heatwave in Bolivia kills 13, president says",
+    "link": "https://www.bbc.co.uk/news/articles/c3y0085rxvlko?at_medium=RSS&at_campaign=rss",
+    "published": "2026-12-27T13:34:38Z",
+    "used_text": "President Rodrigo Paz says he's \"deeply saddened\" by the deaths, as temperatures reached 40C."
+   },
+   {
+    "source": "France 24",
+    "title": "El Nino to persist well into 2027",
+    "link": "https://www.france24.com/en/el-nino-to-persist-well-into-2027",
+    "published": "2026-12-27T11:17:39Z",
+    "used_text": "A heatwave in southern Bolivia has killed 13 people over the past three days, according to President Rodrigo Paz, who linked the extreme temperatures to the El Niño climate phenomenon. Elsewhere in South America, El Niño has been associated with heavy rainfall and flooding. In Paraguay, authorities…"
+   }
+  ],
+  "created": "2026-12-27T19:41:56Z",
+  "url": "a/2026-12-27-el-ni-o-climate-extremes-trigger-fatalities-and-displacements-4102.html"
+ },
+ {
+  "id": "b89730ac0af08224",
+  "region": "international",
+  "category": "news",
+  "title": "Clashes Erupt in Tel Aviv as Pro-Netanyahu Protesters Challenge Government",
+  "summary": "Israeli police used water cannon and stun grenades during violent Tel Aviv protests led by supporters of Benjamin Netanyahu.",
+  "paragraphs": [
+   "Demonstrations against Israel's new government turned violent in Tel Aviv as supporters of former Prime Minister Benjamin Netanyahu clashed with security forces, according to DW and France 24. BBC News reported that police deployed stun grenades and water cannons against the demonstrators. Euronews reported that at least 31 police officers sustained injuries in the unrest.",
+   "Netanyahu declared that rallies would continue until the new government is removed, though DW reported he urged nonviolence. Prime Minister Gadi Eisenkot convened an emergency meeting on Sunday regarding violence and incitement, stressing leadership's duty to distinguish appropriate protest from dangerous incitement, according to France 24 and Euronews."
+  ],
+  "sources": [
+   {
+    "source": "France 24",
+    "title": "Israel: Gadi Eisenkot holds emergency meeting",
+    "link": "https://www.france24.com/en/israel-gadi-eisenkot-holds-emergency-meeting",
+    "published": "2026-12-27T09:52:58Z",
+    "used_text": "Israeli Prime Minister Gadi Eisenkot is holding a special meeting this Sunday to address what he described as “violence and incitement of hatred in Israeli society”. The meeting comes after supporters of former prime minister Benjamin Netanyahu clashed with police during demonstrations in Tel Aviv,…"
+   },
+   {
+    "source": "France 24",
+    "title": "Pro-Netanyahu supporters clash with police, set fires",
+    "link": "https://www.france24.com/en/pro-netanyahu-supporters-clash-with-police-set-fires",
+    "published": "2026-12-27T09:51:51Z",
+    "used_text": "Israeli Prime Minister Gadi Eisenkot is holding a special meeting this Sunday to address what he described as “violence and incitement of hatred in Israeli society”. The meeting comes after supporters of former prime minister Benjamin Netanyahu clashed with police during demonstrations in Tel Aviv,…"
+   },
+   {
+    "source": "Euronews",
+    "title": "At least 31 police officers injured as anti-government protests continue in Israel",
+    "link": "https://www.euronews.com/2026/12/27/at-least-31-police-officers-injured-as-anti-government-protests-continue-in-israel",
+    "published": "2026-12-27T09:39:34Z",
+    "used_text": "New Israeli Prime Minister Gadi Eisenkot said it was a \"duty of our leadership to draw a clear line between legitimate and appropriate protest and dangerous and false incitement.\""
+   },
+   {
+    "source": "DW",
+    "title": "Israel: Pro-Netanyahu protesters clash with police in Tel Aviv",
+    "link": "https://www.dw.com/en/israel-pro-netanyahu-protesters-clash-with-police-in-tel-aviv/a-80299682?maca=en-rss-en-all-1573-rdf",
+    "published": "2026-12-27T08:44:00Z",
+    "used_text": "Another protest against the new Israeli government has turned violent, with several police officers hurt in clashes. Former Prime Minister Benjamin Netanyahu has urged nonviolence but appealed for further rallies."
+   },
+   {
+    "source": "BBC News",
+    "title": "Police use stun grenades and water cannon on Tel Aviv protesters",
+    "link": "https://www.bbc.co.uk/news/videos/cqvgge7yl0x4o?at_medium=RSS&at_campaign=rss",
+    "published": "2026-12-27T07:58:57Z",
+    "used_text": "Former Israeli Prime Minister Benjamin Netanyahu said rallies would continue until Gadi Eisenkot's new government was ousted."
+   }
+  ],
+  "created": "2026-12-27T19:41:56Z",
+  "url": "a/2026-12-27-clashes-erupt-in-tel-aviv-as-pro-netanyahu-protesters-b897.html"
+ },
+ {
+  "id": "9b5c2a507c5714bd",
+  "region": "international",
+  "category": "sports",
+  "title": "Manchester United Defeat Nottingham Forest 2-0 at Old Trafford",
+  "summary": "Manchester United moved out of the Premier League relegation zone with a 2-0 home victory over Nottingham Forest.",
+  "paragraphs": [
+   "Manchester United secured a 2-0 victory against Nottingham Forest at Old Trafford to climb off the bottom of the Premier League table and exit the relegation zone, Al Jazeera reported. Goals from Youri Tielemans and Marcus Rashford guided United to the win, according to BBC News and Al Jazeera.",
+   "Following the match, Manchester United head coach Mauricio Pochettino stated that he was so happy with the result, describing the performance as one step forward for his side, BBC News reported."
+  ],
+  "sources": [
+   {
+    "source": "BBC News",
+    "title": "Pochettino 'so happy' with win over Forest",
+    "link": "https://www.bbc.co.uk/sport/football/videos/cwr775eg352lo?at_medium=RSS&at_campaign=rss",
+    "published": "2026-12-27T19:14:52Z",
+    "used_text": "Manchester United head coach Mauricio Pochettino says he is \"so happy\" after his side take \"one step forward\" following a 2-0 win over Nottingham Forest at Old Trafford."
+   },
+   {
+    "source": "Al Jazeera",
+    "title": "Manchester United beat Nottingham Forest 2-0 to move out of relegation zone",
+    "link": "https://www.aljazeera.com/sports/2026/12/27/manchester-united-beat-nottingham-forest-2-0-to-move-out-of-relegation-zone?traffic_source=rss",
+    "published": "2026-12-27T19:04:23Z",
+    "used_text": "Youri Tielemans and Marcus Rashford goals help United climb off the bottom of the Premier League; Chelsea beat Coventry."
+   },
+   {
+    "source": "BBC News",
+    "title": "A rare win - but who rated highest for Man Utd against Nottm Forest?",
+    "link": "https://www.bbc.co.uk/sport/football/articles/cwyvv44ddpyqo?at_medium=RSS&at_campaign=rss",
+    "published": "2026-12-27T18:24:04Z",
+    "used_text": "Youri Tielemans and Marcus Rashford scored in Manchester United's win against Nottingham Forest - here's how the players rated at Old Trafford."
+   }
+  ],
+  "created": "2026-12-27T19:41:56Z",
+  "url": "a/2026-12-27-manchester-united-defeat-nottingham-forest-2-0-at-old-9b5c.html"
+ },
+ {
+  "id": "e44b2bd253615255",
+  "region": "international",
+  "category": "sports",
+  "title": "Gus Atkinson Counter-Attack Rescues England Against South Africa",
+  "summary": "Gus Atkinson led a spirited second-day counter-attack for England in the second Test against South Africa at Centurion Park.",
+  "paragraphs": [
+   "Gus Atkinson produced an attacking counter-offensive to keep England in contention on the second day of the second Test against South Africa at Centurion Park, BBC News reported. BBC writer Jonathan Agnew called Atkinson a true all-rounder whose performance rescued England and solidified his position for the Ashes.",
+   "Off the pitch, South Africa issued an apology during the match after a bat thrown by opening batsman Aiden Markram rebounded and hit an England supporter on day two, BBC News reported."
+  ],
+  "sources": [
+   {
+    "source": "BBC News",
+    "title": "South Africa apology after Markram's bat hits fan",
+    "link": "https://www.bbc.co.uk/sport/cricket/articles/cq233ngvy10go?at_medium=RSS&at_campaign=rss",
+    "published": "2026-12-27T17:50:43Z",
+    "used_text": "South Africa apologise after a bat thrown by opener Aiden Markram rebounded and struck an England supporter on the second day of the second Test."
+   },
+   {
+    "source": "BBC News",
+    "title": "Captain's dream Atkinson a true all-rounder - Agnew",
+    "link": "https://www.bbc.co.uk/sport/cricket/articles/ckz66p30z2gpo?at_medium=RSS&at_campaign=rss",
+    "published": "2026-12-27T16:40:12Z",
+    "used_text": "Gus Atkinson rescued England against South Africa and removed any doubts over his place for the Ashes, writes Jonathan Agnew."
+   },
+   {
+    "source": "BBC News",
+    "title": "Atkinson keeps England alive in gripping Test",
+    "link": "https://www.bbc.co.uk/sport/cricket/articles/cm4ggxdxr5rpo?at_medium=RSS&at_campaign=rss",
+    "published": "2026-12-27T15:54:26Z",
+    "used_text": "Gus Atkinson’s swashbuckling counter-attack keeps England alive on a thrilling second day of the second Test against South Africa at Centurion Park."
+   }
+  ],
+  "created": "2026-12-27T19:41:56Z",
+  "url": "a/2026-12-27-gus-atkinson-counter-attack-rescues-england-against-south-africa-e44b.html"
+ },
+ {
   "id": "2148a6d0f266ca7b",
   "region": "local",
   "category": "news",
