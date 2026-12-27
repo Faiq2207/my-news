@@ -1,5 +1,615 @@
 [
  {
+  "id": "2148a6d0f266ca7b",
+  "region": "local",
+  "category": "news",
+  "title": "Pakistan Marks 19th Death Anniversary of Benazir Bhutto",
+  "summary": "Political leaders and citizens across Pakistan gathered to honor former Prime Minister Benazir Bhutto on her 19th martyrdom anniversary.",
+  "paragraphs": [
+   "Pakistan observed the 19th death anniversary of former prime minister Benazir Bhutto on Sunday. According to Dawn, the Pakistan Peoples Party prepared for a massive public meeting at Garhi Khuda Bakhsh in Larkana, deploying more than 8,500 police personnel for security. Party leaders including President Asif Ali Zardari, Bilawal Bhutto-Zardari, Aseefa Bhutto-Zardari, and Bakhtawar Bhutto-Zardari gathered at Naudero House to attend the commemoration.",
+   "National leaders paid tribute to her political sacrifices and contributions. Prime Minister Shehbaz Sharif stated that Benazir Bhutto rendered invaluable services in promoting and safeguarding democracy, as reported by Dawn and Dunya News. ARY News reported that former prime minister Yousaf Raza Gilani and Aseefa Bhutto-Zardari also offered emotional homages. Geo News and Dunya News added that PPP Chairman Bilawal Bhutto-Zardari emphasized constitutional supremacy, democratic consensus, and national unity in his commemorative message."
+  ],
+  "sources": [
+   {
+    "source": "Dunya News",
+    "title": "Shehbaz Sharif Pays Tribute to Benazir Bhutto on Her 19th Death Anniversary | Dunya News",
+    "link": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxQSmpQSWxsMUo3SE44Qk5ib0VLd3M2NGhsd2tKODZXV3lwRjFTMkV3MFcwMFU0blA2LWxHUE92eXZEbkpzaGptRnE2c3hsSC1TWDFJdzB0Z3dZRVhvUWM2ZEFoekk4M1g4RTZaSHdUdmlSZDlHRV95d2dTXzEzYkxNNVNtbloyWHNZaFFLb2ZGQ2hudWdGQzlpZFM5a2JFWjdKS1Z6WEFEY3gwd0ZrWHFkUFYtamNKS0Y4cnhxejhWckEzeVFFTHhONVVhQzFCXzZnUEF1LVZ3dndDbGh4?oc=5",
+    "published": "2026-12-27T09:03:16Z",
+    "used_text": ""
+   },
+   {
+    "source": "Geo News",
+    "title": "Bilawal calls for constitutional supremacy on Benazir Bhutto's 19th death anniversary",
+    "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOY0hfMXZVZ3FiMTV3eWJlS1hnR2tTVEpqUFduMUpRUUlhU1oxTkxBMG1iU05QZ0JreVlwckVzeUxkUk9iVWx5MDFSTkhYSlVKcmt2UndNZDJqZ2d4aS01Nk5reWxOQy11YUxBWjYyMUdTVEtWdXNlLXhMSXhpT0xTVlJnSWcyamJfLVp6YzBCcTc5dXhGcjUzaW1FMWJSYWozZ1I3MmRKdzRjQ1VPOFhHLWNHazhOUkJE?oc=5",
+    "published": "2026-12-27T08:05:00Z",
+    "used_text": ""
+   },
+   {
+    "source": "Aaj News",
+    "title": "Zardari, Shehbaz pay tribute to Benazir on 19th death anniversary",
+    "link": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE11T1Bsb1h4VldCdzZsN0p1U3NzWFpnQ2xSUTlSbEMyNnlFOGpfd09Wa215Umc4Q1NpcmFnOERGZlNxWEFndWlFN0dvcDNEUQ?oc=5",
+    "published": "2026-12-27T06:18:18Z",
+    "used_text": ""
+   },
+   {
+    "source": "Dunya News",
+    "title": "19 years on, Benazir Bhutto's legacy lives on as Pakistan pays tribute to slain leader",
+    "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOOGlwMWJheGNmbENaaTVOeEVqYTFlc3lpbnFfLVJKLUxnQ1gyek5TNmlqbmtyVXJ3bWczVzFKNktlNGs3NzdRcHR5Zlc3OEd4WDVCb3hrZG9nY1VhNDV3RDgzWDRXSXVVZmVGZS1rc2ttMzBNX0RxTlAxRDVhbUxZVkI3RXVBY1lrZXR2S3p2Y3BqZkhKWWNPaWVaUEk4RmJCVHY2NmZPWTN2cWZL0gFWQVVfeXFMUEplYS1EZ2xrVnVvWHk4dVltQ0V5Z0xVR19sNm9UOVdlcHFwVHNJUkJEZGRrdXVDZHI5RFRaOHNURU8xZU80UEpsVm1DLWp5NkZwZkNWMkE?oc=5",
+    "published": "2026-12-27T05:44:54Z",
+    "used_text": ""
+   },
+   {
+    "source": "ARY News",
+    "title": "Asifa Bhutto Zardari pays emotional tribute to her mother Shaheed Benazir Bhutto",
+    "link": "https://arynews.tv/asifa-bhutto-zardari-pays-emotional-tribute-to-her-mother-shaheed-benazir-bhutto",
+    "published": "2026-12-27T05:16:17Z",
+    "used_text": "Asifa Bhutto Zardari pays emotional tribute to her mother Shaheed Benazir Bhutto"
+   },
+   {
+    "source": "ARY News",
+    "title": "Yousaf Raza Gilani pays tribute to Mohtarma Benazir Bhutto",
+    "link": "https://arynews.tv/yousaf-raza-gilani-pays-tribute-to-mohtarma-benazir-bhutto",
+    "published": "2026-12-27T04:49:51Z",
+    "used_text": "Yousaf Raza Gilani pays tribute to Mohtarma Benazir Bhutto"
+   },
+   {
+    "source": "ARY News",
+    "title": "Pakistan remembers Benazir Bhutto on her 19th death anniversary",
+    "link": "https://arynews.tv/pakistan-remembers-benazir-bhutto-on-her-19th-death-anniversary",
+    "published": "2026-12-27T04:30:20Z",
+    "used_text": "Pakistan remembers Benazir Bhutto on her 19th death anniversary"
+   },
+   {
+    "source": "Dawn",
+    "title": "PPP ‘power show’ in Larkana today to mark Benazir’s 19th death anniversary",
+    "link": "https://www.dawn.com/news/2053972/ppp-power-show-in-larkana-today-to-mark-benazirs-19th-death-anniversary",
+    "published": "2026-12-27T04:04:11Z",
+    "used_text": "• Bilawal, President Zardari, Aseefa and Bakhtawar arrive at Naudero House • Arrangements finalised for public meeting at Garhi Khuda Bakhsh • Over 8,500 police personnel deployed for security • In his message, PPP chairman calls for unity, dialogue and democratic consensus to address ‘political…"
+   },
+   {
+    "source": "Dawn",
+    "title": "PM lauds Benazir Bhutto’s services to democracy",
+    "link": "https://www.dawn.com/news/2054045/pm-lauds-benazir-bhuttos-services-to-democracy",
+    "published": "2026-12-27T03:49:45Z",
+    "used_text": "ISLAMABAD: Prime Minister Shehbaz Sharif has said Mohtarma Benazir Bhutto Shaheed rendered invaluable services to the promotion of democracy, upholding democratic values and protecting the democratic system of governance in Pakistan. In a message on the 19th anniversary of her martyrdom, being…"
+   },
+   {
+    "source": "Dunya News",
+    "title": "BB Shaheed remains symbol of courage, democracy, says Bilawal",
+    "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPcGZtWTZqYlpEcndJb09yd29MVXRyOUJiR2lsM19Fd0xwYV9IUTZPcXdCSnpkRmE2NmxvSnBIYXcxcTJ5T01hWmtpQ1dNa0xyOUYwQjcxRVBVZEZZTi0yMjZjMkxRdjZ5cEo3LU1xLU91VGhIRzZKVUw0Y0R4M2NnUFdkSFJjYkNRMlJJTnlFMHNoZlZsSWhEOXNSdndoX2pzbWfSAVZBVV95cUxNOFlVWloxdDlWUGl3aGZtWFhHTGQzVmN1SlBUTlBUdDNtY1BlUU1tc0RwT2lzM0xPeExIY205VWVKS3pGaThyNzJLSXhHTTR2NWNUR05DQQ?oc=5",
+    "published": "2026-12-27T02:08:08Z",
+    "used_text": ""
+   }
+  ],
+  "created": "2026-12-27T10:10:56Z",
+  "url": "a/2026-12-27-pakistan-marks-19th-death-anniversary-of-benazir-bhutto-2148.html"
+ },
+ {
+  "id": "7e262265fcf88dce",
+  "region": "local",
+  "category": "news",
+  "title": "Dense Winter Fog Severely Disrupts Transport Across Punjab and Karachi",
+  "summary": "Widespread fog across Pakistan causes major highway closures and extensive flight delays.",
+  "paragraphs": [
+   "Plummeting temperatures and heavy winter fog have caused significant disruptions across Pakistan's transport network. ARY News reported that severe fog restricted road visibility across Punjab, while Dunya News noted that authorities shut down multiple motorways and advised citizens to avoid unnecessary travel.",
+   "Air travel was also impacted by the weather conditions. ARY News reported that cascading flight delays triggered substantial passenger congestion at Karachi airport. Additionally, Karachi experienced cold conditions with temperatures dropping to 11°C, according to ARY News."
+  ],
+  "sources": [
+   {
+    "source": "ARY News",
+    "title": "Fog disrupts travel in Punjab, restricts visibility on roads",
+    "link": "https://arynews.tv/fog-disrupts-travel-punjab-restricts-visibility-roads",
+    "published": "2026-12-27T08:59:04Z",
+    "used_text": "Fog disrupts travel in Punjab, restricts visibility on roads"
+   },
+   {
+    "source": "ARY News",
+    "title": "Fog-related flight delays cause traffic congestion at Karachi airport",
+    "link": "https://arynews.tv/fog-related-flight-delays-cause-traffic-congestion-at-karachi-airport",
+    "published": "2026-12-27T08:59:00Z",
+    "used_text": "Fog-related flight delays cause traffic congestion at Karachi airport"
+   },
+   {
+    "source": "ARY News",
+    "title": "Mercury drops to 11°C in Karachi",
+    "link": "https://arynews.tv/mercury-drops-to-11c-in-karachi",
+    "published": "2026-12-27T07:38:18Z",
+    "used_text": "Mercury drops to 11°C in Karachi"
+   },
+   {
+    "source": "Dunya News",
+    "title": "Dense fog closes several motorways; motorists advised against unnecessary travel",
+    "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNY1lJbzIwREpDRzlWZjVZb1daY21mbHEwM05Hcmxuc3NQb21hZ19sZ2lrVktoN2JhZURDUmFSSlZkY2ZFa3NUejl6bThhOW5Qcm0zUXQtWTNlbWc4bEJOTnh3WTNqU3UwT0JGMXV5UlVZY0pqcVh5aWpPTUJfSkRJUjZaOVBrdktlZExhSVFaZHJsczBaZXBHOWhVN3d0UXk2RjhIbElhTnFVMS1EN1HSAVZBVV95cUxQYlY0LVB2UzRJWmZEaUtLSnhPT3pvRXhxakdzMG5jemVZUnhLcW1SUzZiWk1CRUhPQUNMQW40eDMta0hIS3dYakNDMkpwbGlZUnU0WDM1UQ?oc=5",
+    "published": "2026-12-27T04:10:42Z",
+    "used_text": ""
+   }
+  ],
+  "created": "2026-12-27T10:10:56Z",
+  "url": "a/2026-12-27-dense-winter-fog-severely-disrupts-transport-across-punjab-and-7e26.html"
+ },
+ {
+  "id": "6e577013855d7a5e",
+  "region": "local",
+  "category": "news",
+  "title": "Pakistan to Launch Transparent LPG Bidding Process in January",
+  "summary": "Petroleum authorities plan to initiate public bidding for liquefied petroleum gas next month.",
+  "paragraphs": [
+   "Federal Minister for Petroleum Ali Pervaiz Malik revealed that the bidding process for liquefied petroleum gas will commence in January, according to Dawn.",
+   "The announcement follows instructions issued earlier this month by Prime Minister Shehbaz Sharif, who directed the petroleum ministry to restart the public auction process to guarantee transparency across the entire sector, Dawn reported."
+  ],
+  "sources": [
+   {
+    "source": "Dawn",
+    "title": "'Transparent' LPG bidding process to begin next month, petroleum minister says",
+    "link": "https://www.dawn.com/news/2054141/transparent-lpg-bidding-process-to-begin-next-month-petroleum-minister-says",
+    "published": "2026-12-27T10:07:11Z",
+    "used_text": "The bid­­d­ing process for liquefied petro­leum gas (LPG) would begin in January, Petroleum Minister Ali Pervaiz Malik told the media on Sunday. Earlier this month, Prime Minister Shehbaz Sharif directed the petroleum ministry to restart the process for a transparent public auction of the entire…"
+   }
+  ],
+  "created": "2026-12-27T10:10:56Z",
+  "url": "a/2026-12-27-pakistan-to-launch-transparent-lpg-bidding-process-in-january-6e57.html"
+ },
+ {
+  "id": "044f1be391ee9f58",
+  "region": "local",
+  "category": "news",
+  "title": "Karachi Records 58,000 Crimes in 2026 as Robberies Claim 69 Lives",
+  "summary": "Crime statistics reveal that tens of thousands of offenses took place in Karachi over the past year.",
+  "paragraphs": [
+   "Karachi witnessed significant criminal activity throughout the year, with local authorities registering 58,000 crime cases during 2026, Dunya News and Samaa reported.",
+   "According to Dunya News, street robbery incidents proved particularly lethal, resulting in the deaths of 69 people across the city. Samaa noted that while the 58,000 reported cases reflected an overall numerical decline in crime, serious security challenges persisted throughout the metropolis."
+  ],
+  "sources": [
+   {
+    "source": "Dunya News",
+    "title": "Karachi reports 58,000 crimes in 2026, street robberies claim 69 lives",
+    "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNWUh5MkdVQUl2VDhEeHZNa3FEd2tKVlBNYm5vYkhpT2lqT1pGQ01mVzVpR3dNXzE4QzVkUmlISEdkd1MyeDVCU050TGR4NVp5amFiNGFVTG5uU21mMkVMQUlmcEI4b2Q4a1Y5cEdxZjNOcHF0bS13MXltM3hCRTJTY0k2QTVWbDYzY1Y0NE1Uak9BZ0ZCMDJ2bmN5SjRNazVEOGZPeldOZ1jSAVZBVV95cUxQQmhMRFVvN1lGZkt3Vl9hMzVjbGQ5cjFOSHJqbFV2RDJjWHBFbkUtVm56YWF6Mlg4NkJWSzJDa0h6ZXVaUnRiVjM0aHFyUlJYR2prc0h4UQ?oc=5",
+    "published": "2026-12-27T06:18:13Z",
+    "used_text": ""
+   },
+   {
+    "source": "Samaa",
+    "title": "Karachi’s 2026 crime review: 58,000 cases reported despite decline",
+    "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxNM2VPMDBSWGY4OTZZeXhRWm1Xa0dIY0xyWVk2bWZUUFcwT09JQWFxTzV4ZmQ4Zkt2cG1kX0stQWlFbjhZci1xVS1saElFSXRWNzFGYzhWVWxxdl9Bd1o2Z0lLLXQxUXhDYlctdENLVnFiSU5hckc4LUM4dHlUT3RYaW9kRGJPdEstQUw1azJEWjlaTEF0S3d5WjlDVkd4dw?oc=5",
+    "published": "2026-12-27T05:41:33Z",
+    "used_text": ""
+   }
+  ],
+  "created": "2026-12-27T10:10:56Z",
+  "url": "a/2026-12-27-karachi-records-58-000-crimes-in-2026-as-robberies-044f.html"
+ },
+ {
+  "id": "7b40c06d3bdbca6a",
+  "region": "local",
+  "category": "sports",
+  "title": "Pakistan Takes Asian Snooker Bronze After Semifinal Defeat",
+  "summary": "Pakistani cueists Asif and Irfan secured a bronze medal at the Asian Snooker championship in Bangkok.",
+  "paragraphs": [
+   "Pakistan's snooker campaign concluded with a podium finish at the Asian Snooker championship held in Bangkok, Thailand. According to The Express Tribune, the national pair of Asif and Irfan finished the tournament with a bronze medal.",
+   "The Pakistani duo fell short of the final after suffering a narrow 3-2 defeat against Indian opponents Mehta and Damani during their semifinal clash, The Express Tribune reported."
+  ],
+  "sources": [
+   {
+    "source": "Express Tribune",
+    "title": "Pakistan settle for Asian snooker bronze",
+    "link": "https://tribune.com.pk/story/2647638/pakistan-settle-for-asian-snooker-bronze",
+    "published": "2026-12-27T03:31:23Z",
+    "used_text": "Asif and Irfan lose 3-2 to India's Mehta and Damani in semi-final in Bangkok"
+   }
+  ],
+  "created": "2026-12-27T10:10:56Z",
+  "url": "a/2026-12-27-pakistan-takes-asian-snooker-bronze-after-semifinal-defeat-7b40.html"
+ },
+ {
+  "id": "ec812fa22e3e3c4b",
+  "region": "international",
+  "category": "news",
+  "title": "Tragic Stadium Crush Claims Lives in Cameroon",
+  "summary": "At least nine women died in a stadium crush in Cameroon's capital prior to a scheduled performance by French rapper Tiakola.",
+  "paragraphs": [
+   "According to state broadcasters in Cameroon, reported by France 24, at least nine women were crushed to death on Saturday as crowds entered a stadium in the country's capital. The venue was hosting an event where 27-year-old French rapper Tiakola was scheduled to perform as part of his regional tour promoting a new album.",
+   "BBC News noted that people started pushing at the entrance of the venue, which resulted in some individuals falling and being trampled on. Due to the tragic incident, the artist ultimately did not perform."
+  ],
+  "sources": [
+   {
+    "source": "France 24",
+    "title": "At least nine people killed in stadium crush before French rapper's Cameroon concert",
+    "link": "https://www.france24.com/en/africa/20261227-at-least-nine-people-killed-in-stadium-crush-before-french-rapper-s-cameroon-concert",
+    "published": "2026-12-27T10:08:35Z",
+    "used_text": "State broadcasters in Cameroon reported that at least nine women were crushed to death on Saturday as crowds entered a stadium in the country's capital, where 27-year-old French rapper Tiakola was set to perform. The artist, who is on a regional tour to promote his new album, did not perform after…"
+   },
+   {
+    "source": "BBC News",
+    "title": "Nine people killed in crush at Cameroon stadium before Tiakola concert",
+    "link": "https://www.bbc.co.uk/news/articles/cv5yye85lrrro?at_medium=RSS&at_campaign=rss",
+    "published": "2026-12-27T07:26:19Z",
+    "used_text": "People started pushing at the entrance of the venue, resulting in some falling and being trampled on."
+   }
+  ],
+  "created": "2026-12-27T10:10:56Z",
+  "url": "a/2026-12-27-tragic-stadium-crush-claims-lives-in-cameroon-ec81.html"
+ },
+ {
+  "id": "ad02b2e382ca88cd",
+  "region": "international",
+  "category": "news",
+  "title": "Israeli Prime Minister Holds Emergency Meeting Following Violent Protests",
+  "summary": "Israeli Prime Minister Gadi Eisenkot called an emergency meeting after demonstrations in Tel Aviv led to clashes with police and dozens of injuries.",
+  "paragraphs": [
+   "Israeli Prime Minister Gadi Eisenkot held a special meeting to address what he described as “violence and incitement of hatred in Israeli society,” as reported by France 24 and Euronews. The emergency gathering followed demonstrations in Tel Aviv where supporters of former prime minister Benjamin Netanyahu clashed with police.",
+   "According to Euronews and Al Jazeera, at least 31 police officers were injured during the anti-government protests, which also involved protesters setting fires and breaking through barricades onto a main highway, with numerous arrests reported by Al Jazeera and BBC News. Prime Minister Eisenkot stated it was a duty of leadership to separate appropriate protest from dangerous incitement, while former leader Benjamin Netanyahu urged nonviolence while encouraging further rallies."
+  ],
+  "sources": [
+   {
+    "source": "France 24",
+    "title": "Israel: Gadi Eisenkot holds emergency meeting",
+    "link": "https://www.france24.com/en/israel-gadi-eisenkot-holds-emergency-meeting",
+    "published": "2026-12-27T09:52:58Z",
+    "used_text": "Israeli Prime Minister Gadi Eisenkot is holding a special meeting this Sunday to address what he described as “violence and incitement of hatred in Israeli society”. The meeting comes after supporters of former prime minister Benjamin Netanyahu clashed with police during demonstrations in Tel Aviv,…"
+   },
+   {
+    "source": "France 24",
+    "title": "Pro-Netanyahu supporters clash with police, set fires",
+    "link": "https://www.france24.com/en/pro-netanyahu-supporters-clash-with-police-set-fires",
+    "published": "2026-12-27T09:51:51Z",
+    "used_text": "Israeli Prime Minister Gadi Eisenkot is holding a special meeting this Sunday to address what he described as “violence and incitement of hatred in Israeli society”. The meeting comes after supporters of former prime minister Benjamin Netanyahu clashed with police during demonstrations in Tel Aviv,…"
+   },
+   {
+    "source": "Euronews",
+    "title": "At least 31 police officers injured as anti-government protests continue in Israel",
+    "link": "https://www.euronews.com/2026/12/27/at-least-31-police-officers-injured-as-anti-government-protests-continue-in-israel",
+    "published": "2026-12-27T09:39:34Z",
+    "used_text": "New Israeli Prime Minister Gadi Eisenkot said it was a \"duty of our leadership to draw a clear line between legitimate and appropriate protest and dangerous and false incitement.\""
+   },
+   {
+    "source": "DW",
+    "title": "Israel: Pro-Netanyahu protesters clash with police in Tel Aviv",
+    "link": "https://www.dw.com/en/israel-pro-netanyahu-protesters-clash-with-police-in-tel-aviv/a-80299682?maca=en-rss-en-all-1573-rdf",
+    "published": "2026-12-27T08:44:00Z",
+    "used_text": "Another protest against the new Israeli government has turned violent, with several police officers hurt in clashes. Former Prime Minister Benjamin Netanyahu has urged nonviolence but appealed for further rallies."
+   },
+   {
+    "source": "CNBC",
+    "title": "Pro-Netanyahu protesters clash with Israeli police, set fires",
+    "link": "https://www.cnbc.com/2026/12/27/pro-netanyahu-protesters-clash-with-israeli-police-set-fires.html",
+    "published": "2026-12-27T07:11:01Z",
+    "used_text": "Prime Minister Gadi Eisenkot ​has said he would ensure the right to protest but has vowed to crack down on the ensuing violence."
+   },
+   {
+    "source": "BBC News",
+    "title": "Scores injured as Pro-Netanyahu protesters clash with Israeli police",
+    "link": "https://www.bbc.co.uk/news/articles/c50mmvep8xwzo?at_medium=RSS&at_campaign=rss",
+    "published": "2026-12-27T00:40:13Z",
+    "used_text": "Riot police use stun grenades as hundreds of demonstrators break through barricades onto Tel Aviv's main highway."
+   },
+   {
+    "source": "Al Jazeera",
+    "title": "Netanyahu rallies thousands against Israel’s new government in Tel Aviv",
+    "link": "https://www.aljazeera.com/news/2026/12/26/netanyahu-rallies-thousands-against-israels-new-government-in-tel-aviv?traffic_source=rss",
+    "published": "2026-12-26T23:26:07Z",
+    "used_text": "Police say 31 officers were injured and 29 people arrested after protesters clashed with security forces."
+   }
+  ],
+  "created": "2026-12-27T10:10:56Z",
+  "url": "a/2026-12-27-israeli-prime-minister-holds-emergency-meeting-following-violent-protests-ad02.html"
+ },
+ {
+  "id": "f146b17490235e62",
+  "region": "international",
+  "category": "news",
+  "title": "OSCE Reaches Agreement on Future Leadership Following Deadlock",
+  "summary": "All 57 states of the OSCE initiated a silence procedure on a new chairmanship arrangement involving Norway, Azerbaijan, Austria, and Armenia.",
+  "paragraphs": [
+   "Euronews and Al Jazeera reported that all 57 states of the Organization for Security and Co-operation in Europe (OSCE) began a silence procedure regarding a new chairmanship lineup consisting of Norway, Azerbaijan, Austria, and Armenia. Adoption of the lineup is pending by December 31.",
+   "Created during the Cold War to address East-West tensions, the OSCE serves as a global forum where Russia sits alongside Ukraine and its Western allies. Al Jazeera noted that this eleventh-hour diplomatic compromise successfully pulled the organization back from the brink of institutional paralysis."
+  ],
+  "sources": [
+   {
+    "source": "Euronews",
+    "title": "OSCE reaches deal for future chairmanship after diplomatic deadlock",
+    "link": "https://www.euronews.com/2026/12/27/osce-reaches-deal-for-future-chairmanship-after-diplomatic-deadlock",
+    "published": "2026-12-27T09:49:15Z",
+    "used_text": "All 57 OSCE states begin a silence procedure on a new chairmanship lineup of Norway, Azerbaijan, Austria and Armenia, with adoption pending December 31. Created during the Cold War to engage East-West tensions, the OSCE is a global forum where Russia sits alongside Ukraine and its Western allies."
+   },
+   {
+    "source": "Al Jazeera",
+    "title": "How Europe’s security organisation narrowly avoided a breakdown",
+    "link": "https://www.aljazeera.com/news/2026/12/26/how-europes-security-organisation-narrowly-avoided-a-breakdown?traffic_source=rss",
+    "published": "2026-12-26T23:05:52Z",
+    "used_text": "An eleventh-hour diplomatic compromise in Vienna has pulled the OSCE back from the brink of institutional paralysis."
+   }
+  ],
+  "created": "2026-12-27T10:10:56Z",
+  "url": "a/2026-12-27-osce-reaches-agreement-on-future-leadership-following-deadlock-f146.html"
+ },
+ {
+  "id": "80900068c7da6726",
+  "region": "international",
+  "category": "news",
+  "title": "Israeli Airstrike Kills Hezbollah Chief of Staff Near Beirut",
+  "summary": "The Israeli military confirmed it killed Hezbollah's chief of staff, Bilal Abu Issa, in a strike south of Beirut.",
+  "paragraphs": [
+   "The Israeli military announced it killed Hezbollah’s top military commander and chief of staff, Bilal Abu Issa, in an air strike south of Beirut, according to reports by France 24, DW, and Al Jazeera. The Israel Defense Forces stated the strike targeted a hideout in the Mount Lebanon area to remove an immediate threat.",
+   "Hezbollah confirmed the death of the commander—whose full name was noted by CNBC as Mohammed Ali Sharf—following the attack in the Doha al-Hoss area. Euronews reported that a funeral for the commander was scheduled for 2:30 pm local time."
+  ],
+  "sources": [
+   {
+    "source": "France 24",
+    "title": "Hezbollah confirms death of chief of staff in Israeli strike",
+    "link": "https://www.france24.com/en/hezbollah-confirms-death-of-chief-of-staff-in-israeli-strike",
+    "published": "2026-12-27T09:31:58Z",
+    "used_text": "The Israeli military says it has killed Hezbollah’s top military commander in an air strike south of Beirut. The IDF said it targeted Bilal Abu Issa, the Iran-backed group’s chief of staff, at a hideout in the Mount Lebanon area, describing him as an immediate threat. Hezbollah confirmed the death…"
+   },
+   {
+    "source": "CNBC",
+    "title": "Israeli military kills Hezbollah commander, group says",
+    "link": "https://www.cnbc.com/2026/12/27/israeli-military-kills-hezbollah-commander-group-says.html",
+    "published": "2026-12-27T07:53:10Z",
+    "used_text": "Hezbollah said its military commander Abu Issa, whose full name was Mohammed Ali Sharf, was killed in an Israeli strike on Mount Lebanon."
+   },
+   {
+    "source": "Euronews",
+    "title": "Senior Hezbollah commander killed in Israeli strike on Lebanon",
+    "link": "https://www.euronews.com/2026/12/27/senior-hezbollah-commander-killed-in-israeli-strike-on-lebanon",
+    "published": "2026-12-27T07:00:36Z",
+    "used_text": "Hezbollah confirmed Abu Issa was killed in an attack on the Doha al-Hoss area south of Beirut and that a funeral would take place at 2:30 pm local time."
+   },
+   {
+    "source": "DW",
+    "title": "Israel kills Hezbollah chief of staff in strike south of Beirut",
+    "link": "https://www.dw.com/en/israel-kills-hezbollah-chief-of-staff-in-strike-south-of-beirut/a-80299524?maca=en-rss-en-all-1573-rdf",
+    "published": "2026-12-27T06:17:00Z",
+    "used_text": "In the first such strike under Prime Minister Gadi Eisenkot, Israel struck Hezbollah's Abu Issa in the south of Beirut. Hezbollah confirmed his death early Sunday."
+   },
+   {
+    "source": "Al Jazeera",
+    "title": "Targeted Israeli strike kills Hezbollah’s chief of staff near Beirut",
+    "link": "https://www.aljazeera.com/news/2026/12/27/israel-says-hezbollahs-chief-of-staff-targeted-in-strike-near-beirut?traffic_source=rss",
+    "published": "2026-12-27T03:11:59Z",
+    "used_text": "The attack on Bilal Abu Issa was 'to remove an immediate threat', Israel's military says."
+   },
+   {
+    "source": "Fox News",
+    "title": "Israeli military targets Hezbollah's chief of staff in major strike south of Beirut",
+    "link": "https://www.foxnews.com/world/israeli-military-targets-hezbollahs-chief-staff-major-strike-south-beirut",
+    "published": "2026-12-27T02:42:33Z",
+    "used_text": "The IDF targeted Hezbollah chief of staff Bilal Abu Issa near Mount Lebanon, its first strike on a senior figure since Gadi Eisenkot became prime minister."
+   }
+  ],
+  "created": "2026-12-27T10:10:56Z",
+  "url": "a/2026-12-27-israeli-airstrike-kills-hezbollah-chief-of-staff-near-beirut-8090.html"
+ },
+ {
+  "id": "17dce22fbdfaee7e",
+  "region": "international",
+  "category": "news",
+  "title": "US Officials Highlight Pressure on Cuba Amid Military Speculation",
+  "summary": "US UN Ambassador Mike Waltz stated that Cuba is diplomatically isolated, as military assets and fuel seizures draw attention.",
+  "paragraphs": [
+   "US Ambassador to the UN Mike Waltz stated that Cuba’s regime is 'shaky' and that the nation is 'the most diplomatically isolated it has ever been,' according to BBC News and Al Jazeera. These remarks coincided with growing speculation and reports that the United States may be considering military action against the Caribbean neighbor.",
+   "France 24 and Sky News reported that the US military recently repositioned at least 22 tanker planes to Florida, while Al Jazeera and Sky News noted that Dominican authorities, aided by two US government agencies, seized a Comoros-flagged fuel shipment carrying tens of thousands of gallons of diesel bound for Cuba. In response to mounting economic and military pressure from the Trump administration, DW reported that Cuba's president has vowed 'no surrender'."
+  ],
+  "sources": [
+   {
+    "source": "BBC News",
+    "title": "US ambassador says Cuba's regime is 'shaky' as military activity draws attention",
+    "link": "https://www.bbc.co.uk/news/articles/cmn44xd9ndxzo?at_medium=RSS&at_campaign=rss",
+    "published": "2026-12-27T08:33:11Z",
+    "used_text": "UN ambassador Mike Waltz's remarks come as speculation grows that the US is considering taking military action against its Caribbean neighbour."
+   },
+   {
+    "source": "Al Jazeera",
+    "title": "US ambassador says Cuba is the ‘most isolated’ it has ever been",
+    "link": "https://www.aljazeera.com/video/newsfeed/2026/12/27/us-ambassador-says-cuba-is-the-most-isolated-it-has-ever-been?traffic_source=rss",
+    "published": "2026-12-27T05:06:12Z",
+    "used_text": "US Ambassador to the UN Mike Waltz said Cuba is ‘the most diplomatically isolated it has ever been’."
+   },
+   {
+    "source": "DW",
+    "title": "Cuba's president vows 'no surrender' as US tensions rise",
+    "link": "https://www.dw.com/en/cuba-s-president-vows-no-surrender-as-us-tensions-rise/a-80299523?maca=en-rss-en-all-1573-rdf",
+    "published": "2026-12-27T03:43:00Z",
+    "used_text": "Tensions between Cuba and the United States have been building up for months as the Trump administration amps up economic pressure and threatens military action against the island nation."
+   },
+   {
+    "source": "France 24",
+    "title": "Les États-Unis déploient des avions près de Cuba, dont le président avertit qu'elle ne se rendra pas",
+    "link": "https://news.google.com/rss/articles/CBMiggJBVV95cUxNQzliX0ZvdXBZSE5SZFFNMkhuSVNuRG1HWmQ2MWx6REFVS0VHMjkybHRyb3ZLMmpmQjJTOXo5NVE4SEV1Ym5Tbmw5QVQyRnhHNEk0NGtsWE10WmFWOFJHbEJTb3NBSnd1OGNFa0pzeFAyUU1tTTA0M3c2cHRxMTRFNVo5MVJ3YUNkVDdBWVA0TldhRUMweFRCMVN1SmhYLUc0OGNld1c2QXhzaUJueGJCbXlGRmV3RmN0Xy05Z0ZQeUhpak5Ta19xSlF5VUtJampnbnZYZ0NWOW5mLXhHWHl0cVRFbnQ3aG52THdRby1ROE1XeDhNeTNEdWYxMUswbnExSGc?oc=5",
+    "published": "2026-12-27T03:15:54Z",
+    "used_text": ""
+   },
+   {
+    "source": "Al Jazeera",
+    "title": "Dominican Republic seizes Cuba-bound fuel shipment",
+    "link": "https://www.aljazeera.com/news/2026/12/27/dominican-republic-seizes-cuba-bound-fuel-shipment?traffic_source=rss",
+    "published": "2026-12-27T00:00:02Z",
+    "used_text": "Dominican authorities confiscate diesel from Comoros-flagged vessel with help from two US government agencies."
+   },
+   {
+    "source": "Sky News",
+    "title": "Diesel barrels to Cuba seized as US builds up forces",
+    "link": "https://news.sky.com/story/thousands-of-gallons-of-diesel-to-cuba-seized-as-us-builds-up-forces-amid-possible-military-action-13627764",
+    "published": "2026-12-26T23:41:00Z",
+    "used_text": "Tens of thousands of gallons of diesel en route to Cuba have been seized at sea as the US continues to build up forces near the island."
+   },
+   {
+    "source": "France 24",
+    "title": "Wave of US military aircrafts deploy near Cuba as fears of strike grow",
+    "link": "https://www.france24.com/en/americas/20261226-wave-of-us-military-aircraft-positioning-near-cuba-afp-analysis",
+    "published": "2026-12-26T22:57:41Z",
+    "used_text": "The US military has repositioned at least 22 tanker planes from around the country to Florida, a stone's throw from Cuba, over the last day, an AFP review of flight data showed Saturday, amid growing speculation that the United States could launch an operation to oust the communist Cuban government."
+   }
+  ],
+  "created": "2026-12-27T10:10:56Z",
+  "url": "a/2026-12-27-us-officials-highlight-pressure-on-cuba-amid-military-speculation-17dc.html"
+ },
+ {
+  "id": "e8f8fb1c1a87883a",
+  "region": "international",
+  "category": "news",
+  "title": "Thousands Flee Gallabat in Sudan Amid Border Clashes",
+  "summary": "The UN migration agency reported that 5,000 people fled the Sudanese town of Gallabat in a single day due to fighting near the Ethiopian border.",
+  "paragraphs": [
+   "According to Al Jazeera, thousands of people fled Sudan’s town of Gallabat in a single day as intense battles erupted between the Sudanese army and the Rapid Support Forces (RSF) near the border with Ethiopia.",
+   "Al Jazeera noted that these border clashes have raised regional concerns and fears that Sudan's ongoing war could potentially draw Ethiopia and other regional powers into a wider confrontation."
+  ],
+  "sources": [
+   {
+    "source": "Al Jazeera",
+    "title": "Thousands flee Sudan’s Gallabat as army, RSF battle near Ethiopia border",
+    "link": "https://www.aljazeera.com/news/2026/12/27/thousands-flee-sudans-gallabat-as-army-rsf-battle-near-ethiopia-border?traffic_source=rss",
+    "published": "2026-12-27T08:23:42Z",
+    "used_text": "UN migration agency says 5,000 people flee the town in a single day."
+   },
+   {
+    "source": "Al Jazeera",
+    "title": "Could Sudan’s eastern front draw Ethiopia into a wider conflict?",
+    "link": "https://www.aljazeera.com/news/2026/12/27/could-sudans-eastern-front-trigger-a-wider-regional-conflict?traffic_source=rss",
+    "published": "2026-12-27T02:30:37Z",
+    "used_text": "Border clashes raise fears that Sudan’s war could draw Ethiopia and other regional powers into a wider confrontation."
+   }
+  ],
+  "created": "2026-12-27T10:10:56Z",
+  "url": "a/2026-12-27-thousands-flee-gallabat-in-sudan-amid-border-clashes-e8f8.html"
+ },
+ {
+  "id": "a979109026007845",
+  "region": "international",
+  "category": "news",
+  "title": "Zelenskyy Warns of Potential Massive Russian Attack",
+  "summary": "Ukrainian leader Volodymyr Zelenskyy issued a warning regarding a possible large-scale assault from Russian forces.",
+  "paragraphs": [
+   "Euronews and NHK World reported that Ukrainian President Volodymyr Zelenskyy has warned of a potential 'massive' Russian attack. The warning comes ahead of an upcoming period featuring a planned 48-hour ceasefire.",
+   "According to Euronews, this ceasefire is the second of three scheduled 48-hour pauses between Ukrainian and Russian forces, set to take place from December 31 to January 2."
+  ],
+  "sources": [
+   {
+    "source": "Euronews",
+    "title": "Zelenskyy warns of potential 'massive' Russian attack ahead of New Year",
+    "link": "https://www.euronews.com/2026/12/27/zelenskyy-warns-of-potential-massive-russian-attack-ahead-of-new-year",
+    "published": "2026-12-27T08:14:37Z",
+    "used_text": "The second of three 48-hour ceasefires between Ukrainian and Russian forces is due to take place from 31 December to 2 January."
+   },
+   {
+    "source": "NHK World",
+    "title": "Zelenskyy says Russia preparing 'new massive attack' | NHK WORLD-JAPAN News",
+    "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE5BdE5uMWVXZDNKejdNS1A2MHpwYmw1SDVJeXF3VXVzUnRaR25wNElZalYycDlvYkNnMkZqQjFIVEplek9HQTROeDdheGdyVnlFVkhYZEVzcnpwSTJISVRwVzdvbw?oc=5",
+    "published": "2026-12-27T04:56:44Z",
+    "used_text": ""
+   }
+  ],
+  "created": "2026-12-27T10:10:56Z",
+  "url": "a/2026-12-27-zelenskyy-warns-of-potential-massive-russian-attack-a979.html"
+ },
+ {
+  "id": "c8d229af956ac538",
+  "region": "international",
+  "category": "news",
+  "title": "Serbia Holds Presidential Election Following Factory Blast Disruption",
+  "summary": "Voters in Serbia cast ballots in a presidential election featuring a student-led movement frontrunner, following a deadly factory explosion.",
+  "paragraphs": [
+   "Polls opened in Serbia for a presidential election where a prominent student protest movement leader, Radomir Saicic, is widely viewed as the frontrunner, according to DW and Al Jazeera. The election aims to build upon the movement's historic October electoral victory over the long-ruling nationalist party.",
+   "France 24 and Al Jazeera reported that the electoral race saw minimal visible campaigning following a tragic December 12 factory blast in the town of Baric that resulted in fatalities."
+  ],
+  "sources": [
+   {
+    "source": "DW",
+    "title": "Serbia votes for president in shadow of factory blasts",
+    "link": "https://www.dw.com/en/serbia-votes-for-president-in-shadow-of-factory-blasts/a-80299723?maca=en-rss-en-all-1573-rdf",
+    "published": "2026-12-27T09:46:00Z",
+    "used_text": "Radomir Saicic, a prominent figure in the student protest movement, is widely seen as the frontrunner for the presidency."
+   },
+   {
+    "source": "France 24",
+    "title": "Polls open for Serbian presidential vote in wake of deadly factory blast",
+    "link": "https://www.france24.com/en/europe/20261227-polls-open-in-serbian-presidential-vote-after-deadly-factory-blasts-overshadow-campaign",
+    "published": "2026-12-27T07:54:49Z",
+    "used_text": "Polls opened on Sunday in Serbia for a presidential election with a student-led movement seeking to cement its historic October electoral victory over the long-ruling nationalist party. The race has seen little visible campaigning since the December 12 blast in the town of Baric that killed at…"
+   },
+   {
+    "source": "Al Jazeera",
+    "title": "Serbia heads to presidential polls in shadow of deadly factory blasts",
+    "link": "https://www.aljazeera.com/news/2026/12/27/serbia-heads-to-presidential-polls-in-shadow-of-deadly-factory-blasts?traffic_source=rss",
+    "published": "2026-12-27T03:55:34Z",
+    "used_text": "Student-backed candidate seen as frontrunner in presidential race after deadly factory blasts disrupted campaigning."
+   }
+  ],
+  "created": "2026-12-27T10:10:56Z",
+  "url": "a/2026-12-27-serbia-holds-presidential-election-following-factory-blast-disruption-c8d2.html"
+ },
+ {
+  "id": "d22eb2c8131f4e20",
+  "region": "international",
+  "category": "sports",
+  "title": "Manchester City Manager Admits Goalkeeper Donnarumma May Need Rest",
+  "summary": "Manager Enzo Maresca stated that goalkeeper Gianluigi Donnarumma may need a rest and a change following multiple errors.",
+  "paragraphs": [
+   "Following Manchester City's 2-1 victory over Newcastle United, manager Enzo Maresca conceded that error-prone Italian goalkeeper Gianluigi Donnarumma may need a 'rest' after making a mistake that led directly to an opposing goal, according to Al Jazeera and BBC News. The incident marked Donnarumma's sixth error leading directly to a goal this season.",
+   "BBC News reported that pundits Wayne Rooney and Glenn Murray voiced strong criticism of the goalkeeper, with Rooney arguing that Donnarumma needs to be dropped from the team. Maresca admitted to the BBC that he is considering changes regarding his starting goalkeeper."
+  ],
+  "sources": [
+   {
+    "source": "Al Jazeera",
+    "title": "City boss Maresca concedes error-prone keeper Donnarumma may need ‘rest’",
+    "link": "https://www.aljazeera.com/sports/2026/12/27/city-boss-maresca-concedes-error-prone-keeper-donnarumma-may-need-rest?traffic_source=rss",
+    "published": "2026-12-27T08:56:23Z",
+    "used_text": "Italian goalkeeper's mistake against Newcastle is his sixth error to lead directly to a goal this season."
+   },
+   {
+    "source": "BBC News",
+    "title": "Donnarumma needs to be taken out of Man City team - Rooney",
+    "link": "https://www.bbc.co.uk/sport/football/videos/ck9ddp7pgdj0o?at_medium=RSS&at_campaign=rss",
+    "published": "2026-12-27T00:10:52Z",
+    "used_text": "Match of the Day pundits Wayne Rooney and Glenn Murray believe Gianluigi Donnarumma should be dropped after another \"terrible\" mistake cost Manchester City a goal in their 2-1 win over Newcastle United in the Premier League."
+   },
+   {
+    "source": "BBC News",
+    "title": "Another 'huge mistake' - even Maresca says Donnarumma may need rest",
+    "link": "https://www.bbc.co.uk/sport/articles/cv366e94dpn1o?at_medium=RSS&at_campaign=rss",
+    "published": "2026-12-26T23:41:23Z",
+    "used_text": "Manchester City boss Enzo Maresca concedes goalkeeper Gianluigi Donnarumma may need a rest after making another error against Newcastle."
+   },
+   {
+    "source": "BBC News",
+    "title": "'You have to think to change something' - Maresca on Donnarumma error",
+    "link": "https://www.bbc.co.uk/sport/football/videos/cmn55rd2pvp2o?at_medium=RSS&at_campaign=rss",
+    "published": "2026-12-26T23:02:03Z",
+    "used_text": "Enzo Maresca admits he is considering Gianluigi Donnarumma's future as Manchester City's starting goalkeeper, after the Italian made another mistake which led to a goal during his side's 2-1 win over Newcastle United in the Premier League."
+   },
+   {
+    "source": "BBC News",
+    "title": "Doku spares Donnarumma's blushes as Man City beat Newcastle",
+    "link": "https://www.bbc.co.uk/sport/football/videos/cke89lll3pqzo?at_medium=RSS&at_campaign=rss",
+    "published": "2026-12-26T22:37:47Z",
+    "used_text": "Jeremy Doku's brilliant curling effort cancels out another Gianluigi Donnarumma howler, as Manchester City defeat Newcastle United 2-1 to win back-to-back games in the Premier League for the first time since October."
+   }
+  ],
+  "created": "2026-12-27T10:10:56Z",
+  "url": "a/2026-12-27-manchester-city-manager-admits-goalkeeper-donnarumma-may-need-rest-d22e.html"
+ },
+ {
+  "id": "edf71764ca3cabf5",
+  "region": "international",
+  "category": "sports",
+  "title": "Las Vegas Set to Welcome NBA Expansion Franchise",
+  "summary": "Las Vegas is expanding its sports lineup by adding an NBA expansion franchise in the league's first expansion in over two decades.",
+  "paragraphs": [
+   "According to Al Jazeera, Las Vegas is continuing its major sporting transformation by securing a new National Basketball Association (NBA) expansion franchise.",
+   "The move marks the league's first expansion in more than 20 years and brings Las Vegas close to completing a full lineup of major sports leagues."
+  ],
+  "sources": [
+   {
+    "source": "Al Jazeera",
+    "title": "Las Vegas continues sporting transformation with NBA expansion franchise",
+    "link": "https://www.aljazeera.com/sports/2026/12/27/las-vegas-nba-expansion-franchise-basketball?traffic_source=rss",
+    "published": "2026-12-27T08:54:58Z",
+    "used_text": "NBA heading to Las Vegas in first league expansion for more than 20 years, as city set to complete Major League lineup."
+   }
+  ],
+  "created": "2026-12-27T10:10:56Z",
+  "url": "a/2026-12-27-las-vegas-set-to-welcome-nba-expansion-franchise-edf7.html"
+ },
+ {
   "id": "38bee22bc5c3fe80",
   "region": "local",
   "category": "news",
