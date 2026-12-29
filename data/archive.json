@@ -1,5 +1,295 @@
 [
  {
+  "id": "2280640a2d38f394",
+  "region": "local",
+  "category": "news",
+  "title": "State Minister Assures Bank Deposits Are Secure Amid Digital Banking Disruptions",
+  "summary": "State Minister for Finance Bilal Azhar Kayani stated that bank deposits remain secure while the government addresses reports of cyberattacks causing digital banking disruptions.",
+  "paragraphs": [
+   "State Minister for Finance Bilal Azhar Kayani announced on Tuesday that the government is actively working on addressing reports of cyberattacks targeting banking services, according to Dawn. His statements came in the wake of public complaints regarding widespread digital banking disruptions across Pakistan.",
+   "Providing reassurance to the public, Kayani explicitly stated that user bank deposits are completely secure amid the ongoing digital wallet and financial service outages, as reported by Dawn and ARY News."
+  ],
+  "sources": [
+   {
+    "source": "Dawn",
+    "title": "State minister assures bank deposits secure amid cyberattack reports, digital wallet disruptions",
+    "link": "https://www.dawn.com/news/2054604/state-minister-assures-bank-deposits-secure-amid-cyberattack-reports-digital-wallet-disruptions",
+    "published": "2026-12-29T20:58:15Z",
+    "used_text": "State Minister for Finance Bilal Azhar Kayani on Tuesday said the government was “working” on reports of cyberattacks against some banking services, assuring the public that their deposits were secure. His remarks followed public complaints that many digital banking services, including the digital…"
+   },
+   {
+    "source": "ARY News",
+    "title": "Banking services in Pakistan disrupted following attempted cyberattacks",
+    "link": "https://arynews.tv/banking-services-in-pakistan-disrupted-following-attempted-cyberattacks",
+    "published": "2026-12-29T19:27:16Z",
+    "used_text": "Banking services in Pakistan disrupted following attempted cyberattacks"
+   }
+  ],
+  "created": "2026-12-29T21:49:17Z",
+  "url": "a/2026-12-29-state-minister-assures-bank-deposits-are-secure-amid-digital-2280.html"
+ },
+ {
+  "id": "bad1206af38f24a6",
+  "region": "local",
+  "category": "news",
+  "title": "Pakistan Adjusts Prices for Petrol and Diesel",
+  "summary": "Pakistan announced a price increase for petrol while lowering the rate for diesel.",
+  "paragraphs": [
+   "Authorities in Pakistan implemented a price hike for petrol, raising it by Re1 per litre, while simultaneously decreasing the price of diesel, according to Samaa and ARY News.",
+   "The revised pricing adjustments for petrol and diesel take effect for consumers starting on 30 December 2026, as reported by ARY News and Samaa."
+  ],
+  "sources": [
+   {
+    "source": "Samaa",
+    "title": "Petrol price rises by Re1 per litre; diesel becomes cheaper",
+    "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNRmpYMHpDTHV2dHdER3hRVVJWY1dDRnY1R2JaWVQ5cVRia3lRTUVXUHdYbGhxLU5zWEExcGgtVUhJSFAycElvc0dwbDVEN0FjN1c3UVZYa21tNFF2UXloQlRJYTRsSTRnM1o1WUhnVmw1SGdOWGxhVHNfTjRZTE90OE4xMUl3d1dvYXhERWVrTUF6MlpPT3FJYjUtWWlsWm1sUzI0WEt4Yw?oc=5",
+    "published": "2026-12-29T19:09:46Z",
+    "used_text": ""
+   },
+   {
+    "source": "ARY News",
+    "title": "Pakistan raises petrol price, cuts diesel price for 30 December 2026",
+    "link": "https://arynews.tv/pakistan-raises-petrol-price-cuts-diesel-price-for-30-december-2026",
+    "published": "2026-12-29T17:42:28Z",
+    "used_text": "Pakistan raises petrol price, cuts diesel price for 30 December 2026"
+   }
+  ],
+  "created": "2026-12-29T21:49:17Z",
+  "url": "a/2026-12-29-pakistan-adjusts-prices-for-petrol-and-diesel-bad1.html"
+ },
+ {
+  "id": "4d6c702979064aea",
+  "region": "local",
+  "category": "news",
+  "title": "Prime Minister Announces Reduced Industrial Electricity Tariff Starting January",
+  "summary": "Prime Minister Shehbaz Sharif announced a nationwide reduction in electricity tariffs for industrial consumers starting in January 2027 to boost exports.",
+  "paragraphs": [
+   "Prime Minister Shehbaz Sharif announced a new power relief package intended to support industries across the country and boost national exports, reducing the electricity tariff to Rs25.20 per unit beginning in January 2027, according to Dawn.",
+   "Speaking at an Islamabad ceremony organized to unveil the package, the premier detailed the tariff cuts, which were also covered extensively by other outlets including Dunya News and ARY News."
+  ],
+  "sources": [
+   {
+    "source": "Dawn",
+    "title": "Govt announces power relief package for industries in bid to boost exports",
+    "link": "https://www.dawn.com/news/2054565/govt-announces-power-relief-package-for-industries-in-bid-to-boost-exports",
+    "published": "2026-12-29T14:59:26Z",
+    "used_text": "Prime Minister Shehbaz Sharif on Tuesday announced a power relief package for industries across the country, reducing the electricity tariff to Rs25.20 per unit from January 2027. Addressing a ceremony in Islamabad organised for the package, the premier said, “Starting January, for industries…"
+   },
+   {
+    "source": "ARY News",
+    "title": "PM Shehbaz announces cut in electricity tariff nationwide from January",
+    "link": "https://arynews.tv/pm-shehbaz-announces-cut-in-electricity-tariff-nationwide-from-january",
+    "published": "2026-12-29T13:32:47Z",
+    "used_text": "PM Shehbaz announces cut in electricity tariff nationwide from January"
+   },
+   {
+    "source": "Dunya News",
+    "title": "Pakistan cuts industrial electricity tariff to Rs25.20 per unit from January",
+    "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOeWIxOWdEUG9LTVpGbzBuMDhrZWdkbGFZaHNXTzVfdVBCUHFRM3BLTVQ2bDBocHRkbDJvdlpJVDFjWG9VdzNwQUFndGdTY1VIYWFSYzNpQVQ3ZzF3U1JubnRQR0p4Z1owNjlKR2hvdnN1cVBNb3VNckZPNUVJYS1RWXJQYUVNamRzN1RlZU0yRW1nUE1YRkVlNV8taE1yUk9qdFp2YWxrODNuSndPLWfSAVZBVV95cUxOb1dyZ3Z3ZUpuek9sVG1RWktUY2M1UzBtTDRXaEVHMlU4ejRLYy1xOS0wR3YxdU56bTBDYTNFMFRlUzBEMnFsQjNjT05oRURDdS16d1lVQQ?oc=5",
+    "published": "2026-12-29T12:22:30Z",
+    "used_text": ""
+   }
+  ],
+  "created": "2026-12-29T21:49:17Z",
+  "url": "a/2026-12-29-prime-minister-announces-reduced-industrial-electricity-tariff-starting-january-4d6c.html"
+ },
+ {
+  "id": "fe213381cf4e58a4",
+  "region": "local",
+  "category": "news",
+  "title": "Pakistan Urges Utmost Restraint During United Nations Security Council Meeting on Cuba",
+  "summary": "Pakistan called for restraint at a UN Security Council meeting addressing US strikes on Cuba.",
+  "paragraphs": [
+   "Pakistan appealed for 'utmost restraint' during an emergency session of the United Nations Security Council convened to address United States military strikes against Cuba, Dawn reported.",
+   "The emergency session also featured condemnations from other global powers like China and Russia regarding the US action, according to Geo News."
+  ],
+  "sources": [
+   {
+    "source": "Dawn",
+    "title": "Pakistan calls for 'utmost restraint' as UNSC meets on US strikes on Cuba",
+    "link": "https://www.dawn.com/news/2054537/pakistan-calls-for-utmost-restraint-as-unsc-meets-on-us-strikes-on-cuba",
+    "published": "2026-12-29T17:56:29Z",
+    "used_text": "Pakistan on Tuesday called for “utmost restraint” as the United Nations Security Council held an emergency meeting on the United States’ strikes on Cuba . Meanwhile, the threat of fresh US military action hung over Cuba, with American aircraft still deployed nearby after US President Donald Trump…"
+   },
+   {
+    "source": "Geo News",
+    "title": "China, Russia condemn US strikes on Cuba at UN Security Council meeting",
+    "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOdjBTVHpLd2tfd3k3ZHNPNWhZcUp3RWFIZXJ4eXdVTzdzU1NkMU5HU01UQzNfaDZEZV9zSjBEaGItbDFBUzZrSVRkcEVteDNTZ0lSR0pqRWhPZGZOZXQ1amdLVGE0dDVrWTVub3hLdE5oQ1VUZjdudEZwVlhxZ0ZfdnV2NnduR1RBN3Uxa1FVSm9ibTZrSm5rRXZOUjBRVThma2RZRy1n?oc=5",
+    "published": "2026-12-29T17:48:00Z",
+    "used_text": ""
+   }
+  ],
+  "created": "2026-12-29T21:49:17Z",
+  "url": "a/2026-12-29-pakistan-urges-utmost-restraint-during-united-nations-security-council-fe21.html"
+ },
+ {
+  "id": "9b82cbd4af06bef0",
+  "region": "local",
+  "category": "news",
+  "title": "Saudi Cabinet Authorizes Signing of Draft Pakistan-GCC Free Trade Agreement",
+  "summary": "The Saudi cabinet has authorized the signing of a draft free trade agreement between Pakistan and the Gulf Cooperation Council.",
+  "paragraphs": [
+   "The Saudi Cabinet officially authorized the signing of a draft free trade agreement involving Pakistan and the Gulf Cooperation Council (GCC), according to reports from Samaa and the Express Tribune.",
+   "The Special Investment Facilitation Council (SIFC) described this authorization as a vital milestone toward improving trade cooperation and driving regional economic integration, as noted by the Express Tribune."
+  ],
+  "sources": [
+   {
+    "source": "Samaa",
+    "title": "Saudi Cabinet approves energy agreements with Qatar and Mongolia, Pakistan trade pact",
+    "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPUURXNTdBRE4zS2ZMZHhaV2NwbzFIb2U1a0FaQ3dySlJQQktiVFJsc0ctTDRZcExKcjdGWnM0TV8wbkt2QXJxcmFyY3F6Z2U4aTJPalhzMDZNbThGaXRrOXVHemM4N0xKOUdhMVppczJKbVNNVE5mTXFIeVc4VDBwbGZ0Z0wweU1wVmJXUDMwT1JPbFRGNDgwSHFHMHhNS1hFMXNQNEgtTmMwN1R6X1M1X2Nfa2VaQUk?oc=5",
+    "published": "2026-12-29T14:37:09Z",
+    "used_text": ""
+   },
+   {
+    "source": "Express Tribune",
+    "title": "Saudi cabinet authorises signing of draft Pakistan-GCC free trade agreement",
+    "link": "https://tribune.com.pk/story/2648022/saudi-cabinet-authorises-signing-of-pakistan-gcc-free-trade-agreement",
+    "published": "2026-12-29T13:25:06Z",
+    "used_text": "SIFC says this marks a significant step towards strengthening trade ties, advancing regional economic integration"
+   }
+  ],
+  "created": "2026-12-29T21:49:17Z",
+  "url": "a/2026-12-29-saudi-cabinet-authorizes-signing-of-draft-pakistan-gcc-free-9b82.html"
+ },
+ {
+  "id": "d7071fc73a04079e",
+  "region": "local",
+  "category": "news",
+  "title": "Pakistan and Asian Development Bank Sign Loan Agreements for Sindh Infrastructure",
+  "summary": "Pakistan and the Asian Development Bank signed loan agreements totaling $165 million to fund water and sanitation projects in Sindh.",
+  "paragraphs": [
+   "Pakistan and the Asian Development Bank (ADB) signed loan agreements totaling US$165 million aimed at funding critical infrastructure projects focused on water and sanitation in Sindh, according to ARY News and Geo News.",
+   "Samaa also confirmed the formal approval and signing of the $165 million loan by the ADB for development initiatives across the province."
+  ],
+  "sources": [
+   {
+    "source": "ARY News",
+    "title": "Pakistan and ADB ink US$165 million projects for Water and sanitation in Sindh",
+    "link": "https://arynews.tv/pakistan-and-adb-ink-us165-million-projects-for-water-and-sanitation-in-sindh",
+    "published": "2026-12-29T15:29:33Z",
+    "used_text": "Pakistan and ADB ink US$165 million projects for Water and sanitation in Sindh"
+   },
+   {
+    "source": "Samaa",
+    "title": "ADB approves $165m loan for Sindh projects",
+    "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxOOGhqMllzeDFhWkdLLS1OUjFlVXQwQnFmQ19MUnlIY2ZVa2Z4am9KZTBqNWFGQmdpLTlxM1U2clo1eHhLdk9IZ2t6dkZ4VUV2d2t0MHJTVk5KbkpzaHA1TnNKakg4Nlk5LU5zcGN0ZEpoTFNValEtck1tZHIwank0Ym44X0xKVHgxcVY4RXc2MTc?oc=5",
+    "published": "2026-12-29T15:16:20Z",
+    "used_text": ""
+   },
+   {
+    "source": "Geo News",
+    "title": "Pakistan, ADB ink $165m loan agreements for Sindh infrastructure projects",
+    "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQdHk0Z2I4aEJvc2M3RktSendmanlORUJPSWlZcTFIc3lDNDJnMWZpMWFxRGE0SjNtODExOEVUYzJFQUN1b3J2b3dpdW5adFFyQ0xSV0thdTc5Y0MwQUlHdmxyaFpqSXhqbS1Sa0xWTDFYWXZlT1ZqejNoaDJUMndXbjdreDFxWS1KZDJJLWxDVDM3eHdmdG9HNWFVM094akw2VGRzbW5Lbw?oc=5",
+    "published": "2026-12-29T14:43:00Z",
+    "used_text": ""
+   }
+  ],
+  "created": "2026-12-29T21:49:17Z",
+  "url": "a/2026-12-29-pakistan-and-asian-development-bank-sign-loan-agreements-for-d707.html"
+ },
+ {
+  "id": "2482d0b37866624a",
+  "region": "local",
+  "category": "news",
+  "title": "Hafizabad Wheat Scandal Caused Rs6 Billion Loss, National Assembly Panel Told",
+  "summary": "The food ministry informed a National Assembly panel that the Hafizabad wheat scandal resulted in a Rs6 billion loss to the national exchequer.",
+  "paragraphs": [
+   "During a meeting held in Islamabad on Tuesday, the food ministry disclosed to a National Assembly panel that the Hafizabad wheat scandal inflicted a massive loss of Rs6 billion on the national exchequer, according to Dawn.",
+   "The Federal Investigation Agency (FIA) previously initiated an inquiry last month following widespread reports concerning the alleged theft of thousands of wheat bags originating from Pakistan Agricultural Storage and Services Corporation stores, Dawn reported."
+  ],
+  "sources": [
+   {
+    "source": "Dawn",
+    "title": "Hafizabad wheat scandal caused a loss of Rs6bn to national exchequer, NA panel told",
+    "link": "https://www.dawn.com/news/2054584/hafizabad-wheat-scandal-caused-a-loss-of-rs6bn-to-national-exchequer-na-panel-told",
+    "published": "2026-12-29T17:54:59Z",
+    "used_text": "ISLAMABAD: The Hafizabad wheat scandal caused a loss of Rs6 billion to the national exchequer, the food ministry told a National Assembly panel on Tuesday. Last month, the FIA launched an inquiry after reports of the alleged theft of thousands of wheat bags from the stores of Pakistan Agricultural…"
+   }
+  ],
+  "created": "2026-12-29T21:49:17Z",
+  "url": "a/2026-12-29-hafizabad-wheat-scandal-caused-rs6-billion-loss-national-assembly-2482.html"
+ },
+ {
+  "id": "e661edc2d15d170c",
+  "region": "local",
+  "category": "news",
+  "title": "Islamabad High Court Directs Verification of Imran and Bushra's Powers of Attorney",
+  "summary": "The Islamabad High Court instructed jail authorities to quickly verify and deliver 13 powers of attorney for Imran Khan and Bushra Bibi.",
+  "paragraphs": [
+   "The Islamabad High Court (IHC) issued directives instructing prison authorities to finalize the verification process for 13 powers of attorney belonging to jailed PTI founder Imran Khan and his wife Bushra Bibi, according to Dawn.",
+   "The court further ordered that the verified documents be handed over immediately to the legal counsel representing the couple, who are currently serving prison sentences in connection with the £190 million case, Dawn noted."
+  ],
+  "sources": [
+   {
+    "source": "Dawn",
+    "title": "IHC directs verification of Imran and Bushra's 13 powers of attorney",
+    "link": "https://www.dawn.com/news/2054580/ihc-directs-verification-of-imran-and-bushras-13-powers-of-attorney",
+    "published": "2026-12-29T16:02:10Z",
+    "used_text": "ISLAMABAD: The Islamabad High Court (IHC) has directed the jail authorities to complete the verification of 13 powers of attorney for incarcerated PTI founder Imran Khan and his wife Bushra Bibi and hand them over to their counsel without delay. The couple is serving prison sentences in the £190…"
+   }
+  ],
+  "created": "2026-12-29T21:49:17Z",
+  "url": "a/2026-12-29-islamabad-high-court-directs-verification-of-imran-and-bushra-e661.html"
+ },
+ {
+  "id": "aec75e03288ff028",
+  "region": "local",
+  "category": "sports",
+  "title": "Khyber Pakhtunkhwa Champions League Launched With Digital Trials",
+  "summary": "The Khyber Pakhtunkhwa Champions League has been officially launched in Peshawar featuring digital trials for cricketers ahead of its January 25 start.",
+  "paragraphs": [
+   "The Khyber Pakhtunkhwa Champions League has been officially launched utilizing digital trials to select participating cricketers, according to Samaa.",
+   "Aaj News reported that the cricket tournament is scheduled to officially commence in Peshawar on January 25."
+  ],
+  "sources": [
+   {
+    "source": "Aaj News",
+    "title": "Khyber Pakhtunkhwa Champions League to Begin in Peshawar on January 25",
+    "link": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE9UeUNlWDdSOXR1d3IteXg1bGJ4Y3J3LXp4NVRjbm96VmVNemtDa1pwRno3SndIcXpob19MR3pSaXUzYWdEYms0YTlQZlo?oc=5",
+    "published": "2026-12-29T12:07:03Z",
+    "used_text": ""
+   },
+   {
+    "source": "Samaa",
+    "title": "Khyber Pakhtunkhwa Champions League launched with digital trials for cricketers",
+    "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxNakh3Rkl2QlFzeEl4dG14VGxSUFpwenVzZFJTNHpBMXhSSm56R1dmQ1hvTTVQZHNUWE1HaGhSQmlkZzN0VG1FdFhtakt1WlFyWFZtRkhZY3FFWnh2eVl2OWVrdl95cDFaZm1wcG1RZ3oxbWZhUnZ1bHo4QUI1YkthNzR1YUF0cFU2Ym4waHVBS1RGWHJQa1dGR2RYUk1fY0lPRXhvYzE4NG1RWlY1QVZfMkJHS3pXd2VsTnRndThZMEVpQjA?oc=5",
+    "published": "2026-12-29T11:43:24Z",
+    "used_text": ""
+   }
+  ],
+  "created": "2026-12-29T21:49:17Z",
+  "url": "a/2026-12-29-khyber-pakhtunkhwa-champions-league-launched-with-digital-trials-aec7.html"
+ },
+ {
+  "id": "736da0b077e7027a",
+  "region": "local",
+  "category": "sports",
+  "title": "Karachi's National Bank Stadium Undergoes Major Reconstruction Ahead of PSL 12",
+  "summary": "National Bank Stadium in Karachi is undergoing major reconstruction in preparation for the upcoming twelfth edition of the Pakistan Super League.",
+  "paragraphs": [
+   "In preparation for the twelfth season of the Pakistan Super League (PSL 12), Karachi's National Bank stadium has commenced and is undergoing major reconstruction work, according to Dunya News.",
+   "Additionally, 92 News reported that the Pakistan Cricket Board (PCB) has permitted tournament franchises to make one additional direct signing ahead of the PSL 12 season."
+  ],
+  "sources": [
+   {
+    "source": "92 News",
+    "title": "PSL 12: PCB allows franchises one additional direct signing",
+    "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNNHhYQWQzb0d4SklEcWFtX0JySFdKZ3RZbEhnRmF0SVRTLWRzT0pmMFRpb19PYVhrMlo1TEJwTVd1REZoRThfamlHTHd3NzM4VEdOa3VUWFprSXQ3cmJMV2xqWkRuR1Z6aEJMNldjSTdMWE9OOEhnaW9CWDg5X3JRbkhjekJ4enVqa21GZ1d5eVp5a255?oc=5",
+    "published": "2026-12-29T11:10:05Z",
+    "used_text": ""
+   },
+   {
+    "source": "Dunya News",
+    "title": "Karachi's National Bank stadium undergoes major reconstruction ahead of PSL 12",
+    "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQVjR6SUI0enZmRmhFYjBWdzVzWXNUT1RlZ2sweXZwWGJrU0E1cnczaVIzNjZlelB6bzV6UDU2WHZkNS10cUJpQi1pR2UzZFY3MlNiWTRXb3BJUHZtMjFnTWx2R1o4TUFlWlhIa2QzaEhVVzM2SE9zb3FXYk9YTUduc2g1RU90ZmVJSjZONUpWSXJ5UVNHdVp2NVJUX1p1WWFoVnI3eVpLXzVKNTjSAVZBVV95cUxNUGtHLVRJaXhiY2VFQXh2TWJwZWNJRnNZS0U3aXd0LXRFSzQwOW96MHdwZWU1Vk5xYmhpLThmQzdoVXNGcEhJcUtydGUzdkdNUHp3cnVYZw?oc=5",
+    "published": "2026-12-29T10:46:32Z",
+    "used_text": ""
+   }
+  ],
+  "created": "2026-12-29T21:49:17Z",
+  "url": "a/2026-12-29-karachi-s-national-bank-stadium-undergoes-major-reconstruction-ahead-736d.html"
+ },
+ {
   "id": "913566423a9b1a6a",
   "region": "local",
   "category": "news",
