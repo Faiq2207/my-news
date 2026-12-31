@@ -1,5 +1,666 @@
 [
  {
+  "id": "f11f2b98cc527041",
+  "region": "local",
+  "category": "news",
+  "title": "Security Forces Eliminate 22 Militants in KP Operations",
+  "summary": "Military operations across Khyber Pakhtunkhwa resulted in the deaths of 22 militants and five soldiers.",
+  "paragraphs": [
+   "In a major counter-terrorism push across Khyber Pakhtunkhwa, security forces neutralized 22 terrorists, according to statements released by Inter-Services Public Relations. The military's media wing confirmed that five soldiers were martyred during the intense intelligence-based operations.",
+   "ARY News reported that those killed included a wanted ringleader identified as Jangi. Dawn detailed that the actions were carried out as part of ongoing intelligence-based operations aimed at targeting militant elements throughout the province."
+  ],
+  "sources": [
+   {
+    "source": "ARY News",
+    "title": "Five soldiers martyred, 22 terrorists including wanted ring leader Jangi killed in KP operations: ISPR",
+    "link": "https://arynews.tv/five-soldiers-martyred-22-terrorists-killed-in-kp-operations-ispr",
+    "published": "2026-12-31T09:14:13Z",
+    "used_text": "Five soldiers martyred, 22 terrorists including wanted ring leader Jangi killed in KP operations: ISPR"
+   },
+   {
+    "source": "Dawn",
+    "title": "22 terrorists killed, 5 soldiers martyred in operations across KP: ISPR",
+    "link": "https://www.dawn.com/news/2054964/22-terrorists-killed-5-soldiers-martyred-in-operations-across-kp-ispr",
+    "published": "2026-12-31T09:00:42Z",
+    "used_text": "The military’s media affairs wing said on Thursday that 22 terrorists were killed while five soldiers were martyred as security forces conducted intelligence-based operations (IBOs) across Khyber Pakhtunkhwa. In a statement, Inter-Services Public Relations (ISPR) said: “In pursuance of ongoing…"
+   }
+  ],
+  "created": "2026-12-31T10:44:51Z",
+  "url": "a/2026-12-31-security-forces-eliminate-22-militants-in-kp-operations-f11f.html"
+ },
+ {
+  "id": "8d5bbb10c3ce25e5",
+  "region": "local",
+  "category": "news",
+  "title": "Counter-Terrorism Operation in Khuzdar Kills 11 Militants and Frees Hostages",
+  "summary": "Security operations in Balochistan led to the elimination of 11 terrorists and the rescue of three abducted citizens.",
+  "paragraphs": [
+   "Security personnel carried out an intelligence-based operation in Khuzdar, Balochistan, successfully neutralizing 11 militants, according to Dunya News and Samaa. The operation also resulted in the safe recovery of three abducted citizens who were held captive by the armed fighters.",
+   "Geo News cited sources confirming the rescue of the three civilians and the death of the 11 terrorists during the targeted provincial operation. Aaj News also corroborated in its broadcast headlines that 11 militants were neutralized during the security mission in Khuzdar."
+  ],
+  "sources": [
+   {
+    "source": "Dunya News",
+    "title": "Security forces kill 11 militants, rescue three hostages in Balochistan operation",
+    "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNUXNraUNhYW8ydXRMWnNOaHE2ZXgxTU1MUEYzZ2RvRGlxNHRNY3liVUtiWkxrSWU0cDlZakpNbmF4ZFR1ZnV1THBGMXBNcW1GRVA0ZEFZSzh3SWx5YUV2b21KQkF0WlY0QmVuNzA2SmxiOXgzSlpjMU1kUHotVEhBOVJMbktTMDhmZS12bTZQd1h5Z1J3ZEtjSkxLdS1QbFFpS0g3SjBwNXY3ajVyWWfSAVZBVV95cUxPcThISFk2YUp4MzNyWlJXN25lWkxwU0tFM2V4bktkX3FaOEsyOEJ0dEZ2blBvQ2s0bC1MNXg5QUZvYjlqOFBEdmc3c01rNGhiOHRUYzU2UQ?oc=5",
+    "published": "2026-12-31T09:11:15Z",
+    "used_text": ""
+   },
+   {
+    "source": "Samaa",
+    "title": "11 terrorists killed, three abducted citizens recovered in Khuzdar operation",
+    "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxOM3hGd1RQbXNNdjRtck9iX3ZpTGpIRE5sdy1RV2hIVEdiZ01mZXFqaXBUSkRqX1k2TllfclQxZzRRRHFpNWdHWW81SC0zWjY4aFRaRnFSVmdKR3JBOU1fVHNSaDd2LXA4NzFIOTU4am5iZkNsMW5qTUd0a1h6dzhMblhhV1kzd1BfS3o3Mm1UcGRDazU5Z1hiSVlhUXhHdw?oc=5",
+    "published": "2026-12-31T08:41:20Z",
+    "used_text": ""
+   },
+   {
+    "source": "Aaj News",
+    "title": "11 Militants Reportedly Neutralized in Khuzdar Security Operation - 11AM HEADLINES 31 Dec 2026",
+    "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxPWTlia2ExQ3V4cVJZUUI3eElvdlc1S0ZkMG56UEV5cVVnTFpkTndybFhpNHd3Ry1LXzQ3VmhVSXhwN1NlcDFfMUxfUC1ER2dCX244QVd6b0xtREhqb3FlSU9qVXNBVG1JZ0x1OHNHLUdid1N0aDFKNnNfNTRDNk93TUdubkN5SnBHRFJlU1d5ZUR6em9jaU9qbVU1dXZ4aFBnQ2hRdVpwY2NGZ2dUZnl4dTJDUHZsYWtGTEl5UjBEenh0SlVIZ1hHREF3?oc=5",
+    "published": "2026-12-31T08:02:03Z",
+    "used_text": ""
+   },
+   {
+    "source": "Geo News",
+    "title": "11 terrorists killed, three abducted civilians recovered in Balochistan IBO: sources",
+    "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNYU0wNHRWV0hUZVZQZ1Rmc1hYbmtNN21mQTJNalNxcGZlTzBfaE50SWlpcHlnMnBOelhjUjZuUFMxWksxVzVKSDRuY2prUkVBQjQyZUdYbkU2dXdfbzdSZ0xmUUpHcmoyNVgtZThzYi1jelllVlNpY3dJY2FXUlhIeTd2bGlzSDY5VEM3MVBzTjAyTXA3c09qQS1VbTh6dkRFcTMxcnM5RVVqMWV2WmZUTXA1YXQ5N2RwTWlFTDlYODd5UQ?oc=5",
+    "published": "2026-12-31T06:20:00Z",
+    "used_text": ""
+   }
+  ],
+  "created": "2026-12-31T10:44:51Z",
+  "url": "a/2026-12-31-counter-terrorism-operation-in-khuzdar-kills-11-militants-and-8d5b.html"
+ },
+ {
+  "id": "e3e14ff90c60e3b4",
+  "region": "local",
+  "category": "news",
+  "title": "All Passport, Visa, and Nadra Services Transition Online via PakID",
+  "summary": "Pakistan is set to roll out online Nadra, passport, and visa services through the PakID platform beginning January 1.",
+  "paragraphs": [
+   "The Pakistani government has announced that all National Database and Registration Authority, passport, and visa facilities will become fully accessible online through the PakID platform starting from January 1. Interior Minister Mohsin Naqvi made the formal announcement following a high-level meeting at the Nadra headquarters in Islamabad, according to Dawn.",
+   "ARY News additionally affirmed that the digital transition through Pak ID will offer citizen services, including visa processing, Nadra transactions, and passport handling directly over the internet, modernizing citizen outreach and simplifying application processes."
+  ],
+  "sources": [
+   {
+    "source": "ARY News",
+    "title": "Pak ID to offer online passport, NADRA and visa services from January 1",
+    "link": "https://arynews.tv/pak-id-to-offer-online-passport-nadra-visa-services-from-jan-1",
+    "published": "2026-12-31T09:15:52Z",
+    "used_text": "Pak ID to offer online passport, NADRA and visa services from January 1"
+   },
+   {
+    "source": "Dawn",
+    "title": "All passport, Nadra, visa services to go online via PakID app from tomorrow",
+    "link": "https://www.dawn.com/news/2054969/all-passport-nadra-visa-services-to-go-online-via-pakid-app-from-tomorrow",
+    "published": "2026-12-31T08:07:52Z",
+    "used_text": "ISLAMABAD: All National Database and Registration Authority (Nadra), passport and visa services will be available online through Nadra’s PakID platform from January 1, Interior Minister Mohsin Naqvi said on Thursday. Chairing a high-level meeting at the Nadra headquarters, the minister said…"
+   }
+  ],
+  "created": "2026-12-31T10:44:51Z",
+  "url": "a/2026-12-31-all-passport-visa-and-nadra-services-transition-online-via-e3e1.html"
+ },
+ {
+  "id": "195a79ab9a8232da",
+  "region": "local",
+  "category": "news",
+  "title": "Lahore Ranks as World's Most Polluted City with 332 AQI",
+  "summary": "Hazardous smog blankets Punjab as Lahore emerges as the globe's most polluted major city.",
+  "paragraphs": [
+   "Air quality in Lahore deteriorated sharply on Thursday morning, placing the provincial capital at the top of the global ranking for the most polluted major cities. Live rankings from IQAir showed Lahore recording an Air Quality Index of 332 between 9am and 10am on Dec 31, according to Dawn.",
+   "Dawn reported that several other cities across Punjab also documented hazardous air pollution levels alongside Lahore during the morning hours. In a related environmental development, Samaa revealed that the Punjab provincial government has partnered with Microsoft firms to deploy and promote artificial intelligence initiatives."
+  ],
+  "sources": [
+   {
+    "source": "Samaa",
+    "title": "Punjab partners with Microsoft firms to promote AI",
+    "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPWVMwZ1B5RlcwZjU2YUl6OWYxdi1URzlRUEI5XzQ4Y3kxOXZpcGxyTmZiQzdxWUlHUFJieFNnVjhzWHUwbl9FMzhxMXpLSXFfVm9MZWxOU3VJUzcxaElrNkhkZ0hZcE1lTlNRRTduNDh3dWZPbndGUUZPWmVZMG1KVEpVal9VQTFwRDdfbTBEc1cxU2FmdEl5c3REWjU?oc=5",
+    "published": "2026-12-31T09:31:22Z",
+    "used_text": ""
+   },
+   {
+    "source": "Dawn",
+    "title": "Lahore tops world's most polluted major cities again",
+    "link": "https://www.dawn.com/news/2054968/lahore-tops-worlds-most-polluted-major-cities-again",
+    "published": "2026-12-31T08:51:46Z",
+    "used_text": "LAHORE: Lahore ranked as the world’s most polluted major city on Thursday morning, with an air quality index (AQI) of 332, while several other cities in Punjab also recorded hazardous levels of air pollution. According to IQAir’s live global major-city ranking for 9am to 10am on Dec 31, Lahore…"
+   }
+  ],
+  "created": "2026-12-31T10:44:51Z",
+  "url": "a/2026-12-31-lahore-ranks-as-world-s-most-polluted-city-with-195a.html"
+ },
+ {
+  "id": "c547b1f900c0f87b",
+  "region": "local",
+  "category": "news",
+  "title": "Joint Operation in Lyari Yields Arrest of High-Value Suspect",
+  "summary": "Paramilitary and counter-terrorism forces arrested a wanted terror suspect in Karachi's Lyari area.",
+  "paragraphs": [
+   "A joint intelligence-based operation conducted in Karachi's Lyari neighbourhood resulted in the capture of a high-value suspected terrorist, according to Dawn. The coordinated raid was carried out by the Pakistan Rangers in Sindh alongside the Sindh Counter-Terrorism Department.",
+   "An official handout detailed that the suspect and his accomplices were targeted in the mission, Dawn stated. Aaj News also reported on the raid, confirming that Rangers and CTD personnel successfully arrested the wanted suspect in Lyari."
+  ],
+  "sources": [
+   {
+    "source": "Dawn",
+    "title": "Rangers claim 'high-value' terrorist arrested in IBO in Karachi's Lyari",
+    "link": "https://www.dawn.com/news/2054974/rangers-claim-high-value-terrorist-arrested-in-ibo-in-karachis-lyari",
+    "published": "2026-12-31T09:46:32Z",
+    "used_text": "The Pakistan Rangers in Sindh and the Sindh Counter-Terrorism Department (CTD) claimed on Thursday to have arrested a “high-value” suspected terrorist in a joint intelligence-based operation (IBO) in Karachi’s Lyari area. According to a handout, the suspected terrorist and his accomplices were…"
+   },
+   {
+    "source": "Aaj News",
+    "title": "Rangers and CTD Arrest Wanted Suspect in Lyari, Karachi",
+    "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE93cmJYdnhrN3hXM0lLeC1vM3VhbV9TejI3MnB0eWxoTVVnRjdQQ1FfeHQ1MnpveTh4cG56N0F4ZEM3cjl0NHMyYUI3aUVqbFBObDU0?oc=5",
+    "published": "2026-12-31T08:02:03Z",
+    "used_text": ""
+   }
+  ],
+  "created": "2026-12-31T10:44:51Z",
+  "url": "a/2026-12-31-joint-operation-in-lyari-yields-arrest-of-high-value-c547.html"
+ },
+ {
+  "id": "611b63c44f20700a",
+  "region": "local",
+  "category": "news",
+  "title": "Severe Snowfall and Avalanches Hit Kashmir as Western Wave Approaches",
+  "summary": "Severe weather conditions trigger deadly avalanches in Kashmir while a fresh system approaches Pakistan.",
+  "paragraphs": [
+   "Heavy snowfall and avalanches have resulted in significant casualties across Kashmir, with Samaa reporting that at least 30 people were killed in occupied Kashmir and Ladakh, and up to 60 individuals were feared dead in an avalanche amid severe weather. Aaj News added that road access has been severed by snow, leaving over 50,000 people stranded in Neelum Valley.",
+   "Meanwhile, the Pakistan Meteorological Department issued an alert for incoming weather. According to Dawn and Aaj News, a westerly wave positioned over Iran is forecast to enter western Pakistan on Friday night and bring rain and snowfall across western and upper regions on Jan 2 and 3."
+  ],
+  "sources": [
+   {
+    "source": "Dawn",
+    "title": "New year brings rain, snowfall forecast for parts of Pakistan under westerly wave",
+    "link": "https://www.dawn.com/news/2054977/new-year-brings-rain-snowfall-forecast-for-parts-of-pakistan-under-westerly-wave",
+    "published": "2026-12-31T10:13:45Z",
+    "used_text": "The Pakistan Meteorological Department (PMD) said on Thursday that a westerly wave is likely to bring rain and snowfall to western and upper parts of the country on Jan 2 and 3. The wave, currently located over Iran, is likely to enter western parts of the country on Friday night, grip upper parts…"
+   },
+   {
+    "source": "Aaj News",
+    "title": "Weather Alert Issued by Pakistan Meteorological Department - 01PM HEADLINES 31 Dec 2026",
+    "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQRHNraGl0Vm9oMnlKWUZhSmliQ0dGQXFTWFFlNjFGRFAzalZXaERVZ3g2MHoyU2F2SmRYb2llSHR2MmVDTVNKRFY0eDJ5X2U0d0VCZWVBYnlKU3VweTB0RFBOQl9FNXN0RjNqVTY1RVNtRVZaQkk2X090V01WeFJySWJ3OHdjWFBSYlJsUFVEbnV6SVpSWnRubWZLNmZpYTN4MEFOU1lCUWZKcmlndFE0RHhrNV9FSDVYdUJ0TzU1U0o?oc=5",
+    "published": "2026-12-31T09:17:04Z",
+    "used_text": ""
+   },
+   {
+    "source": "Samaa",
+    "title": "Kashmir avalanche: 60 feared dead amid heavy snowfall",
+    "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNckFaUV8yekw2dFVCRXIxLWVlVmdQenNrSmtQMmxRQjBLbVZnUm5pVW9vWFhsMkNBU3E3dm1CZGE4OHZNdGIwQ0haTVB0UWd6UEZLN3RWUmc5U0FYTHlRNDRQc1Vxak5ZT1Z1SmN0Y0tQaUthYlgzeFdWZndsZ2d1YUlUbFRPbFJJWlFBalVaR0E2c20wTXRSMzRiTENTeWtpRG5WNXBfOVVHakFT?oc=5",
+    "published": "2026-12-31T09:08:36Z",
+    "used_text": ""
+   },
+   {
+    "source": "Samaa",
+    "title": "Heavy snowfall, avalanches kill at least 30 in occupied Kashmir, Ladakh",
+    "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPcFRLcEQ3LU4xQ3F4SElDZW8xd2NQZTNqV2dkTUZvR2x5ME1kMFJFbDRJbVBKcEFJbktLQWo1QXBzRzRDRVlqR2kxYWY0akxYU3J1dkxPWmRtWlJOZTNodElMSGxLaGQtanVpMVhsbEZHcDhZLWhoNU1PZ0xCWlJpSXV1YnJNcVo2TnBmU2xFQ21zUjE3bHNGemxTWjFrQmZxTGNv?oc=5",
+    "published": "2026-12-31T07:55:36Z",
+    "used_text": ""
+   },
+   {
+    "source": "Aaj News",
+    "title": "Snowfall Cuts Off Roads, Over 50,000 People Stranded in Neelum Valley - 09 AM HEADLINES 31 Dec 2026",
+    "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxOS05XNTJ1TVAwSW1EeXFtUHRFZ2xlWXpNWng0TldsMnRxd1JSMGtRVnRicUJob2tUX0hJUVZDZEdRaTkxWURqQmdBckE0a1RhNm5sa1NtMWRrRFRsdkk5Sm5NTTJSRS13V180RTJqbWtLTm5zR2daZkRndlBEMXpCVmtrMlVTV1pMeTRiRmlWMVRJeVlZOGtNc2NTRDZqLWU2bzFTNDJNMzNkRWh4WG1Nd1JWRjlJRG9sS0VsUDRYUGhmcXRud2RpNkdyc09UQQ?oc=5",
+    "published": "2026-12-31T05:02:04Z",
+    "used_text": ""
+   }
+  ],
+  "created": "2026-12-31T10:44:51Z",
+  "url": "a/2026-12-31-severe-snowfall-and-avalanches-hit-kashmir-as-western-wave-611b.html"
+ },
+ {
+  "id": "886e3db5acf0e0e1",
+  "region": "local",
+  "category": "news",
+  "title": "Pakistan Delivers 100 Tons of Aid to Palestine and Supplies to Maldives",
+  "summary": "Pakistan has dispatched significant consignments of humanitarian aid to Palestine and the Maldives.",
+  "paragraphs": [
+   "Pakistan has organized major humanitarian assistance operations for international relief. Dunya News reported that the country delivered 100 tons of aid supplies designated as major humanitarian assistance for Palestine.",
+   "In addition to the aid provided to Palestine, Pakistan also dispatched a separate humanitarian relief consignment intended for the Maldives, according to Dunya News."
+  ],
+  "sources": [
+   {
+    "source": "Dunya News",
+    "title": "Major Humanitarian Assistance for Palestine | Pakistan Sends 100 Tons of Aid | Dunya News",
+    "link": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxNdU04RE1zVnZzM0FEN0lTb2RMRWw0MXB2T0F3YmVfZE1VczljalVHYjFVcnoxSzVITm5YWWRxTnFzZjFtXzNFc1BTaElDb2d0SWtSWm8zWjlhZjRwTWQ4STg0XzZ2Wk5kQmRya3ROQ3RNeTRzNmpibl95UV9fczlSZHllSEh3WVdmWW5NS0d1ZEUyN2tDdm44bzBxYUZXYTdsMGF1S0VfMTV3WEF5RmRUTjhyeHVWUnBpdlo0NzFNVnVIdFNteGpNVDhCcUV3T0hTZ21GZXJPMGhVdWphWDRZX010RVM?oc=5",
+    "published": "2026-12-31T09:16:54Z",
+    "used_text": ""
+   },
+   {
+    "source": "Dunya News",
+    "title": "Pakistan dispatches humanitarian relief consignment to Maldives",
+    "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNWkRiUmRaUUJ4TmxLWE4xTWFHaFNOMnkxR2lzQkJLQTVEaVRHem00U2xud2JtV3VSV2M1LVUxbGVLS0RYb0xtbmFvSzA5cUs2UmRmTVJiV21wQ3dGQWdfQzhMUUpUVG5EbjR1ejNOYlY3TFExSjFPRXdYZ2tic0lwRHN6WFd2X2hGeHhYRkJ3V1hJTjR3bl93MUVMUXlxQl9WWkhwUjJn0gFWQVVfeXFMTzY3MWQ2Nm9XakRuOHA5WVFBVl8tNTZMYlFzRDQ0aXhZRGZGSXVidXZhN2pDcEl1dHJ6Y0FwaHRyRmdXY2xPMFZLaWcwRU85OUxsTFdORGc?oc=5",
+    "published": "2026-12-31T06:24:02Z",
+    "used_text": ""
+   },
+   {
+    "source": "Dunya News",
+    "title": "Major Humanitarian Assistance for Palestine | Pakistan Sends 100 Tons of Aid | Dunya News",
+    "link": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxQdFp6WTM0SVB5WnBKR2taWVFmeEswN2FndTh3b0U5LWVsVXhCcFpCcEtSb0UzT0ZFWEh3Ui10MzR3MUlCQzh1bTcwNFVTRVh2SDZjWGxvZV8xRzA3Q0lBV3owdEFBUEY1ZmtwWlEybGpCZl9QdzVZamVFNnYwcVN1M0NFeS00SjZza3U2a2otbTdSaW5DczF2RGFwVV80SVJRby02VFJDcHBPNGtwelpOX0hsTF9SdDFnM0RTbEd2dDYyTUt5MHhvckt1bTVPcFZwbUtMV05pbUFBYTdo?oc=5",
+    "published": "2026-12-31T05:40:27Z",
+    "used_text": ""
+   }
+  ],
+  "created": "2026-12-31T10:44:51Z",
+  "url": "a/2026-12-31-pakistan-delivers-100-tons-of-aid-to-palestine-and-886e.html"
+ },
+ {
+  "id": "750d6c0e8d602821",
+  "region": "local",
+  "category": "news",
+  "title": "Consumers Pay Over Rs3,551bn in Taxes via Electricity Bills",
+  "summary": "Heavy taxation embedded in electricity bills generates over Rs3,551bn from consumers.",
+  "paragraphs": [
+   "Samaa reported that the Pakistani government has managed to collect over Rs3,551bn in taxes through utility electricity bills. Dunya News revealed that electricity bills have been loaded with 8 separate taxes to accumulate billions from domestic and commercial power consumers.",
+   "In other fiscal developments, Aaj News reported that Prime Minister authorities uncovered a Rs75 Billion tax fraud connected to property deals across Punjab, prompting an immediate order for state recovery."
+  ],
+  "sources": [
+   {
+    "source": "Samaa",
+    "title": "Govt collects over Rs3,551bn in taxes through electricity bills",
+    "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQM19TTVFpMHRFMU5XQzNuNldrTl9xbXRZQ1dEUHpYcGJpNEp4SXAyVzctSzREeUhBcHBQYTlnSm40SVJVSTVPeE1pc3RfSllhRko3SFBxY2J4ckZlQjVGTWRhcERDVzFNUmtSelB1Rl9UMG1pN2UxVWdtSDZYdzhiNGVBUXdxY1JtMUNhU1VLV0tXS19JMFd0ZEZ6aw?oc=5",
+    "published": "2026-12-31T09:21:31Z",
+    "used_text": ""
+   },
+   {
+    "source": "Dunya News",
+    "title": "Electricity Bills Loaded with 8 Taxes | Billions Collected from Consumers | Dunya News.",
+    "link": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxQQmJGYVBlN1U1cFE1UmZTS0V6UUF0VkVIcFBNZ1pZTmcybm1CUFlrNl9aUGMzWnhDNGV0RWswSFRjSG84NE1oakFpdE1pc2hBV1d6LVJYeUc4SGZJQmF6Znowbl9mVjNPWUY5ZU9zaXBSejZkWlU5VEk5Qi1xSW10Tkk0OWphYjd0dWRCb25KSFBXVlljX3lvcjM5TDJkbkIyUlZrZ1JibHJnVnE3M0lzOGdJMV9ZUUdnUE80UFJCVVFYNkNUMGZySjYydG14dngtLVNtZ3BYQUM?oc=5",
+    "published": "2026-12-31T08:20:53Z",
+    "used_text": ""
+   },
+   {
+    "source": "Aaj News",
+    "title": "Rs75 Billion Tax Fraud Exposed in Punjab Property Deals, PM Orders Recovery",
+    "link": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE1GMnNNREFxdGxqMnJ4WUh0SmVrekZkbXpYOTNfM0ZvQnBYMVZ3TzdYU3gxRXBFOVhyWVh6RDNVazB0dmRTTlYxR2MwUkU?oc=5",
+    "published": "2026-12-31T06:02:05Z",
+    "used_text": ""
+   },
+   {
+    "source": "Aaj News",
+    "title": "Rs75 Billion Tax Fraud Exposed in Punjab Property Deals, PM Orders Recovery",
+    "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE95eTB1VDJQVlJpTEw4dFFkVmxvMzNlUUI4T3dLTEotWENOTUh1LVFPYTJvX0NKNWNUM25tTHF2b2NLbHd1bnByUFBQdmxGdmhYQ0pn?oc=5",
+    "published": "2026-12-31T05:02:04Z",
+    "used_text": ""
+   }
+  ],
+  "created": "2026-12-31T10:44:51Z",
+  "url": "a/2026-12-31-consumers-pay-over-rs3-551bn-in-taxes-via-electricity-750d.html"
+ },
+ {
+  "id": "d842ff94ccbea60e",
+  "region": "local",
+  "category": "sports",
+  "title": "Readers Prioritize Cricket and Conflicts in 2026",
+  "summary": "A year-end review highlights widespread readership interest in cricket alongside major political developments.",
+  "paragraphs": [
+   "In a review of the top 10 stories capturing public interest throughout 2026, Dawn reported that readers consistently followed developments in cricket alongside coverage of major conflicts and political controversies.",
+   "The Dawn retrospective revealed that despite international tensions dominating news cycles during the year, sports coverage—specifically cricket—remained among the primary subjects that kept Pakistani audiences thoroughly engaged."
+  ],
+  "sources": [
+   {
+    "source": "Dawn",
+    "title": "2026 in review: Top 10 stories that Dawn readers locked in on",
+    "link": "https://www.dawn.com/news/2054360/2026-in-review-top-10-stories-that-dawn-readers-locked-in-on",
+    "published": "2026-12-31T09:42:14Z",
+    "used_text": "It might not be entirely wrong to describe 2026 as a year of conflicts as stories emerging from the US-Israel war against Iran dominated the screens of Dawn ’s readers. But our readers also continued to keep tabs on other developments, whether it was cricket, mango harvests or what the politicians…"
+   }
+  ],
+  "created": "2026-12-31T10:44:51Z",
+  "url": "a/2026-12-31-readers-prioritize-cricket-and-conflicts-in-2026-d842.html"
+ },
+ {
+  "id": "de74c67a42312fef",
+  "region": "international",
+  "category": "news",
+  "title": "Tensions Escalate as US Considers Renewed Military Action Against Iran",
+  "summary": "Crude oil markets surged following reports that the United States is weighing fresh strikes on Iran, sparking sharp warnings from Tehran.",
+  "paragraphs": [
+   "Oil markets registered notable gains as traders reacted to indications of potential military escalation. According to CNBC, oil prices jumped 6% following a report from The New York Times that President Donald Trump was weighing major new strikes on Iran, putting crude on track for its highest annual gain in 5 years. Euronews reported a price surge of more than 5%, noting that recent regional incidents included a tanker hit by two drones at a Saudi refinery, while Al Jazeera recorded a rise in Brent crude of over 4 percent.",
+   "Tehran issued strong warnings against any American offensive operations. DW reported that Iranian Foreign Minister Abbas Araghchi declared his country 'loaded, locked' against potential attacks as reports surfaced that President Trump might resume combat. Meanwhile, Al Jazeera indicated that tankers caught fire after hitting mines in the Strait of Hormuz, and Fox News reported that President Trump gathered national security officials at Mar-a-Lago to discuss next steps."
+  ],
+  "sources": [
+   {
+    "source": "CNBC",
+    "title": "Oil prices jump 6% on report Trump is weighing major new strikes on Iran, heads for biggest annual gain in 5 years",
+    "link": "https://www.cnbc.com/2026/12/31/oil-price-trump-iran-war-2026.html",
+    "published": "2026-12-31T10:34:24Z",
+    "used_text": "Brent and WTI crude futures rose after The New York Times reported that President Donald Trump was considering major new strikes on Iran."
+   },
+   {
+    "source": "DW",
+    "title": "Iran 'loaded, locked' against any renewed US strikes: foreign minister",
+    "link": "https://www.dw.com/en/iran-loaded-locked-against-any-renewed-us-strikes-foreign-minister/a-80324554?maca=en-rss-en-all-1573-rdf",
+    "published": "2026-12-31T10:23:00Z",
+    "used_text": "Iranian Foreign Minister Abbas Araghchi has warned the US against further strikes following reports that President Donald Trump is weighing whether to resume major combat operations against Iran."
+   },
+   {
+    "source": "Euronews",
+    "title": "Trump reportedly considering fresh wave of military strikes on Iran, US media say",
+    "link": "https://www.euronews.com/2026/12/31/trump-reportedly-considering-fresh-wave-of-military-strikes-on-iran-us-media-say",
+    "published": "2026-12-31T09:38:04Z",
+    "used_text": "While major combat operations against Iran have been paused for several months, multiple recent incidents have been recorded in the region, including a tanker docked at a Saudi refinery being struck by two drones."
+   },
+   {
+    "source": "Euronews",
+    "title": "Oil prices jump more than 5% as crude heads for biggest annual gain in five years",
+    "link": "https://www.euronews.com/2026/12/31/oil-prices-jump-more-than-5-as-crude-heads-for-biggest-annual-gain-in-five-years",
+    "published": "2026-12-31T08:41:54Z",
+    "used_text": "Oil prices jumped more than 5% amid renewed fears of an escalation in the Iran war, while gold and silver headed for their biggest annual losses in 13 years. European stocks were little changed on the final trading day of 2026."
+   },
+   {
+    "source": "Al Jazeera",
+    "title": "Oil prices spike after reports Trump considering new strikes on Iran",
+    "link": "https://www.aljazeera.com/economy/2026/12/31/oil-prices-spike-after-reports-trump-considering-new-strikes-on-iran?traffic_source=rss",
+    "published": "2026-12-31T08:39:21Z",
+    "used_text": "Brent crude rises more than 4 percent following reports the Trump administration could resume major combat operations."
+   },
+   {
+    "source": "Al Jazeera",
+    "title": "Iran war live: More tankers catch fire after hitting Strait of Hormuz mines",
+    "link": "https://www.aljazeera.com/news/liveblog/2026/12/31/iran-war-live-more-tankers-catch-fire-after-hitting-strait-of-hormuz-mines?traffic_source=rss",
+    "published": "2026-12-31T00:00:00Z",
+    "used_text": "More tankers catch fire after hitting mines in the Strait of Hormuz as Trump prepares to meet his team on Iran combat."
+   },
+   {
+    "source": "Fox News",
+    "title": "Trump convenes national security meeting at Mar-a-Lago to weigh Iran move",
+    "link": "https://www.foxnews.com/world/trump-convenes-cabinet-level-national-security-meeting-iran-mar-a-lago",
+    "published": "2026-12-30T23:45:09Z",
+    "used_text": "President Donald Trump is meeting with Cabinet members at Mar-a-Lago to discuss Iran."
+   }
+  ],
+  "created": "2026-12-31T10:44:51Z",
+  "url": "a/2026-12-31-tensions-escalate-as-us-considers-renewed-military-action-against-de74.html"
+ },
+ {
+  "id": "1959349b59a37b85",
+  "region": "international",
+  "category": "news",
+  "title": "Deadly Avalanche Buries Village in Indian-Administered Kashmir",
+  "summary": "Dozens of people are feared dead or missing after a massive avalanche engulfed a village in northern Kashmir.",
+  "paragraphs": [
+   "A devastating avalanche struck the Himalayan region, causing severe casualties. BBC News reported that at least 28 people were killed and more than 60 remained missing after the disaster buried a village. Al Jazeera stated that the incident hit Gund Gul Sheikh village in the Gurez area of India-administered Kashmir, leaving at least 28 people dead and roughly 60 people buried beneath the snow.",
+   "Harsh winter conditions have created significant challenges for emergency responders. According to DW, more than 60 individuals were feared dead in the Gurez valley as heavy snowfall halted rescue operations and stranded residents. Euronews and Al Jazeera noted that Chief Minister Omar Abdullah highlighted that at least 60 people were feared killed or buried amid the heaviest snowfall the territory has witnessed in decades, which disrupted transit and severed electrical service."
+  ],
+  "sources": [
+   {
+    "source": "BBC News",
+    "title": "Dozens feared dead after avalanche buries Kashmir village",
+    "link": "https://www.bbc.co.uk/news/articles/cwlyy8dexke3o?at_medium=RSS&at_campaign=rss",
+    "published": "2026-12-31T10:33:42Z",
+    "used_text": "At least 28 people have been killed and more than 60 missing after a massive avalanche struck Kashmir."
+   },
+   {
+    "source": "DW",
+    "title": "India news: Scores feared dead after avalanche buries Kashmir village",
+    "link": "https://www.dw.com/en/india-news-scores-feared-dead-after-avalanche-buries-kashmir-village/live-80323748?maca=en-rss-en-all-1573-rdf",
+    "published": "2026-12-31T09:38:00Z",
+    "used_text": "More than 60 people are feared dead after an avalanche buried a village in Kashmir's Gurez valley. Heavy snowfall has disrupted rescue operations and stranded people across the Himalayan region. DW has more."
+   },
+   {
+    "source": "Al Jazeera",
+    "title": "LIVE: At least 28 people dead as avalanche hits India-administered Kashmir",
+    "link": "https://www.aljazeera.com/news/liveblog/2026/12/31/live-about-60-feared-dead-as-avalanche-hits-india-administered-kashmir?traffic_source=rss",
+    "published": "2026-12-31T09:03:59Z",
+    "used_text": "Around 60 people are buried under avalanche that hit Gund Gul Sheikh village in Gurez area of disputed Himalayan region."
+   },
+   {
+    "source": "Euronews",
+    "title": "At least 60 feared killed by avalanche in Indian Kashmir, chief minister says",
+    "link": "https://www.euronews.com/2026/12/31/at-least-60-feared-killed-by-avalanche-in-indian-kashmir-chief-minister-says",
+    "published": "2026-12-31T08:37:20Z",
+    "used_text": "Heavy snow and rain have paralysed much of the region, stranding tens of thousands of tourists and residents, cutting electricity supplies and blocking major highways."
+   },
+   {
+    "source": "Al Jazeera",
+    "title": "Dozens feared dead as avalanche hits India-administered Kashmir’s village",
+    "link": "https://www.aljazeera.com/news/2026/12/31/heaviest-snowfall-in-decades-kills-at-least-25-people-in-kashmir?traffic_source=rss",
+    "published": "2026-12-31T07:46:48Z",
+    "used_text": "At ⁠least 60 ​people are buried under ‌avalanche, Omar Abdullah says as heaviest snowfall in decades hits the region."
+   }
+  ],
+  "created": "2026-12-31T10:44:51Z",
+  "url": "a/2026-12-31-deadly-avalanche-buries-village-in-indian-administered-kashmir-1959.html"
+ },
+ {
+  "id": "cf521ede920cbaab",
+  "region": "international",
+  "category": "news",
+  "title": "US Implements Strict Ban on Chinese Vehicles Through 2042",
+  "summary": "President Donald Trump has enacted legislation barring Chinese automobiles from the American marketplace until 2042.",
+  "paragraphs": [
+   "The United States has moved to completely exclude Chinese automotive imports for the coming decades. CNBC reported that President Donald Trump signed legislation on Wednesday banning Chinese cars through at least 2042 after American lawmakers raised alarms over national security risks. BBC News characterized the legislation as one of Washington's most substantial motor industry actions in decades, driven by concerns over employment and national security.",
+   "The measure secured broad support in Washington but drew pushback abroad. According to DW, the bill enjoyed extensive bipartisan backing and received strong support from the domestic automotive sector. However, DW also reported that China condemned the ban and pledged that it would defend its national interests."
+  ],
+  "sources": [
+   {
+    "source": "CNBC",
+    "title": "Trump signs legislation to ban Chinese cars through at least 2042",
+    "link": "https://www.cnbc.com/2026/12/31/trump-car-ban-china-2042-legislation.html",
+    "published": "2026-12-31T10:17:27Z",
+    "used_text": "President Donald Trump signed legislation on Wednesday to ban Chinese cars through at least 2042 after U.S. lawmakers sounded the alarm on national security."
+   },
+   {
+    "source": "DW",
+    "title": "US: Trump signs bill banning Chinese cars until 2042",
+    "link": "https://www.dw.com/en/us-trump-signs-bill-banning-chinese-cars-until-2042/a-80324155?maca=en-rss-en-all-1573-rdf",
+    "published": "2026-12-31T08:22:00Z",
+    "used_text": "The bill keeping Chinese cars out of the US market, supported by the US automotive industry, received large bipartisan support. China criticized the move and said it would defend its interests."
+   },
+   {
+    "source": "BBC News",
+    "title": "Trump signs legislation to ban Chinese cars from US market",
+    "link": "https://www.bbc.co.uk/news/articles/cr622xg3x9z9o?at_medium=RSS&at_campaign=rss",
+    "published": "2026-12-31T07:20:23Z",
+    "used_text": "The measure, one of the biggest motor industry actions by Washington in decades, follows concerns about national security and jobs."
+   }
+  ],
+  "created": "2026-12-31T10:44:51Z",
+  "url": "a/2026-12-31-us-implements-strict-ban-on-chinese-vehicles-through-2042-cf52.html"
+ },
+ {
+  "id": "766cd735b7c7e132",
+  "region": "international",
+  "category": "news",
+  "title": "US Conducts Airstrikes on Cuba as Regional Reactions Emerge",
+  "summary": "President Donald Trump notified Congress of military strikes in Havana, triggering mixed local sentiment and international scrutiny.",
+  "paragraphs": [
+   "The United States launched military strikes on Cuban targets, prompting formal executive communications. NHK World reported that President Donald Trump formally notified Congress regarding US strikes conducted on Cuba, while Cuban leaders asserted they would not surrender. Fox News reported that strikes struck Havana under the justification of dismantling offensive drone capabilities.",
+   "Reactions across the region and inside the island have varied widely. According to Fox News, some residents expressed hope following the attacks, while BBC News noted that Havana citizens voiced concern over what might follow and questioned whether the military action would improve their daily circumstances. Al Jazeera reported that Brazil's president dismissed American claims concerning Cuba's drone program, while human rights groups cited increased detention of dissidents following the strikes."
+  ],
+  "sources": [
+   {
+    "source": "NHK World",
+    "title": "Trump notifies Congress of US strikes on Cuba",
+    "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE9FM0xMY2pMd2pVajdvNVU0SGtQZTMwa3lSNnJ5Nlg5VTJkdHVsNGNQMS1SNGFQV2NOZGZUMml3LUJfeXc3VWNyZE1MNFUzbENJa254R3VvczhadVVJbWlpQmwzWQ?oc=5",
+    "published": "2026-12-31T10:30:57Z",
+    "used_text": ""
+   },
+   {
+    "source": "Fox News",
+    "title": "Inside Cuba: Residents describe life under communist rule, see hope after Trump’s airstrikes",
+    "link": "https://www.foxnews.com/world/cuba-residents-describe-life-communist-rule-see-hope-trumps-airstrikes",
+    "published": "2026-12-31T10:03:00Z",
+    "used_text": "Cubans weigh in following Trump administration's strikes on Havana, under the pretext of destroying offensive drone capabilities."
+   },
+   {
+    "source": "BBC News",
+    "title": "Cubans tell BBC in Havana they want lives to improve but question whether US strikes will help",
+    "link": "https://www.bbc.co.uk/news/articles/crvgg8qxqn5wo?at_medium=RSS&at_campaign=rss",
+    "published": "2026-12-31T08:35:33Z",
+    "used_text": "Following the US airstrikes on Cuba, people on the island worry about what may lie in store."
+   },
+   {
+    "source": "Al Jazeera",
+    "title": "Brazil’s president dismisses US claims about Cuba’s drone programme",
+    "link": "https://www.aljazeera.com/video/newsfeed/2026/12/31/brazils-president-dismisses-us-claims-about-cubas-drone-programme?traffic_source=rss",
+    "published": "2026-12-31T06:24:18Z",
+    "used_text": "Brazil’s president dismisses US claims about Cuba’s drone programme"
+   },
+   {
+    "source": "NHK World",
+    "title": "Cuban leader vows not to surrender after US strikes",
+    "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE95Ynd1MEVTV1BTM3FYTFZNY3FRNEFrckV3WTBaSVdKbFFNQmFvVEZLZm56WTdCcC1wSHRIZ2ViUXROZUw5OGtmT3hYeFE0SWlwSnd3MkNtSzgxU29LY09hQW83VQ?oc=5",
+    "published": "2026-12-31T02:18:49Z",
+    "used_text": ""
+   },
+   {
+    "source": "Al Jazeera",
+    "title": "UN calls for ‘urgent action’ over Cuba opposition leader’s detention",
+    "link": "https://www.aljazeera.com/news/2026/12/31/un-calls-for-urgent-action-over-cuba-opposition-leaders-detention?traffic_source=rss",
+    "published": "2026-12-31T01:25:51Z",
+    "used_text": "Following the US strikes, rights groups report a surge in dissident arrests and surveillance under the Cuban government."
+   }
+  ],
+  "created": "2026-12-31T10:44:51Z",
+  "url": "a/2026-12-31-us-conducts-airstrikes-on-cuba-as-regional-reactions-emerge-766c.html"
+ },
+ {
+  "id": "97b0706df92b717a",
+  "region": "international",
+  "category": "news",
+  "title": "Russia and Ukraine Exchange Prisoners as New Year Truce Takes Effect",
+  "summary": "A temporary New Year ceasefire between Russia and Ukraine began alongside a major exchange of prisoners of war.",
+  "paragraphs": [
+   "A holiday truce has officially commenced between Russian and Ukrainian forces. Sky News and NHK World reported that a planned New Year ceasefire between the two nations took effect following a mutual exchange of prisoners of war. The ceasefire aimed to pause hostilities across the active frontlines during the seasonal transition.",
+   "Despite the implementation of the truce, accusations of misconduct quickly surfaced. France 24 reported that Russia and Ukraine swapped 350 prisoners of war each under a US-brokered agreement. However, France 24 also reported that the Russian Defence Ministry accused Ukrainian forces of committing 420 violations of the temporary New Year ceasefire, while asserting that Russian troops strictly adhered to the agreement."
+  ],
+  "sources": [
+   {
+    "source": "France 24",
+    "title": "Live: Russia accuses Ukraine of more than 420 truce violations as both countries swap POWs",
+    "link": "https://www.france24.com/en/europe/20261231-live-new-year-s-ceasefire-between-ukraine-and-russia-begins-as-us-monitors",
+    "published": "2026-12-31T06:31:38Z",
+    "used_text": "Russia's Defence Ministry on Thusday accused Ukraine of 420 violations of the temporary ceasefire set in place for the New Year, adding that its own forces were strictly observing the truce. The two countries on Thursday also swapped 350 prisoners of war each in the latest stage of a US-brokered…"
+   },
+   {
+    "source": "NHK World",
+    "title": "Russia-Ukraine ceasefire takes effect for New Year",
+    "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE52bHdidEhYajdDWjB1bmpRVG55V3RMX0NTbkk5MFV0R2g0dExGTjZjTF9wbmVueGg2enY4OERHMnlTTGJ4MHE3ZGo1S1BUWW1xSFNYME9aU1M2a3ZDdTNRbF9RWQ?oc=5",
+    "published": "2026-12-31T02:43:13Z",
+    "used_text": ""
+   },
+   {
+    "source": "Sky News",
+    "title": "New Year ceasefire between Russia and Ukraine takes effect",
+    "link": "https://news.sky.com/story/new-year-ceasefire-between-russia-and-ukraine-takes-effect-after-two-sides-exchange-prisoners-of-war-13628815",
+    "published": "2026-12-31T02:02:00Z",
+    "used_text": "A planned New Year ceasefire between Russia and Ukraine has come into effect - after the two countries exchanged prisoners of war this week."
+   }
+  ],
+  "created": "2026-12-31T10:44:51Z",
+  "url": "a/2026-12-31-russia-and-ukraine-exchange-prisoners-as-new-year-truce-97b0.html"
+ },
+ {
+  "id": "61b10be279a92fe6",
+  "region": "international",
+  "category": "news",
+  "title": "Al Jazeera Cameraman Killed in Sudan Drone Strike",
+  "summary": "A drone strike on a hotel in Gedaref has killed Al Jazeera cameraman Al-Tayeb Hassan.",
+  "paragraphs": [
+   "Violence in Sudan claimed the life of a television journalist covering the conflict. BBC News reported that Al Jazeera cameraman Al-Tayeb Hassan was killed during a drone strike targeting a hotel, amid reports of several explosions taking place across the city of Gedaref.",
+   "Further operational details of the incident were detailed by the network. Al Jazeera reported that the cameraman, identified as Eltayib Hassan, died in a second consecutive drone attack while colleagues were actively trying to evacuate him from the scene of the initial explosion."
+  ],
+  "sources": [
+   {
+    "source": "BBC News",
+    "title": "Al Jazeera cameraman killed in drone strike on hotel in Sudan",
+    "link": "https://www.bbc.co.uk/news/articles/cw0kkx3gdgz4o?at_medium=RSS&at_campaign=rss",
+    "published": "2026-12-31T10:21:51Z",
+    "used_text": "Al-Tayeb Hassan died in an attack on a hotel, Al Jazeera says, amid reports of multiple explosions across Gedaref city."
+   },
+   {
+    "source": "Al Jazeera",
+    "title": "Al Jazeera mourns cameraman Eltayib Hassan killed in Sudan strike",
+    "link": "https://www.aljazeera.com/video/newsfeed/2026/12/31/al-jazeera-mourns-cameraman-eltayib-hassan-killed-in-sudan-strike?traffic_source=rss",
+    "published": "2026-12-31T08:06:57Z",
+    "used_text": "Al Jazeera mourns cameraman Eltayib Hassan killed in Sudan strike"
+   },
+   {
+    "source": "Al Jazeera",
+    "title": "Al Jazeera cameraman Eltayib Hassan killed in drone attack in Sudan",
+    "link": "https://www.aljazeera.com/news/2026/12/31/al-jazeera-cameraman-killed-in-drone-strike-on-hotel-in-eastern-sudan?traffic_source=rss",
+    "published": "2026-12-31T00:40:46Z",
+    "used_text": "Al Jazeera's Hiba Morgan says Eltayib Hassan was killed in a second drone strike as colleagues tried to evacuate him."
+   }
+  ],
+  "created": "2026-12-31T10:44:51Z",
+  "url": "a/2026-12-31-al-jazeera-cameraman-killed-in-sudan-drone-strike-61b1.html"
+ },
+ {
+  "id": "c2d1c3c3be874410",
+  "region": "international",
+  "category": "news",
+  "title": "UNIFIL Prepares to End Historic Peacekeeping Mission in Southern Lebanon",
+  "summary": "United Nations peacekeepers have begun their withdrawal from southern Lebanon as their 48-year mandate concludes.",
+  "paragraphs": [
+   "A longstanding international peacekeeping mission in the Middle East has reached its end. France 24 reported that the United Nations Interim Force in Lebanon, known as UNIFIL, has commenced its withdrawal after 48 years of monitoring southern Lebanon, sparking concerns regarding a possible security vacuum amid continued conflict between Israel and Hezbollah.",
+   "United Nations leadership praised the decades-long service of the mission's personnel. According to France 24, UN chief Antonio Guterres commended the force on Wednesday, emphasizing that the peacekeepers had saved countless lives under extremely dangerous circumstances prior to the official expiration of their mandate on Thursday."
+  ],
+  "sources": [
+   {
+    "source": "France 24",
+    "title": "What next after UNIFIL? UN peacekeepers begin withdrawing from southern Lebanon",
+    "link": "https://www.france24.com/en/tv-shows/focus/20261231-what-next-after-unifil-un-peacekeepers-begin-withdrawing-from-southern-lebanon",
+    "published": "2026-12-31T08:55:37Z",
+    "used_text": "After 48 years of serving as the eyes and ears of the United Nations in southern Lebanon, the UNIFIL peacekeeping mission is preparing to pack up and leave. Fears are growing over a security vacuum in the country's southernmost region, where Hezbollah and Israel remain locked in conflict. Without…"
+   },
+   {
+    "source": "France 24",
+    "title": "Guterres hails UN peacekeepers in Lebanon before mandate's expiration",
+    "link": "https://www.france24.com/en/middle-east/20261231-guterres-hails-un-peacekeepers-in-lebanon-before-mandate-expires",
+    "published": "2026-12-31T07:50:00Z",
+    "used_text": "UN chief Antonio Guterres on Wednesday praised the UN Interim Force in Lebanon (UNIFIL), saying it had \"saved countless lives\" ahead of its mandate's end on Thursday. He paid tribute to the tens of thousands who have served, often in \"extremely dangerous conditions\", since the force deployed in…"
+   }
+  ],
+  "created": "2026-12-31T10:44:51Z",
+  "url": "a/2026-12-31-unifil-prepares-to-end-historic-peacekeeping-mission-in-southern-c2d1.html"
+ },
+ {
+  "id": "6657f32fddde2410",
+  "region": "international",
+  "category": "sports",
+  "title": "Liverpool Rallies from Two-Goal Deficit to Defeat Aston Villa 5-2",
+  "summary": "Liverpool secured a 5-2 victory against Aston Villa after overturning a two-goal deficit following a red card for Tyrone Mings.",
+  "paragraphs": [
+   "Liverpool produced an emphatic comeback victory during Premier League action at Villa Park. Al Jazeera reported that Liverpool fell behind 2-0 within the opening 26 minutes of the contest but reversed the momentum after Aston Villa's Tyrone Mings was sent off late in the first half, ultimately securing a 5-2 win.",
+   "BBC News confirmed the 5-2 scoreline, noting that the dismissal of Mings in the first half paved the way for Liverpool's five-goal response. BBC Sport pundits Stephen Warnock and Joe Hart praised the contributions of goalkeeper Alisson and youngster Trey Nyoni in inspiring the team's comeback from two goals down."
+  ],
+  "sources": [
+   {
+    "source": "Al Jazeera",
+    "title": "Liverpool come back to rout 10-man Aston Villa 5-2 in thriller",
+    "link": "https://www.aljazeera.com/sports/2026/12/30/liverpool-come-back-to-rout-10-man-aston-villa-5-2-in-thriller?traffic_source=rss",
+    "published": "2026-12-30T22:46:57Z",
+    "used_text": "Liverpool were 2-0 down at Villa Park after 26 minutes but were revitalised by Mings's dismissal late in the first half."
+   },
+   {
+    "source": "BBC News",
+    "title": "A sliding doors moment - so will the real Liverpool now stand up?",
+    "link": "https://www.bbc.co.uk/sport/football/articles/cmp331yd7r5lo?at_medium=RSS&at_campaign=rss",
+    "published": "2026-12-31T00:58:09Z",
+    "used_text": "Tyrone Mings' red card helps Liverpool to an improbable 5-2 comeback win at Aston Villa - but concerns remain over their persistent flaws."
+   },
+   {
+    "source": "BBC News",
+    "title": "How Alisson and Nyoni inspired Liverpool's comeback win over Villa",
+    "link": "https://www.bbc.co.uk/sport/football/videos/cq999pnzr3r7o?at_medium=RSS&at_campaign=rss",
+    "published": "2026-12-30T23:59:26Z",
+    "used_text": "Match of the Day pundits Joe Hart and Stephen Warnock praise Alisson's \"never give up\" mentality and Trey Nyoni's ability to \"learn on the job\" as the duo inspire Liverpool to come from two goals down to beat Aston Villa 5-2 at Villa Park in the Premier League."
+   },
+   {
+    "source": "BBC News",
+    "title": "Liverpool score five as they fight back to beat 10-man Villa",
+    "link": "https://www.bbc.co.uk/sport/football/videos/cxlyldde3g24o?at_medium=RSS&at_campaign=rss",
+    "published": "2026-12-30T23:10:31Z",
+    "used_text": "Liverpool come from 2-0 down to beat Aston Villa 5-2 after Tyrone Mings is sent off in the first half."
+   }
+  ],
+  "created": "2026-12-31T10:44:51Z",
+  "url": "a/2026-12-31-liverpool-rallies-from-two-goal-deficit-to-defeat-aston-6657.html"
+ },
+ {
   "id": "83e752795415c3c4",
   "region": "local",
   "category": "news",
