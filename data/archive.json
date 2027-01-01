@@ -1,5 +1,729 @@
 [
  {
+  "id": "3d3bba562a1878d2",
+  "region": "local",
+  "category": "news",
+  "title": "Pakistan Keeps Fuel Prices Unchanged as Levy Arrangement Extended",
+  "summary": "Pakistan has maintained domestic petrol and diesel prices while extending a petroleum levy mechanism until January 7.",
+  "paragraphs": [
+   "The Pakistani government has kept petrol and diesel prices unchanged until Jan 4, according to Samaa and The Express Tribune. The Express Tribune reported that petrol will stay at Rs308 per litre and diesel at Rs309 per litre until Monday, while ARY News confirmed that the Oil and Gas Regulatory Authority (OGRA) issued a fresh decision regarding prices.",
+   "Additionally, Dawn reported that a special arrangement on petrol pricing was extended to Jan 7 due to rising global oil prices, lowering the burden on refineries to Rs10.95. This extension of the petroleum levy mechanism was also reported by Dunya News, Samaa, and ARY News. Meanwhile, Aaj News noted that Prime Minister Shehbaz Sharif formed a committee to review the nation's petrol pricing mechanism."
+  ],
+  "sources": [
+   {
+    "source": "Samaa",
+    "title": "Petrol, diesel prices remain unchanged until Jan 4",
+    "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNN0dQa3dUZWliOHJlckpPZGRjT1BKZVhWSmhXdEt1QUZ2UHdlVDBxMVBOR2RLX2k1alNDM1AtNUtuV3Y0SmM1RzI4NGNEc3hla2tHNWt2ay1KM1Zzb2QybE5QcmljM1Z6NGw1bERjR2J4QmRCRWM2MjJ3THpWaGJyVUNNT01BQm5T?oc=5",
+    "published": "2027-01-01T18:09:58Z",
+    "used_text": ""
+   },
+   {
+    "source": "ARY News",
+    "title": "OGRA issues fresh decision on petrol and diesel prices",
+    "link": "https://arynews.tv/ogra-issues-fresh-decision-on-petrol-and-diesel-prices",
+    "published": "2027-01-01T17:58:08Z",
+    "used_text": "OGRA issues fresh decision on petrol and diesel prices"
+   },
+   {
+    "source": "Dunya News",
+    "title": "Existing petrol levy arrangement extended until January 7",
+    "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxOUHdQeXlJQXhIWThnYWJKMFhKQVZuMllsNWF6d0E2NWhUWFpVRmVqakVNSFhCU2FCc25FVHp3bzJnRzVFc1FqdjFLc2hKdS1pRkJGeWliT1ZIUE9ySmptNExzNjdvM2drSGNOQWFDQWhGaVZIcV92NWVSVG9lazFpVVpOeS1OdmcxWGFudkF5SFdWdHZRQW9oV0UxaURDZ9IBVkFVX3lxTE4zRXI1N1dZZVNxUTNBS0E4SGtqN2UxQ2JMTlg5cTY2c0lmODBXdm1fTERtbmNwRGFVc3lxNFVITU50dzVQOW4tQ1hucmY2elVvaVhxdjhR?oc=5",
+    "published": "2027-01-01T16:41:15Z",
+    "used_text": ""
+   },
+   {
+    "source": "Aaj News",
+    "title": "Committee Formed to Review Petrol Pricing Mechanism in Pakistan | 08PM HEADLINES 01 Jan 2027",
+    "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxPUUFaUk1oVEdoYUlxb0RXODVIN2loYTNMUUNlSWpPemhBUk1objlwb3gyMDhuSVJBbGtCUVJJRk5HUk5WTGtDcGlxaTdkLUZJajE4a0JMM0piN2dwZmVleVJ0M3Jwcmp2WHl1dEgxOUVKOTZmYkpWMjlNRG4yRy1BYVFrUHNqWjFKcFp2VUlxd3F0a1NkSG9GQzdMbHhVOG5naFV5eDhLdjBadDVNZzA2ZEZNTFViOFFVLWJwalNUV0l4QTV4NGlB?oc=5",
+    "published": "2027-01-01T15:32:06Z",
+    "used_text": ""
+   },
+   {
+    "source": "Aaj News",
+    "title": "PM Forms Committee to Review Petrol Pricing Mechanism",
+    "link": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE5qdGZRUno1ODhHNE5Bd0NPRVpMM015Mmd4c3NoM0J2ci1HTERFbTVpVi1ZWTY5c1hRc0tZWW1UNkpOZWxCaFpBb252ZDk?oc=5",
+    "published": "2027-01-01T14:17:03Z",
+    "used_text": ""
+   },
+   {
+    "source": "Samaa",
+    "title": "Govt extends petrol levy relief until Jan 7",
+    "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxObnRGNHpRR1NoaVI5REk3bnVVTTNPZl9ma3JIWjBSZmJua0xaTWFqQTBfalJ0S01HS1hnZnVHSlQxRjNRTGE1c203SWZQaC1xQUtEVkZTbU91QkxOUkZCWGJHdUxNOGlIaDUtRVVtSWJBM0ViRUNfRElIU0FST041OV80dEpVQnl4eUlFMFJTYlFqcUE?oc=5",
+    "published": "2027-01-01T13:54:55Z",
+    "used_text": ""
+   },
+   {
+    "source": "Express Tribune",
+    "title": "Govt keeps petrol, diesel prices unchanged till Jan 4",
+    "link": "https://tribune.com.pk/story/2648461/govt-keeps-petrol-diesel-prices-unchanged-until-jan-4",
+    "published": "2027-01-01T12:56:02Z",
+    "used_text": "Petrol would remain available at Rs308 per litre and diesel at Rs309 per litre until Monday"
+   },
+   {
+    "source": "ARY News",
+    "title": "Cabinet extends petrol levy mechanism until January 7: sources",
+    "link": "https://arynews.tv/cabinet-extends-petrol-levy-mechanism-until-january-7-sources",
+    "published": "2027-01-01T12:55:16Z",
+    "used_text": "Cabinet extends petrol levy mechanism until January 7: sources"
+   },
+   {
+    "source": "Dawn",
+    "title": "Govt extends petrol pricing arrangement to Jan 7, refineries' burden cut to Rs10.95",
+    "link": "https://www.dawn.com/news/2055227/govt-extends-petrol-pricing-arrangement-to-jan-7-refineries-burden-cut-to-rs1095",
+    "published": "2027-01-01T12:40:00Z",
+    "used_text": "ISLAMABAD: Due to a renewed spike in global oil prices , the government has extended until Jan 7 the special arrangement on petrol pricing under which it recovered a partial amount of the petroleum development levy (PDL) from refineries, it emerged on Friday. Last year on Oct 31, the government…"
+   }
+  ],
+  "created": "2027-01-01T21:41:18Z",
+  "url": "a/2027-01-01-pakistan-keeps-fuel-prices-unchanged-as-levy-arrangement-extended-3d3b.html"
+ },
+ {
+  "id": "80cfdd61e3bca6d2",
+  "region": "local",
+  "category": "news",
+  "title": "ECP Warns 437 Lawmakers Over Missing Asset Filings",
+  "summary": "The Election Commission of Pakistan has threatened 437 legislators with suspension for failing to declare their assets on time.",
+  "paragraphs": [
+   "The Election Commission of Pakistan (ECP) issued a warning to 437 lawmakers that their memberships could be suspended after failing to submit mandatory statements of assets and liabilities, according to ARY News and Dawn.",
+   "Dawn reported that the delinquent lawmakers, who missed the Dec 31, 2026 deadline, include federal and provincial ministers as well as prominent political figures. According to Samaa, the electoral watchdog has granted the legislators a 15-day period to declare their assets or face immediate suspension."
+  ],
+  "sources": [
+   {
+    "source": "ARY News",
+    "title": "ECP warns 437 lawmakers of possible suspension of membership",
+    "link": "https://arynews.tv/ecp-warns-437-lawmakers-of-possible-suspension-of-membership",
+    "published": "2027-01-01T16:31:46Z",
+    "used_text": "ECP warns 437 lawmakers of possible suspension of membership"
+   },
+   {
+    "source": "Dawn",
+    "title": "ECP issues final warning after 437 lawmakers, including ministers, miss deadline to file asset statements",
+    "link": "https://www.dawn.com/news/2055232/ecp-issues-final-warning-after-437-lawmakers-including-ministers-miss-deadline-to-file-asset-statements",
+    "published": "2027-01-01T14:02:26Z",
+    "used_text": "ISLAMABAD: As many as 437 lawmakers, including federal and provincial ministers and prominent political leaders, missed the Dec 31, 2026 deadline to submit their annual statements of assets and liabilities to the Election Commission of Pakistan (ECP). As a result, the electoral watchdog issued a…"
+   },
+   {
+    "source": "Samaa",
+    "title": "ECP gives lawmakers 15 days to declare assets or face suspension",
+    "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNSFEtR3hzLXcyVGpMODZqaHBrejhUTl9jUDc3c2huY3V6Q1JNeHRIOG1VZGtlYWR1Y1lORWZZZm92SUFuY1JOZmZ4Q2JYdzdoVFpJSXU4OWJXYWozQzFUMWFtcWhxeVVNVnhPQXo4QWxlQmFKcGktc05jQzh3RzUyVi1JRnUyUGwzUEp3WU5XXzRTRmpYWGJYTjVGeDI?oc=5",
+    "published": "2027-01-01T12:45:30Z",
+    "used_text": ""
+   }
+  ],
+  "created": "2027-01-01T21:41:18Z",
+  "url": "a/2027-01-01-ecp-warns-437-lawmakers-over-missing-asset-filings-80cf.html"
+ },
+ {
+  "id": "614dccc165a61faa",
+  "region": "local",
+  "category": "news",
+  "title": "PM Shehbaz Orders Stronger Cybersecurity and Local AI Development",
+  "summary": "Prime Minister Shehbaz Sharif has instructed authorities to strengthen cybersecurity measures and develop local artificial intelligence.",
+  "paragraphs": [
+   "Prime Minister Shehbaz Sharif chaired a key meeting demanding that national cybersecurity capabilities be upgraded to counter modern digital threats, Dawn reported. Dunya News and Aaj News noted that the prime minister ordered twice-monthly reviews of national cybersecurity measures, which he will personally review.",
+   "According to ARY News, officials informed the premier that Pakistan is currently developing a local artificial intelligence system to counter cybersecurity threats. Samaa further reported that the prime minister ordered strict measures to protect the data of citizens as well as financial institutions."
+  ],
+  "sources": [
+   {
+    "source": "Dunya News",
+    "title": "PM Shehbaz orders twice-monthly reviews of national cybersecurity measures",
+    "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTFBqTUJTWGk4WGE0TTNsQlY4WXgzM0x4MWt4djhFTU1nTnFfa2R5a3gtSjk4VEpaN3l6YW9NQWFmTWRLV2dKV3ppWnpyY0dNUkJHSF9F0gFWQVVfeXFMTVBncDdGbVd3UC1kX0tuTTlrMnl1V0hwbktUa1VMeW1RNFlRMlU4Z2hVdXJKWlg2MUhkb3RBa2x5dUUxdXcyVXdzZ1JXTU1FdWQ0UVdvVkE?oc=5",
+    "published": "2027-01-01T15:09:50Z",
+    "used_text": ""
+   },
+   {
+    "source": "Dawn",
+    "title": "National cybersecurity capabilities must be aligned with modern requirements, PM says",
+    "link": "https://www.dawn.com/news/2055209/national-cybersecurity-capabilities-must-be-aligned-with-modern-requirements-pm-says",
+    "published": "2027-01-01T14:17:29Z",
+    "used_text": "Prime Minister Shehbaz Sharif on Friday called for national cybersecurity capabilities to be brought in line with modern requirements amid emerging digital threats. The premier made the remarks while chairing an important meeting on cybersecurity, according to a statement by the Prime Minister’s…"
+   },
+   {
+    "source": "ARY News",
+    "title": "Pakistan developing local AI system to tackle cybersecurity threats, PM informed",
+    "link": "https://arynews.tv/pakistan-developing-local-ai-system-to-tackle-cybersecurity-threats-pm-informed",
+    "published": "2027-01-01T13:19:03Z",
+    "used_text": "Pakistan developing local AI system to tackle cybersecurity threats, PM informed"
+   },
+   {
+    "source": "Aaj News",
+    "title": "Shehbaz Sharif to Personally Review Pakistan's Cybersecurity Measures",
+    "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPaFRFZDhOeVR6VF9SamJlN0lUZVlwclN1LUl6dW5kSjNQMHN2UWhGRXU4SWRacEE3V1hvXzlzNzFRYm9MYzNOaFRuRGtPUXFWZC1CYVZGWkNpS3R4VzdlWklSWXN3LVVEQkM1UV9qSTR6RWE4ZUFGcHNzMmhrdjFSb2ZtR09uVUpCTkdoMDJ4dVp1VHdNd1FRdUdQZVpOUngyREY1YnktM25ycW43RWVFa2ZHSXpSQQ?oc=5",
+    "published": "2027-01-01T13:12:04Z",
+    "used_text": ""
+   },
+   {
+    "source": "Samaa",
+    "title": "PM orders strict protection of citizens' data, financial institutions",
+    "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOZHVqSVU1WFFiZWN0VmRHVjB3Nng2ajI1SWZWNk9Cd1pKY2lSWDNtWHQzNU10eWk5dk9rdm5WSXBGMWoxVlpibGRQRlZFbktVOGhTamZtalVRV2daRUl1UFh1aXNqbHBSS0l6WVpJRGxxLUVMdjRTR25UdXhMYTVlR0hjOVk5dGpYNTZqSXZ3cmxRazBHdk1Td2NSVG9NOWZv?oc=5",
+    "published": "2027-01-01T13:03:03Z",
+    "used_text": ""
+   }
+  ],
+  "created": "2027-01-01T21:41:18Z",
+  "url": "a/2027-01-01-pm-shehbaz-orders-stronger-cybersecurity-and-local-ai-development-614d.html"
+ },
+ {
+  "id": "fbeba2dcde8ebdc5",
+  "region": "local",
+  "category": "news",
+  "title": "Pakistan Inflation Rises to 10 Percent in December",
+  "summary": "Official data reveals Pakistan's inflation reached 10 percent in December driven by higher food and energy costs.",
+  "paragraphs": [
+   "According to the Pakistan Bureau of Statistics reported by Dawn, Pakistan's inflation rate rose to 10 per cent in December, up from 9.7pc in the preceding month. The bureau indicated that rising wheat flour costs and electricity tariffs eclipsed reductions in petroleum and vegetable prices. Aaj News similarly reported that national inflation neared 10% on the back of surging flour prices.",
+   "Highlighting these price pressures, ARY News reported that flour bag rates touched a new peak across Pakistan. Concurrently, ARY News noted that the National Electric Power Regulatory Authority (NEPRA) has proposed an increase in the basic electricity tariff for 2027."
+  ],
+  "sources": [
+   {
+    "source": "ARY News",
+    "title": "NEPRA proposes increase in basic electricity tariff for 2027",
+    "link": "https://arynews.tv/nepra-proposes-increase-in-basic-electricity-tariff-for-2027",
+    "published": "2027-01-01T16:58:56Z",
+    "used_text": "NEPRA proposes increase in basic electricity tariff for 2027"
+   },
+   {
+    "source": "Aaj News",
+    "title": "Pakistan Inflation Nears 10% as Flour Prices Surge",
+    "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE9KeHBtZnlsYVVUZWpwU2NwamZOUTJzN3lnckZwMjJYYzZMNW0zdkRyeDVhNUlYNkExMFJzRS0wZWNDcDUxOWthMk9FTi1ZOFhMdk8w?oc=5",
+    "published": "2027-01-01T14:02:04Z",
+    "used_text": ""
+   },
+   {
+    "source": "Dawn",
+    "title": "Inflation rises to 10pc in December on costly food, energy",
+    "link": "https://www.dawn.com/news/2055233/inflation-rises-to-10pc-in-december-on-costly-food-energy",
+    "published": "2027-01-01T13:49:04Z",
+    "used_text": "ISLAMABAD: Inflation rose to 10 per cent in December from 9.7pc a month earlier , as a sharp increase in wheat flour prices and higher electricity charges outweighed the impact of falling petroleum and vegetable prices, the Pakistan Bureau of Statistics said on Friday. The increase in inflation for…"
+   },
+   {
+    "source": "ARY News",
+    "title": "Flour bag price hits new peak across Pakistan",
+    "link": "https://arynews.tv/flour-bag-price-hits-new-peak-across-pakistan",
+    "published": "2027-01-01T13:41:40Z",
+    "used_text": "Flour bag price hits new peak across Pakistan"
+   }
+  ],
+  "created": "2027-01-01T21:41:18Z",
+  "url": "a/2027-01-01-pakistan-inflation-rises-to-10-percent-in-december-fbeb.html"
+ },
+ {
+  "id": "5ef52cd5449c240d",
+  "region": "local",
+  "category": "news",
+  "title": "1LINK Assures Stability of Pakistan's Digital Payment Systems",
+  "summary": "Payment consortium 1LINK has confirmed that Pakistan's digital payment infrastructure remains operational and secure.",
+  "paragraphs": [
+   "Pakistan's major payment network 1LINK announced that the country's digital payment infrastructure remains fully operational, according to Samaa.",
+   "ARY News reported that 1LINK addressed user concerns regarding service disconnections and system time-outs, clarifying that customer payments remain entirely secure despite technical issues."
+  ],
+  "sources": [
+   {
+    "source": "Samaa",
+    "title": "1LINK says Pakistan's digital payment infrastructure remains fully operational",
+    "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNTjFNWHItaXJsQ1ozU1BrcW94eHBpZi00OVVZb2VJY0RINHZVanlkcFZEbnBLWkk3RGNIZGFiSnBMVlc4a2k1bVlzaUpySUhPU0JsaFJ4VHI5M1FIVTQxUDc2cFo3bjF0X1FQSHM2dWxSZmF5WGdBWU8xRm91Z3ZyQU96bHdraFhZZlJxWDgzQnR3VjBTTmtUUHBZREhJYkRRTmNxQm55VzBGVFRiSTBJ?oc=5",
+    "published": "2027-01-01T14:05:34Z",
+    "used_text": ""
+   },
+   {
+    "source": "ARY News",
+    "title": "1LINK clarifies service disconnections, time-outs, says payments remain secure",
+    "link": "https://arynews.tv/1link-clarifies-service-disconnections-time-outs-says-payments-remain-secure",
+    "published": "2027-01-01T12:03:03Z",
+    "used_text": "1LINK clarifies service disconnections, time-outs, says payments remain secure"
+   }
+  ],
+  "created": "2027-01-01T21:41:18Z",
+  "url": "a/2027-01-01-1link-assures-stability-of-pakistan-s-digital-payment-systems-5ef5.html"
+ },
+ {
+  "id": "fe90de95c6de17b1",
+  "region": "local",
+  "category": "news",
+  "title": "Pakistan Stock Exchange Begins 2027 With Solid Gains",
+  "summary": "The Pakistan Stock Exchange concluded the opening session of 2027 on a positive note.",
+  "paragraphs": [
+   "The Pakistan Stock Exchange recorded a positive start to the year during the first trading day of 2027, Dunya News reported.",
+   "According to ARY News, the benchmark KSE-100 index gained more than 500 points as stocks closed higher during the session."
+  ],
+  "sources": [
+   {
+    "source": "Dunya News",
+    "title": "Pakistan Stock Exchange closes first trading day of 2027 in positive territory",
+    "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNaUl3LXdRbFBKajlIZnh1TXlFazNON1VxRXQzcTdEQmJZV1FLX2E3Wm5aV0ItcS1acWxXSHIzVm44T2JkYmJzX3RlelZUNWdyWEF6TWlUcjBPNUdMUHBwQnh2Y2lQSkVvcE93WVdRbEljcmpWSUo2QS1fQkxpc2VuWE5VbjhkY3RKZDRncmJWQjdXdGdHOGhrOFRjUmw5WU9OVGkwVkF6a1pFWlU5OEJj0gFWQVVfeXFMUGZ3aXgzMUhURXNWUEdBTzFtYVpOTUp3UDhrX0U3RUJUQ0JfUkNON2RpajdqUmpJZTRNV1p1a2VCbnpWRC1GblpZZEQ5N1Vld3ljWkZERUE?oc=5",
+    "published": "2027-01-01T16:41:15Z",
+    "used_text": ""
+   },
+   {
+    "source": "ARY News",
+    "title": "PSX: Stock closes higher as KSE-100 gains over 500 points",
+    "link": "https://arynews.tv/psx-stock-closes-higher-as-kse-100-gains-over-500-points",
+    "published": "2027-01-01T12:45:20Z",
+    "used_text": "PSX: Stock closes higher as KSE-100 gains over 500 points"
+   }
+  ],
+  "created": "2027-01-01T21:41:18Z",
+  "url": "a/2027-01-01-pakistan-stock-exchange-begins-2027-with-solid-gains-fe90.html"
+ },
+ {
+  "id": "f08639e586e05946",
+  "region": "local",
+  "category": "news",
+  "title": "Pakistan and India Exchange Lists of Prisoners and Nuclear Sites",
+  "summary": "Pakistan and India have conducted their scheduled annual exchange of prisoner records and nuclear facility lists.",
+  "paragraphs": [
+   "In a routine bilateral diplomatic procedure, Pakistan and India exchanged lists of prisoners and nuclear installations, ARY News reported on Friday.",
+   "The exchange comes as Pakistani Foreign Minister Ishaq Dar reaffirmed Pakistan's commitment to regional peace via dialogue, according to Samaa."
+  ],
+  "sources": [
+   {
+    "source": "Samaa",
+    "title": "Dar reaffirms Pakistan’s commitment to regional peace through dialogue",
+    "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQMndWRlJhUTFraTloeFFNODhxRXFzeFZtbHJKMXRidWZKTFlJYjhXYUNqUll3S1R6RklrU1BCelg4a191Y0Y4UGZ0ZzF5aDA3QXpDWWZqeUZyQkU2WEp2UVdtZ1dPSm0xMkRyNUdCMEF1aFNKb2hGVV91ZzZUd05keDNnXzJvWTdmaVg5NlhhY3BPVkg0aUs5bFA4bHJXUHVfamxDXzJiVmZoNktpUjZscGhqYjR0U0E?oc=5",
+    "published": "2027-01-01T18:46:44Z",
+    "used_text": ""
+   },
+   {
+    "source": "ARY News",
+    "title": "Pakistan, India exchange lists of prisoners, nuclear installations",
+    "link": "https://arynews.tv/pakistan-india-exchange-lists-of-prisoners-nuclear-installations",
+    "published": "2027-01-01T12:10:22Z",
+    "used_text": "Pakistan, India exchange lists of prisoners, nuclear installations"
+   }
+  ],
+  "created": "2027-01-01T21:41:18Z",
+  "url": "a/2027-01-01-pakistan-and-india-exchange-lists-of-prisoners-and-nuclear-f086.html"
+ },
+ {
+  "id": "cb957826d913d7ff",
+  "region": "local",
+  "category": "sports",
+  "title": "Saim Ayub Smashes Record 264 Not Out With 20 Sixes in President's Cup",
+  "summary": "Pakistan opener Saim Ayub struck an unbeaten 264 for Kingsmen Academy in a historic List A performance.",
+  "paragraphs": [
+   "Pakistan opening batsman Saim Ayub made history by scoring an unbeaten 264 to guide Kingsmen Academy to 537 for four against Ghani Glass in the President's Cup One-Day tournament, Dawn reported. The match took place at the State Bank Sports Complex in Karachi.",
+   "According to Dawn, Saim faced 141 deliveries and struck 18 fours and 20 sixes. Dunya News highlighted that his tally of 20 sixes set a new record as part of Pakistan's biggest-ever List A innings."
+  ],
+  "sources": [
+   {
+    "source": "Dunya News",
+    "title": "Saim Ayub creates history with 20 sixes in Pakistan's biggest-ever List A innings",
+    "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQVXcxUnpqbHRUcFd2TURJd0praVRGbmt6cTBRSWxRSm9mVXpfVjF6RE8zZkxhVGZGTHdqc0FKclp1Y2tpTXhKYVA0WXBzd3hwVlJPVmlnOTluNXpDN255VjRxb3QyNUhlVG81V3BCVVZsclZSRmVkMFFoN3plTTRrUkFBaFM3YlB2MTl6djlhMExndXhIYzcxUUFSdmIwSV9PT3EtNElWaGltQdIBVkFVX3lxTE93WW5EMUpuMFBVVDg4LW95ejJmRWRfYmtoMzg2LWhHS2kwNWFvNHI0TFBSUTJqMldmNkNYY3NCOTVlZjBVVFk1X2RqcFFwUzJYUDFsQnVR?oc=5",
+    "published": "2027-01-01T15:05:12Z",
+    "used_text": ""
+   },
+   {
+    "source": "Dawn",
+    "title": "Saim Ayub hits record 264 not out as Kingsmen Academy post 537 in President’s Cup",
+    "link": "https://www.dawn.com/news/2055218/saim-ayub-hits-record-264-not-out-as-kingsmen-academy-post-537-in-presidents-cup",
+    "published": "2027-01-01T10:11:55Z",
+    "used_text": "Pakistan opener Saim Ayub struck a record-breaking unbeaten 264 to help Kingsmen Academy pile up 537 for four against Ghani Glass in the President’s Cup One-Day tournament at the State Bank Sports Complex in Karachi on Friday. Saim faced 141 deliveries, hitting 18 fours and 20 sixes in an innings…"
+   }
+  ],
+  "created": "2027-01-01T21:41:18Z",
+  "url": "a/2027-01-01-saim-ayub-smashes-record-264-not-out-with-20-cb95.html"
+ },
+ {
+  "id": "217c542d8aa65671",
+  "region": "local",
+  "category": "sports",
+  "title": "Pakistan FO and Ben Stokes Defend PSL Foreign Player Signings",
+  "summary": "Pakistan's Foreign Office and England cricketer Ben Stokes have defended lucrative contracts offered by the PSL.",
+  "paragraphs": [
+   "Pakistan's Foreign Office rejected Indian criticism over the Pakistan Super League's (PSL) high spending on overseas players, labeling the objections 'misplaced and unwarranted', Dawn reported. The league's contracts have attracted top overseas cricketers away from other franchise setups.",
+   "According to Dawn, former England Test captain Ben Stokes defended the PSL's lucrative contracts on the 'That's Not Cricket' podcast, arguing that big spending on overseas talent will eventually benefit local players through higher earnings. In addition, ARY News reported that Mitchell Marsh chose the PSL over the Indian Premier League (IPL)."
+  ],
+  "sources": [
+   {
+    "source": "ARY News",
+    "title": "Mitchell Marsh Chooses PSL Over IPL: The Case for a Shorter Season!",
+    "link": "https://arynews.tv/mitchell-marsh-chooses-psl-over-ipl-the-case-for-a-shorter-season",
+    "published": "2027-01-01T16:19:35Z",
+    "used_text": "Mitchell Marsh Chooses PSL Over IPL: The Case for a Shorter Season!"
+   },
+   {
+    "source": "Dawn",
+    "title": "Pakistan rejects Indian criticism of PSL's spending spree as 'misplaced and unwarranted'",
+    "link": "https://www.dawn.com/news/2055234/pakistan-rejects-indian-criticism-of-psls-spending-spree-as-misplaced-and-unwarranted",
+    "published": "2027-01-01T14:52:15Z",
+    "used_text": "The Foreign Office (FO) on Friday rejected Indian criticisms of the Pakistan Super League’s (PSL) decision to offer lucrative contracts to overseas players as “misplaced and unwarranted”. The PSL has shaken up franchise cricket with a spending spree that has lured leading overseas players away from…"
+   },
+   {
+    "source": "Dawn",
+    "title": "Ben Stokes defends PSL’s big-money signings, says local players will eventually benefit",
+    "link": "https://www.dawn.com/news/2055217/ben-stokes-defends-psls-big-money-signings-says-local-players-will-eventually-benefit",
+    "published": "2027-01-01T10:07:13Z",
+    "used_text": "Former England Test captain Ben Stokes has defended the Pakistan Super League’s (PSL) decision to offer lucrative contracts to overseas players , saying the investment could eventually translate into higher earnings for local cricketers. Speaking on the ‘ That’s Not Cricket’ podcast alongside…"
+   }
+  ],
+  "created": "2027-01-01T21:41:18Z",
+  "url": "a/2027-01-01-pakistan-fo-and-ben-stokes-defend-psl-foreign-player-217c.html"
+ },
+ {
+  "id": "dee0c98cafca6469",
+  "region": "international",
+  "category": "news",
+  "title": "Deadly Avalanches Strike Indian-Administered Kashmir",
+  "summary": "Severe avalanches have hit remote villages in Indian-administered Kashmir, leaving dozens dead and several others missing.",
+  "paragraphs": [
+   "Massive avalanches have buried remote settlements in Indian-controlled Kashmir, including the Gurez Valley villages of Gund Gul Sheikh and Abdulahan. According to France 24 and Al Jazeera, at least 72 people have died following the disaster, with France 24 reporting that 10 additional people were missing. However, Al Jazeera also noted that at least 73 people were feared dead after one man lost 28 family members.",
+   "Rescue efforts faced extreme delays because roads were blocked, thick layers of snow covered the area, and local mobile phone networks were entirely severed, BBC News and France 24 reported. Euronews added that local residents described the initial avalanche striking the village of GG Sheikh on Sunday, cutting off all outside communication and leaving villagers to dig for survivors on their own for days."
+  ],
+  "sources": [
+   {
+    "source": "France 24",
+    "title": "At least 72 dead in Indian Kashmir after Himalayan avalanche goes undetected for days",
+    "link": "https://www.france24.com/en/asia-pacific/20270101-at-least-72-dead-in-indian-kashmir-after-himalayan-avalanche-goes-undetected-for-days",
+    "published": "2027-01-01T18:02:14Z",
+    "used_text": "Rescuers searched through thick layers of snow for survivors and bodies on Friday after an avalanche buried remote Himalayan villages in Indian-controlled Kashmir, leaving at least 72 people dead and 10 more missing. The massive avalanche snapped the villages' outside connections, meaning news of…"
+   },
+   {
+    "source": "Al Jazeera",
+    "title": "Rescues continue as 72 die in two avalanches in Indian-administered Kashmir",
+    "link": "https://www.aljazeera.com/news/2027/1/1/rescues-continue-as-72-die-in-two-avalanches-in-indian-administered-kashmir?traffic_source=rss",
+    "published": "2027-01-01T17:33:51Z",
+    "used_text": "Many people remain missing after avalanches left Gund Gul Sheikh and Abdulahan villages cut off."
+   },
+   {
+    "source": "Al Jazeera",
+    "title": "Kashmiri man mourns 28 family members killed in avalanche",
+    "link": "https://www.aljazeera.com/video/newsfeed/2027/1/1/1-1-sv-gurez-avalanche-family-loss?traffic_source=rss",
+    "published": "2027-01-01T15:42:13Z",
+    "used_text": "At least 73 people are feared dead after avalanches hit Indian-administered Kashmir’s Gurez Valley."
+   },
+   {
+    "source": "BBC News",
+    "title": "Kashmir villagers tell BBC they dug for avalanche survivors for days",
+    "link": "https://www.bbc.co.uk/news/articles/cmx22q790zl6o?at_medium=RSS&at_campaign=rss",
+    "published": "2027-01-01T13:10:09Z",
+    "used_text": "Local people were left to search for survivors on their own as mobile networks were down and roads blocked."
+   },
+   {
+    "source": "Al Jazeera",
+    "title": "Indian-administered Kashmir mourns avalanche victims",
+    "link": "https://www.aljazeera.com/video/newsfeed/2027/1/1/01-01-msv-gurez-avalanche-kashmir-rescue?traffic_source=rss",
+    "published": "2027-01-01T12:01:22Z",
+    "used_text": "People in Indian-administered Kashmir have offered funeral prayers for victims of a devastating avalanche that killed at"
+   },
+   {
+    "source": "Euronews",
+    "title": "Search operation underway after avalanche buries village in Kashmir amid conflicting reports over death toll",
+    "link": "https://www.euronews.com/2027/01/01/search-operation-underway-after-avalanche-buries-village-in-kashmir-amid-conflicting-repor",
+    "published": "2027-01-01T10:07:24Z",
+    "used_text": "The avalanche struck the village of GG Sheikh in the Gurez Valley on Sunday, burying homes and severing all communication with the settlement, local residents said."
+   }
+  ],
+  "created": "2027-01-01T21:41:18Z",
+  "url": "a/2027-01-01-deadly-avalanches-strike-indian-administered-kashmir-dee0.html"
+ },
+ {
+  "id": "9cd9c02a2317105f",
+  "region": "international",
+  "category": "news",
+  "title": "Diplomatic Tensions Rise Over Potential US Action Against Iran",
+  "summary": "The United Kingdom has temporarily withdrawn embassy personnel from Iran as discussions continue regarding potential American strikes.",
+  "paragraphs": [
+   "The United Kingdom Foreign Office announced that staff from the British embassy in Iran have been temporarily withdrawn, as reported by CNBC, BBC News, and Sky News. The diplomatic departure comes amid heightened international tensions surrounding potential United States military action targeting Tehran.",
+   "According to CNBC, a US official told Axios that President Donald Trump was scheduled to meet with his national security team on Friday to discuss Iran. While American media reported Trump was considering renewed military operations, Donald Trump himself stated that there was \"nothing imminent\" planned, according to BBC News and Euronews. Meanwhile, Euronews reported that mystery explosions shook Iran on New Year's night as Trump accused Tehran of misbehaving."
+  ],
+  "sources": [
+   {
+    "source": "CNBC",
+    "title": "UK withdraws embassy staff from Iran as Trump weighs major military strikes",
+    "link": "https://www.cnbc.com/2027/01/01/iran-war-uk-embassy-trump-strait-hormuz-oil.html",
+    "published": "2027-01-01T21:01:48Z",
+    "used_text": "President Donald Trump is expected to meet with his national security team Friday to discuss Iran, a U.S. official told Axios."
+   },
+   {
+    "source": "BBC News",
+    "title": "Staff temporarily pulled out of UK embassy in Iran, says Foreign Office",
+    "link": "https://www.bbc.co.uk/news/articles/cv4gg681zw37o?at_medium=RSS&at_campaign=rss",
+    "published": "2027-01-01T20:52:08Z",
+    "used_text": "US President Donald Trump has said there was \"nothing imminent\" planned against Iran following reports he was considering renewed strikes against the country."
+   },
+   {
+    "source": "Sky News",
+    "title": "UK staff in Iran temporarily withdrawn",
+    "link": "https://news.sky.com/story/uk-staff-in-iran-temporarily-withdrawn-foreign-office-says-13629110",
+    "published": "2027-01-01T16:08:00Z",
+    "used_text": "UK staff in Iran have been temporarily withdrawn, the Foreign Office has said."
+   },
+   {
+    "source": "Al Jazeera",
+    "title": "Iran to host meeting with five regional countries: Why it matters",
+    "link": "https://www.aljazeera.com/news/2027/1/1/iran-to-host-meeting-with-five-regional-countries-why-it-matters?traffic_source=rss",
+    "published": "2027-01-01T13:20:02Z",
+    "used_text": "Qatar’s Emir spoke with Trump on Thursday as Washington sent mixed messages about renewed strikes on Iran."
+   },
+   {
+    "source": "Euronews",
+    "title": "Mystery explosions rock Iran on New Year's night as Trump accuses Tehran of 'misbehaving'",
+    "link": "https://www.euronews.com/2027/01/01/mystery-explosions-rock-iran-on-new-years-night-as-trump-accuses-tehran-of-misbehaving",
+    "published": "2027-01-01T12:12:48Z",
+    "used_text": "Trump says “nothing imminent” is planned for new strikes on Iran amid new mystery explosions on New Year’s night, while US media says he is considering new strikes."
+   }
+  ],
+  "created": "2027-01-01T21:41:18Z",
+  "url": "a/2027-01-01-diplomatic-tensions-rise-over-potential-us-action-against-iran-9cd9.html"
+ },
+ {
+  "id": "97f8941b5f92ff09",
+  "region": "international",
+  "category": "news",
+  "title": "Dispute Surrounds US Air Strikes on Cuban Drone Facilities",
+  "summary": "Debate continues over American strikes against Cuban drone infrastructure and the nature of Havana's drone capabilities.",
+  "paragraphs": [
+   "Controversy has escalated following United States military strikes against facilities in Cuba. President Donald Trump described the operation as targeting Havana's offensive drone and missile program, CNBC reported. However, Cuban officials disputed this designation, stating the targeted sites manufactured drones strictly for defense, according to DW.",
+   "A facility commander told BBC News that the targeted military complex housed up to 30 aerial and 50 naval drones, none of which were intended for offensive purposes. Furthermore, a declassified US intelligence assessment revealed that while Cuba received Chinese and Russian technological support to develop aerial and underwater systems, intelligence agencies found no evidence Havana was preparing an attack and stopped short of warning of an imminent threat before the strike, according to DW, Fox News, and Sky News."
+  ],
+  "sources": [
+   {
+    "source": "DW",
+    "title": "Cuba marks revolution anniversary amid questions over US strikes",
+    "link": "https://www.dw.com/en/cuba-marks-revolution-anniversary-amid-questions-over-us-strikes/a-80332345?maca=en-rss-en-all-1573-rdf",
+    "published": "2027-01-01T20:48:00Z",
+    "used_text": "Cuban officials said a US-struck facility made drones for defense. A US intelligence assessment found Cuba received Chinese and Russian support for drone development but no evidence it was preparing to attack the US."
+   },
+   {
+    "source": "BBC News",
+    "title": "Cuba says drones targeted in US strikes were for 'defensive' use",
+    "link": "https://www.bbc.co.uk/news/articles/c94ggked2rzjo?at_medium=RSS&at_campaign=rss",
+    "published": "2027-01-01T18:18:02Z",
+    "used_text": "The head of the military complex said it housed up to 30 aerial and 50 naval drones, none of which were intended for offensive use."
+   },
+   {
+    "source": "Al Jazeera",
+    "title": "Cuba relying on China to develop drones, US intel assessment claims",
+    "link": "https://www.aljazeera.com/news/2027/1/1/cuba-relying-on-china-to-develop-drones-us-intel-assessment-claims-report?traffic_source=rss",
+    "published": "2027-01-01T17:42:13Z",
+    "used_text": "The new report reveals Havana's growing military ties with Beijing amid growing questions over the US attack."
+   },
+   {
+    "source": "CNBC",
+    "title": "Cuba, Nicaragua depending on China for drone systems, US intelligence says",
+    "link": "https://www.cnbc.com/2027/01/01/cuba-nicaragua-depending-on-china-for-drone-systems-us-intelligence-says.html",
+    "published": "2027-01-01T17:29:19Z",
+    "used_text": "Democrats have questioned the threat posed by Cuba after Trump ordered strikes this week against what he called Havana's \"offensive drone and missile program.\""
+   },
+   {
+    "source": "BBC News",
+    "title": "Inside Havana shipyard targeted by US strikes",
+    "link": "https://www.bbc.co.uk/news/videos/c6pww7z5782ko?at_medium=RSS&at_campaign=rss",
+    "published": "2027-01-01T17:12:38Z",
+    "used_text": "BBC correspondent Will Grant sees inside the destroyed Cuban military facility and naval shipyard, days after a US strike."
+   },
+   {
+    "source": "Fox News",
+    "title": "Declassified intelligence reveals Cuba's aerial and maritime drone buildup before US strikes",
+    "link": "https://www.foxnews.com/world/declassified-intelligence-reveals-cubas-aerial-maritime-drone-buildup-us-strikes",
+    "published": "2027-01-01T15:53:18Z",
+    "used_text": "Cuba is building aerial and underwater drones with Chinese tech, declassified intelligence says, as Havana expands military cooperation with Nicaragua."
+   },
+   {
+    "source": "Sky News",
+    "title": "US intelligence did not believe there was imminent threat from Cuban drones before airstrike",
+    "link": "https://news.sky.com/story/us-intelligence-did-not-believe-there-was-imminent-threat-from-cuban-drones-before-havana-airstrike-13629086",
+    "published": "2027-01-01T14:15:00Z",
+    "used_text": "US Intelligence agencies stopped short of warning of an imminent threat from Cuban drones before the Havana airstrike, a letter to Congress has said."
+   },
+   {
+    "source": "France 24",
+    "title": "Trump raises Castro family on Cuba",
+    "link": "https://www.france24.com/en/trump-raises-castro-family-on-cuba",
+    "published": "2027-01-01T13:03:19Z",
+    "used_text": "US President Donald Trump addressed tensions with Cuba as he arrived at his Mar-a-Lago estate in Florida to host a New Year's Eve gala. Earlier this week, the US military launched a strike in Cuba which Trump said targeted drones and missiles posing a threat to the United States. Asked about what…"
+   }
+  ],
+  "created": "2027-01-01T21:41:18Z",
+  "url": "a/2027-01-01-dispute-surrounds-us-air-strikes-on-cuban-drone-facilities-97f8.html"
+ },
+ {
+  "id": "fa542896f32336cb",
+  "region": "international",
+  "category": "news",
+  "title": "Deadly Israeli Military Strikes Reported Across Gaza",
+  "summary": "New Year military strikes in Gaza have killed multiple Palestinians amid clashes under Israel's leadership.",
+  "paragraphs": [
+   "A series of Israeli military strikes across the Gaza Strip on New Year's Day resulted in substantial casualties, according to multiple news agencies. Euronews and BBC News reported that strikes killed 18 Palestinians. Conversely, France 24 reported at least 14 or 15 fatalities, while Al Jazeera put the figure at at least 17 people killed, including 7 relatives of Al Jazeera journalist Ibrahim al-Khalili.",
+   "Health officials and rescue workers noted that victims included children, such as a 4-year-old, and seven members of a single family, DW and France 24 reported. Euronews and France 24 highlighted that New Year's Day was the deadliest day in Gaza since Israeli Prime Minister Gadi Eisenkot took office vowing to hold power and end Hamas rule."
+  ],
+  "sources": [
+   {
+    "source": "Euronews",
+    "title": "Israeli strikes across Gaza kill 18 Palestinians, including child, as attacks continue on New Year's Day",
+    "link": "https://www.euronews.com/2027/01/01/israeli-strikes-across-gaza-kill-18-palestinians-including-child-as-attacks-continue-on-ne",
+    "published": "2027-01-01T18:28:11Z",
+    "used_text": "New Year’s Day marked the most deadly day in Gaza since PM Gadi Eisenkot succeeded Benjamin Netanyahu. His coalition, backed by Israel’s Arab-led Joint List party, has vowed to hold officials, who ran on a ticket of ending violence in the enclave, to account."
+   },
+   {
+    "source": "BBC News",
+    "title": "Israeli attacks kill 18 Palestinians in Gaza, medics and witnesses say",
+    "link": "https://www.bbc.co.uk/news/articles/cmzxx0gyj8k0o?at_medium=RSS&at_campaign=rss",
+    "published": "2027-01-01T16:22:45Z",
+    "used_text": "There have been near daily attacks since Israeli Prime Minister Gadi Eisenkot took office vowing to end Hamas rule."
+   },
+   {
+    "source": "France 24",
+    "title": "Israeli strikes in Gaza kill 15, including two children, in grisly start to 2027",
+    "link": "https://www.france24.com/en/middle-east/20270101-israeli-strikes-in-gaza-kill-15-including-two-children-in-grisly-start-to-2027",
+    "published": "2027-01-01T13:34:34Z",
+    "used_text": "Rescue workers in Gaza said Israeli forces killed more than a dozen people across the Palestinian enclave on Friday, including seven members of the same family, in the deadliest day of strikes since the government of Israeli Prime Minister Gadi Eisenkot was sworn in last month."
+   },
+   {
+    "source": "Al Jazeera",
+    "title": "New Year attacks kill seven relatives of Al Jazeera reporter in Gaza",
+    "link": "https://www.aljazeera.com/video/newsfeed/2027/1/1/new-year-attacks-kill-seven-relatives-of-al-jazeera-reporter-in-gaza?traffic_source=rss",
+    "published": "2027-01-01T12:54:02Z",
+    "used_text": "Israel killed at least 17 people in Gaza as 2027 began, including 7 relatives of Al Jazeera reporter Ibrahim al-Khalili."
+   },
+   {
+    "source": "DW",
+    "title": "Family killed as Israeli strikes on Gaza continue",
+    "link": "https://www.dw.com/en/family-killed-as-israeli-strikes-on-gaza-continue/a-80331052?maca=en-rss-en-all-1573-rdf",
+    "published": "2027-01-01T12:49:00Z",
+    "used_text": "Israeli strikes killed at least 14 people in Gaza, including seven from one family and a 4-year-old, health officials have said. A protest for Gaza took place in Istanbul with tens of thousands in attendance."
+   },
+   {
+    "source": "France 24",
+    "title": "14 killed in Israeli strikes on Gaza",
+    "link": "https://www.france24.com/en/14-killed-in-israeli-strikes-on-gaza",
+    "published": "2027-01-01T11:43:12Z",
+    "used_text": "Israeli strikes have killed at least 14 Palestinians in Gaza, including children and the son of a local mayor, with the death toll potentially rising as further strikes are reported across the enclave. The killings have continued despite the change of government in Israel, with Gadi Eisenkot…"
+   }
+  ],
+  "created": "2027-01-01T21:41:18Z",
+  "url": "a/2027-01-01-deadly-israeli-military-strikes-reported-across-gaza-fa54.html"
+ },
+ {
+  "id": "971a81c4cb696db1",
+  "region": "international",
+  "category": "news",
+  "title": "Switzerland Commemorates Victims One Year After Fatal Ski Resort Fire",
+  "summary": "Mourners gathered in Crans-Montana to remember the 41 victims killed in a 2026 New Year's bar fire.",
+  "paragraphs": [
+   "Survivors, bereaved families, and officials gathered in the Swiss ski resort of Crans-Montana to mark exactly 1 year since a catastrophic blaze killed 41 people at Le Constellation bar during New Year celebrations, according to DW, BBC News, and Euronews.",
+   "The tragedy occurred during the early hours of January 1, 2026, claiming the lives of partygoers who were predominantly teenagers and young adults, Euronews reported. Commemorations included a lakeside tribute and a candlelit vigil, while Switzerland's president addressed attendees to emphasize that the victims and their families have a right to justice and the truth as formal investigations continue, according to France 24 and Euronews."
+  ],
+  "sources": [
+   {
+    "source": "BBC News",
+    "title": "'Every step we take is a victory': One year on from deadly Swiss ski resort fire",
+    "link": "https://www.bbc.co.uk/news/articles/cmy44k8v3pk1o?at_medium=RSS&at_campaign=rss",
+    "published": "2027-01-01T15:21:46Z",
+    "used_text": "As Crans-Montana remembers the 41 people killed, those left with life-changing injuries are still rebuilding their lives."
+   },
+   {
+    "source": "France 24",
+    "title": "Survivors, bereaved mark anniversary of deadly Crans-Montana bar fire",
+    "link": "https://www.france24.com/en/survivors-bereaved-mark-anniversary-of-deadly-crans-montana-bar-fire",
+    "published": "2027-01-01T15:08:50Z",
+    "used_text": "Mourners gathered at the Swiss ski resort of Crans-Montana on Friday to mark the one-year anniversary of a deadly fire that broke out in a bar, killing 41 people gathered to celebrate the New Year. Switzerland's president said victims and their families \"have a right to truth\" about the incident as…"
+   },
+   {
+    "source": "Euronews",
+    "title": "Switzerland remembers 41 victims of Crans-Montana bar fire",
+    "link": "https://www.euronews.com/video/2027/01/01/switzerland-remembers-41-victims-of-crans-montana-bar-fire",
+    "published": "2027-01-01T13:25:24Z",
+    "used_text": "Survivors and families mark one year since the Crans-Montana bar fire that killed 41, with a lakeside tribute, candlelit vigil and ongoing probe."
+   },
+   {
+    "source": "BBC News",
+    "title": "'A flood of emotions' - One year on from deadly Swiss ski resort fire",
+    "link": "https://www.bbc.co.uk/news/videos/cmlyygv2xp23o?at_medium=RSS&at_campaign=rss",
+    "published": "2027-01-01T12:16:53Z",
+    "used_text": "Survivors and bereaved families gather in Crans-Montana, a year after a blaze which killed 41 people during new year celebrations."
+   },
+   {
+    "source": "DW",
+    "title": "Switzerland remembers Crans-Montana bar fire victims 1 year on",
+    "link": "https://www.dw.com/en/switzerland-remembers-crans-montana-bar-fire-victims-1-year-on/a-80330454?maca=en-rss-en-all-1573-rdf",
+    "published": "2027-01-01T11:11:00Z",
+    "used_text": "The 2026 New Year's disaster at a bar in Crans-Montana, Switzerland, claimed the lives of 41 people, with many of those injured having years of treatment ahead of them."
+   },
+   {
+    "source": "Euronews",
+    "title": "'You have a right to justice,' Swiss president tells victims year after bar fire killed 41",
+    "link": "https://www.euronews.com/2027/01/01/you-have-a-right-to-justice-swiss-president-tells-victims-year-after-bar-fire-killed-41",
+    "published": "2027-01-01T10:37:11Z",
+    "used_text": "The fire at Le Constellation bar broke out in the early hours of 1 January 2026 as partygoers, mostly teenagers and young adults, celebrated the New Year."
+   }
+  ],
+  "created": "2027-01-01T21:41:18Z",
+  "url": "a/2027-01-01-switzerland-commemorates-victims-one-year-after-fatal-ski-resort-971a.html"
+ },
+ {
+  "id": "90b7da0d72705a02",
+  "region": "international",
+  "category": "news",
+  "title": "Storm Eric Causes Power Cuts and Travel Havoc in France",
+  "summary": "Severe winter weather from Storm Eric has left hundreds of thousands of French households without electricity and halted transit.",
+  "paragraphs": [
+   "Severe weather brought by Storm Eric disrupted travel across northern and western France, bringing heavy rain, high winds, and snow, DW and France 24 reported. Train networks experienced severe disruptions as the national weather agency placed two-thirds of the country under official weather alerts.",
+   "The extreme conditions caused extensive power outages. DW reported that hundreds of thousands of homes lost electricity, while France 24 noted that 400,000 homes were disconnected. National electricity grid operator Enedis announced it was working rapidly to restore supply to close to half a million affected households, France 24 stated."
+  ],
+  "sources": [
+   {
+    "source": "DW",
+    "title": "Storm Eric disrupts New Year travel, cuts power across France",
+    "link": "https://www.dw.com/en/storm-eric-disrupts-new-year-travel-cuts-power-across-france/a-80332519?maca=en-rss-en-all-1573-rdf",
+    "published": "2027-01-01T20:04:00Z",
+    "used_text": "Forecasters have warned of strong winds, heavy rain and snow in France. Train services ⁠have been severely disrupted, and hundreds of thousands of households were left without electricity."
+   },
+   {
+    "source": "France 24",
+    "title": "France hit with travel disruptions as Storm Éric leaves 400,000 without power",
+    "link": "https://www.france24.com/en/france/20270101-france-hit-with-travel-disruptions-as-storm-eric-brings-blast-of-wind-rain-and-snow",
+    "published": "2027-01-01T14:39:32Z",
+    "used_text": "Storm Éric hit France on Friday causing travel disruption in the north and west as the national weather service issued weather warnings for two-thirds of the country. National grid operator Enedis said it was racing to restore power to close to half a million households."
+   }
+  ],
+  "created": "2027-01-01T21:41:18Z",
+  "url": "a/2027-01-01-storm-eric-causes-power-cuts-and-travel-havoc-in-90b7.html"
+ },
+ {
+  "id": "474e4b74708af560",
+  "region": "international",
+  "category": "sports",
+  "title": "Brazilian Striker Arthur Sales Dies Following Training Injury",
+  "summary": "Brazilian footballer Arthur Sales has died at the age of 24 after suffering a severe head injury in training.",
+  "paragraphs": [
+   "Brazilian striker Arthur Sales has passed away at the age of 24, BBC News reported. His death followed a severe head injury sustained during a team training session last month.",
+   "The incident cut short the career of the young Brazilian attacker, whose passing was confirmed following complications from the training accident, according to BBC News."
+  ],
+  "sources": [
+   {
+    "source": "BBC News",
+    "title": "Brazilian striker Sales, 24, dies after suffering head injury in training",
+    "link": "https://www.bbc.co.uk/sport/football/articles/cwm223yggr3no?at_medium=RSS&at_campaign=rss",
+    "published": "2027-01-01T19:08:26Z",
+    "used_text": "Brazilian striker Arthur Sales dies at the age of 24 after suffering a serious head injury during a training session last month."
+   }
+  ],
+  "created": "2027-01-01T21:41:18Z",
+  "url": "a/2027-01-01-brazilian-striker-arthur-sales-dies-following-training-injury-474e.html"
+ },
+ {
+  "id": "b8983b77c3944acc",
+  "region": "international",
+  "category": "sports",
+  "title": "Ross Smith Secures Semi-Final Spot at World Darts Championship",
+  "summary": "Ross Smith defeated Gary Anderson to reach his first World Darts Championship semi-final.",
+  "paragraphs": [
+   "Ross Smith secured a major milestone in his career by defeating Gary Anderson at the World Darts Championship, BBC News reported. Smith delivered a commanding performance to advance to the tournament's final four.",
+   "The victory earns Smith his very first appearance in a World Darts Championship semi-final. He is scheduled to take on Ryan Joyce in the upcoming semi-final clash, according to BBC News."
+  ],
+  "sources": [
+   {
+    "source": "BBC News",
+    "title": "Superb Smith dismantles Anderson to book Joyce semi-final",
+    "link": "https://www.bbc.co.uk/sport/darts/articles/cqdjj9g7pgg3o?at_medium=RSS&at_campaign=rss",
+    "published": "2027-01-01T16:12:40Z",
+    "used_text": "Ross Smith produces a superb display to beat Gary Anderson and make his first World Darts Championship semi-final, where he will face Ryan Joyce."
+   }
+  ],
+  "created": "2027-01-01T21:41:18Z",
+  "url": "a/2027-01-01-ross-smith-secures-semi-final-spot-at-world-darts-b898.html"
+ },
+ {
   "id": "44bba8673ea7e058",
   "region": "local",
   "category": "news",
